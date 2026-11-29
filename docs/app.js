@@ -30,3 +30,13 @@ if (/\/briefings\/\d{4}-\d{2}-\d{2}\.html$/.test(window.location.pathname)) {
     card.classList.add('meeting-item-card', `calendar-${calendar}`);
   });
 }
+
+// Load the production analytics tag for pages that use the shared app script.
+(() => {
+  if (!['beaumontintelligence.com', 'www.beaumontintelligence.com'].includes(location.hostname)) return;
+  const source = document.currentScript?.src;
+  if (!source) return;
+  const analytics = document.createElement('script');
+  analytics.src = new URL('analytics.js', source).href;
+  document.head.append(analytics);
+})();
