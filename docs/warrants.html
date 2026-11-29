@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warrants | Beaumont Intelligence</title>
+  <meta name="description" content="Search Beaumont City Council warrant line items.">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="budget-dashboard.css">
+</head>
+<body data-page="budget">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="app-header"><div class="wrap header-row">
+  <a aria-label="Beaumont Intelligence home" class="brand" href="index.html"><img alt="Moving Beaumont Forward logo" class="brand-logo" src="mbf-logo.png"/><span class="brand-copy"><strong><span class="red">BEAUMONT</span> <span class="blue">INTELLIGENCE</span></strong><small>Finance Center</small><em>Connecting Today's Decisions to Tomorrow's Beaumont.</em></span></a>
+  <button aria-controls="primary-nav" aria-expanded="false" class="menu-button" id="menu-button">Menu</button>
+  <nav aria-label="Primary navigation" class="primary-nav" id="primary-nav"><a href="index.html">Home</a><a href="council-intelligence.html">Council Intelligence</a><a aria-current="page" href="intelligence-centers.html">Intelligence Centers</a><a href="documents/index.html">Research Library</a><a href="about.html">About</a></nav>
+</div></header>
+<div class="breadcrumb-strip"><div class="wrap"><nav aria-label="Breadcrumb" class="breadcrumbs"><a href="index.html">Home</a><span aria-hidden="true">›</span><a href="intelligence-centers.html">Intelligence Centers</a><span aria-hidden="true">›</span><a href="budget.html">Finance Center</a><span aria-hidden="true">›</span><span aria-current="page">Warrants</span></nav></div></div>
+
+<main id="main" class="budget-dashboard">
+<section class="finance-hero"><div class="wrap">
+  <p class="finance-kicker">Finance Center</p>
+  <h1>Warrants</h1>
+  <p>Review City payment line items by meeting, vendor, department, or project.</p>
+  <nav class="finance-nav" aria-label="Finance Center">
+    <a href="budget.html">Finance Center</a>
+    <a href="budget-budgets.html">Budgets</a>
+    <a href="budget-cip.html">Capital Improvement Plan</a>
+    <a href="budget-audits.html">Audits</a>
+    <a href="budget-annual-history.html">Budget History</a>
+    <a href="warrants.html" aria-current="page">Warrants</a>
+  </nav>
+</div></section>
+<div class="wrap finance-content">
+  <section class="finance-panel" aria-labelledby="latest-title">
+    <h2 id="latest-title">Latest warrants</h2>
+    <p id="warrant-latest">Loading archived warrant reports…</p>
+  </section>
+  <section class="finance-panel" id="warrant-items" aria-labelledby="warrants-title">
+    <h2 id="warrants-title">Warrant line items</h2>
+    <form id="warrant-filters" class="finance-filters capital-filters" autocomplete="off">
+      <label>Search items or vendors <input type="search" name="q" placeholder="e.g. Cherry Festival"></label>
+      <label>Council meeting <select name="meeting"><option value="">All indexed meetings</option></select></label>
+      <label>Topic <select name="topic"><option value="">All topics</option></select></label>
+      <label>Department <select name="dept"><option value="">All departments</option></select></label>
+      <label>Minimum amount <input type="number" name="min" min="0" step="0.01" placeholder="0.00"></label>
+      <label>Sort by <select name="sort">
+        <option value="amount-desc">Amount, highest first</option><option value="amount-asc">Amount, lowest first</option>
+        <option value="meeting-desc">Meeting, newest first</option><option value="vendor">Vendor, A to Z</option>
+        <option value="item">Item, A to Z</option>
+      </select></label>
+    </form>
+    <p><a href="warrants.html#warrant-items">Clear filters</a></p>
+    <p id="warrant-status" role="status"></p>
+    <details id="warrant-sources" hidden>
+      <summary>Official reports in this view</summary>
+      <ul></ul>
+    </details>
+    <p class="finance-note">Search covers indexed payment distributions and identifiable wire transfers. Some reports are scans. Check the original PDF for exact wording, amounts, and any entries missing from the index.</p>
+    <div id="warrant-table" class="warrant-table" tabindex="0" role="region" aria-label="Warrant results" hidden>
+      <table class="finance-table"><thead><tr><th scope="col">Item</th><th scope="col">Vendor</th><th scope="col">Department</th><th scope="col">Amount</th><th scope="col">Council meeting</th><th scope="col">Source</th></tr></thead><tbody></tbody></table>
+    </div>
+    <button class="btn secondary" id="warrant-more" type="button" hidden>Show 100 more</button>
+    <noscript><p>Enable JavaScript to search the warrants. Agenda packets are available in <a href="council-meeting-sources.html">Council meeting records</a>.</p></noscript>
+  </section>
+</div></main>
+<footer class="footer"><div class="wrap footer-grid"><div class="footer-brand"><a aria-label="Beaumont Intelligence home" class="footer-home" href="index.html"><img alt="" src="mbf-logo.png"/><div><strong>Moving Beaumont Forward</strong><p>Beaumont Intelligence</p></div></a></div><div><strong>Financial claims linked to evidence.</strong><p>Budgets, authorizations, awards, and expenditures are kept distinct.</p></div><div><strong>Quick Links</strong><nav aria-label="Footer navigation" class="footer-nav"><a href="index.html">Home</a><a href="council-intelligence.html">Council Intelligence</a><a href="intelligence-centers.html">Intelligence Centers</a><a href="documents/index.html">Research Library</a><a href="budget-evidence.html">Evidence</a><a href="about.html">About</a></nav><p class="footer-version">Finance Center · Public Preview</p></div></div></footer>
+<script src="data.js"></script><script src="app.js"></script><script src="warrants.js"></script>
+</body></html>
