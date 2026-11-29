@@ -599,3 +599,48 @@ body[data-page="document-viewer"] .pdf-reader-controls a{margin-left:auto}
 .center-action-grid>.story-card:only-child{grid-column:1/-1}
 #primary-source-filter{min-width:0;max-width:100%}
 @media(max-width:760px){.center-action-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Contents menus on reference pages */
+.page-contents {
+  margin-block: 1rem;
+}
+.page-contents details {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+}
+.page-contents summary {
+  color: var(--navy);
+  cursor: pointer;
+  font-weight: 800;
+  padding: .65rem 1rem;
+}
+.page-contents ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem .75rem;
+  list-style: none;
+  margin: 0;
+  padding: .15rem 1rem .75rem;
+}
+.page-contents a {
+  display: inline-block;
+  padding: .2rem .35rem;
+}
+.page-contents a[aria-current="location"] {
+  background: var(--soft);
+  border-radius: .3rem;
+  font-weight: 800;
+}
+.page-contents-sticky {
+  position: sticky;
+  top: var(--contents-top, 5rem);
+  z-index: 30;
+}
+.page-contents-sticky nav {
+  max-height: 40vh;
+  overflow: auto;
+}
+html:has(.page-contents-sticky) {
+  scroll-padding-top: calc(var(--contents-top, 5rem) + 4rem);
+}

@@ -4,4 +4,4 @@ Whenever a task leaves files changed and ready to commit, include a **Commit sum
 
 Treat `commit sdc` as shorthand for supplying the copyable summary and description. The user normally commits through GitHub. Run `git commit` only when the user explicitly asks you to create a Git commit.
 
-Base the fields on the pending changes and keep unrelated work out of the description unless the user indicates it belongs in the same commit.
+Before writing the fields, review the full Git working tree against HEAD. Summarize the accumulated changes across staged, unstaged, and untracked files that are ready to commit, including changes from earlier turns and changes made by the user. Exclude files or changes only when the user sets a narrower commit scope.
