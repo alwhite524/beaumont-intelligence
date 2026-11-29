@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fire Call History | Beaumont Intelligence</title>
+  <meta name="description" content="Five years of Beaumont fire-service calls and available station response records.">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+  <script defer src="fire-call-history.js"></script>
+</head>
+<body data-page="project">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="app-header">
+  <div class="wrap header-row">
+
+    <a aria-label="Beaumont Intelligence home"
+       class="brand"
+       href="index.html">
+
+      <img alt="Moving Beaumont Forward logo"
+           class="brand-logo"
+           src="mbf-logo.png"/>
+
+      <span class="brand-copy">
+        <strong>
+          <span class="red">MOVING</span>
+          <span class="blue">BEAUMONT</span>
+          <span class="red">FORWARD</span>
+        </strong>
+
+        <small>Beaumont Intelligence</small>
+
+        <em>
+          Connecting Today's Decisions to Tomorrow's Beaumont.
+        </em>
+      </span>
+    </a>
+
+    <button aria-controls="primary-nav"
+            aria-expanded="false"
+            class="menu-button"
+            id="menu-button">
+      Menu
+    </button>
+
+    <nav aria-label="Primary navigation"
+         class="primary-nav"
+         id="primary-nav">
+
+      <a href="index.html">Home</a>
+
+      <a href="council-intelligence.html">
+        Council Intelligence
+      </a>
+
+      <a
+         href="intelligence-centers.html">
+        Intelligence Centers
+      </a>
+
+      <a href="documents/index.html">
+        Research Library
+      </a>
+
+      <a href="about.html">
+        About
+      </a>
+
+    </nav>
+
+  </div>
+</header>
+<div class="project-banner">
+  <div class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="intelligence-centers.html#public-safety">Public Safety</a><span aria-hidden="true">›</span>
+      <a href="fire-services.html">Fire Services</a><span aria-hidden="true">›</span>
+      <span aria-current="page">Call History</span>
+    </nav>
+    <div class="project-banner-row">
+      <div><h1>Fire Call History</h1><p>Five years of citywide calls and available response counts by station.</p></div>
+    </div>
+  </div>
+</div>
+<main id="main">
+  <section class="section compact" aria-labelledby="call-trend-title">
+    <div class="wrap">
+      <h2 id="call-trend-title">Citywide calls by fiscal year</h2>
+      <p>Beaumont reported 6,462 calls in FY 2025, up from 3,879 in FY 2021.</p>
+      <figure id="call-trend" class="card" style="margin-inline: 0; max-width: 760px" hidden>
+        <canvas id="call-chart" role="img" aria-label="Citywide fire-service calls rose from 3,879 in fiscal 2021 to 6,462 in fiscal 2025. Exact values are in the records table below." style="display: block; width: 100%; height: 260px"></canvas>
+        <figcaption>Citywide calls answered, fiscal years ending June 30.</figcaption>
+      </figure>
+      <p><a href="https://www.beaumontca.gov/DocumentCenter/View/40205/Final-Financial-Statements---Beaumont">Beaumont FY 2025 annual financial report, Operating Indicators by Function</a></p>
+    </div>
+  </section>
+  <section class="section compact alt" aria-labelledby="call-records-title">
+    <div class="wrap">
+      <h2 id="call-records-title">Call records by year and station</h2>
+      <p>Citywide fiscal-year and calendar-year figures cover different reporting periods. Station figures count responses credited to a station and may include calls outside Beaumont. Use each record’s reporting period and source when comparing figures.</p>
+      <div id="call-filters" hidden>
+        <div class="status-actions">
+          <label>Year <select id="call-year">
+            <option value="">All years</option>
+            <option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option>
+          </select></label>
+          <label>Station <select id="call-station">
+            <option value="">All records</option><option value="city">Citywide</option>
+            <option value="20">Station 20</option><option value="22">Station 22</option>
+            <option value="66">Station 66</option><option value="106">Station 106</option>
+            <option value="calimesa">Calimesa Fire Station 1</option>
+          </select></label>
+          <label>Sort by <select id="call-order">
+            <option value="newest">Year, newest first</option>
+            <option value="oldest">Year, oldest first</option>
+            <option value="station">Station</option>
+          </select></label>
+        </div>
+        <p id="call-results" role="status"></p>
+      </div>
+      <div style="overflow-x: auto">
+        <table class="dossier-table">
+          <caption>Published Beaumont fire-service figures</caption>
+          <thead>
+            <tr><th scope="col">Year</th><th scope="col">Station or area</th><th scope="col">Reporting period</th><th scope="col">Calls</th><th scope="col">Medical</th><th scope="col">Fire</th><th scope="col">Source</th></tr>
+          </thead>
+          <tbody id="call-records">
+            <tr data-year="2025" data-station="city" data-period="Fiscal year"><th scope="row">2025</th><td>Beaumont citywide</td><td>Fiscal year</td><td>6,462</td><td></td><td></td><td><a href="https://www.beaumontca.gov/DocumentCenter/View/40205/Final-Financial-Statements---Beaumont">City financial report</a></td></tr>
+            <tr data-year="2025" data-station="city" data-period="Calendar year"><th scope="row">2025</th><td>Beaumont citywide</td><td>Calendar year</td><td>5,297</td><td></td><td></td><td><a href="https://media.rivcocob.org/proceeds/2026/p2026_10_27_files/03.12001.pdf">County board packet, Appendix 7</a></td></tr>
+            <tr data-year="2024" data-station="city" data-period="Fiscal year"><th scope="row">2024</th><td>Beaumont citywide</td><td>Fiscal year</td><td>6,172</td><td></td><td></td><td><a href="https://www.beaumontca.gov/DocumentCenter/View/40205/Final-Financial-Statements---Beaumont">City financial report</a></td></tr>
+            <tr data-year="2024" data-station="city" data-period="Calendar year"><th scope="row">2024</th><td>Beaumont citywide</td><td>Calendar year</td><td>5,403</td><td>4,102</td><td>117</td><td><a href="https://www.rvcfire.org/pdf/annualreport/2024%20Annual%20Report.pdf">County Fire annual report</a></td></tr>
+            <tr data-year="2023" data-station="city" data-period="Fiscal year"><th scope="row">2023</th><td>Beaumont citywide</td><td>Fiscal year</td><td>5,023</td><td></td><td></td><td><a href="https://www.beaumontca.gov/DocumentCenter/View/40205/Final-Financial-Statements---Beaumont">City financial report</a></td></tr>
+            <tr data-year="2022" data-station="city" data-period="Fiscal year"><th scope="row">2022</th><td>Beaumont citywide</td><td>Fiscal year</td><td>4,244</td><td></td><td></td><td><a href="https://www.beaumontca.gov/DocumentCenter/View/40205/Final-Financial-Statements---Beaumont">City financial report</a></td></tr>
+            <tr data-year="2021" data-station="city" data-period="Fiscal year"><th scope="row">2021</th><td>Beaumont citywide</td><td>Fiscal year</td><td>3,879</td><td></td><td></td><td><a href="https://www.beaumontca.gov/DocumentCenter/View/40205/Final-Financial-Statements---Beaumont">City financial report</a></td></tr>
+            <tr data-year="2021" data-station="20" data-period="Calendar year"><th scope="row">2021</th><td><a href="fire-station-20.html">Station 20</a></td><td>Calendar year</td><td>1,805</td><td></td><td></td><td><a href="https://www.beaumontca.gov/DocumentCenter/View/38575/Attachment-D_Fire-Protection-Plan_2023-08-30">Beaumont Pointe Fire Protection Plan, p. 40</a></td></tr>
+            <tr data-year="2021" data-station="66" data-period="Calendar year"><th scope="row">2021</th><td><a href="fire-station-66.html">Station 66</a></td><td>Calendar year</td><td>2,607</td><td></td><td></td><td><a href="https://www.beaumontca.gov/DocumentCenter/View/38575/Attachment-D_Fire-Protection-Plan_2023-08-30">Beaumont Pointe Fire Protection Plan, p. 40</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Blank category cells indicate figures unavailable in the cited record. Station totals are available here for Stations 20 and 66 in 2021.</p>
+    </div>
+  </section>
+</main>
+<footer class="footer" id="about">
+
+  <div class="wrap footer-grid">
+
+    <div class="footer-brand">
+
+      <a aria-label="Beaumont Intelligence home"
+         class="footer-home"
+         href="index.html">
+
+        <img alt="" src="mbf-logo.png"/>
+
+        <div>
+          <strong>Moving Beaumont Forward</strong>
+          <p>Beaumont Intelligence</p>
+        </div>
+
+      </a>
+
+    </div>
+
+
+    <div>
+
+      <strong>
+        Connecting Today's Decisions to Tomorrow's Beaumont.
+      </strong>
+
+      <p>
+        Official records, historical context,
+        and plain-English civic intelligence.
+      </p>
+
+    </div>
+
+
+    <div>
+
+      <strong>Quick Links</strong>
+
+      <nav aria-label="Footer navigation"
+           class="footer-nav">
+
+        <a href="index.html">
+          Home
+        </a>
+
+        <a href="council-intelligence.html">
+          Council Intelligence
+        </a>
+
+        <a href="intelligence-centers.html">
+          Intelligence Centers
+        </a>
+
+        <a href="documents/index.html">
+          Research Library
+        </a>
+
+      <a href="about.html">About</a></nav>
+
+      <p class="footer-version">
+        Beaumont Intelligence · Public Preview
+      </p>
+
+    </div>
+
+  </div>
+
+</footer>
+</body>
+</html>
