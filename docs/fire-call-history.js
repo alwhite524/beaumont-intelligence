@@ -33,6 +33,10 @@
   for (const filter of [year, station, order]) {
     filter.addEventListener('change', updateRecords);
   }
+  const requestedStation = new URLSearchParams(window.location.search).get('station');
+  if ([...station.options].some(option => option.value === requestedStation)) {
+    station.value = requestedStation;
+  }
   document.getElementById('call-filters').hidden = false;
   updateRecords();
 
