@@ -26,9 +26,9 @@ for (const page of centerPages) {
 }
 
 const directory = fs.readFileSync('docs/intelligence-centers.html', 'utf8');
-assert.equal((directory.match(/class="center-number"/g) || []).length, 8);
-const cherryFestivalCard = directory.match(/<article class="center-card" id="cherry-festival">[\s\S]*?<\/article>/)?.[0] || '';
-assert.match(cherryFestivalCard, /href="cherry-festival\.html"/);
+assert.equal((directory.match(/class="center-number"/g) || []).length, 7);
+const parksCard = directory.match(/<article class="center-card" id="parks-community-services">[\s\S]*?<\/article>/)?.[0] || '';
+assert.match(parksCard, /href="cherry-festival\.html"/);
 assert.equal((directory.match(/href="cherry-festival\.html"/g) || []).length, 1);
 assert.equal((directory.match(/href="wrcog-restitution\.html"/g) || []).length, 1);
 const financeCard = directory.match(/<article class="center-card" id="finance-government">[\s\S]*?<\/article>/)?.[0] || '';
