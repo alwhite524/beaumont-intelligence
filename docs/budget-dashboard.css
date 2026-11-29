@@ -249,3 +249,11 @@
   .audit-table tbody td:nth-child(-n+4) { grid-column: 1/-1; }
   .audit-table tbody td::before { content: attr(data-label); display: block; color: var(--budget-muted); font-size: .8rem; }
 }
+
+.warrant-table { margin: 16px 0; overflow-x: auto; }
+.warrant-table table { min-width: 700px; }
+.warrant-table :is(th, td):not(:nth-child(4)) { text-align: left; }
+.warrant-table td:nth-child(4) { white-space: nowrap; }
+#warrant-items form { margin-top: 18px; }
+#warrant-sources { margin: 12px 0; }
+#warrant-items [hidden] { display: none; }
