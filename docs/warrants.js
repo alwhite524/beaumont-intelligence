@@ -29,7 +29,7 @@
 
   function viewer(source, page) {
     const params = new URLSearchParams({url: source.url, title: `Warrants · ${formatDate(source.meeting)}`});
-    if (page) params.set('page', page);
+    if (page || source.startPage) params.set('page', page || source.startPage);
     return 'documents/viewer.html?' + params;
   }
 
