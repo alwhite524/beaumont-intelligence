@@ -16,12 +16,13 @@
     note.textContent = text.split(/\n(?=\(\d+:)/)[0];
     const rows = [];
     for (const line of text.split('\n')) {
-      const match = line.match(/^\((\d+):(\d{2}):(\d{2})\)\s*(.*)$/);
+      const match = line.match(/^\(((?:(\d+):)?(\d+):(\d{2}))\)\s*(.*)$/);
       if (!match) continue;
+      const [, timestamp, hours, minutes, seconds, content] = match;
       const row = document.createElement('div'); row.className = 'transcript-line';
-      const link = document.createElement(video ? 'a' : 'span'); link.textContent = `${match[1]}:${match[2]}:${match[3]}`;
-      if (video) { link.href = `${video}&t=${Number(match[1])*3600+Number(match[2])*60+Number(match[3])}s`; link.target = '_blank'; link.rel = 'noopener'; }
-      const paragraph = document.createElement('p'); paragraph.textContent = match[4];
+      const link = document.createElement(video ? 'a' : 'span'); link.textContent = timestamp;
+      if (video) { link.href = `${video}&t=${Number(hours || 0)*3600+Number(minutes)*60+Number(seconds)}s`; link.target = '_blank'; link.rel = 'noopener'; }
+      const paragraph = document.createElement('p'); paragraph.textContent = content;
       row.append(link, paragraph); rows.push(row);
     }
     document.querySelector('#transcript-lines').append(...rows);

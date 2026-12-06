@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "meetingStatus": "upcoming",
+  "meetingStatus": "held",
   "regularSessionTime": "6:00 PM",
   "closedSessionTime": null,
   "location": "550 E. Sixth Street, Beaumont, CA",
@@ -259,7 +259,11 @@
       "item": "D.1",
       "section": "Consent",
       "title": "Approval of November 17 minutes",
-      "summary": "Consider approval of the November 17, 2026 Council minutes."
+      "summary": "Consider approval of the November 17, 2026 Council minutes.",
+      "outcome": "Council approved all five consent items together, 5–0.",
+      "timestampSeconds": 1056,
+      "decisionSeconds": 1078,
+      "outcomeBasis": "Supplied recording transcript"
     },
     {
       "item": "D.2",
@@ -275,37 +279,61 @@
             16
           ]
         }
-      ]
+      ],
+      "outcome": "Council approved all five consent items together, 5–0.",
+      "timestampSeconds": 1056,
+      "decisionSeconds": 1078,
+      "outcomeBasis": "Supplied recording transcript"
     },
     {
       "item": "D.3",
       "section": "Consent",
       "title": "Citywide facility painting closeout",
-      "summary": "Consider recording Kodiak Painting’s Notice of Completion for CIP ISFB-17. Staff reports a final contract cost of $75,906.73 and $3,795.34 in retention to be released 35 days after filing."
+      "summary": "Consider recording Kodiak Painting’s Notice of Completion for CIP ISFB-17. Staff reports a final contract cost of $75,906.73 and $3,795.34 in retention to be released 35 days after filing.",
+      "outcome": "Council approved all five consent items together, 5–0.",
+      "timestampSeconds": 1056,
+      "decisionSeconds": 1078,
+      "outcomeBasis": "Supplied recording transcript"
     },
     {
       "item": "D.4",
       "section": "Consent",
       "title": "AB Landscape weed abatement amendment",
-      "summary": "Consider increasing the contract ceiling from $160,000 to $360,000, subject to annual funding authorization, and extending the term through December 31, 2028. The City seeks applicable reimbursement from property owners and can add unpaid charges to tax bills."
+      "summary": "Consider increasing the contract ceiling from $160,000 to $360,000, subject to annual funding authorization, and extending the term through December 31, 2028. The City seeks applicable reimbursement from property owners and can add unpaid charges to tax bills.",
+      "outcome": "Council approved all five consent items together, 5–0.",
+      "timestampSeconds": 1056,
+      "decisionSeconds": 1078,
+      "outcomeBasis": "Supplied recording transcript"
     },
     {
       "item": "D.5",
       "section": "Consent",
       "title": "Appointments to boards, committees and commissions",
-      "summary": "Consider the proposed selection process for Council assignments and City committee appointments. The report anticipates mayoral recommendations for outside assignments on December 15 and committee appointments on January 19."
+      "summary": "Consider the proposed selection process for Council assignments and City committee appointments. The report anticipates mayoral recommendations for outside assignments on December 15 and committee appointments on January 19.",
+      "outcome": "Council approved all five consent items together, 5–0.",
+      "timestampSeconds": 1056,
+      "decisionSeconds": 1078,
+      "outcomeBasis": "Supplied recording transcript"
     },
     {
       "item": "F.1",
       "section": "Public Hearing",
       "title": "City Treasurer duties ordinance",
-      "summary": "Hold a public hearing and consider introducing an amendment to Beaumont Municipal Code § 2.08.120. It removes the current list of locally prescribed operational duties, assigns administrative and technical support to the City Manager or designee, and provides for continuity during an absence or vacancy. Staff proposes a later second reading and anticipates no direct additional appropriation."
+      "summary": "Hold a public hearing and consider introducing an amendment to Beaumont Municipal Code § 2.08.120. It removes the current list of locally prescribed operational duties, assigns administrative and technical support to the City Manager or designee, and provides for continuity during an absence or vacancy. Staff proposes a later second reading and anticipates no direct additional appropriation.",
+      "outcome": "Council voted 5–0 to waive the first full reading and approve by title only, using the clean language presented at the meeting as Exhibit A.",
+      "timestampSeconds": 1096,
+      "decisionSeconds": 7306,
+      "outcomeBasis": "Supplied recording transcript"
     },
     {
       "item": "G.1",
       "section": "Action",
       "title": "Third fire station and temporary coverage",
-      "summary": "Staff asks Council to direct a search south of I-10 and east of Highway 79, then return with property options, preliminary acquisition costs and potential funding sources. The report evaluates six locations and estimates $13–15 million for construction and $3.5 million annually for staffing and operations. Temporary coverage during Pennsylvania Avenue grade separation is a separate question; options include adapting a building or leasing modular space."
+      "summary": "Staff asks Council to direct a search south of I-10 and east of Highway 79, then return with property options, preliminary acquisition costs and potential funding sources. The report evaluates six locations and estimates $13–15 million for construction and $3.5 million annually for staffing and operations. Temporary coverage during Pennsylvania Avenue grade separation is a separate question; options include adapting a building or leasing modular space.",
+      "outcome": "Council voted 5–0 on Lara’s motion to identify potential sites south of I-10 and east of Highway 79 and return with property options, acquisition costs, funding sources, and additional response-time analysis for the Pennsylvania Avenue closure and after Station 106 opened.",
+      "timestampSeconds": 2300,
+      "decisionSeconds": 4471,
+      "outcomeBasis": "Supplied recording transcript"
     },
     {
       "item": "G.2",
@@ -321,17 +349,27 @@
             176
           ]
         }
-      ]
+      ],
+      "outcome": "Council continued the proposed agreement to December 15. Staff will confirm alcohol licensing options with California ABC.",
+      "timestampSeconds": 4523,
+      "decisionSeconds": 6809,
+      "outcomeBasis": "Supplied recording transcript"
     },
     {
       "item": "G.3",
       "section": "Action",
       "title": "2027 Council meeting dates",
-      "summary": "Consider the 2027 schedule. Staff flags January 5, July 6, August 3 and December 21 for cancellation."
+      "summary": "Consider the 2027 schedule. Staff flags January 5, July 6, August 3 and December 21 for cancellation.",
+      "outcome": "Council voted 5–0 to approve the calendar with January 5, July 6, August 3, and December 21 as dates without meetings.",
+      "timestampSeconds": 6809,
+      "decisionSeconds": 6916,
+      "outcomeBasis": "Supplied recording transcript"
     }
   ],
   "agendaArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf",
   "previousPacketArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package.pdf",
   "previousPacketPages": 171,
-  "officialPacketUrl": "https://pub-beaumont.escribemeetings.com/FileStream.ashx?DocumentId=11550"
+  "officialPacketUrl": "https://pub-beaumont.escribemeetings.com/FileStream.ashx?DocumentId=11550",
+  "videoUrl": "https://www.youtube.com/watch?v=yduKJdE3hfw",
+  "transcriptUrl": "https://beaumontintelligence.com/transcripts/reader.html?date=2026-12-01"
 }
