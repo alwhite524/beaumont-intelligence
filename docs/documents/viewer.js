@@ -41,15 +41,15 @@
   const requestedPage = url => Math.max(1, Number.parseInt(
     new URLSearchParams(window.location.search).get("page") || new URL(url, window.location.href).hash.match(/^#page=(\d+)/i)?.[1] || "1", 10
   ) || 1);
-  const renderPdf = (url, documentTitle) => {
+  const renderPdf = (url, documentTitle, endPage) => {
     const source = new URL(url, window.location.href);
     source.hash = '';
-    return window.BIPdfReader.open(pdfViewer, source.href, documentTitle, { startPage: requestedPage(url) });
+    return window.BIPdfReader.open(pdfViewer, source.href, documentTitle, { startPage: requestedPage(url), endPage });
   };
-  const renderStandaloneDocument = async (url, documentTitle) => {
+  const renderStandaloneDocument = async (url, documentTitle, endPage) => {
     const parsed = new URL(url);
     if (!/\.docx$/i.test(parsed.pathname)) {
-      renderPdf(url, documentTitle);
+      renderPdf(url, documentTitle, endPage);
       return;
     }
     clearPdf();
@@ -197,11 +197,14 @@
       : "<p>No documents available.</p>";
   };
 
-  const relatedSources = (url) => {
+  const agendaSources = (url) => {
     let parsed;
     try { parsed = new URL(url); } catch { return Promise.resolve([]); }
     const match = parsed.hostname === "documents.beaumontintelligence.com"
       ? parsed.pathname.match(/^\/official-documents\/(\d{4}-\d{2}-\d{2})\//)
+        || (/^#page=\d+$/i.test(parsed.hash)
+          ? parsed.pathname.match(/^\/records\/agenda-packets\/(\d{4}-\d{2}-\d{2})\//)
+          : null)
       : null;
     if (!match) return Promise.resolve([]);
     const date = match[1];
@@ -220,10 +223,7 @@
         document.head.append(script);
       }));
     }
-    return sourceLists.get(date).then(items => {
-      const current = items.find(item => item.archiveUrl === url);
-      return current ? items.filter(item => item.item === current.item && item.archiveUrl !== url) : [];
-    });
+    return sourceLists.get(date);
   };
 
   const renderStandalone = (url, suppliedTitle = null, updateHistory = false) => {
@@ -241,7 +241,7 @@
         throw new Error("Unsupported document host");
       }
       const pathName = decodeURIComponent(parsedUrl.pathname.split("/").pop() || "");
-      if (!params.get("title") && pathName && !/filestream\.ashx$/i.test(pathName)) {
+      if (!suppliedTitle && !params.get("title") && pathName && !/filestream\.ashx$/i.test(pathName)) {
         filename = pathName.replace(/\.(pdf|docx)$/i, "").replace(/[-_]+/g, " ");
       }
       url = parsedUrl.href;
@@ -256,6 +256,7 @@
       const nextUrl = new URL(window.location.href);
       nextUrl.searchParams.set("url", url);
       nextUrl.searchParams.set("title", filename);
+      nextUrl.searchParams.delete("page");
       window.history.pushState({ standaloneUrl: url }, "", nextUrl);
     }
     title.textContent = filename;
@@ -277,17 +278,24 @@
     pdfPanel.hidden = false;
     pdfHeading.textContent = filename;
     pdfViewer.setAttribute("aria-label", filename);
-    renderStandaloneDocument(url, filename);
-    relatedSources(url).then(otherDocuments => {
+    clearPdf();
+    agendaSources(url).then(items => {
       if (activeStandaloneUrl !== url) return;
-      resetAttachmentFooter();
-      viewerAttachments.hidden = false;
+      const selected = items.find(item => item.archiveUrl === url);
+      const endPage = /^#page=\d+$/i.test(new URL(url).hash) ? selected?.packet_page_end : undefined;
+      renderStandaloneDocument(url, filename, endPage);
+      if (!selected) return;
+      const otherDocuments = items.filter(item => item.item === selected.item && item.archiveUrl !== url);
       if (!otherDocuments.length) return;
       const label = viewerAttachments.querySelector("strong");
       label.textContent = "Other Attachments";
       otherDocuments.forEach(item => {
         const link = document.createElement("a");
-        link.href = `viewer.html?url=${encodeURIComponent(item.archiveUrl)}&title=${encodeURIComponent(item.title)}`;
+        const nextUrl = new URL(window.location.href);
+        nextUrl.searchParams.set("url", item.archiveUrl);
+        nextUrl.searchParams.set("title", item.title);
+        nextUrl.searchParams.delete("page");
+        link.href = nextUrl.href;
         link.dataset.switchUrl = item.archiveUrl;
         link.dataset.documentTitle = item.title;
         link.textContent = item.title;
@@ -307,11 +315,7 @@
     const standaloneLink = event.target.closest("[data-standalone-url]");
     if (standaloneLink) {
       event.preventDefault();
-      pdfPanel.hidden = false;
-      renderStandaloneDocument(
-        standaloneLink.dataset.standaloneUrl,
-        standaloneLink.dataset.documentTitle || "Official document"
-      );
+      renderStandalone(standaloneLink.dataset.standaloneUrl, standaloneLink.dataset.documentTitle);
       pdfPanel.scrollIntoView({ behavior: "smooth", block: "start" });
       return;
     }

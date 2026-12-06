@@ -30,16 +30,14 @@ def build():
     page = template.format(label=LABEL,date=DATE,variable='BI_NOVEMBER_17_SOURCES')
     page = page.replace('Archived interactive agenda','Upcoming interactive agenda').replace('complete voting calendars','3 action items · 19 consent items · 87 supporting documents')
     page = page.replace('return staff.title.replace','return files[0].itemTitle||staff.title.replace').replace('${x.item} ${x.title}','${x.item} ${x.itemTitle} ${x.title}')
+    page = page.replace(
+        "docs=DATA.filter(x=>(f.value==='all'||x.section===f.value)&&(!term||`${x.item} ${x.itemTitle} ${x.title}`.toLowerCase().includes(term)))",
+        "matchingItems=new Set(DATA.filter(x=>`${x.item} ${x.itemTitle} ${x.title}`.toLowerCase().includes(term)).map(x=>x.item)),"
+        "docs=DATA.filter(x=>(f.value==='all'||x.section===f.value)&&(!term||matchingItems.has(x.item)))",
+    )
     page = page.replace('<div class="agenda-toolbar">','<p>Tuesday, November 17 · Closed session 5:00 PM · Regular meeting 6:00 PM · 550 E. Sixth Street.</p><p>All 87 bookmarked supporting documents are linked. No public hearing items are listed. Consent appears last here for browsing; the official meeting order places it before action items. <a href="2026-11-17.html#document-checks">Read the targeted document checks</a>. Proposed actions await Council decisions.</p><div class="agenda-toolbar">')
     page = page.replace(f'<a class="btn secondary" href="{packet["packetArchiveUrl"]}" target="_blank" rel="noopener">Full agenda packet ↗</a>','<button class="btn secondary" id="view-packet" type="button">View full agenda packet</button>')
     page = page.replace('render()})();','document.querySelector("#view-packet").addEventListener("click",()=>openViewer('+json.dumps(packet['packetArchiveUrl'])+',"November 17 agenda packet"));render()})();')
-    transcript = DOCS / f'transcripts/{DATE}-city-council-transcript.txt'
-    if transcript.exists():
-        recording = ('<div class="status-actions"><a class="btn" href="https://www.youtube.com/watch?v=4ZI2N54mCRU">'
-                     'Watch November 17 meeting</a><a class="btn secondary" href="../transcripts/reader.html?date=2026-11-17">'
-                     'Search meeting transcript</a></div>')
-        page = re.sub(r'(</h1>)', lambda match: match.group(0) + recording, page, count=1)
-        page = page.replace('Upcoming interactive agenda', 'Interactive agenda')
     (DOCS / f'briefings/{DATE}-sources.html').write_text(page,encoding='utf-8')
     (DOCS / f'briefings/{DATE}-sources.js').write_text('window.BI_NOVEMBER_17_SOURCES='+json.dumps(documents,ensure_ascii=False)+';\n',encoding='utf-8')
 

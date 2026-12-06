@@ -31,15 +31,24 @@ def build():
         '<p><a href="../transcripts/reader.html?date=2026-11-17">Search the meeting transcript</a></p>'
         + "".join(cards) + "</section>" + END
     )
-    for name in ("2026-11-17.html", "2026-11-17-sources.html"):
-        path = DOCS / "briefings" / name
-        page = path.read_text(encoding="utf-8")
-        page = re.sub(re.escape(START) + ".*?" + re.escape(END), "", page, flags=re.S)
-        page = page.replace('Upcoming interactive agenda', 'Interactive agenda')
-        page = page.replace("Proposed actions await Council decisions.", "See the reviewed Council actions above.")
-        # Place the outcome review after the first heading on either page.
-        page = re.sub(r"</h1>", lambda match: match.group(0) + section, page, count=1)
-        path.write_text(page, encoding="utf-8")
+    briefing_path = DOCS / "briefings" / "2026-11-17.html"
+    briefing = briefing_path.read_text(encoding="utf-8")
+    outcome_block = re.escape(START) + ".*?" + re.escape(END)
+    briefing = re.sub(outcome_block, "", briefing, flags=re.S)
+    briefing = re.sub(r"</h1>", lambda match: match.group(0) + section, briefing, count=1)
+    briefing_path.write_text(briefing, encoding="utf-8")
+
+    agenda_path = DOCS / "briefings" / "2026-11-17-sources.html"
+    page = re.sub(outcome_block, "", agenda_path.read_text(encoding="utf-8"), flags=re.S)
+    page = page.replace("Upcoming interactive agenda", "Interactive agenda")
+    links = (
+        '<p><a href="2026-11-17.html#meeting-outcomes">Read meeting outcomes</a> · '
+        '<a href="../transcripts/reader.html?date=2026-11-17">Search the meeting transcript</a> · '
+        f'<a href="{escape(review["videoUrl"], quote=True)}">Watch the meeting</a>.</p>'
+    )
+    for status in (" Proposed actions await Council decisions.", " See the reviewed Council actions above."):
+        page = page.replace(status + "</p>", "</p>" + links)
+    agenda_path.write_text(page, encoding="utf-8")
     agenda = ROOT / "data/council/2026-11-17-agenda.json"
     data = json.loads(agenda.read_text(encoding="utf-8"))
     data["meetingStatus"] = "held"

@@ -115,3 +115,65 @@ test('archived Word minutes render as readable text in the document viewer', asy
   assert.match(article.children[1].textContent, /October 20, 2026/);
   assert.equal(panel.querySelectorAll('a').length, 0);
 });
+
+for (const [date, item, expectedRange] of [
+  ['2026-11-17', 'J.2', [1, undefined]],
+  ['2026-12-01', 'G.2', [157, 162]],
+]) {
+  test(`${date} viewer opens the selected document and switches to another attachment`, async () => {
+    const scriptPath = `../briefings/${date}-sources.js`;
+    const agendaScript = fs.readFileSync(`docs/${scriptPath.slice(3)}`, 'utf8');
+    const catalog = { window: {} };
+    vm.runInNewContext(agendaScript, catalog);
+    const documents = Array.from(Object.values(catalog.window)[0]).filter(source => source.item === item);
+    const location = new URL('https://beaumontintelligence.com/documents/viewer.html');
+    location.searchParams.set('url', documents[0].archiveUrl);
+    location.searchParams.set('title', documents[0].title);
+    const elements = new Map();
+    const opened = [];
+    const document = {
+      querySelector(selector) {
+        if (!elements.has(selector)) elements.set(selector, new Element('div'));
+        return elements.get(selector);
+      },
+      createElement: tag => new Element(tag),
+      addEventListener() {},
+      head: { append(script) {
+        assert.equal(script.src, scriptPath);
+        vm.runInContext(agendaScript, context);
+        script.onload();
+      } },
+    };
+    const footer = document.querySelector('#viewer-attachments');
+    footer.querySelector = tag => footer.querySelectorAll(tag)[0];
+    document.querySelector('.inline-pdf-panel').scrollIntoView = () => {};
+    const context = vm.createContext({
+      document, URL, URLSearchParams,
+      window: {
+        location,
+        addEventListener() {},
+        history: { pushState(_state, _title, url) { this.lastUrl = url; } },
+        BIPdfReader: {
+          clear: element => element.replaceChildren(),
+          open(_container, url, title, options) {
+            opened.push([url, title, options.startPage, options.endPage]);
+          },
+        },
+      },
+      MutationObserver: class { observe() {} },
+    });
+    vm.runInContext(fs.readFileSync('docs/documents/viewer.js', 'utf8'), context);
+    await new Promise(resolve => setImmediate(resolve));
+    assert.deepEqual(opened[0], [documents[0].archiveUrl.split('#')[0], documents[0].title, ...expectedRange]);
+    const links = footer.querySelectorAll('a');
+    assert.deepEqual(links.map(link => link.textContent), documents.slice(1).map(source => source.title));
+    const target = links.at(-1);
+    footer.events.click({ target: { closest: () => target }, preventDefault() {} });
+    await new Promise(resolve => setImmediate(resolve));
+    const switched = documents.at(-1);
+    const range = date === '2026-12-01' ? [switched.packet_page_start, switched.packet_page_end] : [1, undefined];
+    assert.deepEqual(opened[1], [switched.archiveUrl.split('#')[0], switched.title, ...range]);
+    assert.equal(context.window.history.lastUrl.searchParams.get('url'), switched.archiveUrl);
+    assert.ok(footer.querySelectorAll('a').some(link => link.textContent === documents[0].title));
+  });
+}
