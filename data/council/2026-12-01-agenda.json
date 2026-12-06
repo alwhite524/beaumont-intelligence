@@ -9,10 +9,10 @@
     "time": "6:00 PM",
     "basis": "Packet p. 3; unless otherwise posted."
   },
-  "packetPages": 171,
-  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package.pdf",
-  "officialAgendaUrl": "https://pub-beaumont.escribemeetings.com/",
-  "sourceFilename": "Agenda Package - City Council Closed and Regular Session_Dec01_2026.pdf",
+  "packetPages": 180,
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf",
+  "officialAgendaUrl": "https://pub-beaumont.escribemeetings.com/Meeting.aspx?Id=5e081bc0-5b5e-4a2f-adf1-3556a511043f&Agenda=Agenda&lang=English",
+  "sourceFilename": "Agenda Package - City Council Closed and Regular Session_Dec01_2026 (1).pdf",
   "documents": [
     {
       "item": "D.1",
@@ -21,247 +21,237 @@
       "section": "Consent",
       "packet_page_start": 4,
       "packet_page_end": 12,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/d-1-cc-minutes-11-17-2026.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=4",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11531"
     },
     {
       "item": "D.2",
-      "title": "Staff Report - Fourth of July Fireworks Services Agreement",
+      "title": "Staff Report - Three year agreement with Garden State Fireworks, Inc. for Fourth of July Fireworks services",
       "itemTitle": "Fourth of July fireworks services",
       "section": "Consent",
       "packet_page_start": 13,
       "packet_page_end": 15,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/d-2-approval-of-a-three-year-general-services-agreement-with-garden-state-fireworks-inc-for-fourth-of-july-fireworks-services.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=13",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11545"
     },
     {
       "item": "D.2",
-      "title": "Beaumont July 4, 2027 Garden State Fireworks Proposal",
+      "title": "C26-187 Garden State Fireworks Inc. - for signature",
       "itemTitle": "Fourth of July fireworks services",
       "section": "Consent",
       "packet_page_start": 16,
-      "packet_page_end": 29,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/d-2-beaumont-july-4-2027-garden-state-fireworks-proposal.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
-    },
-    {
-      "item": "D.2",
-      "title": "C26-187 Garden State Fireworks Inc.- legal reviewed 11-17-26",
-      "itemTitle": "Fourth of July fireworks services",
-      "section": "Consent",
-      "packet_page_start": 30,
-      "packet_page_end": 49,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/d-2-c26-187-garden-state-fireworks-inc-legal-reviewed-11-17-26.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_end": 58,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=16",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11546"
     },
     {
       "item": "D.3",
       "title": "Staff Report - Notice of Completion for Kodiak Painting Inc",
       "itemTitle": "Citywide facility painting closeout",
       "section": "Consent",
-      "packet_page_start": 50,
-      "packet_page_end": 51,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/d-3-staff-report-notice-of-completion-for-kodiak-painting-inc.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 59,
+      "packet_page_end": 60,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=59",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11524"
     },
     {
       "item": "D.3",
       "title": "Attachment A - Notice of Completion - Kodiak Painting",
       "itemTitle": "Citywide facility painting closeout",
       "section": "Consent",
-      "packet_page_start": 52,
-      "packet_page_end": 53,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/d-3-attachment-a-notice-of-completion-kodiak-painting.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 61,
+      "packet_page_end": 62,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=61",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11525"
     },
     {
       "item": "D.4",
       "title": "Staff Report - Amendment No. 1 to Professional Services Contract with AB Landscape",
       "itemTitle": "AB Landscape weed abatement amendment",
       "section": "Consent",
-      "packet_page_start": 54,
-      "packet_page_end": 55,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/d-4-staff-report-amendment-no-1-to-professional-services-contract-with-ab-landscape.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 63,
+      "packet_page_end": 64,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=63",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11526"
     },
     {
       "item": "D.4",
       "title": "Attachment A - C25-51 AB Landscape Agreement",
       "itemTitle": "AB Landscape weed abatement amendment",
       "section": "Consent",
-      "packet_page_start": 56,
-      "packet_page_end": 92,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/d-4-attachment-a-c25-51-ab-landscape-agreement.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 65,
+      "packet_page_end": 101,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=65",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11527"
     },
     {
       "item": "D.4",
       "title": "Attachment B - C25-51 AB Landscape Agreement Amendment No. 1",
       "itemTitle": "AB Landscape weed abatement amendment",
       "section": "Consent",
-      "packet_page_start": 93,
-      "packet_page_end": 104,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/d-4-attachment-b-c25-51-ab-landscape-agreement-amendment-no-1.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 102,
+      "packet_page_end": 113,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=102",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11528"
     },
     {
       "item": "D.5",
       "title": "Staff Report - Council Appointments to Boards and Committees",
       "itemTitle": "Appointments to boards, committees and commissions",
       "section": "Consent",
-      "packet_page_start": 105,
-      "packet_page_end": 106,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/d-5-staff-report-council-appointments-to-boards-and-committees.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 114,
+      "packet_page_end": 115,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=114",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11538"
     },
     {
       "item": "D.5",
       "title": "Attachment A - 2027 Blank Council Committees",
       "itemTitle": "Appointments to boards, committees and commissions",
       "section": "Consent",
-      "packet_page_start": 107,
-      "packet_page_end": 109,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/d-5-attachment-a-2027-blank-council-committees.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 116,
+      "packet_page_end": 118,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=116",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11539"
     },
     {
       "item": "F.1",
       "title": "Staff Report - Public Hearing to Consider the Approval of An Ordinance Amending BMC Section 2.08.120 - City Treasurer",
       "itemTitle": "City Treasurer duties ordinance",
       "section": "Public Hearing",
-      "packet_page_start": 110,
-      "packet_page_end": 112,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/f-1-staff-report-public-hearing-to-consider-the-approval-of-an-ordinance-amending-bmc-section-2-08-120-city-treasurer.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 119,
+      "packet_page_end": 121,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=119",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11540"
     },
     {
       "item": "F.1",
       "title": "Attachment A - Ordinance",
       "itemTitle": "City Treasurer duties ordinance",
       "section": "Public Hearing",
-      "packet_page_start": 113,
-      "packet_page_end": 114,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/f-1-attachment-a-ordinance.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 122,
+      "packet_page_end": 123,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=122",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11541"
     },
     {
       "item": "F.1",
       "title": "Attachment B - Ordinance Language",
       "itemTitle": "City Treasurer duties ordinance",
       "section": "Public Hearing",
-      "packet_page_start": 115,
-      "packet_page_end": 116,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/f-1-attachment-b-ordinance-language.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 124,
+      "packet_page_end": 125,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=124",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11542"
     },
     {
       "item": "F.1",
       "title": "Attachment C - Redlines",
       "itemTitle": "City Treasurer duties ordinance",
       "section": "Public Hearing",
-      "packet_page_start": 117,
-      "packet_page_end": 118,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/f-1-attachment-c-redlines.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 126,
+      "packet_page_end": 127,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=126",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11543"
     },
     {
       "item": "F.1",
       "title": "Attachment D - 2.08.120 - City Treasurer Duties",
       "itemTitle": "City Treasurer duties ordinance",
       "section": "Public Hearing",
-      "packet_page_start": 119,
-      "packet_page_end": 119,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/f-1-attachment-d-2-08-120-city-treasurer-duties.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 128,
+      "packet_page_end": 128,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=128",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11544"
     },
     {
       "item": "G.1",
       "title": "Staff Report - Discussion of a Future Fire Station",
       "itemTitle": "Third fire station and temporary coverage",
       "section": "Action",
-      "packet_page_start": 120,
-      "packet_page_end": 124,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/g-1-staff-report-discussion-of-a-future-fire-station.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 129,
+      "packet_page_end": 133,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=129",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11535"
     },
     {
       "item": "G.1",
       "title": "Attachment A - Site Options",
       "itemTitle": "Third fire station and temporary coverage",
       "section": "Action",
-      "packet_page_start": 125,
-      "packet_page_end": 127,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/g-1-attachment-a-site-options.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 134,
+      "packet_page_end": 136,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=134",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11536"
     },
     {
       "item": "G.1",
       "title": "Attachment B - FY 26-27 Fire Protection Agreement",
       "itemTitle": "Third fire station and temporary coverage",
       "section": "Action",
-      "packet_page_start": 128,
-      "packet_page_end": 147,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/g-1-attachment-b-fy-26-27-fire-protection-agreement.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 137,
+      "packet_page_end": 156,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=137",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11537"
     },
     {
       "item": "G.2",
       "title": "Staff Report - Cherry Festival - MOU with Cherries of the Pass Foundation",
       "itemTitle": "Three-year Cherry Festival agreement",
       "section": "Action",
-      "packet_page_start": 148,
-      "packet_page_end": 153,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/g-2-staff-report-cherry-festival-mou-with-cherries-of-the-pass-foundation.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 157,
+      "packet_page_end": 162,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=157",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11532"
     },
     {
       "item": "G.2",
       "title": "Attachment A - MOU Draft - City and COTPF 11.3.26 CLEAN",
       "itemTitle": "Three-year Cherry Festival agreement",
       "section": "Action",
-      "packet_page_start": 154,
-      "packet_page_end": 167,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/g-2-attachment-a-mou-draft-city-and-cotpf-11-3-26-clean.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 163,
+      "packet_page_end": 176,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=163",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11533"
     },
     {
       "item": "G.2",
       "title": "Attachment B - Cherry Festival Budget Adjustment",
       "itemTitle": "Three-year Cherry Festival agreement",
       "section": "Action",
-      "packet_page_start": 168,
-      "packet_page_end": 168,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/g-2-attachment-b-cherry-festival-budget-adjustment.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 177,
+      "packet_page_end": 177,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=177",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11534"
     },
     {
       "item": "G.3",
       "title": "Staff Report - City Council Meetings - 2027",
       "itemTitle": "2027 Council meeting dates",
       "section": "Action",
-      "packet_page_start": 169,
-      "packet_page_end": 170,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/g-3-staff-report-city-council-meetings-2027.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 178,
+      "packet_page_end": 179,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=178",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11529"
     },
     {
       "item": "G.3",
       "title": "Attachment A - CC Calendar 2027",
       "itemTitle": "2027 Council meeting dates",
       "section": "Action",
-      "packet_page_start": 171,
-      "packet_page_end": 171,
-      "archiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/g-3-attachment-a-cc-calendar-2027.pdf",
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/"
+      "packet_page_start": 180,
+      "packet_page_end": 180,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf#page=180",
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11530"
     }
   ],
   "audit": {
-    "expectedDocuments": 24,
-    "linkedDocuments": 24,
+    "expectedDocuments": 23,
+    "linkedDocuments": 23,
     "votingItems": 9,
     "packetInventoryComplete": true,
-    "officialHtmlAuditComplete": false,
-    "basis": "Reconciled voted-calendar staff-report attachment lists and all 24 top-level supporting-document bookmarks across packet pp. 4–171. Includes eight staff reports, November 17 minutes and 15 attachments. The City HTML inventory was not independently verified.",
+    "officialHtmlAuditComplete": true,
+    "basis": "Matched all 23 distinct official City HTML attachment links to PDF bookmarks and verified page ranges in the 180-page packet. The fireworks proposal is included as Exhibit A.",
     "archiveComplete": true
   },
   "items": [
@@ -279,10 +269,10 @@
       "checks": [
         {
           "title": "Confirm the effective date and initial expiration",
-          "text": "The staff report describes July 1, 2027 through June 30, 2030. The draft leaves the effective date blank on a 2026 signature line and provides for automatic termination after July 31, 2029, subject to the renewal provisions.",
+          "text": "The revised agreement lists November 25, 2026 as its effective date and July 31, 2029 as automatic termination, subject to renewals. The staff report still describes July 1, 2027 through June 30, 2030. The proposal is included as Exhibit A of the revised agreement.",
           "packetPages": [
             14,
-            30
+            16
           ]
         }
       ]
@@ -327,8 +317,8 @@
           "title": "Complete the stage production exhibit before signing",
           "text": "The staff report points to Exhibit B for City-funded stage, sound and lighting specifications. Exhibit B still contains a drafting note calling for the baseline dimensions, equipment and staffing to be inserted before execution. Those specifications define which production services the City would fund.",
           "packetPages": [
-            150,
-            167
+            159,
+            176
           ]
         }
       ]
@@ -340,5 +330,8 @@
       "summary": "Consider the 2027 schedule. Staff flags January 5, July 6, August 3 and December 21 for cancellation."
     }
   ],
-  "agendaArchiveUrl": "https://documents.beaumontintelligence.com/official-documents/2026-12-01/agenda.pdf"
+  "agendaArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf",
+  "previousPacketArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package.pdf",
+  "previousPacketPages": 171,
+  "officialPacketUrl": "https://pub-beaumont.escribemeetings.com/FileStream.ashx?DocumentId=11550"
 }
