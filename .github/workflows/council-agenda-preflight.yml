@@ -1,0 +1,102 @@
+name: Council agenda preflight
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/council-agenda-preflight.yml
+
+permissions:
+  contents: read
+
+jobs:
+  december-packet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: python -m pip install -r requirements-r2.txt pypdf
+      - name: Verify archived packet with the bucket credential
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+        run: |
+          python - <<'PY'
+          import os
+          import boto3
+          from botocore.exceptions import BotoCoreError, ClientError
+
+          names = ("AWS_ACCESS_KEY_ID", "AWS_SECRET_ACCESS_KEY", "R2_ENDPOINT")
+          if not all(os.environ.get(name) for name in names):
+              raise SystemExit("One or more required R2 repository secrets are missing")
+          key = "records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package.pdf"
+          try:
+              result = boto3.client("s3", endpoint_url=os.environ["R2_ENDPOINT"], region_name="auto").head_object(
+                  Bucket="beaumont-intelligence-documents", Key=key
+              )
+          except ClientError as error:
+              status = error.response.get("ResponseMetadata", {}).get("HTTPStatusCode", "unknown")
+              raise SystemExit(f"R2 object check failed (HTTP {status})") from None
+          except (BotoCoreError, ValueError):
+              raise SystemExit("R2 endpoint or connection failed") from None
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              summary.write(f"R2 credentials verified against the archived packet ({result['ContentLength']} bytes).\n\n")
+          PY
+      - name: Compare official and public archived PDFs
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib
+          import io
+          import os
+          import urllib.error
+          import urllib.request
+          from pypdf import PdfReader
+
+          def inspect(label, url):
+              try:
+                  with urllib.request.urlopen(url, timeout=60) as response:
+                      payload = response.read(200 * 1024 * 1024 + 1)
+              except urllib.error.HTTPError as error:
+                  raise ValueError(f"{label} returned HTTP {error.code}") from None
+              except OSError:
+                  raise ValueError(f"{label} could not be downloaded") from None
+              if not payload.startswith(b"%PDF-") or len(payload) > 200 * 1024 * 1024:
+                  raise ValueError(f"{label} did not return a valid-sized PDF")
+              try:
+                  pdf = PdfReader(io.BytesIO(payload))
+                  return len(pdf.pages), hashlib.sha256(payload).hexdigest()
+              except Exception:
+                  raise ValueError(f"{label} PDF could not be parsed") from None
+
+          sources = {
+              "Public BI archive": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package.pdf",
+              "Official City packet": "https://pub-beaumont.escribemeetings.com/FileStream.ashx?DocumentId=11550",
+          }
+          results = {}
+          failed = False
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              for label, url in sources.items():
+                  try:
+                      pages, checksum = inspect(label, url)
+                      results[label] = checksum
+                      message = f"{label}: {pages} pages, SHA-256 `{checksum}`."
+                  except ValueError as error:
+                      message = str(error)
+                      failed = True
+                  print(message)
+                  summary.write(f"{message}\n\n")
+              if len(results) == 2:
+                  same = len(set(results.values())) == 1
+                  summary.write("The two PDFs are identical.\n" if same else "The two PDFs differ.\n")
+              summary.write("\nThis preflight performs no uploads or publication.\n")
+          raise SystemExit(1 if failed else 0)
+          PY
