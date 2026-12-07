@@ -7,6 +7,7 @@
 
   const home = new URL('index.html', script.src);
   const current = new URL(location.href);
+  if (/\/briefings\/[^/]+-sources\.html$/.test(current.pathname)) return;
   const previous = document.referrer ? new URL(document.referrer) : null;
   const canGoBack = previous?.origin === current.origin
     && previous.href !== current.href && history.length > 1;
