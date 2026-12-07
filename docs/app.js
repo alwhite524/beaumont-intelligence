@@ -19,7 +19,7 @@ function viewerAttrs(url,type,title,originalUrl=url){const archived=(D.documents
   const source = document.currentScript?.src;
   if (!source) return;
   const script = document.createElement('script');
-  script.src = new URL('site-back.js', source);
+  script.src = new URL('site-back.js?v=20261206-council-navigation', source);
   document.head.append(script);
 })();
 

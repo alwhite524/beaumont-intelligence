@@ -7,7 +7,7 @@
   <meta name="description" content="Beaumont City Council meeting videos and archived agenda packets, organized newest to oldest.">
   <meta name="theme-color" content="#0b3567">
   <link href="favicon.png" rel="icon" type="image/png">
-  <link href="styles.css" rel="stylesheet">
+  <link href="styles.css?v=20261206-council-navigation" rel="stylesheet">
 </head>
 <body data-page="council-meeting-sources">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,7 +39,9 @@
         packet: 'https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf'
       };
       const records = [...(window.BI_COUNCIL_MEETING_SOURCES || [])];
-      if (!records.some(record => record.date === decemberBriefing.date)) records.unshift(decemberBriefing);
+      const decemberRecord = records.find(record => record.date === decemberBriefing.date);
+      if (decemberRecord) Object.assign(decemberRecord, decemberBriefing);
+      else records.unshift(decemberBriefing);
       const warrantDates = new Set(["2015-03-03", "2015-09-15", "2025-09-02", "2025-09-16", "2025-10-07", "2025-10-21", "2025-11-04", "2025-11-18", "2025-12-02", "2025-12-16", "2026-01-20", "2026-02-03", "2026-03-17", "2026-04-21", "2026-06-02", "2026-06-16", "2026-07-21", "2026-08-04", "2026-08-18", "2026-09-01", "2026-10-06", "2026-10-20", "2026-12-01"]);
       const list = document.querySelector('#meeting-source-list');
       const count = document.querySelector('#meeting-source-count');
@@ -51,12 +53,12 @@
         const agendaPath = record.interactiveAgenda || interactiveAgendas[record.date];
         const transcriptLink = record.transcript ? `<a class="btn small secondary" href="${record.transcript}">Read transcript →</a>` : '';
         const interactiveAgenda = agendaPath ? `<a class="btn small secondary" href="${agendaPath}">Interactive agenda →</a>` : '';
-        return `<details class="briefing-card council-meeting-card"><summary><span><strong>${formatDate(record.date)}</strong></span><i aria-hidden="true"></i></summary><div class="briefing-card-body meeting-source-details"><div class="meeting-source-status"><span class="${record.video ? 'available' : 'unavailable'}">${record.video ? 'Video available' : 'Video not collected'}</span><span class="${record.packet || record.agenda ? 'available' : 'unavailable'}">${record.packet ? 'Agenda packet available' : record.agenda ? 'Agenda available (not a full packet)' : 'Agenda packet not collected'}</span></div><div class="meeting-source-actions">${interactiveAgenda}${record.briefing ? `<a class="btn small secondary" href="${record.briefing}">View the briefing</a>` : ''}${record.video ? `<a class="btn small" href="${record.video}" target="_blank" rel="noopener">Full YouTube video ↗</a>` : ''}${warrantDates.has(record.date) ? `<a class="btn small secondary" href="warrants.html?meeting=${record.date}#warrant-items">Review warrants</a>` : ''}${transcriptLink}${record.packet ? `<a class="btn small secondary" href="${viewerUrl(record.packet)}">Agenda packet PDF →</a>` : ''}${!record.packet && record.agenda ? `<a class="btn small secondary" href="${viewerUrl(record.agenda, 'City Council agenda')}">Agenda PDF →</a>` : ''}${record.minutes ? `<a class="btn small secondary" href="${viewerUrl(record.minutes, 'City Council minutes')}">Minutes PDF →</a>` : ''}${(record.documents || []).map(doc => `<a class="btn small secondary" href="${viewerUrl(doc.url, doc.title)}">${doc.title} →</a>`).join('')}</div></div></details>`;
+        return `<details class="briefing-card council-meeting-card"><summary><span><strong>${formatDate(record.date)}</strong></span><i aria-hidden="true"></i></summary><div class="briefing-card-body meeting-source-details"><div class="meeting-source-status"><span class="${record.video ? 'available' : 'unavailable'}">${record.video ? 'Video available' : 'Video not collected'}</span><span class="${record.packet || record.agenda ? 'available' : 'unavailable'}">${record.packet ? 'Agenda packet available' : record.agenda ? 'Agenda available (not a full packet)' : 'Agenda packet not collected'}</span></div><div class="meeting-source-actions">${record.briefing ? `<a class="btn small secondary" href="${record.briefing}">View the briefing</a>` : ''}${interactiveAgenda}${record.video ? `<a class="btn small" href="${record.video}" target="_blank" rel="noopener">Full YouTube video ↗</a>` : ''}${warrantDates.has(record.date) ? `<a class="btn small secondary" href="warrants.html?meeting=${record.date}#warrant-items">Review warrants</a>` : ''}${transcriptLink}${record.packet ? `<a class="btn small secondary" href="${viewerUrl(record.packet)}">Agenda packet PDF →</a>` : ''}${!record.packet && record.agenda ? `<a class="btn small secondary" href="${viewerUrl(record.agenda, 'City Council agenda')}">Agenda PDF →</a>` : ''}${record.minutes ? `<a class="btn small secondary" href="${viewerUrl(record.minutes, 'City Council minutes')}">Minutes PDF →</a>` : ''}${(record.documents || []).map(doc => `<a class="btn small secondary" href="${viewerUrl(doc.url, doc.title)}">${doc.title} →</a>`).join('')}</div></div></details>`;
       }).join('');
       const compilations = window.BI_COUNCIL_MINUTES_COMPILATIONS || [];
       document.querySelector('#minutes-compilations').innerHTML = compilations.map(record => `<a class="btn secondary" href="${viewerUrl(record.url, record.year + ' Council minutes compilation')}">${record.year} minutes compilation →</a>`).join('');
     })();
   </script>
-  <script src="app.js"></script>
+  <script src="app.js?v=20261206-council-navigation"></script>
 </body>
 </html>
