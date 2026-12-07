@@ -647,20 +647,23 @@ html:has(.page-contents-sticky) {
 .council-meeting-card>summary.has-agenda{grid-template-columns:minmax(0,1fr) auto 22px}.meeting-source-list>.council-meeting-card{margin-top:0}.meeting-source-details{display:grid;gap:14px}.meeting-source-details .meeting-source-actions{justify-content:flex-start}@media(max-width:540px){.council-meeting-card>summary.has-agenda{grid-template-columns:minmax(0,1fr) 22px;gap:10px 14px}.council-meeting-card>summary.has-agenda>a{grid-row:2;justify-self:start}.council-meeting-card>summary.has-agenda>i{grid-column:2;grid-row:1}}
 
 [data-page="council-intelligence"] .council-meeting-card>summary.has-agenda {
-  grid-template-columns: 22px minmax(0, 1fr);
-  gap: 10px 14px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
 }
-[data-page="council-intelligence"] .council-meeting-card>summary.has-agenda>span {
-  grid-column: 1 / -1;
+[data-page="council-intelligence"] .council-meeting-card .council-card-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-width: 0;
 }
-[data-page="council-intelligence"] .council-meeting-card>summary.has-agenda>i {
-  grid-area: 2 / 1;
+[data-page="council-intelligence"] .council-card-controls>i {
+  flex: 0 0 18px;
 }
-[data-page="council-intelligence"] .council-meeting-card>summary.has-agenda>a {
-  grid-area: 2 / 2;
-  justify-self: end;
+[data-page="council-intelligence"] .council-card-controls>.btn {
+  box-sizing: border-box;
   width: auto;
-  max-width: 100%;
+  min-width: 0;
   white-space: normal;
   text-align: center;
 }
