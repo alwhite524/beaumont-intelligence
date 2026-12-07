@@ -206,7 +206,7 @@ def write_agenda(day, video, minutes, packet=None, archived_packet=None):
 <main id="main" class="section"><div class="wrap narrow"><h1>{label} {title}</h1>
 <p><a href="../council-meeting-sources.html">Council meeting sources</a></p>
 <div class="status-actions">{" ".join(links)}</div>{note}{controls}
-</div></main></body></html>
+</div></main><script src="../site-back.js" defer></script></body></html>
 """, encoding="utf-8")
 
 

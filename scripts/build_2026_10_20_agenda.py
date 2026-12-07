@@ -144,7 +144,7 @@ def build():
                 extra += f'<p class="source-note"><a href="../documents/viewer.html?url={quote(url,safe="")}&amp;title={quote(source["title"],safe="")}">Read the staff report</a> · Packet pages {source.get("packet_page_start", "") }–{source.get("packet_page_end", "")}</p>'
             body = body.removesuffix('</article>') + extra + '</article>'
         body += '</section>'
-    body += '<p class="source-note">The next regular meeting listed in this agenda is Tuesday, November 17, 2026, at 6:00 PM, unless otherwise posted.</p><p><a href="../council-intelligence.html">Return to Council Intelligence</a></p></div></section></main></body></html>'
+    body += '<p class="source-note">The next regular meeting listed in this agenda is Tuesday, November 17, 2026, at 6:00 PM, unless otherwise posted.</p><p><a href="../council-intelligence.html">Return to Council Intelligence</a></p></div></section></main><script src="../site-back.js" defer></script></body></html>'
     if packet_map.exists():
         body = body.replace('the supplied five-page agenda and the City’s HTML agenda', 'the supplied 706-page agenda packet, with supporting documents matched to the City agenda inventory').replace('Document-link inventory is complete; archived copies and a substantive review of every attachment are not complete.', 'All 78 supporting documents and the full packet are available from the Beaumont Intelligence archive. Page ranges and original City source URLs are retained. A substantive review of every attachment is not complete.')
     if review:

@@ -667,3 +667,11 @@ html:has(.page-contents-sticky) {
   white-space: normal;
   text-align: center;
 }
+
+.site-back {
+  padding-block: 12px;
+}
+
+.site-back .btn {
+  width: auto;
+}
