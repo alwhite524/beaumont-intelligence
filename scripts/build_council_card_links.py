@@ -37,7 +37,15 @@ def update_council_card_links(records):
         agenda_link=f'<a class="btn" href="{escape(agenda_href,quote=True)}">{agenda_label}</a>'
         source_links=''.join(f'<a href="{escape(href,quote=True)}">{label}</a>' for label,href in targets[1:])
         links=agenda_link+existing+source_links
-        if actions:
+        if text.startswith('<details') and actions:
+            text=text[:actions.start(1)]+existing+source_links+text[actions.end(1):]
+            summary, body = text.split('</summary>', 1)
+            summary = re.sub(r'<a\b[^>]*>[^<]*</a>', remove_redundant_link, summary)
+            agenda_action = agenda_link.replace('class="btn"', 'class="btn small ghost-light meeting-agenda-action"')
+            toggle_icon = '<i aria-hidden="true"></i>'
+            summary = summary.removesuffix(toggle_icon)
+            text = summary + agenda_action + toggle_icon + '</summary>' + body
+        elif actions:
             text=text[:actions.start(1)]+links+text[actions.end(1):]
         else:
             # Historical cards use their interactive agenda as their primary action.
