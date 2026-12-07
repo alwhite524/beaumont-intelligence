@@ -96,6 +96,10 @@ def meeting_records() -> list[dict[str, str | None]]:
         date = agenda.name[:10]
         record = meetings.setdefault(date, {'date': date, 'video': None, 'packet': None})
         record['interactiveAgenda'] = 'briefings/' + agenda.name
+    for briefing in sorted((DOCS / 'briefings').glob('????-??-??.html')):
+        date = briefing.stem
+        record = meetings.setdefault(date, {'date': date, 'video': None, 'packet': None})
+        record['briefing'] = 'briefings/' + briefing.name
     for transcript in sorted((DOCS / 'transcripts').glob('*-city-council*transcript.txt')):
         date = transcript.name[:10]
         destination = 'transcripts/reader.html?date=' + date

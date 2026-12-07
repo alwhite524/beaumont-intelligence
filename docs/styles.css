@@ -654,3 +654,16 @@ html:has(.page-contents-sticky) {
 .site-back .btn {
   width: auto;
 }
+
+.site-back .site-back-control {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+#older-council-meetings {
+  margin-top: 32px;
+}
