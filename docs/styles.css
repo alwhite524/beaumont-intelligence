@@ -644,3 +644,4 @@ body[data-page="document-viewer"] .pdf-reader-controls a{margin-left:auto}
 html:has(.page-contents-sticky) {
   scroll-padding-top: calc(var(--contents-top, 5rem) + 4rem);
 }
+.council-meeting-card>summary.has-agenda{grid-template-columns:minmax(0,1fr) auto 22px}.meeting-source-list>.council-meeting-card{margin-top:0}.meeting-source-details{display:grid;gap:14px}.meeting-source-details .meeting-source-actions{justify-content:flex-start}@media(max-width:540px){.council-meeting-card>summary.has-agenda{grid-template-columns:minmax(0,1fr) 22px;gap:10px 14px}.council-meeting-card>summary.has-agenda>a{grid-row:2;justify-self:start}.council-meeting-card>summary.has-agenda>i{grid-column:2;grid-row:1}}
