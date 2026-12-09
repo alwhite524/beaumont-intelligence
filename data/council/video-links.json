@@ -1,5 +1,5 @@
 {
-  "description": "Verified public City Council video links supplied for meeting-source integration.",
+  "description": "Public City Council video links supplied for meeting-source integration, with verification status recorded per entry.",
   "videos": [
     {
       "date": "2015-11-17",
@@ -19,6 +19,11 @@
       "url": "https://www.youtube.com/watch?v=nhgCWtxPp1k",
       "title": "City of Beaumont - City Council July 3, 2018",
       "verificationStatus": "verified-youtube-metadata"
+    },
+    {
+      "date": "2026-01-13",
+      "url": "https://www.youtube.com/watch?v=suqkb_JK_Vs",
+      "verificationStatus": "user-supplied-unverified"
     },
     {
       "date": "2026-10-20",
