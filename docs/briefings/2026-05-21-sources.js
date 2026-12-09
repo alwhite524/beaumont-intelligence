@@ -1,0 +1,4 @@
+window.BI_ARCHIVED_MEETING_SOURCES = [
+  {"item": "C.1", "section": "Action", "title": "Staff Report - FY27 Second Budget Workshop", "itemTitle": "Fiscal Year 2027 Citywide Budget and Five-Year Capital Improvement Plan - Second Budget Workshop", "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-05-21/2026-05-21-city-council-workshop-agenda-package.pdf#page=3", "packet_page_start": 3, "packet_page_end": 4},
+  {"item": "C.1", "section": "Action", "title": "Attachment A - Draft FY26-27Annual Budget 2nd workshop", "itemTitle": "Fiscal Year 2027 Citywide Budget and Five-Year Capital Improvement Plan - Second Budget Workshop", "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-05-21/2026-05-21-city-council-workshop-agenda-package.pdf#page=5", "packet_page_start": 5, "packet_page_end": 19}
+];

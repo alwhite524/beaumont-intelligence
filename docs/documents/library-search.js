@@ -13,6 +13,12 @@
   const records = Array.isArray(catalog)
     ? [...catalog].sort((a, b) => (b.date || '').localeCompare(a.date || ''))
     : [];
+  const sourceDates = new Set((window.BI_COUNCIL_MEETING_SOURCES || []).map(record => record.date));
+  const meetingHref = date => sourceDates.has(date) ? `../council-meeting-sources.html#meeting-${date}` : '';
+  const dateLabel = (date, label) => {
+    const href = meetingHref(date);
+    return href ? `<a href="${href}">${esc(label)}</a>` : esc(label);
+  };
   const transcriptType = 'Meeting transcript';
   const minutes = records.filter(record => record.type === 'Meeting minutes');
   const documents = records.filter(record => record.type !== transcriptType && record.type !== 'Meeting minutes');
@@ -184,7 +190,7 @@
         const href = `viewer.html?url=${encodeURIComponent(record.url)}&title=${encodeURIComponent(record.title)}&page=${pageHit.page}`;
         return `<div><a href="${esc(href)}" data-library-route="true">${esc(formatMeetingDate(pageHit.date))} — PDF page ${pageHit.page} →</a><p>${esc(pageHit.text)}</p></div>`;
       }).join('')}</div>` : '';
-      return `<article class="record"><div class="record-date"><span>${esc(record.item || record.type)}</span>${esc(record.date || 'Annual compilation')}</div><div><h3>${esc(record.title)}</h3><p>${esc(resultSnippet)}</p>${annualHitLinks}</div><div class="links"><span class="doc-count">${esc(record.type)}</span>${watchLink}${destinationLink}</div></article>`;
+      return `<article class="record"><div class="record-date"><span>${esc(record.item || record.type)}</span>${dateLabel(record.date, record.date || 'Annual compilation')}</div><div><h3>${esc(record.title)}</h3><p>${esc(resultSnippet)}</p>${annualHitLinks}</div><div class="links"><span class="doc-count">${esc(record.type)}</span>${watchLink}${destinationLink}</div></article>`;
     }).join('')}</div></section>` : `<div class="empty">${transcriptMode ? 'No transcript matches that word or phrase.' : minutesMode ? 'No minutes match those filters.' : 'No source documents match those filters.'}</div>`;
   };
 
@@ -246,5 +252,15 @@
   document.addEventListener('click', event => {
     if (event.target.closest('[data-library-route="true"]')) event.stopImmediatePropagation();
   }, true);
+  staticRows.forEach(row => {
+    const date = row.querySelector('.record-date');
+    const label = date?.lastChild;
+    const href = meetingHref(row.dataset.meeting);
+    if (!href || label?.nodeType !== 3) return;
+    const link = document.createElement('a');
+    link.href = href;
+    link.textContent = label.textContent;
+    label.replaceWith(link);
+  });
   render();
 })();

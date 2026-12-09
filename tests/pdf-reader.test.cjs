@@ -116,7 +116,10 @@ test('archived Word minutes render as readable text in the document viewer', asy
   assert.equal(panel.querySelectorAll('a').length, 0);
 });
 
-for (const [date, item, expectedRange] of [
+for (const [date, item, expectedRange, explicitAgendaDate] of [
+  ['2021-06-01', '1', [9, 25], true],
+  ['2024-11-05', 'G.1', [1, undefined], true],
+  ['2025-08-26', 'C.1', [3, 8], true],
   ['2022-01-04', '5', [1, undefined]],
   ['2023-06-06', 'J.3', [314, 316]],
   ['2025-02-18', 'G.1', [9, 26]],
@@ -133,6 +136,7 @@ for (const [date, item, expectedRange] of [
     const location = new URL('https://beaumontintelligence.com/documents/viewer.html');
     location.searchParams.set('url', documents[0].archiveUrl);
     location.searchParams.set('title', documents[0].title);
+    if (explicitAgendaDate) location.searchParams.set('agendaDate', date);
     const elements = new Map();
     const opened = [];
     const document = {

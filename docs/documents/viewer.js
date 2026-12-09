@@ -200,14 +200,15 @@
   const agendaSources = (url) => {
     let parsed;
     try { parsed = new URL(url); } catch { return Promise.resolve([]); }
+    const catalogDate = params.get("agendaDate");
     const match = parsed.hostname === "documents.beaumontintelligence.com"
       ? parsed.pathname.match(/^\/official-documents\/(\d{4}-\d{2}-\d{2})\//)
         || (/^#page=\d+$/i.test(parsed.hash)
           ? parsed.pathname.match(/^\/records\/agenda-packets\/(\d{4}-\d{2}-\d{2})\//)
           : null)
       : null;
-    if (!match) return Promise.resolve([]);
-    const date = match[1];
+    const date = /^\d{4}-\d{2}-\d{2}$/.test(catalogDate || "") ? catalogDate : match?.[1];
+    if (!date) return Promise.resolve([]);
     if (!sourceLists.has(date)) {
       sourceLists.set(date, new Promise(resolve => {
         const script = document.createElement("script");
