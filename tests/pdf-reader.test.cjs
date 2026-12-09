@@ -117,6 +117,8 @@ test('archived Word minutes render as readable text in the document viewer', asy
 });
 
 for (const [date, item, expectedRange] of [
+  ['2025-02-18', 'G.1', [9, 26]],
+  ['2025-04-01', 'G.1', [1, undefined]],
   ['2026-11-17', 'J.2', [1, undefined]],
   ['2026-12-01', 'G.2', [157, 162]],
 ]) {
@@ -171,7 +173,7 @@ for (const [date, item, expectedRange] of [
     footer.events.click({ target: { closest: () => target }, preventDefault() {} });
     await new Promise(resolve => setImmediate(resolve));
     const switched = documents.at(-1);
-    const range = date === '2026-12-01' ? [switched.packet_page_start, switched.packet_page_end] : [1, undefined];
+    const range = switched.archiveUrl.includes('#page=') ? [switched.packet_page_start, switched.packet_page_end] : [1, undefined];
     assert.deepEqual(opened[1], [switched.archiveUrl.split('#')[0], switched.title, ...range]);
     assert.equal(context.window.history.lastUrl.searchParams.get('url'), switched.archiveUrl);
     assert.ok(footer.querySelectorAll('a').some(link => link.textContent === documents[0].title));

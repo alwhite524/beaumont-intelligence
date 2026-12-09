@@ -109,7 +109,23 @@ def build_page(date, source_namespace='BI_SPRING'):
     page=re.sub(r'\b(?:'+'|'.join(values)+r')\b',lambda m:values[m[0]],template)
     version=hashlib.sha256((ROOT/'docs/briefings/video-agendas.js').read_bytes()).hexdigest()[:12]
     page=page.replace('src="video-agendas.js"',f'src="video-agendas.js?v={version}"')
-    page=page.replace('</head>','<style>.packet-document{display:grid;grid-template-columns:1fr auto;gap:15px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}.packet-document p{margin:6px 0}.packet-document strong{overflow-wrap:anywhere}@media(max-width:650px){.packet-document{grid-template-columns:1fr}}</style></head>')
+    if date != '2025-04-01':
+        page=page.replace('</head>','<style>.packet-document{display:grid;grid-template-columns:1fr auto;gap:15px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}.packet-document p{margin:6px 0}.packet-document strong{overflow-wrap:anywhere}@media(max-width:650px){.packet-document{grid-template-columns:1fr}}</style></head>')
+    if date == '2025-04-01':
+        banner = (f'<div class="preview-banner"><strong>Archived interactive agenda</strong>'
+                  f'<span>{escape(label)} · {len(items)} agenda items · {len(packet["documents"])} supporting documents</span></div>')
+        page = page.replace('<header class="app-header">', banner + '<header class="app-header">')
+        page = page.replace(
+            f'<div class="eyebrow">Historical meeting · Published agenda and supporting documents</div><h1>{escape(label)} interactive Council agenda</h1>',
+            f'<div class="eyebrow">{escape(label)}</div><h1>Interactive council agenda</h1>',
+        )
+        page = re.sub(r'<p class="lead-copy">.*?</p>',
+                      '<p class="lead-copy">Search or filter the agenda, then expand an item to open its reports and attachments.</p>',
+                      page, count=1)
+        page = page.replace('</head>', '<link rel="icon" href="../favicon.png"><link rel="stylesheet" href="archived-agenda.css"></head>')
+        page = page.replace('aria-label="Official minutes viewer"', 'aria-label="Agenda document viewer"')
+        page = page.replace('title="Official minutes PDF viewer"', 'title="Agenda document viewer"')
+        page = page.replace('</body>', '<script src="../site-back.js" defer></script></body>') + '\n'
     (ROOT/f'docs/briefings/{date}-sources.html').write_text(page,encoding='utf-8')
     name=source_namespace+'_'+date.replace('-','_')+'_SOURCES'
     (ROOT/f'docs/briefings/{date}-sources.js').write_text('window.'+name+'='+json.dumps(packet['documents'],ensure_ascii=False)+';\n',encoding='utf-8')

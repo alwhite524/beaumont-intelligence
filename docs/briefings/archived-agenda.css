@@ -1,0 +1,53 @@
+/* Match the Council agenda cards used by the current meeting pages. */
+.agenda-record summary {
+  grid-template-columns: 70px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  list-style: none;
+}
+.agenda-record summary::-webkit-details-marker {
+  display: none;
+}
+.agenda-record summary::after {
+  content: "+";
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--blue);
+}
+.agenda-record[open] summary::after {
+  content: "−";
+}
+.agenda-record summary strong {
+  font-weight: 850;
+}
+.packet-document {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+}
+.packet-document p {
+  margin: 6px 0;
+}
+.packet-document strong {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 650px) {
+  .agenda-record summary {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 5px 14px;
+  }
+  .agenda-record summary strong {
+    grid-column: 1;
+  }
+  .agenda-record summary::after {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  .packet-document {
+    grid-template-columns: 1fr;
+  }
+}
