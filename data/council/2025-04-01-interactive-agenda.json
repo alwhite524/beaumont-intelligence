@@ -1,0 +1,104 @@
+{
+  "date": "2025-04-01",
+  "videoUrl": "https://www.youtube.com/watch?v=suqkb_JK_Vs",
+  "items": [
+    {
+      "item": "B.1",
+      "page": 1,
+      "outcome": "The Council reported no action."
+    },
+    {
+      "item": "B.2",
+      "page": 1,
+      "outcome": "The Council reported no action."
+    },
+    {
+      "item": "B.3",
+      "page": 2,
+      "outcome": "The Council reported no action."
+    },
+    {
+      "item": "B.4",
+      "page": 2,
+      "outcome": "The Council unanimously approved the Pietronico settlement agreement."
+    },
+    {
+      "item": "B.5",
+      "page": 7,
+      "outcome": "The Council took up the City Manager performance evaluation after the regular session and reported no action."
+    },
+    {
+      "item": "B.6",
+      "page": 7,
+      "outcome": "The Council took up the labor negotiation item after the regular session and reported no action."
+    },
+    {
+      "item": "E.1",
+      "page": 3,
+      "outcome": "The minutes list the in memoriam recognition for Billiath Bengesa and record no vote on the item."
+    },
+    {
+      "item": "E.2",
+      "page": 3,
+      "outcome": "The minutes list the Public Works Department Roadeo trophy recognition and record no vote on the item."
+    },
+    {
+      "item": "G.1",
+      "page": 3,
+      "outcome": "The Council ratified the March 14 and March 21, 2025 warrants as part of its unanimous consent vote."
+    },
+    {
+      "item": "G.2",
+      "page": 3,
+      "outcome": "The Council approved the March 18, 2025 minutes as part of its unanimous consent vote."
+    },
+    {
+      "item": "G.3",
+      "page": 3,
+      "outcome": "The Council waived the second full reading and adopted the ordinance adding Section 13.08.415 for lift station and force main facilities as part of its unanimous consent vote."
+    },
+    {
+      "item": "G.4",
+      "page": 4,
+      "outcome": "The Council received and filed the specialized equipment inventory and fiscal impact report as part of its unanimous consent vote. The vote is recorded on page 3."
+    },
+    {
+      "item": "I.1",
+      "page": 4,
+      "outcome": "The Council opened and closed the hearing at 6:19 p.m. with no comments, waived the full first reading, and unanimously approved the Chapter 2.24 amendment by title only."
+    },
+    {
+      "item": "J.1",
+      "page": 5,
+      "outcome": "The Council unanimously extended the Fairway Canyon sewer emergency declaration, increased the City Manager’s spending authority by $500,000 to $1 million total, and asked staff to report back at the next meeting. The motion starts on page 4."
+    },
+    {
+      "item": "J.2",
+      "page": 5,
+      "outcome": "The Council unanimously authorized the Mesa Lift Station water service agreement with Beaumont Cherry Valley Water District and $103,162.50 in performance and payment bonds."
+    },
+    {
+      "item": "J.3",
+      "page": 6,
+      "outcome": "The Council unanimously authorized a street-cut exception for the two school water connections and directed staff to discuss reimbursement for City-provided slurry sealing. The required conditions would apply if no agreement was reached. The motion starts on page 5."
+    },
+    {
+      "item": "J.4",
+      "page": 6,
+      "outcome": "The Council unanimously directed staff to publish a public hearing notice for a nominal vendor fee or deposit system and allowed alcohol sales subject to ABC licensing."
+    },
+    {
+      "item": "J.5",
+      "page": 6,
+      "outcome": "The Council unanimously approved the fiscal year 2025–26 Short-Range Transit Plan Table 4 as presented."
+    },
+    {
+      "item": "P.1",
+      "page": 6,
+      "outcome": "The minutes list Community Clean Up under the City Manager report and record no vote on the item."
+    }
+  ],
+  "sourceCoverage": "All 26 City-listed supporting documents matched item by item to the supplied 137-page packet bookmarks. Every report and attachment is linked with its original City URL and packet page range. This verifies the source inventory, not the substantive accuracy of every page. The existing 19 minutes-backed entries, recorded decisions and video link are preserved; published recommendations appear separately.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2025-04-01/2025-04-01-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2025-04-01-agenda.json"
+}
