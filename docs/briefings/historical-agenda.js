@@ -1,11 +1,17 @@
 (() => {
   const search = document.querySelector('#agenda-search');
+  const section = document.querySelector('#agenda-section');
   const rows = [...document.querySelectorAll('.agenda-record')];
   const dialog = document.querySelector('#viewer-dialog');
   const frame = document.querySelector('#viewer-frame');
   function filter() {
     const term = search.value.trim().toLowerCase();
-    rows.forEach(row => { row.hidden = !row.textContent.toLowerCase().includes(term); if (term && !row.hidden) row.open = true; });
+    rows.forEach(row => {
+      const heading = row.closest('.agenda-section').querySelector('h2').textContent;
+      row.hidden = (section && section.value !== 'all' && section.value !== heading) ||
+        !row.textContent.toLowerCase().includes(term);
+      if (term && !row.hidden) row.open = true;
+    });
     document.querySelectorAll('.agenda-section').forEach(section => { section.hidden = [...section.querySelectorAll('.agenda-record')].every(row => row.hidden); });
     document.querySelector('#agenda-count').textContent = `${rows.filter(row => !row.hidden).length} of ${rows.length} agenda entries shown`;
   }
@@ -24,8 +30,9 @@
   dialog.addEventListener('close', () => { frame.src = 'about:blank'; });
   function revealHash() {
     const row = document.getElementById(location.hash.slice(1));
-    if (row?.matches('.agenda-record')) { search.value = ''; filter(); row.open = true; row.scrollIntoView(); }
+    if (row?.matches('.agenda-record')) { search.value = ''; if (section) section.value = 'all'; filter(); row.open = true; row.scrollIntoView(); }
   }
+  section?.addEventListener('change', filter);
   search.addEventListener('input', filter);
   window.addEventListener('hashchange', revealHash);
   filter(); revealHash();

@@ -114,6 +114,8 @@ def meeting_records() -> list[dict[str, str | None]]:
 
 
 def main() -> None:
+    from standardize_interactive_agendas import main as standardize_agendas
+    standardize_agendas()
     records = meeting_records()
     output = DOCS / "council-meeting-sources.js"
     output.write_text(

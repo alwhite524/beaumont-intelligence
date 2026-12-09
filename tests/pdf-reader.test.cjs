@@ -117,6 +117,8 @@ test('archived Word minutes render as readable text in the document viewer', asy
 });
 
 for (const [date, item, expectedRange] of [
+  ['2022-01-04', '5', [1, undefined]],
+  ['2023-06-06', 'J.3', [314, 316]],
   ['2025-02-18', 'G.1', [9, 26]],
   ['2025-04-01', 'G.1', [1, undefined]],
   ['2026-11-17', 'J.2', [1, undefined]],

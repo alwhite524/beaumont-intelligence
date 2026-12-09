@@ -51,3 +51,81 @@
     grid-template-columns: 1fr;
   }
 }
+
+.agenda-toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: 12px;
+  margin: 22px 0;
+}
+.agenda-toolbar :is(input, select) {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font: inherit;
+}
+.agenda-section {
+  margin: 24px 0;
+}
+.agenda-section > h2 {
+  border-bottom: 3px solid var(--blue);
+  padding-bottom: 9px;
+}
+.agenda-record {
+  margin: 12px 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  overflow: hidden;
+}
+.agenda-number {
+  font-weight: 900;
+  color: var(--red);
+}
+.agenda-record summary :is(strong, .agenda-title) {
+  color: var(--blue);
+}
+.agenda-record > :is(.agenda-body, .agenda-documents) {
+  border-top: 1px solid var(--line);
+  padding: 6px 18px 14px;
+}
+.viewer-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  width: min(1180px, 96vw);
+  height: 92vh;
+  max-height: 92vh;
+  padding: 0;
+  border: 0;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.viewer-dialog::backdrop {
+  background: #001b3dcc;
+}
+.viewer-dialog > header {
+  flex: 0 0 auto;
+}
+.viewer-dialog > iframe {
+  display: block;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  border: 0;
+}
+.agenda-section[hidden],
+.agenda-record[hidden] {
+  display: none !important;
+}
+@media (max-width: 650px) {
+  .agenda-toolbar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.agenda-page {
+  padding-block: 24px 40px;
+}
+.viewer-dialog .viewer-fallback:has(a:not([href])) {
+  display: none;
+}
