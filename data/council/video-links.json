@@ -23,7 +23,12 @@
     {
       "date": "2025-02-18",
       "url": "https://www.youtube.com/watch?v=RG6rgItfuik",
-      "verificationStatus": "user-supplied-unverified"
+      "verificationStatus": "matched-drive-video-inventory"
+    },
+    {
+      "date": "2025-04-01",
+      "url": "https://www.youtube.com/watch?v=suqkb_JK_Vs",
+      "verificationStatus": "matched-drive-video-inventory"
     },
     {
       "date": "2026-10-20",
