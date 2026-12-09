@@ -1,5 +1,5 @@
 (() => {
-  const records = Array.isArray(window.BI_RESEARCH_LIBRARY) ? window.BI_RESEARCH_LIBRARY : [];
+  const catalog = window.BI_RESEARCH_LIBRARY;
   const search = document.querySelector('#search');
   const topic = document.querySelector('#topic');
   const meeting = document.querySelector('#meeting');
@@ -9,17 +9,20 @@
   const empty = document.querySelector('#empty');
   if (!search || !topic || !meeting || !topics || !count) return;
 
+  // Catalog dates use YYYY-MM-DD. Keep undated records after dated ones.
+  const records = Array.isArray(catalog)
+    ? [...catalog].sort((a, b) => (b.date || '').localeCompare(a.date || ''))
+    : [];
   const transcriptType = 'Meeting transcript';
   const minutes = records.filter(record => record.type === 'Meeting minutes');
   const documents = records.filter(record => record.type !== transcriptType && record.type !== 'Meeting minutes');
   const staticRows = [...topics.querySelectorAll('.record')];
   const staticGroups = [...topics.querySelectorAll('.topic')];
   const statusCounts = document.querySelectorAll('.library-hero .status span');
-  const transcriptCount = records.filter(record => record.type === transcriptType).length;
-  if (statusCounts[0]) statusCounts[0].textContent = `${records.length} searchable sources`;
-  if (statusCounts[1]) statusCounts[1].textContent = `${transcriptCount} full-text Council transcripts`;
-
   const transcripts = records.filter(record => record.type === transcriptType);
+  if (statusCounts[0]) statusCounts[0].textContent = `${records.length} searchable sources`;
+  if (statusCounts[1]) statusCounts[1].textContent = `${transcripts.length} full-text Council transcripts`;
+
   const searchMode = () => modeInputs.find(input => input.checked)?.value || 'all';
   const meetingOptions = sourceRecords => {
     const dates = [...new Set(sourceRecords.map(record => record.date).filter(Boolean))].sort().reverse();
@@ -185,7 +188,10 @@
     }).join('')}</div></section>` : `<div class="empty">${transcriptMode ? 'No transcript matches that word or phrase.' : minutesMode ? 'No minutes match those filters.' : 'No source documents match those filters.'}</div>`;
   };
 
+  let searchTimer;
+
   function render() {
+    clearTimeout(searchTimer);
     const mode = searchMode();
     const query = norm(search.value.trim());
     if ((mode === 'documents' || mode === 'all') && !query && topic.value === 'all' && meeting.value === 'all') {
@@ -209,7 +215,14 @@
     renderRecords(matches, query, mode);
   }
 
-  search.addEventListener('input', render);
+  const searchDelayMs = 300;
+  search.addEventListener('input', () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(render, searchDelayMs);
+  });
+  search.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && !event.isComposing) render();
+  });
   topic.addEventListener('change', render);
   meeting.addEventListener('change', render);
   modeInputs.forEach(input => input.addEventListener('change', () => {

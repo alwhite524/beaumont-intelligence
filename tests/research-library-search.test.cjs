@@ -47,7 +47,27 @@ records.push({title: 'Stewart RFP', url: '../briefings/2022-01-18-sources.html#i
 records.push({title: 'Council evidence', url: '../stewart-park-council-actions.html#q1', date: '2022-01-18', topic: 'parks', type: 'Council evidence summary', body: 'Stewart evidence'});
 records.push({title: 'January transcript', url: '../transcripts/reader.html?date=2022-01-18', date: '2022-01-18', topic: 'council', type: 'Meeting transcript', body: '(04:52:53) Stewart solicitation'});
 records.push({title: 'Split captions', url: '../transcripts/reader.html?date=2026-11-17', date: '2026-11-17', topic: 'council', type: 'Meeting transcript', videoUrl: 'https://www.youtube.com/watch?v=split', body: '(1:00:01) Discussion of the Cherry\n(1:00:04) Festival agreement with the\n(1:00:07) Cherries of the Pass.'});
-const context = vm.createContext({ window: { BI_RESEARCH_LIBRARY: records }, document, URL, console });
+const timers = new Map();
+let timerId = 0;
+const context = vm.createContext({
+  window: { BI_RESEARCH_LIBRARY: records }, document, URL, console,
+  setTimeout(callback, delay) {
+    assert.equal(delay, 300);
+    timers.set(++timerId, callback);
+    return timerId;
+  },
+  clearTimeout(id) { timers.delete(id); },
+});
+const finishTyping = () => {
+  assert.equal(timers.size, 1);
+  const [id, callback] = timers.entries().next().value;
+  timers.delete(id);
+  callback();
+};
+const typeQuery = () => {
+  search.listeners.input();
+  finishTyping();
+};
 vm.runInContext(fs.readFileSync('docs/documents/library-search.js', 'utf8'), context);
 
 assert.match(meeting.innerHTML, /2026-09-01/);
@@ -55,8 +75,12 @@ assert.match(meeting.innerHTML, /2026-08-18/);
 assert.doesNotMatch(meeting.innerHTML, /2018-06-19/);
 assert.match(count.textContent, /3 source collections/);
 
+search.value = 'bill';
+search.listeners.input();
 search.value = 'bill board';
 search.listeners.input();
+assert.match(count.textContent, /3 source collections/);
+finishTyping();
 assert.match(topics.results.innerHTML, /View document/);
 assert.match(topics.results.innerHTML, /viewer\.html\?url=/);
 assert.doesNotMatch(topics.results.innerHTML, /Watch video/);
@@ -87,15 +111,15 @@ assert.doesNotMatch(meeting.innerHTML, /2018-06-19/);
 assert.match(topics.results.innerHTML, /2020 Council minutes/);
 assert.match(topics.results.innerHTML, /viewer.html/);
 assert.doesNotMatch(topics.results.innerHTML, /Billboard staff report/);
-search.value = 'workshop budget'; search.listeners.input();
+search.value = 'workshop budget'; typeQuery();
 assert.match(topics.results.innerHTML, /View minutes/);
 assert.match(topics.results.innerHTML, /href="viewer\.html\?url=https%3A%2F%2Fdocuments\.beaumontintelligence\.com%2Fworkshop-minutes\.docx/);
-search.value = 'Norton Rose'; search.listeners.input();
+search.value = 'Norton Rose'; typeQuery();
 assert.match(topics.results.innerHTML, /June 21, 2016/);
 assert.match(topics.results.innerHTML, /PDF page 2/);
 assert.match(topics.results.innerHTML, /page=2/);
 assert.doesNotMatch(topics.results.innerHTML, /June 7, 2016/);
-search.value = 'absent phrase'; search.listeners.input();
+search.value = 'absent phrase'; typeQuery();
 assert.match(topics.results.innerHTML, /No minutes/);
 modes[2].checked = false; modes[0].checked = true; search.value = 'Stewart'; modes[0].listeners.change();
 assert.match(topics.results.innerHTML, /Open agenda item/);
@@ -105,19 +129,26 @@ assert.doesNotMatch(topics.results.innerHTML, /viewer.html/);
 modes[0].checked = false; modes[1].checked = true; modes[1].listeners.change();
 assert.match(topics.results.innerHTML, /Read transcript/);
 assert.match(topics.results.innerHTML, /href="..\/transcripts\/reader.html\?date=2022-01-18"/);
-search.value = 'Cherry Festival agreement'; search.listeners.input();
+search.value = 'Cherry Festival agreement'; typeQuery();
 assert.match(topics.results.innerHTML, /Watch video at 1:00:01/);
 assert.match(topics.results.innerHTML, /t=3601s/);
 assert.match(topics.results.innerHTML, /Cherry Festival agreement/);
-search.value = 'Cherries of the Pass'; search.listeners.input();
+search.value = 'Cherries of the Pass'; typeQuery();
 assert.match(topics.results.innerHTML, /Split captions/);
 const allMode = { ...control('all'), checked: true };
 modes[1].checked = false;
 modes.push(allMode);
-search.value = 'Stewart'; search.listeners.input();
+search.value = 'Stewart'; typeQuery();
 assert.match(topics.results.innerHTML, /January transcript/);
 assert.match(topics.results.innerHTML, /Stewart RFP/);
-search.value = 'Cherry Festival agreement'; search.listeners.input();
+search.value = 'Cherry Festival agreement'; typeQuery();
 assert.match(topics.results.innerHTML, /Split captions/);
 assert.match(topics.results.innerHTML, /Watch video at 1:00:01/);
+search.value = 'council';
+search.listeners.input();
+search.listeners.keydown({ key: 'Enter' });
+assert.equal(timers.size, 0);
+const titles = [...topics.results.innerHTML.matchAll(/<h3>(.*?)<\/h3>/g)].map(match => match[1]);
+assert.ok(titles.indexOf('2020 Council minutes') < titles.indexOf('2018 transcript'));
+
 console.log('Research Library documents, transcripts and minutes behavior passed.');
