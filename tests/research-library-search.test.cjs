@@ -15,7 +15,7 @@ const meeting = control('all');
 meeting.innerHTML = '';
 const count = { textContent: '' };
 const empty = { hidden: false };
-const rows = Array.from({ length: 3 }, () => ({ hidden: false }));
+const rows = Array.from({ length: 3 }, () => ({ hidden: false, querySelector: () => null, dataset: {} }));
 const groups = Array.from({ length: 2 }, () => ({ hidden: false }));
 const topics = {
   hidden: false,
@@ -50,7 +50,7 @@ records.push({title: 'Split captions', url: '../transcripts/reader.html?date=202
 const timers = new Map();
 let timerId = 0;
 const context = vm.createContext({
-  window: { BI_RESEARCH_LIBRARY: records }, document, URL, console,
+  window: { BI_RESEARCH_LIBRARY: records, BI_COUNCIL_MEETING_SOURCES: records.filter(record => record.date) }, document, URL, console,
   setTimeout(callback, delay) {
     assert.equal(delay, 300);
     timers.set(++timerId, callback);
@@ -84,9 +84,11 @@ finishTyping();
 assert.match(topics.results.innerHTML, /View document/);
 assert.match(topics.results.innerHTML, /viewer\.html\?url=/);
 assert.doesNotMatch(topics.results.innerHTML, /Watch video/);
+assert.match(topics.results.innerHTML, /council-meeting-sources\.html#meeting-2026-09-01/);
 modes[0].checked = false; modes[1].checked = true;
 modes[1].listeners.change();
 assert.match(topics.results.innerHTML, /Watch video at 5:25:07/);
+assert.match(topics.results.innerHTML, /council-meeting-sources\.html#meeting-2018-06-19/);
 assert.match(topics.results.innerHTML, /t=19507s/);
 assert.match(count.textContent, /1 matching meeting transcript/);
 modes[1].checked = false; modes[0].checked = true; modes[0].listeners.change();

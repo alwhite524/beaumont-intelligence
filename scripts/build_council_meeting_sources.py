@@ -41,6 +41,13 @@ def meeting_records() -> list[dict[str, str | None]]:
         preferred = sorted(documents, key=lambda item: ("records/agenda-packets" not in item["path"], item["path"]))[0]
         meetings.setdefault(date, {"date": date, "video": None, "packet": None})["packet"] = preferred["url"]
 
+    # These Stewart Park references are cover agendas. The City lists a
+    # separate package with supporting documents for each meeting.
+    for date, document_id in {'2024-11-05': 5402, '2025-05-06': 6760}.items():
+        record = meetings[date]
+        record['agenda'] = record['packet']
+        record['packet'] = f'https://pub-beaumont.escribemeetings.com/FileStream.ashx?DocumentId={document_id}'
+
     # Include standalone agendas without calling them full packets. Minutes are
     # selected from the minutes register below so alternate formats do not create
     # duplicate links.
@@ -114,6 +121,8 @@ def meeting_records() -> list[dict[str, str | None]]:
 
 
 def main() -> None:
+    from standardize_interactive_agendas import main as standardize_agendas
+    standardize_agendas()
     records = meeting_records()
     output = DOCS / "council-meeting-sources.js"
     output.write_text(
@@ -135,6 +144,12 @@ def main() -> None:
     if replacements != 1:
         raise ValueError('Expected one meeting catalog script reference')
     page.write_text(html, encoding='utf-8', newline='\n')
+    library = DOCS / 'documents/index.html'
+    library_html = re.sub(
+        r'\.\./council-meeting-sources\.js(?:\?v=[^"\s]*)?',
+        f'../council-meeting-sources.js?v={version}', library.read_text(encoding='utf-8'),
+    )
+    library.write_text(library_html, encoding='utf-8', newline='\n')
     from build_council_card_links import update_council_card_links
     update_council_card_links(records)
     print(f"Council meeting sources: {len(records)} meetings")

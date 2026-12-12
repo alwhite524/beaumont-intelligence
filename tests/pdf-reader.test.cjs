@@ -116,7 +116,14 @@ test('archived Word minutes render as readable text in the document viewer', asy
   assert.equal(panel.querySelectorAll('a').length, 0);
 });
 
-for (const [date, item, expectedRange] of [
+for (const [date, item, expectedRange, explicitAgendaDate] of [
+  ['2021-06-01', '1', [9, 25], true],
+  ['2024-11-05', 'G.1', [1, undefined], true],
+  ['2025-08-26', 'C.1', [3, 8], true],
+  ['2022-01-04', '5', [1, undefined]],
+  ['2023-06-06', 'J.3', [314, 316]],
+  ['2025-02-18', 'G.1', [9, 26]],
+  ['2025-04-01', 'G.1', [1, undefined]],
   ['2026-11-17', 'J.2', [1, undefined]],
   ['2026-12-01', 'G.2', [157, 162]],
 ]) {
@@ -129,6 +136,7 @@ for (const [date, item, expectedRange] of [
     const location = new URL('https://beaumontintelligence.com/documents/viewer.html');
     location.searchParams.set('url', documents[0].archiveUrl);
     location.searchParams.set('title', documents[0].title);
+    if (explicitAgendaDate) location.searchParams.set('agendaDate', date);
     const elements = new Map();
     const opened = [];
     const document = {
@@ -171,7 +179,7 @@ for (const [date, item, expectedRange] of [
     footer.events.click({ target: { closest: () => target }, preventDefault() {} });
     await new Promise(resolve => setImmediate(resolve));
     const switched = documents.at(-1);
-    const range = date === '2026-12-01' ? [switched.packet_page_start, switched.packet_page_end] : [1, undefined];
+    const range = switched.archiveUrl.includes('#page=') ? [switched.packet_page_start, switched.packet_page_end] : [1, undefined];
     assert.deepEqual(opened[1], [switched.archiveUrl.split('#')[0], switched.title, ...range]);
     assert.equal(context.window.history.lastUrl.searchParams.get('url'), switched.archiveUrl);
     assert.ok(footer.querySelectorAll('a').some(link => link.textContent === documents[0].title));

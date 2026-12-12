@@ -8,6 +8,7 @@
   <meta name="theme-color" content="#0b3567">
   <link href="favicon.png" rel="icon" type="image/png">
   <link href="styles.css?v=20261206-council-navigation" rel="stylesheet">
+  <style>.meeting-source-list .council-meeting-card { scroll-margin-top: 8rem; }</style>
 </head>
 <body data-page="council-meeting-sources">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -27,21 +28,10 @@
 <section class="section compact"><div class="wrap"><h2>Historical minutes compilations</h2><p>Annual compilations for 2015–2019; individual minutes from 2020 onward appear in the meeting list above. These files may not include every meeting; individual meeting dates and findings require page-level review.</p><div class="status-actions" id="minutes-compilations"></div><p><a href="wrcog-restitution.html">WRCOG &amp; Restitution evidence →</a></p></div></section>
   </main>
   <footer class="footer"><div class="wrap footer-grid"><div class="footer-brand"><a aria-label="Beaumont Intelligence home" class="footer-home" href="index.html"><img alt="" src="mbf-logo.png"><div><strong>Moving Beaumont Forward</strong><p>Beaumont Intelligence</p></div></a></div><div><strong>Connecting Today's Decisions to Tomorrow's Beaumont.</strong><p>Official records, historical context, and plain-English civic intelligence.</p></div><div><strong>Quick Links</strong><nav aria-label="Footer navigation" class="footer-nav"><a href="index.html">Home</a><a href="council-intelligence.html">Council Intelligence</a><a href="council-briefings-2026.html">Council Briefings</a><a href="documents/index.html">Research Library</a></nav></div></div></footer>
-  <script src="council-meeting-sources.js?v=efa3aa1ab01d"></script>
+  <script src="council-meeting-sources.js?v=db3cdcc32f98"></script>
   <script>
     (() => {
-      const decemberBriefing = {
-        date: '2026-12-01',
-        briefing: 'briefings/2026-12-01.html',
-        video: 'https://www.youtube.com/watch?v=yduKJdE3hfw',
-        transcript: 'transcripts/reader.html?date=2026-12-01',
-        interactiveAgenda: 'briefings/2026-12-01-sources.html',
-        packet: 'https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-01/2026-12-01-city-council-agenda-package-889c59880751.pdf'
-      };
-      const records = [...(window.BI_COUNCIL_MEETING_SOURCES || [])];
-      const decemberRecord = records.find(record => record.date === decemberBriefing.date);
-      if (decemberRecord) Object.assign(decemberRecord, decemberBriefing);
-      else records.unshift(decemberBriefing);
+      const records = window.BI_COUNCIL_MEETING_SOURCES || [];
       const warrantDates = new Set(["2015-03-03", "2015-09-15", "2025-09-02", "2025-09-16", "2025-10-07", "2025-10-21", "2025-11-04", "2025-11-18", "2025-12-02", "2025-12-16", "2026-01-20", "2026-02-03", "2026-03-17", "2026-04-21", "2026-06-02", "2026-06-16", "2026-07-21", "2026-08-04", "2026-08-18", "2026-09-01", "2026-10-06", "2026-10-20", "2026-12-01"]);
       const list = document.querySelector('#meeting-source-list');
       const count = document.querySelector('#meeting-source-count');
@@ -49,12 +39,19 @@
       const viewerUrl = (value, title = 'City Council agenda packet') => `documents/viewer.html?url=${encodeURIComponent(value)}&title=${encodeURIComponent(title)}`;
       count.textContent = `${records.length} meetings with collected videos, agendas, packets, or minutes.`;
       list.innerHTML = records.map(record => {
-        const interactiveAgendas = {'2019-05-07':'briefings/2019-05-07-sources.html','2025-09-02':'briefings/2025-09-02-sources.html','2025-09-16':'briefings/2025-09-16-sources.html','2025-10-07':'briefings/2025-10-07-sources.html','2025-10-21':'briefings/2025-10-21-sources.html','2015-11-03':'briefings/2015-11-03-sources.html','2026-09-15':'briefings/2026-09-15-sources.html','2026-09-01':'briefings/2026-09-01-sources.html','2026-08-18':'briefings/2026-08-18-sources.html','2026-08-04':'briefings/2026-08-04-sources.html','2026-07-21':'briefings/2026-07-21-sources.html','2026-06-16':'briefings/2026-06-16-sources.html','2026-06-02':'briefings/2026-06-02-sources.html','2026-05-05':'briefings/2026-05-05-sources.html','2026-04-21':'briefings/2026-04-21-sources.html','2026-04-07':'briefings/2026-04-07-sources.html','2026-03-17':'briefings/2026-03-17-sources.html','2026-03-03':'briefings/2026-03-03-sources.html','2026-02-23':'briefings/2026-02-23-sources.html','2026-02-17':'briefings/2026-02-17-sources.html','2026-02-03':'briefings/2026-02-03-sources.html','2026-01-20':'briefings/2026-01-20-sources.html','2025-12-16':'briefings/2025-12-16-sources.html','2025-12-02':'briefings/2025-12-02-sources.html','2025-11-18':'briefings/2025-11-18-sources.html','2025-11-04':'briefings/2025-11-04-sources.html'};
-        const agendaPath = record.interactiveAgenda || interactiveAgendas[record.date];
+        const agendaPath = record.interactiveAgenda;
         const transcriptLink = record.transcript ? `<a class="btn small secondary" href="${record.transcript}">Read transcript →</a>` : '';
         const interactiveAgenda = agendaPath ? `<a class="btn small secondary" href="${agendaPath}">Interactive agenda →</a>` : '';
-        return `<details class="briefing-card council-meeting-card"><summary><span><strong>${formatDate(record.date)}</strong></span><i aria-hidden="true"></i></summary><div class="briefing-card-body meeting-source-details"><div class="meeting-source-status"><span class="${record.video ? 'available' : 'unavailable'}">${record.video ? 'Video available' : 'Video not collected'}</span><span class="${record.packet || record.agenda ? 'available' : 'unavailable'}">${record.packet ? 'Agenda packet available' : record.agenda ? 'Agenda available (not a full packet)' : 'Agenda packet not collected'}</span></div><div class="meeting-source-actions">${record.briefing ? `<a class="btn small secondary" href="${record.briefing}">View the briefing</a>` : ''}${interactiveAgenda}${record.video ? `<a class="btn small" href="${record.video}" target="_blank" rel="noopener">Full YouTube video ↗</a>` : ''}${warrantDates.has(record.date) ? `<a class="btn small secondary" href="warrants.html?meeting=${record.date}#warrant-items">Review warrants</a>` : ''}${transcriptLink}${record.packet ? `<a class="btn small secondary" href="${viewerUrl(record.packet)}">Agenda packet PDF →</a>` : ''}${!record.packet && record.agenda ? `<a class="btn small secondary" href="${viewerUrl(record.agenda, 'City Council agenda')}">Agenda PDF →</a>` : ''}${record.minutes ? `<a class="btn small secondary" href="${viewerUrl(record.minutes, 'City Council minutes')}">Minutes PDF →</a>` : ''}${(record.documents || []).map(doc => `<a class="btn small secondary" href="${viewerUrl(doc.url, doc.title)}">${doc.title} →</a>`).join('')}</div></div></details>`;
+        return `<details class="briefing-card council-meeting-card" id="meeting-${record.date}"><summary><span><strong>${formatDate(record.date)}</strong></span><i aria-hidden="true"></i></summary><div class="briefing-card-body meeting-source-details"><div class="meeting-source-status"><span class="${record.video ? 'available' : 'unavailable'}">${record.video ? 'Video available' : 'Video not collected'}</span><span class="${record.packet || record.agenda ? 'available' : 'unavailable'}">${record.packet ? 'Agenda packet available' : record.agenda ? 'Agenda available (not a full packet)' : 'Agenda packet not collected'}</span></div><div class="meeting-source-actions">${record.briefing ? `<a class="btn small secondary" href="${record.briefing}">View the briefing</a>` : ''}${interactiveAgenda}${record.video ? `<a class="btn small" href="${record.video}" target="_blank" rel="noopener">Full YouTube video ↗</a>` : ''}${warrantDates.has(record.date) ? `<a class="btn small secondary" href="warrants.html?meeting=${record.date}#warrant-items">Review warrants</a>` : ''}${transcriptLink}${record.packet ? `<a class="btn small secondary" href="${viewerUrl(record.packet)}">Agenda packet PDF →</a>` : ''}${!record.packet && record.agenda ? `<a class="btn small secondary" href="${viewerUrl(record.agenda, 'City Council agenda')}">Agenda PDF →</a>` : ''}${record.minutes ? `<a class="btn small secondary" href="${viewerUrl(record.minutes, 'City Council minutes')}">Minutes PDF →</a>` : ''}${(record.documents || []).map(doc => `<a class="btn small secondary" href="${viewerUrl(doc.url, doc.title)}">${doc.title} →</a>`).join('')}</div></div></details>`;
       }).join('');
+      const openLinkedMeeting = () => {
+        const card = document.getElementById(location.hash.slice(1));
+        if (!card || !list.contains(card)) return;
+        card.open = true;
+        requestAnimationFrame(() => card.scrollIntoView({ block: 'start' }));
+      };
+      window.addEventListener('hashchange', openLinkedMeeting);
+      openLinkedMeeting();
       const compilations = window.BI_COUNCIL_MINUTES_COMPILATIONS || [];
       document.querySelector('#minutes-compilations').innerHTML = compilations.map(record => `<a class="btn secondary" href="${viewerUrl(record.url, record.year + ' Council minutes compilation')}">${record.year} minutes compilation →</a>`).join('');
     })();
