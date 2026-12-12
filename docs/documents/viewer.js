@@ -197,6 +197,8 @@
       : "<p>No documents available.</p>";
   };
 
+  const agendaDocumentUrl = item => item.archiveUrl || item.officialUrl;
+
   const agendaSources = (url) => {
     let parsed;
     try { parsed = new URL(url); } catch { return Promise.resolve([]); }
@@ -217,7 +219,7 @@
           const list = Object.keys(window)
             .filter(key => /^BI_.*_SOURCES$/.test(key) && Array.isArray(window[key]))
             .map(key => window[key])
-            .find(items => items.some(item => item.archiveUrl === url));
+            .find(items => items.some(item => agendaDocumentUrl(item) === url));
           resolve(list || []);
         };
         script.onerror = () => resolve([]);
@@ -282,22 +284,22 @@
     clearPdf();
     agendaSources(url).then(items => {
       if (activeStandaloneUrl !== url) return;
-      const selected = items.find(item => item.archiveUrl === url);
+      const selected = items.find(item => agendaDocumentUrl(item) === url);
       const endPage = /^#page=\d+$/i.test(new URL(url).hash) ? selected?.packet_page_end : undefined;
       renderStandaloneDocument(url, filename, endPage);
       if (!selected) return;
-      const otherDocuments = items.filter(item => item.item === selected.item && item.archiveUrl !== url);
+      const otherDocuments = items.filter(item => item.item === selected.item && agendaDocumentUrl(item) !== url);
       if (!otherDocuments.length) return;
       const label = viewerAttachments.querySelector("strong");
       label.textContent = "Other Attachments";
       otherDocuments.forEach(item => {
         const link = document.createElement("a");
         const nextUrl = new URL(window.location.href);
-        nextUrl.searchParams.set("url", item.archiveUrl);
+        nextUrl.searchParams.set("url", agendaDocumentUrl(item));
         nextUrl.searchParams.set("title", item.title);
         nextUrl.searchParams.delete("page");
         link.href = nextUrl.href;
-        link.dataset.switchUrl = item.archiveUrl;
+        link.dataset.switchUrl = agendaDocumentUrl(item);
         link.dataset.documentTitle = item.title;
         link.textContent = item.title;
         viewerAttachments.append(link);
