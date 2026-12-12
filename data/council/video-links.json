@@ -2,6 +2,12 @@
   "description": "Public City Council video links supplied for meeting-source integration, with verification status recorded per entry.",
   "videos": [
     {
+      "date": "2024-12-17",
+      "url": "https://www.youtube.com/watch?v=QB2uSLjhfy8",
+      "title": "City Council Meeting | Dec  17, 2024 | City of Beaumont",
+      "verificationStatus": "verified-youtube-metadata"
+    },
+    {
       "date": "2015-11-17",
       "url": "https://www.youtube.com/watch?v=oi840CngqIE",
       "title": "City of Beaumont - City Council Meeting (November 17, 2015)",
