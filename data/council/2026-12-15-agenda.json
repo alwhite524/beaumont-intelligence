@@ -13,7 +13,7 @@
   "sourceFilename": "Agenda_Package_-_City_Council_Closed_and_Regular_Session_Dec15_2026.pdf",
   "packetSha256": "0a1bac0b7e613b12a971679beb38d04256e0e763f5d42b97fac719c89239baee",
   "packetBytes": 177579459,
-  "packetArchiveUrl": null,
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf",
   "officialAgendaUrl": "https://pub-beaumont.escribemeetings.com/Meeting.aspx?Id=49d00b96-da39-4bba-8069-f2228f5d7a01&Agenda=Agenda&lang=English",
   "officialPdfUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11687",
   "documents": [
@@ -24,7 +24,8 @@
       "section": "Consent",
       "packet_page_start": 7,
       "packet_page_end": 11,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11677"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11677",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=7"
     },
     {
       "item": "G.1",
@@ -33,7 +34,8 @@
       "section": "Consent",
       "packet_page_start": 12,
       "packet_page_end": 13,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11678"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11678",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=12"
     },
     {
       "item": "G.2",
@@ -42,7 +44,8 @@
       "section": "Consent",
       "packet_page_start": 14,
       "packet_page_end": 30,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11604"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11604",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=14"
     },
     {
       "item": "G.3",
@@ -51,7 +54,8 @@
       "section": "Consent",
       "packet_page_start": 31,
       "packet_page_end": 33,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11610"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11610",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=31"
     },
     {
       "item": "G.3",
@@ -60,7 +64,8 @@
       "section": "Consent",
       "packet_page_start": 34,
       "packet_page_end": 42,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11611"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11611",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=34"
     },
     {
       "item": "G.4",
@@ -69,7 +74,8 @@
       "section": "Consent",
       "packet_page_start": 43,
       "packet_page_end": 45,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11624"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11624",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=43"
     },
     {
       "item": "G.4",
@@ -78,7 +84,8 @@
       "section": "Consent",
       "packet_page_start": 46,
       "packet_page_end": 48,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11625"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11625",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=46"
     },
     {
       "item": "G.4",
@@ -87,7 +94,8 @@
       "section": "Consent",
       "packet_page_start": 49,
       "packet_page_end": 62,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11626"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11626",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=49"
     },
     {
       "item": "G.5",
@@ -96,7 +104,8 @@
       "section": "Consent",
       "packet_page_start": 63,
       "packet_page_end": 64,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11602"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11602",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=63"
     },
     {
       "item": "G.5",
@@ -105,7 +114,8 @@
       "section": "Consent",
       "packet_page_start": 65,
       "packet_page_end": 86,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11603"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11603",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=65"
     },
     {
       "item": "G.6",
@@ -114,7 +124,8 @@
       "section": "Consent",
       "packet_page_start": 87,
       "packet_page_end": 89,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11644"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11644",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=87"
     },
     {
       "item": "G.6",
@@ -123,7 +134,8 @@
       "section": "Consent",
       "packet_page_start": 90,
       "packet_page_end": 95,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11645"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11645",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=90"
     },
     {
       "item": "G.6",
@@ -132,7 +144,8 @@
       "section": "Consent",
       "packet_page_start": 96,
       "packet_page_end": 96,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11646"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11646",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=96"
     },
     {
       "item": "G.6",
@@ -141,7 +154,8 @@
       "section": "Consent",
       "packet_page_start": 97,
       "packet_page_end": 141,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11647"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11647",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=97"
     },
     {
       "item": "G.7",
@@ -150,7 +164,8 @@
       "section": "Consent",
       "packet_page_start": 142,
       "packet_page_end": 145,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11673"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11673",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=142"
     },
     {
       "item": "G.7",
@@ -159,7 +174,8 @@
       "section": "Consent",
       "packet_page_start": 146,
       "packet_page_end": 152,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11674"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11674",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=146"
     },
     {
       "item": "G.7",
@@ -168,7 +184,8 @@
       "section": "Consent",
       "packet_page_start": 153,
       "packet_page_end": 156,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11675"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11675",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=153"
     },
     {
       "item": "G.7",
@@ -177,7 +194,8 @@
       "section": "Consent",
       "packet_page_start": 157,
       "packet_page_end": 239,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11676"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11676",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=157"
     },
     {
       "item": "G.8",
@@ -186,7 +204,8 @@
       "section": "Consent",
       "packet_page_start": 240,
       "packet_page_end": 241,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11614"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11614",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=240"
     },
     {
       "item": "G.8",
@@ -195,7 +214,8 @@
       "section": "Consent",
       "packet_page_start": 242,
       "packet_page_end": 264,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11615"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11615",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=242"
     },
     {
       "item": "G.9",
@@ -204,7 +224,8 @@
       "section": "Consent",
       "packet_page_start": 265,
       "packet_page_end": 266,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11612"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11612",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=265"
     },
     {
       "item": "G.9",
@@ -213,7 +234,8 @@
       "section": "Consent",
       "packet_page_start": 267,
       "packet_page_end": 323,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11613"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11613",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=267"
     },
     {
       "item": "G.10",
@@ -222,7 +244,8 @@
       "section": "Consent",
       "packet_page_start": 324,
       "packet_page_end": 325,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11620"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11620",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=324"
     },
     {
       "item": "G.10",
@@ -231,7 +254,8 @@
       "section": "Consent",
       "packet_page_start": 326,
       "packet_page_end": 326,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11621"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11621",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=326"
     },
     {
       "item": "G.10",
@@ -240,7 +264,8 @@
       "section": "Consent",
       "packet_page_start": 327,
       "packet_page_end": 327,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11622"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11622",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=327"
     },
     {
       "item": "G.10",
@@ -249,7 +274,8 @@
       "section": "Consent",
       "packet_page_start": 328,
       "packet_page_end": 328,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11623"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11623",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=328"
     },
     {
       "item": "G.11",
@@ -258,7 +284,8 @@
       "section": "Consent",
       "packet_page_start": 329,
       "packet_page_end": 330,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11639"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11639",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=329"
     },
     {
       "item": "G.11",
@@ -267,7 +294,8 @@
       "section": "Consent",
       "packet_page_start": 331,
       "packet_page_end": 338,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11640"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11640",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=331"
     },
     {
       "item": "G.11",
@@ -276,7 +304,8 @@
       "section": "Consent",
       "packet_page_start": 339,
       "packet_page_end": 389,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11641"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11641",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=339"
     },
     {
       "item": "G.12",
@@ -285,7 +314,8 @@
       "section": "Consent",
       "packet_page_start": 390,
       "packet_page_end": 391,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11642"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11642",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=390"
     },
     {
       "item": "G.12",
@@ -294,7 +324,8 @@
       "section": "Consent",
       "packet_page_start": 392,
       "packet_page_end": 397,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11643"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11643",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=392"
     },
     {
       "item": "G.13",
@@ -303,7 +334,8 @@
       "section": "Consent",
       "packet_page_start": 398,
       "packet_page_end": 399,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11648"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11648",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=398"
     },
     {
       "item": "G.13",
@@ -312,7 +344,8 @@
       "section": "Consent",
       "packet_page_start": 400,
       "packet_page_end": 403,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11649"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11649",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=400"
     },
     {
       "item": "I.1",
@@ -321,7 +354,8 @@
       "section": "Public Hearing",
       "packet_page_start": 404,
       "packet_page_end": 406,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11679"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11679",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=404"
     },
     {
       "item": "I.1",
@@ -330,7 +364,8 @@
       "section": "Public Hearing",
       "packet_page_start": 407,
       "packet_page_end": 434,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11680"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11680",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=407"
     },
     {
       "item": "I.1",
@@ -339,7 +374,8 @@
       "section": "Public Hearing",
       "packet_page_start": 435,
       "packet_page_end": 448,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11681"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11681",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=435"
     },
     {
       "item": "I.1",
@@ -348,7 +384,8 @@
       "section": "Public Hearing",
       "packet_page_start": 449,
       "packet_page_end": 496,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11682"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11682",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=449"
     },
     {
       "item": "I.1",
@@ -357,7 +394,8 @@
       "section": "Public Hearing",
       "packet_page_start": 497,
       "packet_page_end": 560,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11683"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11683",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=497"
     },
     {
       "item": "I.2",
@@ -366,7 +404,8 @@
       "section": "Public Hearing",
       "packet_page_start": 561,
       "packet_page_end": 567,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11659"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11659",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=561"
     },
     {
       "item": "I.2",
@@ -375,7 +414,8 @@
       "section": "Public Hearing",
       "packet_page_start": 568,
       "packet_page_end": 578,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11660"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11660",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=568"
     },
     {
       "item": "I.2",
@@ -384,7 +424,8 @@
       "section": "Public Hearing",
       "packet_page_start": 579,
       "packet_page_end": 579,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11661"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11661",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=579"
     },
     {
       "item": "I.2",
@@ -393,7 +434,8 @@
       "section": "Public Hearing",
       "packet_page_start": 580,
       "packet_page_end": 580,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11662"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11662",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=580"
     },
     {
       "item": "I.2",
@@ -402,7 +444,8 @@
       "section": "Public Hearing",
       "packet_page_start": 581,
       "packet_page_end": 591,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11663"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11663",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=581"
     },
     {
       "item": "I.2",
@@ -411,7 +454,8 @@
       "section": "Public Hearing",
       "packet_page_start": 592,
       "packet_page_end": 592,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11664"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11664",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=592"
     },
     {
       "item": "I.2",
@@ -420,7 +464,8 @@
       "section": "Public Hearing",
       "packet_page_start": 593,
       "packet_page_end": 672,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11665"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11665",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=593"
     },
     {
       "item": "I.2",
@@ -429,7 +474,8 @@
       "section": "Public Hearing",
       "packet_page_start": 673,
       "packet_page_end": 673,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11666"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11666",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=673"
     },
     {
       "item": "I.2",
@@ -438,7 +484,8 @@
       "section": "Public Hearing",
       "packet_page_start": 674,
       "packet_page_end": 696,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11667"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11667",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=674"
     },
     {
       "item": "I.2",
@@ -447,7 +494,8 @@
       "section": "Public Hearing",
       "packet_page_start": 697,
       "packet_page_end": 698,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11668"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11668",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=697"
     },
     {
       "item": "I.2",
@@ -456,7 +504,8 @@
       "section": "Public Hearing",
       "packet_page_start": 699,
       "packet_page_end": 795,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11669"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11669",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=699"
     },
     {
       "item": "I.2",
@@ -465,7 +514,8 @@
       "section": "Public Hearing",
       "packet_page_start": 796,
       "packet_page_end": 962,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11670"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11670",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=796"
     },
     {
       "item": "I.2",
@@ -474,7 +524,8 @@
       "section": "Public Hearing",
       "packet_page_start": 963,
       "packet_page_end": 965,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11671"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11671",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=963"
     },
     {
       "item": "I.2",
@@ -483,7 +534,8 @@
       "section": "Public Hearing",
       "packet_page_start": 966,
       "packet_page_end": 967,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11672"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11672",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=966"
     },
     {
       "item": "I.3",
@@ -492,7 +544,8 @@
       "section": "Public Hearing",
       "packet_page_start": 968,
       "packet_page_end": 970,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11616"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11616",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=968"
     },
     {
       "item": "I.3",
@@ -501,7 +554,8 @@
       "section": "Public Hearing",
       "packet_page_start": 971,
       "packet_page_end": 971,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11617"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11617",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=971"
     },
     {
       "item": "I.3",
@@ -510,7 +564,8 @@
       "section": "Public Hearing",
       "packet_page_start": 972,
       "packet_page_end": 975,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11618"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11618",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=972"
     },
     {
       "item": "I.3",
@@ -519,7 +574,8 @@
       "section": "Public Hearing",
       "packet_page_start": 976,
       "packet_page_end": 993,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11619"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11619",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=976"
     },
     {
       "item": "I.4",
@@ -528,7 +584,8 @@
       "section": "Public Hearing",
       "packet_page_start": 994,
       "packet_page_end": 996,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11654"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11654",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=994"
     },
     {
       "item": "I.4",
@@ -537,7 +594,8 @@
       "section": "Public Hearing",
       "packet_page_start": 997,
       "packet_page_end": 997,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11655"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11655",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=997"
     },
     {
       "item": "I.4",
@@ -546,7 +604,8 @@
       "section": "Public Hearing",
       "packet_page_start": 998,
       "packet_page_end": 1001,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11656"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11656",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=998"
     },
     {
       "item": "I.4",
@@ -555,7 +614,8 @@
       "section": "Public Hearing",
       "packet_page_start": 1002,
       "packet_page_end": 1030,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11657"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11657",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1002"
     },
     {
       "item": "I.4",
@@ -564,7 +624,8 @@
       "section": "Public Hearing",
       "packet_page_start": 1031,
       "packet_page_end": 1031,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11658"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11658",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1031"
     },
     {
       "item": "J.1",
@@ -573,7 +634,8 @@
       "section": "Action",
       "packet_page_start": 1032,
       "packet_page_end": 1036,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11650"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11650",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1032"
     },
     {
       "item": "J.1",
@@ -582,7 +644,8 @@
       "section": "Action",
       "packet_page_start": 1037,
       "packet_page_end": 1042,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11651"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11651",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1037"
     },
     {
       "item": "J.1",
@@ -591,7 +654,8 @@
       "section": "Action",
       "packet_page_start": 1043,
       "packet_page_end": 1056,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11652"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11652",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1043"
     },
     {
       "item": "J.1",
@@ -600,7 +664,8 @@
       "section": "Action",
       "packet_page_start": 1057,
       "packet_page_end": 1057,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11653"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11653",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1057"
     },
     {
       "item": "J.2",
@@ -609,7 +674,8 @@
       "section": "Action",
       "packet_page_start": 1058,
       "packet_page_end": 1062,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11605"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11605",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1058"
     },
     {
       "item": "J.2",
@@ -618,7 +684,8 @@
       "section": "Action",
       "packet_page_start": 1063,
       "packet_page_end": 1273,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11606"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11606",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1063"
     },
     {
       "item": "J.2",
@@ -627,7 +694,8 @@
       "section": "Action",
       "packet_page_start": 1274,
       "packet_page_end": 1284,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11607"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11607",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1274"
     },
     {
       "item": "J.2",
@@ -636,7 +704,8 @@
       "section": "Action",
       "packet_page_start": 1285,
       "packet_page_end": 1286,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11608"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11608",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1285"
     },
     {
       "item": "J.2",
@@ -645,7 +714,8 @@
       "section": "Action",
       "packet_page_start": 1287,
       "packet_page_end": 1292,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11609"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11609",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1287"
     },
     {
       "item": "J.3",
@@ -654,7 +724,8 @@
       "section": "Action",
       "packet_page_start": 1293,
       "packet_page_end": 1296,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11630"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11630",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1293"
     },
     {
       "item": "J.3",
@@ -663,7 +734,8 @@
       "section": "Action",
       "packet_page_start": 1297,
       "packet_page_end": 1353,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11631"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11631",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1297"
     },
     {
       "item": "J.3",
@@ -672,7 +744,8 @@
       "section": "Action",
       "packet_page_start": 1354,
       "packet_page_end": 1420,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11632"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11632",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1354"
     },
     {
       "item": "J.3",
@@ -681,7 +754,8 @@
       "section": "Action",
       "packet_page_start": 1421,
       "packet_page_end": 1482,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11633"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11633",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1421"
     },
     {
       "item": "J.3",
@@ -690,7 +764,8 @@
       "section": "Action",
       "packet_page_start": 1483,
       "packet_page_end": 1483,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11634"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11634",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1483"
     },
     {
       "item": "J.3",
@@ -699,7 +774,8 @@
       "section": "Action",
       "packet_page_start": 1484,
       "packet_page_end": 1484,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11635"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11635",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1484"
     },
     {
       "item": "J.3",
@@ -708,7 +784,8 @@
       "section": "Action",
       "packet_page_start": 1485,
       "packet_page_end": 1485,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11636"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11636",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1485"
     },
     {
       "item": "J.4",
@@ -717,7 +794,8 @@
       "section": "Action",
       "packet_page_start": 1486,
       "packet_page_end": 1489,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11627"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11627",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1486"
     },
     {
       "item": "J.4",
@@ -726,7 +804,8 @@
       "section": "Action",
       "packet_page_start": 1490,
       "packet_page_end": 1500,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11628"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11628",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1490"
     },
     {
       "item": "J.4",
@@ -735,7 +814,8 @@
       "section": "Action",
       "packet_page_start": 1501,
       "packet_page_end": 1699,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11629"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11629",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1501"
     },
     {
       "item": "J.5",
@@ -744,7 +824,8 @@
       "section": "Action",
       "packet_page_start": 1700,
       "packet_page_end": 1701,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11637"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11637",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1700"
     },
     {
       "item": "J.5",
@@ -753,7 +834,8 @@
       "section": "Action",
       "packet_page_start": 1702,
       "packet_page_end": 1704,
-      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11638"
+      "officialUrl": "https://pub-beaumont.escribemeetings.com/filestream.ashx?DocumentId=11638",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2026-12-15/2026-12-15-city-council-agenda-package.pdf#page=1702"
     }
   ],
   "items": [
@@ -896,7 +978,7 @@
     "votingItems": 22,
     "packetInventoryComplete": true,
     "officialHtmlAuditComplete": true,
-    "archiveComplete": false,
+    "archiveComplete": true,
     "basis": "All 82 distinct City HTML attachment links matched the uploaded packet bookmarks by title and order. The match verifies the document inventory and page ranges."
   }
 }
