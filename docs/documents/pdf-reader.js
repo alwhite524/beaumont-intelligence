@@ -63,7 +63,8 @@
         .catch(error => { library = null; throw error; });
       const lib = await library;
       if (session.closed) return;
-      session.task = lib.getDocument({ url });
+      const packet = archived && /\/records\/agenda-packets\//i.test(url);
+      session.task = lib.getDocument({ url, disableStream: packet, disableAutoFetch: packet });
       const pdf = await session.task.promise;
       if (session.closed) return;
       const first = Math.max(1, Math.min(options.startPage || 1, pdf.numPages));

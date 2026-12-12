@@ -126,6 +126,7 @@ for (const [date, item, expectedRange, explicitAgendaDate] of [
   ['2025-04-01', 'G.1', [1, undefined]],
   ['2026-11-17', 'J.2', [1, undefined]],
   ['2026-12-01', 'G.2', [157, 162]],
+  ['2026-12-15', 'I.3', [968, 970]],
 ]) {
   test(`${date} viewer opens the selected document and switches to another attachment`, async () => {
     const scriptPath = `../briefings/${date}-sources.js`;
