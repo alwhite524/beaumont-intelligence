@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3681,
-  "total_bytes": 24053949758,
+  "document_count": 3683,
+  "total_bytes": 24057000607,
   "documents": [
     {
       "path": "official-documents/2008-01-15/council-minutes.pdf",
@@ -12759,6 +12759,18 @@
       "url": "https://documents.beaumontintelligence.com/official-documents/2025-12-16/p-1-monthly-cm-report-november-2025.pdf",
       "bytes": 37983094,
       "sha256": "4c7fa44a40d137c45d876f8d34c4cf53db0e55dc41af42aaea784272495bc567"
+    },
+    {
+      "path": "official-documents/2026-01-06/agenda.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2026-01-06/agenda.pdf",
+      "bytes": 1485656,
+      "sha256": "d668273a54e2a0604fe79636fdbb38ca744fe4c3331144b1044d62c7a42ef5eb"
+    },
+    {
+      "path": "official-documents/2026-01-13/agenda.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2026-01-13/agenda.pdf",
+      "bytes": 1565193,
+      "sha256": "c0c5d649748b4b601ffccaca36fd0165cfc164651355af201fa4d0e0ce8a36d1"
     },
     {
       "path": "official-documents/2026-01-20/agenda.pdf",
