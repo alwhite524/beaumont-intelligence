@@ -1,0 +1,86 @@
+{
+  "date": "2024-12-03",
+  "videoUrl": "https://www.youtube.com/watch?v=AKdlU7cKYjA",
+  "items": [
+    {
+      "item": "B.1",
+      "timestampSeconds": 509
+    },
+    {
+      "item": "B.2",
+      "timestampSeconds": 522
+    },
+    {
+      "item": "B.3",
+      "timestampSeconds": 543
+    },
+    {
+      "item": "G.1",
+      "timestampSeconds": 4494
+    },
+    {
+      "item": "G.2",
+      "timestampSeconds": 4494
+    },
+    {
+      "item": "G.3",
+      "timestampSeconds": 4494
+    },
+    {
+      "item": "G.4",
+      "timestampSeconds": 4494
+    },
+    {
+      "item": "G.5",
+      "timestampSeconds": 4494
+    },
+    {
+      "item": "G.6",
+      "timestampSeconds": 4494
+    },
+    {
+      "item": "G.7",
+      "timestampSeconds": 4494
+    },
+    {
+      "item": "G.8",
+      "timestampSeconds": 4494
+    },
+    {
+      "item": "I.1",
+      "timestampSeconds": 4534
+    },
+    {
+      "item": "I.2",
+      "timestampSeconds": 4460
+    },
+    {
+      "item": "J.1",
+      "timestampSeconds": 4609
+    },
+    {
+      "item": "J.2",
+      "timestampSeconds": 6065
+    },
+    {
+      "item": "J.3",
+      "timestampSeconds": 9309
+    },
+    {
+      "item": "J.4",
+      "timestampSeconds": 9466
+    },
+    {
+      "item": "J.5",
+      "timestampSeconds": 9477
+    },
+    {
+      "item": "M.1",
+      "timestampSeconds": 9585
+    }
+  ],
+  "sourceCoverage": "All 37 City-listed supporting documents matched item by item to the supplied 270-page packet bookmarks. Every report and attachment is linked with its original City URL and packet page range. This verifies the source inventory, not the substantive accuracy of every page.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-12-03/2024-12-03-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2024-12-03-agenda.json",
+  "timestampSource": "Item transitions checked against a local speech-to-text pass of the public meeting recording."
+}

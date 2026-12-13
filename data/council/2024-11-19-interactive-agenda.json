@@ -1,0 +1,94 @@
+{
+  "date": "2024-11-19",
+  "videoUrl": "https://www.youtube.com/watch?v=xxZJm-dCs3k",
+  "items": [
+    {
+      "item": "B.1",
+      "timestampSeconds": 5141
+    },
+    {
+      "item": "B.2",
+      "timestampSeconds": 5159
+    },
+    {
+      "item": "E.1",
+      "timestampSeconds": 5261
+    },
+    {
+      "item": "E.2",
+      "timestampSeconds": 5583
+    },
+    {
+      "item": "E.3",
+      "timestampSeconds": 5854
+    },
+    {
+      "item": "G.1",
+      "timestampSeconds": 7213
+    },
+    {
+      "item": "G.2",
+      "timestampSeconds": 7213
+    },
+    {
+      "item": "G.3",
+      "timestampSeconds": 7213
+    },
+    {
+      "item": "G.4",
+      "timestampSeconds": 7213
+    },
+    {
+      "item": "G.5",
+      "timestampSeconds": 7213
+    },
+    {
+      "item": "G.6",
+      "timestampSeconds": 7213
+    },
+    {
+      "item": "G.7",
+      "timestampSeconds": 7213
+    },
+    {
+      "item": "G.8",
+      "timestampSeconds": 7213
+    },
+    {
+      "item": "I.1",
+      "timestampSeconds": 7367
+    },
+    {
+      "item": "J.1",
+      "timestampSeconds": 8172
+    },
+    {
+      "item": "J.2",
+      "timestampSeconds": 8494
+    },
+    {
+      "item": "J.3",
+      "timestampSeconds": 8970
+    },
+    {
+      "item": "J.4",
+      "timestampSeconds": 9546
+    },
+    {
+      "item": "J.5",
+      "timestampSeconds": 13405
+    },
+    {
+      "item": "J.6",
+      "timestampSeconds": 13585
+    },
+    {
+      "item": "L.1",
+      "timestampSeconds": 13768
+    }
+  ],
+  "sourceCoverage": "All 51 City-listed supporting documents matched item by item to the supplied 619-page packet bookmarks. Every report and attachment is linked with its original City URL and packet page range. This verifies the source inventory, not the substantive accuracy of every page.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-11-19/2024-11-19-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2024-11-19-agenda.json",
+  "timestampSource": "Item transitions checked against the public recording’s English caption timestamps."
+}

@@ -64,11 +64,19 @@ def build_page(date, source_namespace='BI_SPRING'):
             if item.get('description'):body+='<p><strong>Published agenda description:</strong> '+escape(item['description'])+'</p>'
             if item.get('recommendation'):body+='<p><strong>Published recommendation:</strong> '+escape(item['recommendation'])+'</p>'
             if item.get('outcome'):
-                body+='<p><strong>Minutes record:</strong> '+escape(item['outcome'])+'</p><p class="source-note">Official minutes · PDF page '+str(item['page'])+'. Item video timestamp not verified.</p>'
+                body+='<p><strong>Minutes record:</strong> '+escape(item['outcome'])+'</p><p class="source-note">Official minutes · PDF page '+str(item['page'])+'.</p>'
                 body+=f'<button class="btn small secondary" data-minutes-page="{item["page"]}" data-title="{escape(label+" minutes · "+key,quote=True)}">View minutes page {item["page"]}</button>'
             elif minute:
                 body+='<p class="source-note">See the official minutes for the recorded outcome.</p>'
-            if video:body+=f'<p><a class="text-link" href="{escape(video,quote=True)}" target="_blank" rel="noopener">Open meeting video ↗</a> · Item video timestamp not verified.</p>'
+            if video:
+                timestamp=item.get('timestampSeconds')
+                if timestamp is None:
+                    body+=f'<p><a class="text-link" href="{escape(video,quote=True)}" target="_blank" rel="noopener">Open meeting video ↗</a> · Item video timestamp not verified.</p>'
+                else:
+                    hours, remainder=divmod(timestamp,3600)
+                    minutes, seconds=divmod(remainder,60)
+                    href=escape(f'{video}&t={timestamp}s',quote=True)
+                    body+=f'<p><a class="text-link" href="{href}" target="_blank" rel="noopener">Watch at {hours}:{minutes:02d}:{seconds:02d} ↗</a></p>'
             if docs:
                 body+=f'<h3>Staff reports and attachments ({len(docs)})</h3><div class="packet-documents">'
                 for d in docs:
@@ -84,14 +92,17 @@ def build_page(date, source_namespace='BI_SPRING'):
     if transcript.exists():actions+=f'<a class="btn secondary" href="../transcripts/reader.html?date={date}">Read collected transcript</a>'
     actions+=f'<a class="btn secondary" href="{escape(packet["officialAgendaUrl"],quote=True)}" target="_blank" rel="noopener">Official City agenda ↗</a><a class="btn secondary" href="../council-meeting-sources.html">Available meeting sources</a></div>'
     coverage=f'All {len(packet["documents"])} City-listed supporting documents matched item by item to the supplied {packet["packetPages"]:,}-page packet bookmarks. Every report and attachment is linked with its original City URL and packet page range. This verifies the source inventory, not the substantive accuracy of every page.'
-    if review:coverage+=' The existing '+str(len(review['items']))+' minutes-backed entries, recorded decisions and video link are preserved; published recommendations appear separately.'
+    if review and any(item.get('outcome') for item in review['items']):
+        coverage+=' Recorded decisions are cited to the official minutes.'
     if review:
         review['sourceCoverage']=coverage
         review['packetArchiveUrl']=packet['packetArchiveUrl']
         review['documentsSource']=f'data/council/{date}-agenda.json'
         (ROOT/f'data/council/{date}-interactive-agenda.json').write_text(json.dumps(review,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     nav='Item-level video timestamps have not been independently verified. Clock times printed in the minutes are not video offsets.'
-    if date=='2025-03-18':nav='YouTube advertises automatic English captions, but a usable caption track was not retrieved. '+nav
+    if any(item.get('timestampSeconds') is not None for item in items):
+        nav='Timestamped links open the meeting video at the identified item or shared discussion. Items without a confirmed offset open the full recording.'
+    elif date=='2025-03-18':nav='YouTube advertises automatic English captions, but a usable caption track was not retrieved. '+nav
     elif not video:nav+=' No meeting video is linked for this date.'
     recording=''
     if video:

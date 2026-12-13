@@ -1,0 +1,66 @@
+{
+  "date": "2024-10-15",
+  "videoUrl": "https://www.youtube.com/watch?v=63bCKbfdmZU",
+  "items": [
+    {
+      "item": "B.1",
+      "timestampSeconds": 710
+    },
+    {
+      "item": "D.1",
+      "timestampSeconds": 1026
+    },
+    {
+      "item": "D.2",
+      "timestampSeconds": 1026
+    },
+    {
+      "item": "D.3",
+      "timestampSeconds": 1026
+    },
+    {
+      "item": "F.1",
+      "timestampSeconds": 1167
+    },
+    {
+      "item": "G.1",
+      "timestampSeconds": 2223
+    },
+    {
+      "item": "G.2",
+      "timestampSeconds": 3736
+    },
+    {
+      "item": "G.3",
+      "timestampSeconds": 3855
+    },
+    {
+      "item": "G.4",
+      "timestampSeconds": 4031
+    },
+    {
+      "item": "G.5",
+      "timestampSeconds": 3855
+    },
+    {
+      "item": "G.6",
+      "timestampSeconds": 4111
+    },
+    {
+      "item": "G.7",
+      "timestampSeconds": 4212
+    },
+    {
+      "item": "G.8",
+      "timestampSeconds": 4389
+    },
+    {
+      "item": "J",
+      "timestampSeconds": 4516
+    }
+  ],
+  "sourceCoverage": "All 45 City-listed supporting documents matched item by item to the supplied 1,523-page packet bookmarks. Every report and attachment is linked with its original City URL and packet page range. This verifies the source inventory, not the substantive accuracy of every page.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-10-15/2024-10-15-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2024-10-15-agenda.json",
+  "timestampSource": "Item transitions checked against the public recording’s English caption timestamps."
+}
