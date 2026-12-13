@@ -158,8 +158,13 @@ def standardize(path):
 
 
 def main():
+    timestamp_index = BRIEFINGS / 'agenda-video-times.json'
+    timestamp_dates = json.loads(timestamp_index.read_text(encoding='utf-8')) if timestamp_index.exists() else {}
+    timestamp_script = '<script src="agenda-video-times.js" defer></script>'
     for page in sorted(BRIEFINGS.glob('????-??-??-sources.html')):
         updated = standardize(page)
+        if page.name[:10] in timestamp_dates and timestamp_script not in updated:
+            updated = updated.replace('</body>', timestamp_script + '</body>', 1)
         if updated != page.read_text(encoding='utf-8'):
             page.write_text(updated, encoding='utf-8')
 
