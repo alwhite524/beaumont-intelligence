@@ -62,6 +62,10 @@ def convert_packet_links(page):
 
 def standardize(path):
     page = path.read_text(encoding='utf-8')
+    back_script = '<script src="../site-back.js?v=agenda-back" defer></script>'
+    page = re.sub(r'<script src="\.\./site-back\.js(?:\?[^"]*)?" defer></script>', back_script, page)
+    if back_script not in page:
+        page = page.replace('</body>', back_script + '</body>')
     page = page.replace('<link rel="stylesheet" href="archived-agenda.css">', '')
     if STYLE not in page:
         page = page.replace('</head>', STYLE + '</head>')
@@ -94,8 +98,6 @@ def standardize(path):
         page = page.replace('</noscript></main>', '</noscript></div></section></main>')
     if 'rel="icon"' not in page:
         page = page.replace('</head>', '<link rel="icon" href="../favicon.png"></head>')
-    if '../site-back.js' not in page:
-        page = page.replace('</body>', '<script src="../site-back.js" defer></script></body>')
 
     # Keep existing section values, including links and filters that rely on them.
     for old, new in CALENDAR_NAMES.items():

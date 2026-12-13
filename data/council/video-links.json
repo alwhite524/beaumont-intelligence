@@ -255,6 +255,14 @@
       "verificationStatus": "verified-youtube-metadata",
       "durationSeconds": 18670,
       "transcriptStatus": "AI-generated transcript from complete public recording; quotations require video verification"
+    },
+    {
+      "date": "2024-09-03",
+      "url": "https://www.youtube.com/watch?v=Z2vSTPCuqZo",
+      "verificationStatus": "verified-youtube-oembed-and-player-metadata",
+      "transcriptStatus": "Transcript and video offsets not verified",
+      "title": "City Council Meeting | September 3, 2024",
+      "durationSeconds": 16398
     }
   ]
 }

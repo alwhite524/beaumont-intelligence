@@ -44,7 +44,7 @@ def build_page(date, source_namespace='BI_SPRING'):
     manifest=json.loads((ROOT/'data/document-storage-manifest.json').read_text(encoding='utf-8'))
     verified={r['url'] for r in manifest['documents'] if r.get('sha256') and r.get('publication_status')!='pending-upload'}
     required=[packet['agendaUrl'],packet['packetArchiveUrl']]+[d['archiveUrl'] for d in packet['documents']]
-    packet['audit']['archiveComplete']=all(url in verified for url in required)
+    packet['audit']['archiveComplete']=all(url.split('#',1)[0] in verified for url in required)
     (ROOT/f'data/council/{date}-agenda.json').write_text(json.dumps(packet,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     minutes=json.loads((ROOT/'data/council/minutes-register.json').read_text(encoding='utf-8'))['documents']
     minute=next((m for m in minutes if m['date']==date and m['kind']=='regular'),None)
@@ -82,7 +82,7 @@ def build_page(date, source_namespace='BI_SPRING'):
                 for d in docs:
                     body+=f'<article class="packet-document"><div><strong>{escape(d["title"])}</strong><p class="source-note">Packet pages {d["packet_page_start"]}–{d["packet_page_end"]}</p></div><button class="btn small" data-document-url="{escape(d["archiveUrl"],quote=True)}" data-title="{escape(d["title"],quote=True)}">View document</button></article>'
                 body+='</div>'
-            else:body+='<p class="source-note">No attachment is listed for this entry in the audited City HTML agenda.</p>'
+            else:body+='<p class="source-note">No supporting material is listed for this entry.</p>'
             rows.append(f'<details class="agenda-record" id="{anchor}" data-section="{escape(section,quote=True)}"><summary><span class="agenda-number">{escape(key)}</span><strong>{escape(title)}</strong></summary><div class="agenda-body">{body}</div></details>')
         if rows:groups.append(f'<section class="agenda-section"><h2>{escape(section)}</h2>{"".join(rows)}</section>')
     actions='<div class="status-actions">'
@@ -91,7 +91,7 @@ def build_page(date, source_namespace='BI_SPRING'):
     if minute:actions+=f'<button class="btn secondary" data-minutes-page="1" data-title="{escape(label+" official minutes",quote=True)}">View official minutes ({len(minute["textPages"])} pages)</button>'
     if transcript.exists():actions+=f'<a class="btn secondary" href="../transcripts/reader.html?date={date}">Read collected transcript</a>'
     actions+=f'<a class="btn secondary" href="../council-meeting-sources.html">Available meeting sources</a></div>'
-    coverage=f'All {len(packet["documents"])} City-listed supporting documents matched item by item to the supplied {packet["packetPages"]:,}-page packet bookmarks. Each report and attachment opens from the document archive and includes its packet page range. This verifies the source inventory, not the substantive accuracy of every page.'
+    coverage=packet['audit'].get('sourceCoverage') or f'All {len(packet["documents"])} City-listed supporting documents matched item by item to the supplied {packet["packetPages"]:,}-page packet bookmarks. Each report and attachment opens from the document archive and includes its packet page range. This verifies the source inventory, not the substantive accuracy of every page.'
     if review and any(item.get('outcome') for item in review['items']):
         coverage+=' Recorded decisions are cited to the official minutes.'
     if review:
