@@ -40,7 +40,28 @@
         summary.textContent.split(' · ')[0];
       const item = number.toUpperCase().replace(/[^A-Z0-9]/g, '');
       const seconds = meeting.items[item];
-      if (!Number.isInteger(seconds) || row.querySelector('.agenda-video-time, a[href*="&t="], a[href*="?t="]')) continue;
+      if (row.querySelector('.agenda-video-time, .agenda-video-note')) continue;
+      const body = row.querySelector('.agenda-body, .agenda-document-list, .agenda-documents') || row;
+      if (!Number.isInteger(seconds)) {
+        const note = meeting.notes?.[item];
+        if (note) {
+          const paragraph = document.createElement('p');
+          paragraph.className = 'source-note agenda-video-note';
+          paragraph.textContent = note;
+          body.append(paragraph);
+        }
+        continue;
+      }
+      const existing = [...row.querySelectorAll('a[href*="&t="], a[href*="?t="]')];
+      const sharedConsent = meeting.consent.includes(item);
+      // Collapse only links confirmed to point to the shared consent vote.
+      const sharedLinks = sharedConsent ? existing.filter(link => {
+        const url = new URL(link.href);
+        return url.hostname === 'www.youtube.com' &&
+          url.searchParams.get('v') === new URL(meeting.video).searchParams.get('v') &&
+          url.searchParams.get('t') === seconds + 's';
+      }) : [];
+      if (existing.length && !sharedLinks.length) continue;
 
       const fullRecording = [...row.querySelectorAll('a[href]')].find(link =>
         link.href === meeting.video && link.textContent.trim().startsWith('Open meeting video'));
@@ -48,7 +69,7 @@
           /^Open meeting video[^\w]*(?:Item video timestamp not verified\.)?$/.test(fullRecording.parentElement.textContent.trim())) {
         fullRecording.parentElement.remove();
       }
-      if (meeting.consent.includes(item)) {
+      if (sharedConsent) {
         const section = row.closest('.agenda-section');
         if (section && !section.querySelector(':scope > .agenda-video-time')) {
           const holder = document.createElement('div');
@@ -56,12 +77,18 @@
           const heading = section.querySelector(':scope > h2');
           if (heading) heading.after(holder.firstElementChild);
           else section.prepend(holder.firstElementChild);
+        }
+        if (section) {
+          for (const link of sharedLinks) {
+            const paragraph = link.parentElement;
+            if (paragraph.tagName === 'P' && paragraph.textContent.trim() === link.textContent.trim()) paragraph.remove();
+            else link.remove();
+          }
           continue;
         }
-        if (section) continue;
+        if (existing.length) continue;
       }
-      addLink(row.querySelector('.agenda-body, .agenda-document-list, .agenda-documents') || row,
-        seconds, 'Watch item');
+      addLink(body, seconds, 'Watch item');
     }
   }
 
