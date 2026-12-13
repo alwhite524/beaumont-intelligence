@@ -80,7 +80,7 @@ def build_page(date, source_namespace='BI_SPRING'):
             if docs:
                 body+=f'<h3>Staff reports and attachments ({len(docs)})</h3><div class="packet-documents">'
                 for d in docs:
-                    body+=f'<article class="packet-document"><div><strong>{escape(d["title"])}</strong><p class="source-note">Packet pages {d["packet_page_start"]}–{d["packet_page_end"]}</p><a href="{escape(d["officialUrl"],quote=True)}" target="_blank" rel="noopener">Original City source ↗</a></div><button class="btn small" data-document-url="{escape(d["archiveUrl"],quote=True)}" data-title="{escape(d["title"],quote=True)}">View document</button></article>'
+                    body+=f'<article class="packet-document"><div><strong>{escape(d["title"])}</strong><p class="source-note">Packet pages {d["packet_page_start"]}–{d["packet_page_end"]}</p></div><button class="btn small" data-document-url="{escape(d["archiveUrl"],quote=True)}" data-title="{escape(d["title"],quote=True)}">View document</button></article>'
                 body+='</div>'
             else:body+='<p class="source-note">No attachment is listed for this entry in the audited City HTML agenda.</p>'
             rows.append(f'<details class="agenda-record" id="{anchor}" data-section="{escape(section,quote=True)}"><summary><span class="agenda-number">{escape(key)}</span><strong>{escape(title)}</strong></summary><div class="agenda-body">{body}</div></details>')
@@ -90,8 +90,8 @@ def build_page(date, source_namespace='BI_SPRING'):
     actions+=f'<button class="btn secondary" data-document-url="{packet["agendaUrl"]}" data-title="{escape(label+" published agenda",quote=True)}">View published agenda ({packet["agendaPageCount"]} pages)</button><button class="btn secondary" data-document-url="{packet["packetArchiveUrl"]}" data-title="{escape(label+" full agenda packet",quote=True)}">View full packet ({packet["packetPages"]:,} pages)</button>'
     if minute:actions+=f'<button class="btn secondary" data-minutes-page="1" data-title="{escape(label+" official minutes",quote=True)}">View official minutes ({len(minute["textPages"])} pages)</button>'
     if transcript.exists():actions+=f'<a class="btn secondary" href="../transcripts/reader.html?date={date}">Read collected transcript</a>'
-    actions+=f'<a class="btn secondary" href="{escape(packet["officialAgendaUrl"],quote=True)}" target="_blank" rel="noopener">Official City agenda ↗</a><a class="btn secondary" href="../council-meeting-sources.html">Available meeting sources</a></div>'
-    coverage=f'All {len(packet["documents"])} City-listed supporting documents matched item by item to the supplied {packet["packetPages"]:,}-page packet bookmarks. Every report and attachment is linked with its original City URL and packet page range. This verifies the source inventory, not the substantive accuracy of every page.'
+    actions+=f'<a class="btn secondary" href="../council-meeting-sources.html">Available meeting sources</a></div>'
+    coverage=f'All {len(packet["documents"])} City-listed supporting documents matched item by item to the supplied {packet["packetPages"]:,}-page packet bookmarks. Each report and attachment opens from the document archive and includes its packet page range. This verifies the source inventory, not the substantive accuracy of every page.'
     if review and any(item.get('outcome') for item in review['items']):
         coverage+=' Recorded decisions are cited to the official minutes.'
     if review:
@@ -150,7 +150,7 @@ def build(dates=None, source_namespace='BI_SPRING'):
     records=json.loads(path.read_text(encoding='utf-8')[len(prefix):].strip().removesuffix(';'))
     for p,items in packets:
         url=f'briefings/{p["date"]}-sources.html'
-        description=f'{p["packetPages"]:,}-page Council packet and {len(p["documents"])} City-listed supporting documents with original-source links.'
+        description=f'{p["packetPages"]:,}-page Council packet and {len(p["documents"])} City-listed supporting documents in the document archive.'
         replacement=dict(title=label_for(p['date'])+' Interactive Council Agenda',url=url,category='Council Intelligence',description=description,text=description+' '+' '.join(i['title']+' '+i.get('recommendation','')+' '+i.get('outcome','') for i in items))
         found=False
         for record in records:

@@ -41,12 +41,11 @@ def meeting_records() -> list[dict[str, str | None]]:
         preferred = sorted(documents, key=lambda item: ("records/agenda-packets" not in item["path"], item["path"]))[0]
         meetings.setdefault(date, {"date": date, "video": None, "packet": None})["packet"] = preferred["url"]
 
-    # These Stewart Park references are cover agendas. The City lists a
-    # separate package with supporting documents for each meeting.
-    for date, document_id in {'2024-11-05': 5402, '2025-05-06': 6760}.items():
+    # These Stewart Park files contain the published agendas only.
+    for date in ('2024-11-05', '2025-05-06'):
         record = meetings[date]
-        record['agenda'] = record['packet']
-        record['packet'] = f'https://pub-beaumont.escribemeetings.com/FileStream.ashx?DocumentId={document_id}'
+        if '/stewart-park/' in (record.get('packet') or ''):
+            record['agenda'], record['packet'] = record['packet'], None
 
     # Include standalone agendas without calling them full packets. Minutes are
     # selected from the minutes register below so alternate formats do not create
@@ -66,7 +65,7 @@ def meeting_records() -> list[dict[str, str | None]]:
             continue
         record = meetings.setdefault(date, {'date': date, 'video': None, 'packet': None})
         url = source.get('archivePath') or source.get('officialUrl')
-        if source['documentType'] == 'Council Agenda' and not record.get('packet'):
+        if source['documentType'] == 'Council Agenda' and not record.get('packet') and url and url.startswith('https://documents.beaumontintelligence.com/'):
             record.setdefault('agenda', url)
         if source['documentType'] not in ('Council Agenda', 'Council Minutes') and url:
             existing = [document['url'] for document in record.get('documents', [])]

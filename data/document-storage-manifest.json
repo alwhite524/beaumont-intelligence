@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3683,
-  "total_bytes": 24057000607,
+  "document_count": 3684,
+  "total_bytes": 24057998418,
   "documents": [
     {
       "path": "official-documents/2008-01-15/council-minutes.pdf",
@@ -411,6 +411,12 @@
       "url": "https://documents.beaumontintelligence.com/official-documents/2015-09-15/staff-report-interim-staffing-services-purchase-orders-account-temps.pdf",
       "bytes": 1420227,
       "sha256": "e23028a6fca6d12d53a9dc006e7c18846220066c50ecee75f4406ee6dc199497"
+    },
+    {
+      "path": "official-documents/2015-11-03/urban-futures-contract-amendment.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2015-11-03/urban-futures-contract-amendment.pdf",
+      "bytes": 997811,
+      "sha256": "6355966323fc71451f45be5c8cf9a5b8138ef05008e26a47a24cbdbc63d28614"
     },
     {
       "path": "official-documents/2015/2015-council-minutes.pdf",
