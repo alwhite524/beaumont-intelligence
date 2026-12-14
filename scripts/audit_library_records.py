@@ -7,10 +7,15 @@ from urllib.parse import parse_qs, urlsplit
 
 def index_audit_attachments(records, audits_page):
     archive = audits_page.split('id="audit-archive"', 1)[1].split('</details>', 1)[0]
+    briefing = re.search(r'<details[^>]+id="fy\d+-audit"[^>]*>(.*?)</details>', audits_page, re.S)[1]
     by_url = {record["url"]: record for record in records}
-    for card in re.findall(r"<article>(.*?)</article>", archive, re.S):
-        fiscal_year = re.search(r"<h3>FY ([\d–]+)</h3>", card)[1]
-        for href, label in re.findall(r'<a class="btn small secondary" href="([^"]+)">([^<]+)</a>', card):
+    for card in [briefing, *re.findall(r"<article>(.*?)</article>", archive, re.S)]:
+        fiscal_year = re.search(r"<(?:summary|h3)>FY ([\d–]+)", card)[1]
+        item_match = re.search(r"\bItem ([A-Z]\.\d+)\b", card)
+        item = item_match[1] if item_match else ""
+        for href, label in re.findall(
+            r'<a class="btn (?:small )?secondary" href="([^"]+)">(Auditor communication|Internal control report)</a>', card
+        ):
             params = parse_qs(urlsplit(unescape(href)).query)
             url = params["url"][0]
             if "page" in params:
@@ -23,7 +28,8 @@ def index_audit_attachments(records, audits_page):
                 record = by_url[url]
                 record["body"] = f"{record['body']} {terms}"
             else:
-                record = {"title": title, "url": url, "date": "", "item": "",
+                date_match = re.search(r"/agenda-packets/(\d{4}-\d{2}-\d{2})/", url)
+                record = {"title": title, "url": url, "date": date_match[1] if date_match else "", "item": item,
                           "topic": "money", "type": "Financial audit", "body": terms}
                 records.append(record)
                 by_url[url] = record
