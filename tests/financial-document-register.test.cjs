@@ -24,11 +24,14 @@ assert.match(librarySource, /Annual Comprehensive Financial Report for the Year 
 assert.match(librarySource, /City of Beaumont FY2024 Budget Book/);
 
 const archivePage = fs.readFileSync('docs/budgets-audits.html', 'utf8');
+const storage = JSON.parse(fs.readFileSync('data/document-storage-manifest.json', 'utf8'));
+const archivedUrls = new Map(storage.documents.map(document => [document.path, document.url]));
 const viewerLinks = [...archivePage.matchAll(/href="(documents\/viewer\.html\?[^\"]+)"/g)]
   .map(match => new URL(match[1].replaceAll('&amp;', '&'), 'https://beaumontintelligence.com/'));
 for (const document of register.documents) {
   const publicPath = document.localPath.replace(/^docs\//, '');
-  assert.ok(viewerLinks.some(link => link.searchParams.get('url') === `../${publicPath}`), `Archive page does not open ${publicPath} in the viewer`);
+  const expectedUrl = archivedUrls.get(publicPath) || `../${publicPath}`;
+  assert.ok(viewerLinks.some(link => link.searchParams.get('url') === expectedUrl), `Archive page does not open ${expectedUrl} in the viewer`);
 }
 
 const homePage = fs.readFileSync('docs/index.html', 'utf8');
