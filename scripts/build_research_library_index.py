@@ -53,11 +53,12 @@ for doc in manifest["documents"]:
                     "topic": topic_for(title), "type": "Archived document", "body": title})
 
 financial_register = json.loads((ROOT / "data" / "financial-document-register.json").read_text(encoding="utf-8"))
+archive_urls = {document["path"]: document["url"] for document in manifest["documents"]}
 for document in financial_register["documents"]:
-    local_path = ROOT / document["localPath"]
+    relative_path = (ROOT / document["localPath"]).relative_to(DOCS).as_posix()
     records.append({
         "title": document["title"],
-        "url": "../" + local_path.relative_to(DOCS).as_posix(),
+        "url": archive_urls.get(relative_path, "../" + relative_path),
         "date": "",
         "item": "",
         "topic": "money",
