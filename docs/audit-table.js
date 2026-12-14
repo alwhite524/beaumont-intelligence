@@ -1,4 +1,10 @@
 (() => {
+  function openLinkedCard(){
+    const card=document.getElementById(window.location.hash.slice(1))?.closest('details.audit-card');
+    if(card && !card.open){card.open=true;card.scrollIntoView();}
+  }
+  openLinkedCard();
+  window.addEventListener('hashchange',openLinkedCard);
   const byId=id=>document.getElementById(id),results=byId('audit-results');if(!results)return;
   const search=byId('audit-search'),statement=byId('audit-statement'),fund=byId('audit-fund'),sort=byId('audit-sort'),direction=byId('audit-direction'),more=byId('audit-more'),status=byId('audit-count');
   const fields=[['statement','Statement'],['section','Section'],['metric','Line item'],['fund','Fund / reporting group'],['amount','Reported amount']];

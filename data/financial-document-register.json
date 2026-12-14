@@ -3,6 +3,56 @@
   "documents": [
     {
       "type": "audit",
+      "fiscalYear": "2014-15",
+      "title": "Basic Financial Statements for the Year Ended June 30, 2015",
+      "officialUrl": "https://beaumontca.gov/DocumentCenter/View/29489",
+      "localPath": "docs/audits/city-of-beaumont-fy2014-15-audited-financial-statements.pdf",
+      "pages": 100,
+      "bytes": 1480347,
+      "sha256": "AE01A1F0275693BCE3B603FE8FDCFA77043D8F65F1CDE418565EAF61D9B9146B"
+    },
+    {
+      "type": "audit",
+      "fiscalYear": "2015-16",
+      "title": "Basic Financial Statements for the Year Ended June 30, 2016",
+      "officialUrl": "https://beaumontca.gov/DocumentCenter/View/30703",
+      "localPath": "docs/audits/city-of-beaumont-fy2015-16-audited-financial-statements.pdf",
+      "pages": 95,
+      "bytes": 1628902,
+      "sha256": "84D5EB7B09BCF2982F82529469B0F345A1791CD3D192275CCB699B91651FB063"
+    },
+    {
+      "type": "audit",
+      "fiscalYear": "2016-17",
+      "title": "Annual Financial Report and Independent Auditors’ Report for the Year Ended June 30, 2017",
+      "officialUrl": "https://beaumontca.gov/DocumentCenter/View/31700",
+      "localPath": "docs/audits/city-of-beaumont-fy2016-17-audited-financial-statements.pdf",
+      "pages": 141,
+      "bytes": 819462,
+      "sha256": "DE2E56A9749E543C77A605BC7575E8C6A538AA8550F87E5FE30B6787F90F0FDB"
+    },
+    {
+      "type": "audit",
+      "fiscalYear": "2017-18",
+      "title": "Annual Financial Report and Independent Auditors’ Report for the Year Ended June 30, 2018",
+      "officialUrl": "https://beaumontca.gov/DocumentCenter/View/35882",
+      "localPath": "docs/audits/city-of-beaumont-fy2017-18-audited-financial-statements.pdf",
+      "pages": 138,
+      "bytes": 909887,
+      "sha256": "935AC7A5479E25114FCEA973F206FE621936AC4B6046FCE7DF897D871BB14EED"
+    },
+    {
+      "type": "audit",
+      "fiscalYear": "2018-19",
+      "title": "Annual Financial Report and Independent Auditors’ Report for the Year Ended June 30, 2019",
+      "officialUrl": "https://beaumontca.gov/DocumentCenter/View/36333",
+      "localPath": "docs/audits/city-of-beaumont-fy2018-19-audited-financial-statements.pdf",
+      "pages": 134,
+      "bytes": 750536,
+      "sha256": "A775EA033CCDAF0B32D2423BF7EABA4C548EDFDAA4673FAB6C03A4FCDADFF74C"
+    },
+    {
+      "type": "audit",
       "fiscalYear": "2019-20",
       "title": "Annual Financial Report and Independent Auditor's Report for the Year Ended June 30, 2020",
       "officialUrl": "https://www.beaumontca.gov/DocumentCenter/View/36920",

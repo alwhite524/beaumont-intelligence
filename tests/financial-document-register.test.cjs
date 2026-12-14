@@ -3,8 +3,9 @@ const crypto = require('node:crypto');
 const fs = require('node:fs');
 
 const register = JSON.parse(fs.readFileSync('data/financial-document-register.json', 'utf8'));
-assert.equal(register.documents.length, 10);
-assert.equal(register.documents.filter(document => document.type === 'audit').length, 6);
+assert.equal(register.documents.length, 15);
+assert.deepEqual(register.documents.filter(document => document.type === 'audit').map(document => document.fiscalYear),
+  ['2014-15', '2015-16', '2016-17', '2017-18', '2018-19', '2019-20', '2020-21', '2021-22', '2022-23', '2023-24', '2024-25']);
 assert.equal(register.documents.filter(document => document.type === 'budget').length, 4);
 
 for (const document of register.documents) {
@@ -37,4 +38,4 @@ assert.match(homePage, /href="intelligence-centers\.html"/);
 assert.match(centersPage, /href="budget\.html"/);
 assert.match(budgetCenter, /href="budgets-audits\.html"/);
 
-console.log('Financial document register, archive page, and ten preserved PDFs passed.');
+console.log('Financial document register, archive page, and fifteen preserved PDFs passed.');
