@@ -1,0 +1,181 @@
+{
+  "date": "2024-06-18",
+  "videoUrl": "https://www.youtube.com/watch?v=4rJ-kAwq3qE",
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2024-06-18/council-minutes.pdf",
+  "minutesPageCount": 11,
+  "items": [
+    {
+      "item": "A",
+      "timestampSeconds": 28
+    },
+    {
+      "item": "B",
+      "timestampSeconds": 108
+    },
+    {
+      "item": "B.1",
+      "timestampSeconds": 108
+    },
+    {
+      "item": "B.2",
+      "timestampSeconds": 156
+    },
+    {
+      "item": "B.3",
+      "timestampSeconds": 156
+    },
+    {
+      "item": "C",
+      "timestampSeconds": 259
+    },
+    {
+      "item": "D",
+      "timestampSeconds": 4194
+    },
+    {
+      "item": "E.1",
+      "timestampSeconds": 4372
+    },
+    {
+      "item": "E.2",
+      "timestampSeconds": 5407
+    },
+    {
+      "item": "E.3",
+      "timestampSeconds": 5881
+    },
+    {
+      "item": "E.4",
+      "timestampSeconds": 5881
+    },
+    {
+      "item": "F",
+      "timestampSeconds": 6024
+    },
+    {
+      "item": "G",
+      "timestampSeconds": 6089,
+      "page": 3,
+      "outcome": "The Council approved the consent calendar as one motion."
+    },
+    {
+      "item": "G.1",
+      "timestampSeconds": 6089
+    },
+    {
+      "item": "G.2",
+      "timestampSeconds": 6089
+    },
+    {
+      "item": "G.3",
+      "timestampSeconds": 6089
+    },
+    {
+      "item": "G.4",
+      "timestampSeconds": 6089
+    },
+    {
+      "item": "G.5",
+      "timestampSeconds": 6089
+    },
+    {
+      "item": "G.6",
+      "timestampSeconds": 6089
+    },
+    {
+      "item": "G.7",
+      "timestampSeconds": 6089
+    },
+    {
+      "item": "G.8",
+      "timestampSeconds": 6089
+    },
+    {
+      "item": "H",
+      "timestampSeconds": 6129
+    },
+    {
+      "item": "I.1",
+      "timestampSeconds": 6129
+    },
+    {
+      "item": "I.2",
+      "timestampSeconds": 12974
+    },
+    {
+      "item": "I.3",
+      "timestampSeconds": 13372
+    },
+    {
+      "item": "I.4",
+      "timestampSeconds": 13547
+    },
+    {
+      "item": "J.1",
+      "timestampSeconds": 13785
+    },
+    {
+      "item": "J.2",
+      "timestampSeconds": 14423
+    },
+    {
+      "item": "J.3",
+      "timestampSeconds": 15380
+    },
+    {
+      "item": "J.4",
+      "timestampSeconds": 15838
+    },
+    {
+      "item": "J.5",
+      "timestampSeconds": 15950
+    },
+    {
+      "item": "J.6",
+      "timestampSeconds": 16019
+    },
+    {
+      "item": "J.7",
+      "timestampSeconds": 16317
+    },
+    {
+      "item": "K",
+      "timestampSeconds": 16399
+    },
+    {
+      "item": "L",
+      "timestampSeconds": 16399
+    },
+    {
+      "item": "M.1",
+      "timestampSeconds": 16484
+    },
+    {
+      "item": "N",
+      "timestampSeconds": 16484
+    },
+    {
+      "item": "O",
+      "timestampSeconds": 16484
+    },
+    {
+      "item": "P",
+      "timestampSeconds": 16535
+    },
+    {
+      "item": "Q",
+      "timestampSeconds": 16832
+    },
+    {
+      "item": "R",
+      "timestampSeconds": 16832
+    },
+    {
+      "item": "S",
+      "timestampSeconds": 17037
+    }
+  ],
+  "sourceCoverage": "The published agenda appears on the first 8 pages of the 1,847-page packet. Supporting material opens at the relevant page in the stored PDF. Video links use approximate offsets from the meeting transcript. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-06-18/2024-06-18-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2024-06-18-agenda.json"
+}

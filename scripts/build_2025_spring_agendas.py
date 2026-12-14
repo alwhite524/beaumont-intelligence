@@ -54,6 +54,8 @@ def build_page(date, source_namespace='BI_SPRING'):
         match=re.search(r'https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]+',transcript.read_text(encoding='utf-8')[:1500])
         if match:video=match[0]
     groups=[]
+    consent_time=next((item.get('timestampSeconds') for item in items
+                       if item['section']=='Consent' and item['title'].casefold()=='consent calendar'),None)
     for section in SECTIONS:
         rows=[]
         for item in items:
@@ -68,8 +70,10 @@ def build_page(date, source_namespace='BI_SPRING'):
                 body+=f'<button class="btn small secondary" data-minutes-page="{item["page"]}" data-title="{escape(label+" minutes · "+key,quote=True)}">View minutes page {item["page"]}</button>'
             elif minute:
                 body+='<p class="source-note">See the official minutes for the recorded outcome.</p>'
-            if video:
-                timestamp=item.get('timestampSeconds')
+            timestamp=item.get('timestampSeconds')
+            shares_consent_time=(section=='Consent' and consent_time is not None
+                                 and timestamp==consent_time and title.casefold()!='consent calendar')
+            if video and not shares_consent_time:
                 if timestamp is None:
                     body+=f'<p><a class="text-link" href="{escape(video,quote=True)}" target="_blank" rel="noopener">Open meeting video ↗</a> · Item video timestamp not verified.</p>'
                 else:

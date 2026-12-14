@@ -1,0 +1,133 @@
+{
+  "date": "2024-09-17",
+  "videoUrl": "https://www.youtube.com/watch?v=qPJ3_Z0UG54",
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2024-09-17/council-minutes.pdf",
+  "minutesPageCount": 8,
+  "items": [
+    {
+      "item": "A",
+      "timestampSeconds": 206
+    },
+    {
+      "item": "C",
+      "timestampSeconds": 284
+    },
+    {
+      "item": "D",
+      "timestampSeconds": 336,
+      "page": 2,
+      "outcome": "The Council approved items D.1 through D.7 in one vote."
+    },
+    {
+      "item": "D.1",
+      "timestampSeconds": 336
+    },
+    {
+      "item": "D.2",
+      "timestampSeconds": 336
+    },
+    {
+      "item": "D.3",
+      "timestampSeconds": 336
+    },
+    {
+      "item": "D.4",
+      "timestampSeconds": 336
+    },
+    {
+      "item": "D.5",
+      "timestampSeconds": 336
+    },
+    {
+      "item": "D.6",
+      "timestampSeconds": 336
+    },
+    {
+      "item": "D.7",
+      "timestampSeconds": 336
+    },
+    {
+      "item": "E",
+      "timestampSeconds": 380
+    },
+    {
+      "item": "F.1",
+      "timestampSeconds": 808
+    },
+    {
+      "item": "G.1",
+      "timestampSeconds": 1079
+    },
+    {
+      "item": "G.2",
+      "timestampSeconds": 3059
+    },
+    {
+      "item": "G.3",
+      "timestampSeconds": 3803
+    },
+    {
+      "item": "G.4",
+      "timestampSeconds": 3866
+    },
+    {
+      "item": "G.5",
+      "timestampSeconds": 3971
+    },
+    {
+      "item": "G.6",
+      "timestampSeconds": 4213
+    },
+    {
+      "item": "G.7",
+      "timestampSeconds": 4434
+    },
+    {
+      "item": "G.8",
+      "timestampSeconds": 4550
+    },
+    {
+      "item": "G.9",
+      "timestampSeconds": 4689
+    },
+    {
+      "item": "H",
+      "timestampSeconds": 4733
+    },
+    {
+      "item": "I",
+      "timestampSeconds": 5717
+    },
+    {
+      "item": "J",
+      "timestampSeconds": 5753
+    },
+    {
+      "item": "K",
+      "timestampSeconds": 5753
+    },
+    {
+      "item": "L",
+      "timestampSeconds": 5782
+    },
+    {
+      "item": "M",
+      "timestampSeconds": 5782
+    },
+    {
+      "item": "N",
+      "timestampSeconds": 5819
+    },
+    {
+      "item": "O",
+      "timestampSeconds": 5819
+    },
+    {
+      "item": "P",
+      "timestampSeconds": 5943
+    }
+  ],
+  "sourceCoverage": "The published agenda appears on the first 6 pages of the 744-page packet. Supporting material opens at the relevant page in the stored PDF. Video links use approximate offsets from the meeting transcript. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-09-17/2024-09-17-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2024-09-17-agenda.json"
+}
