@@ -14,14 +14,19 @@ def index_audit_attachments(records, audits_page):
         item_match = re.search(r"\bItem ([A-Z]\.\d+)\b", card)
         item = item_match[1] if item_match else ""
         for href, label in re.findall(
-            r'<a class="btn (?:small )?secondary" href="([^"]+)">(Auditor communication|Internal control report|FY \d{4} ACFR)</a>', card
+            r'<a (?:class="btn (?:small )?secondary" )?href="([^"]+)">'
+            r'(Auditor communication|Internal control report|FY \d{4} ACFR|Staff report|Auditor’s opinion|View Attachment D as posted)</a>',
+            card,
         ):
             params = parse_qs(urlsplit(unescape(href)).query)
             url = params["url"][0]
             if "page" in params:
                 url += "#page=" + params["page"][0]
             is_acfr = label.endswith(" ACFR")
-            document_name = "Annual Comprehensive Financial Report" if is_acfr else label
+            document_name = {
+                "Staff report": "Audit staff report",
+                "View Attachment D as posted": "Attachment D (Management Representation Letter)",
+            }.get(label, "Annual Comprehensive Financial Report" if is_acfr else label)
             title = f"FY {fiscal_year} {document_name}"
             terms = f"{title} fiscal year {fiscal_year.replace('–', '-')} financial audit"
             if is_acfr:
