@@ -7,6 +7,7 @@ from pathlib import Path
 
 from minutes_selection import preferred_minutes
 from historical_meeting_reviews import load_reviews
+from audit_library_records import index_audit_attachments
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -168,6 +169,7 @@ if center_actions.exists():
                         'topic': topic_for(action['title']), 'type': 'Council evidence summary',
                         'body': action['summary'] + ' ' + action['evidence'] + ' ' + action['limit']})
 
+index_audit_attachments(records, (DOCS / "budget-audits.html").read_text(encoding="utf-8"))
 output = "window.BI_RESEARCH_LIBRARY=" + json.dumps(records, ensure_ascii=False, separators=(",", ":")) + ";\n"
 (DOCS / "documents" / "library-index.js").write_text(output, encoding="utf-8")
 import hashlib
