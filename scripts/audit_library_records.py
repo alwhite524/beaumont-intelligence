@@ -1,4 +1,4 @@
-"""Index supplemental documents from the Finance Center audit cards."""
+"""Index documents from the Finance Center audit cards."""
 
 import re
 from html import unescape
@@ -14,19 +14,24 @@ def index_audit_attachments(records, audits_page):
         item_match = re.search(r"\bItem ([A-Z]\.\d+)\b", card)
         item = item_match[1] if item_match else ""
         for href, label in re.findall(
-            r'<a class="btn (?:small )?secondary" href="([^"]+)">(Auditor communication|Internal control report)</a>', card
+            r'<a class="btn (?:small )?secondary" href="([^"]+)">(Auditor communication|Internal control report|FY \d{4} ACFR)</a>', card
         ):
             params = parse_qs(urlsplit(unescape(href)).query)
             url = params["url"][0]
             if "page" in params:
                 url += "#page=" + params["page"][0]
-            title = f"FY {fiscal_year} {label}"
+            is_acfr = label.endswith(" ACFR")
+            document_name = "Annual Comprehensive Financial Report" if is_acfr else label
+            title = f"FY {fiscal_year} {document_name}"
             terms = f"{title} fiscal year {fiscal_year.replace('–', '-')} financial audit"
+            if is_acfr:
+                terms += " ACFR"
             if label == "Auditor communication":
                 terms += " SAS 114 SAS114"
             if url in by_url:
                 record = by_url[url]
-                record["body"] = f"{record['body']} {terms}"
+                if terms not in record["body"]:
+                    record["body"] = f"{record['body']} {terms}"
             else:
                 date_match = re.search(r"/agenda-packets/(\d{4}-\d{2}-\d{2})/", url)
                 record = {"title": title, "url": url, "date": date_match[1] if date_match else "", "item": item,
