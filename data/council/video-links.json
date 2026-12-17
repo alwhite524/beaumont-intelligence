@@ -256,8 +256,8 @@
       "url": "https://www.youtube.com/watch?v=bwWuHfdi07k",
       "title": "City Council Meeting | 6 4, 2024",
       "durationSeconds": 7640,
-      "verificationStatus": "verified-youtube-oembed-player-metadata-and-official-minutes-date",
-      "transcriptStatus": "Available YouTube automatic English captions retrieved"
+      "verificationStatus": "verified-youtube-title-and-official-minutes-date",
+      "transcriptStatus": "Supplied transcript used for agenda timestamps"
     },
     {
       "date": "2026-11-17",

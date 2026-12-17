@@ -1,0 +1,134 @@
+{
+  "date": "2024-05-21",
+  "videoUrl": "https://www.youtube.com/watch?v=w5lNU3pFKT0",
+  "items": [
+    {
+      "item": "A",
+      "page": 1,
+      "outcome": "Council convened at 5:02 p.m."
+    },
+    {
+      "item": "B",
+      "page": 1,
+      "outcome": "No comments."
+    },
+    {
+      "item": "B.1",
+      "page": 1,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "B.2",
+      "page": 1,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "C",
+      "page": 2,
+      "outcome": "Council adjourned to closed session."
+    },
+    {
+      "item": "D",
+      "page": 2,
+      "outcome": "Council convened at 6:03 p.m."
+    },
+    {
+      "item": "E.1",
+      "page": 2,
+      "outcome": "Council presented the Public Works Week proclamation."
+    },
+    {
+      "item": "F",
+      "page": 2,
+      "outcome": "A speaker raised concerns about warehouse projects."
+    },
+    {
+      "item": "G",
+      "page": 2,
+      "outcome": "Council approved the consent calendar unanimously."
+    },
+    {
+      "item": "G.1",
+      "page": 3,
+      "outcome": "Ratified warrants dated April 29 and May 3, 2024."
+    },
+    {
+      "item": "G.2",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.3",
+      "page": 3,
+      "outcome": "Authorized staff to exonerate bonds and accept maintenance security for Tract 31470-4."
+    },
+    {
+      "item": "G.4",
+      "page": 3,
+      "outcome": "Authorized the mayor to execute the TUMF regional arterial improvements funding agreement with RCTC."
+    },
+    {
+      "item": "H",
+      "page": 3,
+      "outcome": "The Youth Council reported to the Council."
+    },
+    {
+      "item": "I.1",
+      "page": 4,
+      "outcome": "The initial approval motion died for lack of a second. Council then unanimously approved the revised motion covering the EIR, annexation, plan of services, land use and zoning changes, specific plan, tentative map, development agreement, and sign program. The motion included edits to the agreement, community benefit fee terms, written Caltrans comments, and a Fourth Street widening requirement."
+    },
+    {
+      "item": "J.1",
+      "page": 5,
+      "outcome": "Council directed staff to send the draft to the Economic Development Committee for comments."
+    },
+    {
+      "item": "J.2",
+      "page": 5,
+      "outcome": "Council reached consensus to have staff return with a formal report based on the presentation."
+    },
+    {
+      "item": "J.3",
+      "page": 5,
+      "outcome": "Council unanimously adopted the amended policy, including changes concerning the community benefit fee and development requirements."
+    },
+    {
+      "item": "J.4",
+      "page": 6,
+      "outcome": "Council unanimously approved the budget adjustments outlined in the attachments."
+    },
+    {
+      "item": "J.5",
+      "page": 6,
+      "outcome": "Council unanimously approved $115,842.02 in invoices. City Attorney John Pinkney recused himself."
+    },
+    {
+      "item": "O",
+      "page": 6,
+      "outcome": "Council received an update on current litigation."
+    },
+    {
+      "item": "P",
+      "page": 6,
+      "outcome": "The City Manager gave updates on First Street signals, Stewart Park, and downtown streetlights."
+    },
+    {
+      "item": "Q",
+      "page": 7,
+      "outcome": "Listed topics included community center needs, a county annexation agreement, and the arborist report."
+    },
+    {
+      "item": "R",
+      "page": 7,
+      "outcome": "Council members reported on meetings and community events."
+    },
+    {
+      "item": "S",
+      "page": 7,
+      "outcome": "Council adjourned at 10:19 p.m."
+    }
+  ],
+  "sourceCoverage": "The five-page published agenda and supporting materials are preserved in the 2,470-page City packet. Supporting materials are grouped by agenda item. Council outcomes come from the approved minutes. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-05-21/2024-05-21-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2024-05-21-agenda.json"
+}

@@ -8,10 +8,10 @@
   "minutesPageCount": 7,
   "minutesSha256": "5a38b6df6e20e717cdcc140e2642b188c97635579acbdebf25b860d75b0a1c68",
   "officialAgendaUrl": null,
-  "reviewedOn": "2026-11-13",
-  "transcriptStatus": "advertised-but-not-retrieved",
-  "timestampBasis": "No item video offsets verified. Clock times in official minutes are not video offsets.",
-  "sourceCoverage": "Agenda navigation reconstructed from official minutes and verified YouTube titles. Complete agenda packets and item attachments are not inventoried. Minutes outcomes are distinct from proposals; listed motions are not proof of payment or delivery.",
+  "reviewedOn": "2026-12-16",
+  "transcriptStatus": "supplied",
+  "timestampBasis": "Offsets use the collected YouTube transcript. Consent items share one timestamp, with a separate timestamp for G.9.",
+  "sourceCoverage": "The full 3,188-page City packet and the approved minutes are available. Open an agenda item for the corresponding minutes page and recording timestamp.",
   "items": [
     {
       "item": "B.1",
@@ -19,7 +19,7 @@
       "page": 1,
       "title": "Anticipated litigation — potential initiation of one case",
       "outcome": "No reportable action reported.",
-      "timestampSeconds": null
+      "timestampSeconds": 79
     },
     {
       "item": "D",
@@ -27,7 +27,7 @@
       "page": 1,
       "title": "Regular-session opening and attendance",
       "outcome": "Regular session called to order at 6:25 p.m.; all five Council members listed present. This is a clock time, not a video offset.",
-      "timestampSeconds": null
+      "timestampSeconds": 3283
     },
     {
       "item": "F",
@@ -35,7 +35,15 @@
       "page": 2,
       "title": "Public comment — sidewalks and fire station",
       "outcome": "J. Hopkins asked about sidewalk improvements; Fire Chief T. Hopkins thanked Council/staff for the new fire station. Public comments are not Council action.",
-      "timestampSeconds": null
+      "timestampSeconds": 3427
+    },
+    {
+      "item": "G",
+      "section": "Consent",
+      "page": 2,
+      "title": "Consent calendar",
+      "outcome": "Council unanimously approved G.1–G.8 and G.10–G.11 together. G.9 was pulled for separate discussion and action.",
+      "timestampSeconds": 3642
     },
     {
       "item": "G.1",
@@ -107,7 +115,7 @@
       "page": 4,
       "title": "Beaumont Pointe entitlements and development agreement",
       "outcome": "Considered separately after the consent block. EIR certification/related findings, annexation/service-plan resolution and second reading of the development agreement approved unanimously; motion White, second Voigt. See minutes pages 4–5; this vote does not itself establish LAFCO completion or project construction.",
-      "timestampSeconds": null
+      "timestampSeconds": 4007
     },
     {
       "item": "G.10",
@@ -131,7 +139,7 @@
       "page": 5,
       "title": "Youth Council recruitment",
       "outcome": "Recruitment period for the next group reported open.",
-      "timestampSeconds": null
+      "timestampSeconds": 4240
     },
     {
       "item": "I.1",
@@ -139,7 +147,7 @@
       "page": 5,
       "title": "FY2024–25 budget, Gann limit and FY2025–29 CIP",
       "outcome": "Hearing held 6:44–6:45 p.m., no speakers. Budget, Gann-limit and five-year CIP resolutions approved unanimously; motion Voigt, second Lara. The Gann-limit fiscal-year wording in the extracted minutes differs from the item heading and requires checking against the signed resolution before quoting the limit.",
-      "timestampSeconds": null
+      "timestampSeconds": 4266
     },
     {
       "item": "J.1",
@@ -147,7 +155,7 @@
       "page": 6,
       "title": "Cherry Channel environmental consulting — Chambers Group",
       "outcome": "Professional services agreement approved unanimously, not to exceed $164,566; motion Lara, second White.",
-      "timestampSeconds": null
+      "timestampSeconds": 4571
     },
     {
       "item": "J.2",
@@ -155,7 +163,7 @@
       "page": 6,
       "title": "I-10/Oak Valley Parkway PA/ED engineering — Dokken",
       "outcome": "Agreement approved unanimously for $1,989,526 plus $199,000 contingency, total ceiling $2,188,526; motion Martinez, second White. This authorizes the project-approval/environmental-document phase, not interchange construction.",
-      "timestampSeconds": null
+      "timestampSeconds": 4916
     },
     {
       "item": "K",
@@ -163,7 +171,7 @@
       "page": 6,
       "title": "Legislative updates",
       "outcome": "Heading listed without a substantive action summary.",
-      "timestampSeconds": null
+      "timestampSeconds": 6370
     },
     {
       "item": "L",
@@ -171,7 +179,7 @@
       "page": 6,
       "title": "Economic Development Committee report",
       "outcome": "Report-out/direction heading listed; no separate motion summarized.",
-      "timestampSeconds": null
+      "timestampSeconds": 6696
     },
     {
       "item": "M",
@@ -179,7 +187,7 @@
       "page": 7,
       "title": "Finance and Audit Committee report",
       "outcome": "Report-out/direction heading listed; no separate motion summarized.",
-      "timestampSeconds": null
+      "timestampSeconds": 6741
     },
     {
       "item": "N",
@@ -187,7 +195,7 @@
       "page": 7,
       "title": "City Clerk report",
       "outcome": "Heading listed without a substantive action summary.",
-      "timestampSeconds": null
+      "timestampSeconds": 6751
     },
     {
       "item": "O",
@@ -195,7 +203,7 @@
       "page": 7,
       "title": "City Attorney report",
       "outcome": "Heading listed without a substantive action summary.",
-      "timestampSeconds": null
+      "timestampSeconds": 6756
     },
     {
       "item": "P",
@@ -203,7 +211,7 @@
       "page": 7,
       "title": "City Manager report",
       "outcome": "Heading listed without a substantive action summary.",
-      "timestampSeconds": null
+      "timestampSeconds": 6759
     },
     {
       "item": "Q",
@@ -211,7 +219,7 @@
       "page": 7,
       "title": "Future agenda items",
       "outcome": "Community-center needs, County annexation agreement, an arborist presentation and business-incentive review listed for later consideration.",
-      "timestampSeconds": null
+      "timestampSeconds": 7121
     },
     {
       "item": "R",
@@ -219,7 +227,7 @@
       "page": 7,
       "title": "Council reports",
       "outcome": "Regional-agency and community-event report-outs; White recorded no report. Cherry Festival/parade and fire-station participation mentioned.",
-      "timestampSeconds": null
+      "timestampSeconds": 7339
     },
     {
       "item": "S",
@@ -227,7 +235,8 @@
       "page": 7,
       "title": "Adjournment and next meeting",
       "outcome": "Minutes state adjournment at 7:37 p.m.; next meeting June 18, 2024 at 6:00 p.m. These are clock times, not video offsets.",
-      "timestampSeconds": null
+      "timestampSeconds": 7613
     }
-  ]
+  ],
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-06-04/2024-06-04-city-council-agenda-package.pdf"
 }
