@@ -98,6 +98,8 @@ def meeting_records() -> list[dict[str, str | None]]:
         for video in json.loads(video_registry.read_text(encoding='utf-8'))['videos']:
             record = meetings.setdefault(video['date'], {'date': video['date'], 'video': None, 'packet': None})
             record['video'] = video['url']
+            if video.get('scope'):
+                record['videoScope'] = video['scope']
     for source in (ROOT / 'data/council').glob('*-interactive-agenda.json'):
         agenda_data = json.loads(source.read_text(encoding='utf-8'))
         if agenda_data.get('workshopVideoUrl') and not agenda_data.get('videoUrl'):

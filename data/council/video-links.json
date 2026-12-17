@@ -2,6 +2,25 @@
   "description": "Public City Council video links supplied for meeting-source integration, with verification status recorded per entry.",
   "videos": [
     {
+      "date": "2024-04-30",
+      "url": "https://www.youtube.com/watch?v=XTsVPKER1bQ",
+      "title": "City Council Workshop | April 30, 2024",
+      "verificationStatus": "verified-youtube-metadata",
+      "scope": "workshop"
+    },
+    {
+      "date": "2024-05-07",
+      "url": "https://www.youtube.com/watch?v=yiKOHj9xcV8",
+      "title": "City Council Meeting | May 07, 2024",
+      "verificationStatus": "verified-youtube-metadata"
+    },
+    {
+      "date": "2024-05-21",
+      "url": "https://www.youtube.com/watch?v=w5lNU3pFKT0",
+      "title": "City Council Meeting | May 21, 2024",
+      "verificationStatus": "verified-youtube-metadata"
+    },
+    {
       "date": "2024-10-15",
       "url": "https://www.youtube.com/watch?v=63bCKbfdmZU",
       "title": "City Council Meeting Oct 15, 2024 | City of Beaumont",
