@@ -282,6 +282,13 @@
       "transcriptStatus": "Transcript and video offsets not verified",
       "title": "City Council Meeting | September 3, 2024",
       "durationSeconds": 16398
+    },
+    {
+      "date": "2024-04-16",
+      "url": "https://www.youtube.com/watch?v=Svb-brS1iVk",
+      "title": "City Council Meeting | April 16, 2024",
+      "verificationStatus": "verified-youtube-title-and-official-minutes-date",
+      "transcriptStatus": "Supplied transcript used for agenda timestamps"
     }
   ]
 }

@@ -1,0 +1,310 @@
+{
+  "date": "2024-04-16",
+  "label": "April 16, 2024",
+  "videoUrl": "https://www.youtube.com/watch?v=Svb-brS1iVk",
+  "videoTitle": "City Council Meeting | April 16, 2024",
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2024-04-16/council-minutes.pdf",
+  "minutesPageCount": 8,
+  "reviewedOn": "2026-12-16",
+  "transcriptStatus": "supplied",
+  "timestampBasis": "Offsets use the supplied transcript. Consent items share one link, with a separate timestamp for G.5.",
+  "sourceCoverage": "Agenda navigation uses the approved City minutes and supplied recording transcript. The minutes PDF is available by page.",
+  "items": [
+    {
+      "item": "A",
+      "section": "Closed Session",
+      "page": 1,
+      "title": "Closed session call to order",
+      "outcome": "Council convened at 5 p.m.",
+      "timestampSeconds": 227
+    },
+    {
+      "item": "B",
+      "section": "Closed Session",
+      "page": 1,
+      "title": "Closed-session public comment",
+      "outcome": "No public comments.",
+      "timestampSeconds": 227
+    },
+    {
+      "item": "B.1",
+      "section": "Closed Session",
+      "page": 1,
+      "title": "City Manager performance evaluation",
+      "outcome": "No reportable action.",
+      "timestampSeconds": 278
+    },
+    {
+      "item": "B.2",
+      "section": "Closed Session",
+      "page": 1,
+      "title": "City Manager labor negotiations",
+      "outcome": "No reportable action.",
+      "timestampSeconds": 278
+    },
+    {
+      "item": "B.3",
+      "section": "Closed Session",
+      "page": 1,
+      "title": "Real property negotiations with JRT BP 1, LLC",
+      "outcome": "No reportable action.",
+      "timestampSeconds": 278
+    },
+    {
+      "item": "B.4",
+      "section": "Closed Session",
+      "page": 2,
+      "title": "Anticipated litigation",
+      "outcome": "No reportable action.",
+      "timestampSeconds": 310
+    },
+    {
+      "item": "C",
+      "section": "Closed Session",
+      "page": 2,
+      "title": "Adjourn to closed session",
+      "outcome": "Council adjourned to closed session.",
+      "timestampSeconds": 337
+    },
+    {
+      "item": "D",
+      "section": "Presentation",
+      "page": 2,
+      "title": "Regular session call to order and report-out",
+      "outcome": "Council convened at 6:34 p.m. No closed-session action was reported.",
+      "timestampSeconds": 5849
+    },
+    {
+      "item": "E",
+      "section": "Presentation",
+      "page": 2,
+      "title": "Riverside County Civil Grand Jury recruitment",
+      "outcome": "The City shared the County’s recruitment announcement.",
+      "timestampSeconds": 6214
+    },
+    {
+      "item": "F",
+      "section": "Presentation",
+      "page": 2,
+      "title": "Public comment on non-agenda items",
+      "outcome": "No comments.",
+      "timestampSeconds": 6296
+    },
+    {
+      "item": "G",
+      "section": "Consent",
+      "page": 3,
+      "title": "Consent calendar",
+      "outcome": "Council approved G.1–G.4 and G.6–G.8 unanimously. G.5 was discussed and voted on separately.",
+      "timestampSeconds": 6296
+    },
+    {
+      "item": "G.1",
+      "section": "Consent",
+      "page": 3,
+      "title": "Ratification of warrants",
+      "outcome": "Ratified warrants dated March 28 and April 8, 2024.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "G.2",
+      "section": "Consent",
+      "page": 3,
+      "title": "Approval of April 2 minutes",
+      "outcome": "Approved on consent.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "G.3",
+      "section": "Consent",
+      "page": 3,
+      "title": "Records retention schedule",
+      "outcome": "Adopted the updated schedule and rescinded Resolution 2018-51.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "G.4",
+      "section": "Consent",
+      "page": 3,
+      "title": "Police specialized equipment inventory and fiscal impact report",
+      "outcome": "Received and filed.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "G.5",
+      "section": "Consent",
+      "page": 3,
+      "title": "Third-quarter grants report",
+      "outcome": "Pulled for discussion, then unanimously received and filed.",
+      "timestampSeconds": 6352
+    },
+    {
+      "item": "G.6",
+      "section": "Consent",
+      "page": 4,
+      "title": "Third-quarter City Manager purchases and contract awards",
+      "outcome": "Received and filed.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "G.7",
+      "section": "Consent",
+      "page": 4,
+      "title": "Stewart Park grant match commitment",
+      "outcome": "Authorized signing a commitment letter for a potential 50% Outdoor Recreation Legacy Partnership grant match.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "G.8",
+      "section": "Consent",
+      "page": 4,
+      "title": "Police vehicle outfitting",
+      "outcome": "Approved $199,999.42 to 10-8 Retrofit, Inc. for emergency equipment for 12 vehicles.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "H",
+      "section": "Reports",
+      "page": 4,
+      "title": "Youth Council report",
+      "outcome": "Youth Council lacked a quorum and staff reported upcoming recruitment.",
+      "timestampSeconds": 6424
+    },
+    {
+      "item": "I.1",
+      "section": "Public Hearing",
+      "page": 2,
+      "title": "Beaumont Pointe Specific Plan",
+      "outcome": "Pulled for further legal review during agenda adjustments.",
+      "timestampSeconds": 6063
+    },
+    {
+      "item": "I.2",
+      "section": "Public Hearing",
+      "page": 4,
+      "title": "FY 2024–25 through FY 2026–27 Short Range Transit Plan",
+      "outcome": "Unanimously approved for submission to the Riverside County Transportation Commission with any recommended changes.",
+      "timestampSeconds": 6496
+    },
+    {
+      "item": "J.1",
+      "section": "Action",
+      "page": 5,
+      "title": "Appointments to City committees and commission",
+      "outcome": "Council unanimously appointed members to the Finance and Audit Committee, Planning Commission and Economic Development Committee.",
+      "timestampSeconds": 6603
+    },
+    {
+      "item": "J.2",
+      "section": "Action",
+      "page": 6,
+      "title": "2024 Cherry Festival sponsorship",
+      "outcome": "Unanimously approved a reimbursable agreement with the Beaumont Cherry Valley Recreation and Park District for up to $100,000 in festival-related construction costs. Denied the other sponsorship, reimbursement and fee waiver requests.",
+      "timestampSeconds": 8698
+    },
+    {
+      "item": "J.3",
+      "section": "Action",
+      "page": 6,
+      "title": "Sundance South HOA special-event fee waiver request",
+      "outcome": "Unanimously reduced the event deposit to $2,500.",
+      "timestampSeconds": 9886
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "page": 6,
+      "title": "FY 2024–25 SB 1 road project list, CIP R25-01",
+      "outcome": "Unanimously adopted the FY 2024–25 SB 1 project list.",
+      "timestampSeconds": 10740
+    },
+    {
+      "item": "J.5",
+      "section": "Action",
+      "page": 7,
+      "title": "Third amendment to the City Manager employment agreement",
+      "outcome": "Unanimously authorized the mayor to sign the amendment extending the contract to July 18, 2028. City Manager Elizabeth Gibbs recused herself.",
+      "timestampSeconds": 11559
+    },
+    {
+      "item": "J.6",
+      "section": "Action",
+      "page": 7,
+      "title": "March 2024 City Attorney invoices",
+      "outcome": "Unanimously approved $137,301.64 in invoices. City Attorney John Pinkney recused himself.",
+      "timestampSeconds": 11720
+    },
+    {
+      "item": "K",
+      "section": "Reports",
+      "page": 7,
+      "title": "Legislative update",
+      "outcome": "Staff discussed legislative tracking.",
+      "timestampSeconds": 11810
+    },
+    {
+      "item": "L",
+      "section": "Reports",
+      "page": 7,
+      "title": "Economic development update",
+      "outcome": "The next meeting was scheduled for May 8, 2024.",
+      "timestampSeconds": 11851
+    },
+    {
+      "item": "M.1",
+      "section": "Reports",
+      "page": 7,
+      "title": "March 2024 Treasurer report",
+      "outcome": "The report was listed on the agenda.",
+      "timestampSeconds": 11851
+    },
+    {
+      "item": "N",
+      "section": "Reports",
+      "page": 7,
+      "title": "City Clerk report",
+      "outcome": "No report.",
+      "timestampSeconds": 11851
+    },
+    {
+      "item": "O",
+      "section": "Reports",
+      "page": 7,
+      "title": "City Attorney report",
+      "outcome": "No report.",
+      "timestampSeconds": 11851
+    },
+    {
+      "item": "P",
+      "section": "Reports",
+      "page": 7,
+      "title": "City Manager report",
+      "outcome": "Reported on public safety and community events.",
+      "timestampSeconds": 11890
+    },
+    {
+      "item": "Q",
+      "section": "Reports",
+      "page": 8,
+      "title": "Future agenda items",
+      "outcome": "Council discussed future items, including community center needs, annexation and street signs.",
+      "timestampSeconds": 12241
+    },
+    {
+      "item": "R",
+      "section": "Reports",
+      "page": 8,
+      "title": "Council reports",
+      "outcome": "Members reported on community and committee activities, including the Fire Station 106 ribbon cutting.",
+      "timestampSeconds": 12393
+    },
+    {
+      "item": "S",
+      "section": "Reports",
+      "page": 8,
+      "title": "Adjournment",
+      "outcome": "Council adjourned at 8:30 p.m.",
+      "timestampSeconds": 12858
+    }
+  ]
+}
