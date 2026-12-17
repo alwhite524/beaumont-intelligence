@@ -8,7 +8,7 @@
   "reviewedOn": "2026-12-16",
   "transcriptStatus": "supplied",
   "timestampBasis": "Offsets use the supplied transcript. Consent items share one link, with a separate timestamp for G.5.",
-  "sourceCoverage": "Agenda navigation uses the approved City minutes and supplied recording transcript. The minutes PDF is available by page.",
+  "sourceCoverage": "The 2,522-page City packet preserves the six-page agenda and supporting documents grouped by item. Video offsets use the collected transcript. Recorded decisions are cited to the official minutes.",
   "items": [
     {
       "item": "A",
@@ -104,7 +104,7 @@
       "page": 3,
       "title": "Ratification of warrants",
       "outcome": "Ratified warrants dated March 28 and April 8, 2024.",
-      "timestampSeconds": null
+      "timestampSeconds": 6296
     },
     {
       "item": "G.2",
@@ -112,7 +112,7 @@
       "page": 3,
       "title": "Approval of April 2 minutes",
       "outcome": "Approved on consent.",
-      "timestampSeconds": null
+      "timestampSeconds": 6296
     },
     {
       "item": "G.3",
@@ -120,7 +120,7 @@
       "page": 3,
       "title": "Records retention schedule",
       "outcome": "Adopted the updated schedule and rescinded Resolution 2018-51.",
-      "timestampSeconds": null
+      "timestampSeconds": 6296
     },
     {
       "item": "G.4",
@@ -128,7 +128,7 @@
       "page": 3,
       "title": "Police specialized equipment inventory and fiscal impact report",
       "outcome": "Received and filed.",
-      "timestampSeconds": null
+      "timestampSeconds": 6296
     },
     {
       "item": "G.5",
@@ -144,7 +144,7 @@
       "page": 4,
       "title": "Third-quarter City Manager purchases and contract awards",
       "outcome": "Received and filed.",
-      "timestampSeconds": null
+      "timestampSeconds": 6296
     },
     {
       "item": "G.7",
@@ -152,7 +152,7 @@
       "page": 4,
       "title": "Stewart Park grant match commitment",
       "outcome": "Authorized signing a commitment letter for a potential 50% Outdoor Recreation Legacy Partnership grant match.",
-      "timestampSeconds": null
+      "timestampSeconds": 6296
     },
     {
       "item": "G.8",
@@ -160,7 +160,7 @@
       "page": 4,
       "title": "Police vehicle outfitting",
       "outcome": "Approved $199,999.42 to 10-8 Retrofit, Inc. for emergency equipment for 12 vehicles.",
-      "timestampSeconds": null
+      "timestampSeconds": 6296
     },
     {
       "item": "H",
@@ -306,5 +306,7 @@
       "outcome": "Council adjourned at 8:30 p.m.",
       "timestampSeconds": 12858
     }
-  ]
+  ],
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-04-16/2024-04-16-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2024-04-16-agenda.json"
 }
