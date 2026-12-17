@@ -47,7 +47,9 @@ def build_page(date, source_namespace='BI_SPRING'):
     packet['audit']['archiveComplete']=all(url.split('#',1)[0] in verified for url in required)
     (ROOT/f'data/council/{date}-agenda.json').write_text(json.dumps(packet,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     minutes=json.loads((ROOT/'data/council/minutes-register.json').read_text(encoding='utf-8'))['documents']
-    minute=next((m for m in minutes if m['date']==date and m['kind']=='regular'),None)
+    workshop_session=packet.get('meetingType')=='workshop'
+    minute_kind='workshop' if workshop_session else 'regular'
+    minute=next((m for m in minutes if m['date']==date and m['kind']==minute_kind),None)
     video=(review or {}).get('videoUrl')
     transcript=ROOT/f'docs/transcripts/{date}-city-council-transcript.txt'
     if not video and 'videoUrl' not in (review or {}) and transcript.exists():
@@ -90,7 +92,9 @@ def build_page(date, source_namespace='BI_SPRING'):
             rows.append(f'<details class="agenda-record" id="{anchor}" data-section="{escape(section,quote=True)}"><summary><span class="agenda-number">{escape(key)}</span><strong>{escape(title)}</strong></summary><div class="agenda-body">{body}</div></details>')
         if rows:groups.append(f'<section class="agenda-section"><h2>{escape(section)}</h2>{"".join(rows)}</section>')
     actions='<div class="status-actions">'
-    if video:actions+=f'<a class="btn" href="{escape(video,quote=True)}" target="_blank" rel="noopener">Open meeting video ↗</a>'
+    if video:
+        video_label='Open workshop video' if workshop_session else 'Open meeting video'
+        actions+=f'<a class="btn" href="{escape(video,quote=True)}" target="_blank" rel="noopener">{video_label} ↗</a>'
     actions+=f'<button class="btn secondary" data-document-url="{packet["agendaUrl"]}" data-title="{escape(label+" published agenda",quote=True)}">View published agenda ({packet["agendaPageCount"]} pages)</button><button class="btn secondary" data-document-url="{packet["packetArchiveUrl"]}" data-title="{escape(label+" full agenda packet",quote=True)}">View full packet ({packet["packetPages"]:,} pages)</button>'
     if minute:actions+=f'<button class="btn secondary" data-minutes-page="1" data-title="{escape(label+" official minutes",quote=True)}">View official minutes ({len(minute["textPages"])} pages)</button>'
     workshop=(review or {}).get('workshopVideoUrl')
@@ -121,6 +125,11 @@ def build_page(date, source_namespace='BI_SPRING'):
     tree=ast.parse((ROOT/'scripts/build_video_interactive_agendas.py').read_text(encoding='utf-8'))
     template=next(n.value.value for n in ast.walk(tree) if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='page' for t in n.targets) and isinstance(n.value,ast.Constant) and isinstance(n.value.value,str) and n.value.value.startswith('<!doctype'))
     template=template.replace('Historical meeting · Official minutes and video','Historical meeting · Published agenda and supporting documents')
+    if workshop_session:
+        template=template.replace('<body>', '<body data-meeting-type="workshop">', 1)
+        template=template.replace('LABEL Interactive Agenda', 'LABEL Interactive Workshop Agenda')
+    if (review or {}).get('reviewedOn'):
+        template=template.replace('November 13, 2026', label_for(review['reviewedOn']), 1)
     template=template.replace('Search COUNT recorded agenda entries, expand an item, and open its official minutes page or the meeting recording.','Search COUNT agenda entries, expand an item, and open its reports, attachments, minutes or collected video.')
     template=re.sub(r'<p class="source-note"><strong>Video navigation:</strong>.*?</p>',lambda m:'<p class="source-note"><strong>Video navigation:</strong> '+escape(nav)+'</p>',template)
     template=re.sub(r'<details class="meeting-recording">.*?</details>',lambda m:recording,template)
@@ -161,7 +170,8 @@ def build(dates=None, source_namespace='BI_SPRING'):
     for p,items in packets:
         url=f'briefings/{p["date"]}-sources.html'
         description=f'{p["packetPages"]:,}-page Council packet and {len(p["documents"])} City-listed supporting documents in the document archive.'
-        replacement=dict(title=label_for(p['date'])+' Interactive Council Agenda',url=url,category='Council Intelligence',description=description,text=description+' '+' '.join(i['title']+' '+i.get('recommendation','')+' '+i.get('outcome','') for i in items))
+        agenda_title=' Interactive Council Workshop Agenda' if p.get('meetingType')=='workshop' else ' Interactive Council Agenda'
+        replacement=dict(title=label_for(p['date'])+agenda_title,url=url,category='Council Intelligence',description=description,text=description+' '+' '.join(i['title']+' '+i.get('recommendation','')+' '+i.get('outcome','') for i in items))
         found=False
         for record in records:
             for row in record.get('value',[]) if 'value' in record else [record]:

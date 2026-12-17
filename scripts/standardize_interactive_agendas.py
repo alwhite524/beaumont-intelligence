@@ -90,7 +90,8 @@ def standardize(path):
         banner = f'<div class="preview-banner"><strong>Archived interactive agenda</strong><span>{label}</span></div>'
         page = page.replace(header, banner + header, 1)
     page = re.sub(r'<(?:div|p) class="eyebrow">[^<]*</(?:div|p)>\s*(?=<h1)', '', page, count=1)
-    page = re.sub(r'<h1>[^<]+</h1>', f'<div class="eyebrow">{label}</div><h1>Interactive council agenda</h1>', page, count=1)
+    heading = 'Interactive Council workshop agenda' if 'data-meeting-type="workshop"' in page else 'Interactive council agenda'
+    page = re.sub(r'<h1>[^<]+</h1>', f'<div class="eyebrow">{label}</div><h1>{heading}</h1>', page, count=1)
     page = page.replace('<main id="main" class="wrap section">', '<main id="main"><section class="section compact"><div class="wrap narrow">')
     page = re.sub(r'<main id="main" class="section">\s*<div class="wrap narrow">', '<main id="main"><div class="wrap narrow agenda-page">', page, count=1)
     page = page.replace('<input id="agenda-search" type="search">', '<input id="agenda-search" type="search" placeholder="Search agenda items and attachments…">')

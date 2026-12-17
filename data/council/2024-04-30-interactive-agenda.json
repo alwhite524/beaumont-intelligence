@@ -1,0 +1,30 @@
+{
+  "date": "2024-04-30",
+  "videoUrl": "https://www.youtube.com/watch?v=XTsVPKER1bQ",
+  "items": [
+    {
+      "item": "A",
+      "page": 1,
+      "outcome": "Council convened at 5:01 p.m. and approved Mayor Fenn’s request to participate by Zoom."
+    },
+    {
+      "item": "B",
+      "page": 1,
+      "outcome": "No comments."
+    },
+    {
+      "item": "C.1",
+      "page": 2,
+      "outcome": "Council reviewed the proposed Wastewater and General Fund budgets and the five-year Capital Improvement Plan. Council reached consensus to bring the budget back for approval on June 4, 2024."
+    },
+    {
+      "item": "D",
+      "page": 2,
+      "outcome": "Council adjourned at 7:40 p.m."
+    }
+  ],
+  "sourceCoverage": "The 67-page packet contains the two-page workshop agenda, the proposed budget and supporting schedules, and the draft capital plan. The official workshop minutes record Council’s direction to bring the budget back for a later approval vote. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-04-30/2024-04-30-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2024-04-30-agenda.json",
+  "reviewedOn": "2026-12-16"
+}
