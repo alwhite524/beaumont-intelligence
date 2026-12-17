@@ -50,7 +50,7 @@ def build_page(date, source_namespace='BI_SPRING'):
     minute=next((m for m in minutes if m['date']==date and m['kind']=='regular'),None)
     video=(review or {}).get('videoUrl')
     transcript=ROOT/f'docs/transcripts/{date}-city-council-transcript.txt'
-    if not video and transcript.exists():
+    if not video and 'videoUrl' not in (review or {}) and transcript.exists():
         match=re.search(r'https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]+',transcript.read_text(encoding='utf-8')[:1500])
         if match:video=match[0]
     groups=[]
@@ -93,7 +93,12 @@ def build_page(date, source_namespace='BI_SPRING'):
     if video:actions+=f'<a class="btn" href="{escape(video,quote=True)}" target="_blank" rel="noopener">Open meeting video ↗</a>'
     actions+=f'<button class="btn secondary" data-document-url="{packet["agendaUrl"]}" data-title="{escape(label+" published agenda",quote=True)}">View published agenda ({packet["agendaPageCount"]} pages)</button><button class="btn secondary" data-document-url="{packet["packetArchiveUrl"]}" data-title="{escape(label+" full agenda packet",quote=True)}">View full packet ({packet["packetPages"]:,} pages)</button>'
     if minute:actions+=f'<button class="btn secondary" data-minutes-page="1" data-title="{escape(label+" official minutes",quote=True)}">View official minutes ({len(minute["textPages"])} pages)</button>'
-    if transcript.exists():actions+=f'<a class="btn secondary" href="../transcripts/reader.html?date={date}">Read collected transcript</a>'
+    workshop=(review or {}).get('workshopVideoUrl')
+    if workshop:
+        actions+=f'<a class="btn secondary" href="{escape(workshop,quote=True)}" target="_blank" rel="noopener">Watch joint workshop ↗</a>'
+    if transcript.exists():
+        transcript_label='Read workshop transcript' if workshop else 'Read collected transcript'
+        actions+=f'<a class="btn secondary" href="../transcripts/reader.html?date={date}">{transcript_label}</a>'
     actions+=f'<a class="btn secondary" href="../council-meeting-sources.html">Available meeting sources</a></div>'
     coverage=packet['audit'].get('sourceCoverage') or f'All {len(packet["documents"])} City-listed supporting documents matched item by item to the supplied {packet["packetPages"]:,}-page packet bookmarks. Each report and attachment opens from the document archive and includes its packet page range. This verifies the source inventory, not the substantive accuracy of every page.'
     if review and any(item.get('outcome') for item in review['items']):
@@ -107,6 +112,7 @@ def build_page(date, source_namespace='BI_SPRING'):
     if any(item.get('timestampSeconds') is not None for item in items):
         nav='Timestamped links open the meeting video at the identified item or shared discussion. Items without a confirmed offset open the full recording.'
     elif date=='2025-03-18':nav='YouTube advertises automatic English captions, but a usable caption track was not retrieved. '+nav
+    elif workshop:nav='The available recording and transcript cover the joint Planning Commission workshop. The official minutes document the closed and regular session agenda below.'
     elif not video:nav+=' No meeting video is linked for this date.'
     recording=''
     if video:

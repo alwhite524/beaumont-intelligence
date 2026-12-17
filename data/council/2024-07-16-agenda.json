@@ -1,0 +1,399 @@
+{
+  "date": "2024-07-16",
+  "meetingStatus": "held",
+  "agendaUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=1",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf",
+  "agendaPageCount": 8,
+  "packetPages": 1230,
+  "items": [
+    {
+      "item": "A",
+      "section": "Closed Session",
+      "title": "Closed session call to order"
+    },
+    {
+      "item": "B",
+      "section": "Closed Session",
+      "title": "Closed-session public comment"
+    },
+    {
+      "item": "B.1",
+      "section": "Closed Session",
+      "title": "Anticipated litigation: one potential case"
+    },
+    {
+      "item": "B.2",
+      "section": "Closed Session",
+      "title": "Anticipated litigation: Griff and Asencio"
+    },
+    {
+      "item": "B.3",
+      "section": "Closed Session",
+      "title": "Pending litigation: Sierra Club and Golden State Environmental Justice Alliance"
+    },
+    {
+      "item": "B.4",
+      "section": "Closed Session",
+      "title": "Potential initiation of litigation"
+    },
+    {
+      "item": "C",
+      "section": "Closed Session",
+      "title": "Adjourn to closed session"
+    },
+    {
+      "item": "D",
+      "section": "Presentation",
+      "title": "Regular session call to order and report-out"
+    },
+    {
+      "item": "E.1",
+      "section": "Presentation",
+      "title": "Parks and Recreation Month"
+    },
+    {
+      "item": "F",
+      "section": "Presentation",
+      "title": "Public comment"
+    },
+    {
+      "item": "G",
+      "section": "Consent",
+      "title": "Consent calendar"
+    },
+    {
+      "item": "G.1",
+      "section": "Consent",
+      "title": "Ratification of warrants"
+    },
+    {
+      "item": "G.2",
+      "section": "Consent",
+      "title": "Approval of June 18 minutes"
+    },
+    {
+      "item": "G.3",
+      "section": "Consent",
+      "title": "Three Rings Ranch Park deed restriction"
+    },
+    {
+      "item": "G.4",
+      "section": "Consent",
+      "title": "Declaration of surplus property"
+    },
+    {
+      "item": "G.5",
+      "section": "Consent",
+      "title": "Weed abatement charges on the tax roll"
+    },
+    {
+      "item": "G.6",
+      "section": "Consent",
+      "title": "Fire Station 106 construction contingency"
+    },
+    {
+      "item": "G.7",
+      "section": "Consent",
+      "title": "Heartland (Olivewood) Specific Plan amendment, second reading"
+    },
+    {
+      "item": "G.8",
+      "section": "Consent",
+      "title": "Oak Valley SCPGA Specific Plan amendment, second reading"
+    },
+    {
+      "item": "G.9",
+      "section": "Consent",
+      "title": "City Hall renovation construction contingency"
+    },
+    {
+      "item": "G.10",
+      "section": "Consent",
+      "title": "Determination of use for concrete batch plants"
+    },
+    {
+      "item": "G.11",
+      "section": "Consent",
+      "title": "FY 2023–24 fourth-quarter grant report"
+    },
+    {
+      "item": "G.12",
+      "section": "Consent",
+      "title": "FY 2023–24 fourth-quarter purchases and contract awards"
+    },
+    {
+      "item": "H",
+      "section": "Reports",
+      "title": "Youth Council report"
+    },
+    {
+      "item": "I.1",
+      "section": "Public Hearing",
+      "title": "Beaumont Village commercial project applications"
+    },
+    {
+      "item": "I.2",
+      "section": "Public Hearing",
+      "title": "Special-event definitions ordinance"
+    },
+    {
+      "item": "I.3",
+      "section": "Public Hearing",
+      "title": "Delinquent solid waste charges on the tax roll"
+    },
+    {
+      "item": "I.4",
+      "section": "Public Hearing",
+      "title": "Delinquent sewer charges on the tax roll"
+    },
+    {
+      "item": "J.1",
+      "section": "Action",
+      "title": "Fire engine purchase direction for Station 106"
+    },
+    {
+      "item": "J.2",
+      "section": "Action",
+      "title": "Sports Park turf and lighting update (P-04)"
+    },
+    {
+      "item": "J.3",
+      "section": "Action",
+      "title": "City and Transit Corporate Yard design agreement"
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "title": "Citywide street rehabilitation and maintenance (R-36)"
+    },
+    {
+      "item": "J.5",
+      "section": "Action",
+      "title": "FY 2024–25 CAL FIRE wildland protection agreement"
+    },
+    {
+      "item": "J.6",
+      "section": "Action",
+      "title": "June 2024 City Attorney invoices"
+    },
+    {
+      "item": "K",
+      "section": "Reports",
+      "title": "Legislative updates"
+    },
+    {
+      "item": "L",
+      "section": "Reports",
+      "title": "Economic development update"
+    },
+    {
+      "item": "M.1",
+      "section": "Reports",
+      "title": "Treasurer reports"
+    },
+    {
+      "item": "N",
+      "section": "Reports",
+      "title": "City Clerk report"
+    },
+    {
+      "item": "O",
+      "section": "Reports",
+      "title": "City Attorney report"
+    },
+    {
+      "item": "P",
+      "section": "Reports",
+      "title": "City Manager report"
+    },
+    {
+      "item": "Q",
+      "section": "Reports",
+      "title": "Future agenda items"
+    },
+    {
+      "item": "R",
+      "section": "Reports",
+      "title": "Council reports"
+    },
+    {
+      "item": "S",
+      "section": "Reports",
+      "title": "Adjournment"
+    }
+  ],
+  "documents": [
+    {
+      "item": "E.1",
+      "title": "Parks and Recreation Month — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=9",
+      "packet_page_start": 9,
+      "packet_page_end": 25
+    },
+    {
+      "item": "G.1",
+      "title": "Ratification of warrants — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=26",
+      "packet_page_start": 26,
+      "packet_page_end": 92
+    },
+    {
+      "item": "G.2",
+      "title": "Approval of June 18 minutes — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=93",
+      "packet_page_start": 93,
+      "packet_page_end": 103
+    },
+    {
+      "item": "G.3",
+      "title": "Three Rings Ranch Park deed restriction — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=104",
+      "packet_page_start": 104,
+      "packet_page_end": 140
+    },
+    {
+      "item": "G.4",
+      "title": "Declaration of surplus property — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=141",
+      "packet_page_start": 141,
+      "packet_page_end": 143
+    },
+    {
+      "item": "G.5",
+      "title": "Weed abatement charges on the tax roll — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=144",
+      "packet_page_start": 144,
+      "packet_page_end": 151
+    },
+    {
+      "item": "G.6",
+      "title": "Fire Station 106 construction contingency — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=152",
+      "packet_page_start": 152,
+      "packet_page_end": 221
+    },
+    {
+      "item": "G.7",
+      "title": "Heartland (Olivewood) Specific Plan amendment, second reading — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=222",
+      "packet_page_start": 222,
+      "packet_page_end": 506
+    },
+    {
+      "item": "G.8",
+      "title": "Oak Valley SCPGA Specific Plan amendment, second reading — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=507",
+      "packet_page_start": 507,
+      "packet_page_end": 524
+    },
+    {
+      "item": "G.9",
+      "title": "City Hall renovation construction contingency — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=525",
+      "packet_page_start": 525,
+      "packet_page_end": 537
+    },
+    {
+      "item": "G.10",
+      "title": "Determination of use for concrete batch plants — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=538",
+      "packet_page_start": 538,
+      "packet_page_end": 544
+    },
+    {
+      "item": "G.11",
+      "title": "FY 2023–24 fourth-quarter grant report — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=545",
+      "packet_page_start": 545,
+      "packet_page_end": 552
+    },
+    {
+      "item": "G.12",
+      "title": "FY 2023–24 fourth-quarter purchases and contract awards — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=553",
+      "packet_page_start": 553,
+      "packet_page_end": 556
+    },
+    {
+      "item": "I.1",
+      "title": "Beaumont Village commercial project applications — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=557",
+      "packet_page_start": 557,
+      "packet_page_end": 770
+    },
+    {
+      "item": "I.2",
+      "title": "Special-event definitions ordinance — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=771",
+      "packet_page_start": 771,
+      "packet_page_end": 791
+    },
+    {
+      "item": "I.3",
+      "title": "Delinquent solid waste charges on the tax roll — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=792",
+      "packet_page_start": 792,
+      "packet_page_end": 822
+    },
+    {
+      "item": "I.4",
+      "title": "Delinquent sewer charges on the tax roll — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=823",
+      "packet_page_start": 823,
+      "packet_page_end": 834
+    },
+    {
+      "item": "J.1",
+      "title": "Fire engine purchase direction for Station 106 — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=835",
+      "packet_page_start": 835,
+      "packet_page_end": 836
+    },
+    {
+      "item": "J.2",
+      "title": "Sports Park turf and lighting update (P-04) — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=837",
+      "packet_page_start": 837,
+      "packet_page_end": 844
+    },
+    {
+      "item": "J.3",
+      "title": "City and Transit Corporate Yard design agreement — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=845",
+      "packet_page_start": 845,
+      "packet_page_end": 862
+    },
+    {
+      "item": "J.4",
+      "title": "Citywide street rehabilitation and maintenance (R-36) — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=863",
+      "packet_page_start": 863,
+      "packet_page_end": 1190
+    },
+    {
+      "item": "J.5",
+      "title": "FY 2024–25 CAL FIRE wildland protection agreement — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=1191",
+      "packet_page_start": 1191,
+      "packet_page_end": 1212
+    },
+    {
+      "item": "J.6",
+      "title": "June 2024 City Attorney invoices — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=1213",
+      "packet_page_start": 1213,
+      "packet_page_end": 1227
+    },
+    {
+      "item": "M.1",
+      "title": "Treasurer reports — packet materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf#page=1228",
+      "packet_page_start": 1228,
+      "packet_page_end": 1230
+    }
+  ],
+  "audit": {
+    "sourceCoverage": "The eight-page published agenda and item-level packet ranges are preserved in the 1,230-page City packet. Each document button opens the relevant packet page.",
+    "archiveComplete": true
+  }
+}
