@@ -5,12 +5,11 @@ const vm = require('node:vm');
 const read = path => fs.readFileSync(path, 'utf8');
 const outcomes = JSON.parse(read('data/council/2026-10-20-outcomes.json'));
 
-test('next-meeting cards use the official November 17 date, not the canceled November 3 date', () => {
+test('November 17 record uses the official date and the obsolete schedule is not displayed', () => {
   const home = read('docs/index.html');
   const council = read('docs/council-intelligence.html');
-  assert.match(home, /data-next-regular-date="2026-11-17"/);
-  assert.match(home, /briefings\/2026-11-17\.html/);
-  assert.match(council, /Upcoming meeting · Agenda available/);
+  assert.doesNotMatch(home, /data-next-regular-date="2026-11-03"/);
+  assert.doesNotMatch(council, /Upcoming meeting · Agenda available/);
   const november = read('docs/briefings/2026-11-17.html');
   assert.match(november, /Closed session 5:00 PM/);
   assert.match(november, /2026-11-17-sources\.html/);

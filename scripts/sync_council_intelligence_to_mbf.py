@@ -22,6 +22,8 @@ CANONICAL_BASE = "https://beaumontintelligence.com/"
 ROOT_FILES = (
     "council-intelligence.html",
     "council-briefings-2026.html",
+    "council-meeting-sources.html",
+    "council-meeting-sources.js",
     "styles.css",
     "app.js",
     "data.js",

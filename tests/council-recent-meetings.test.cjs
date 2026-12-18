@@ -1,63 +1,46 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
-const crypto = require('node:crypto');
-
-const page = fs.readFileSync('docs/council-intelligence.html', 'utf8');
-const catalog = fs.readFileSync('docs/council-meeting-sources.js', 'utf8');
-const version = crypto.createHash('sha256').update(catalog.replace(/\r\n/g, '\n')).digest('hex').slice(0, 12);
-assert.ok(page.includes('council-meeting-sources.js?v=' + version));
-const script = [...page.matchAll(/<script>([\s\S]*?)<\/script>/g)].find(match => match[1].includes('BI_COUNCIL_MEETING_SOURCES'))[1];
-
-function render(now) {
-  const children = [];
-  const make = tag => ({
-    tag, dataset: {}, children: [], open: false,
-    append(...nodes) { this.children.push(...nodes); },
-    setAttribute() {},
-    remove() { if (children.includes(this)) children.splice(children.indexOf(this), 1); }
-  });
-  const archiveLink = make('div');
-  for (const match of page.matchAll(/<details data-meeting-date="([^"]+)"[^>]*>[\s\S]*?<\/details>/g)) {
-    const card = make('details');
-    card.dataset.meetingDate = match[1];
-    card.original = match[0];
-    children.push(card);
-  }
-  children.push(archiveLink);
-  const section = {
-    querySelector: () => archiveLink,
-    querySelectorAll: () => children.filter(child => child.tag === 'details'),
-    insertBefore(card, before) {
-      assert.equal(before, archiveLink);
-      card.remove();
-      children.splice(children.indexOf(before), 0, card);
-    }
-  };
-  class FixedDate extends Date { constructor(...args) { super(...(args.length ? args : [now])); } }
-  const context = vm.createContext({
-    Date: FixedDate, Intl, window: {},
-    document: { querySelector: () => section, createElement: make }
-  });
-  vm.runInContext(catalog, context);
-  context.window.BI_COUNCIL_MEETING_SOURCES.push({date: '2027-01-19', agenda: 'upcoming.pdf'});
-  vm.runInContext(script, context);
-  return children.filter(child => child.tag === 'details');
-}
-const cards = render('2026-12-17T12:00:00');
-const dates = cards.map(card => card.dataset.meetingDate);
-assert.equal(new Set(dates).size, dates.length, 'No duplicate meeting cards');
+const read = path => fs.readFileSync(path, 'utf8');
+const page = read('docs/council-intelligence.html');
+const catalog = read('docs/council-meeting-sources.js');
+const elements = Object.fromEntries(['#meeting-source-list', '#meeting-source-count', '#minutes-compilations'].map(id => [id, {}]));
+let openedId;
+const linked = {open: false, scrollIntoView() {this.scrolled = true;}};
+elements['#meeting-source-list'].contains = node => node === linked;
+const context = vm.createContext({
+  window: {addEventListener() {}},
+  document: {
+    querySelector: id => elements[id],
+    getElementById: id => {openedId = id; return id === 'meeting-2026-12-01' ? linked : null;}
+  },
+  location: {hash: '#december-1-meeting'},
+  requestAnimationFrame: cb => cb(),
+  Intl
+});
+vm.runInContext(catalog, context);
+const records = context.window.BI_COUNCIL_MEETING_SOURCES;
+for (const script of page.matchAll(/<script>([\s\S]*?)<\/script>/g)) vm.runInContext(script[1], context);
+const rendered = elements['#meeting-source-list'].innerHTML;
+const cards = [...rendered.matchAll(/<details class="briefing-card council-meeting-card" id="meeting-([^"]+)">([\s\S]*?)<\/details>/g)];
+const dates = cards.map(card => card[1]);
+assert.equal(dates.length, new Set(records.map(record => record.date)).size, 'All catalog dates appear exactly once');
 assert.deepEqual(dates, [...dates].sort().reverse(), 'Newest first');
-for (const date of ['2026-01-06', '2026-01-13', '2026-01-20', '2026-02-03', '2026-02-23', '2026-04-28', '2026-05-21', '2026-08-26']) {
-  assert.ok(dates.includes(date), date + ' is listed');
+assert.ok(dates.includes('2026-01-06') && dates.includes('2026-01-13') && dates.includes('2026-01-20'));
+assert.ok(dates.some(date => date.startsWith('2015-')), 'Historical records remain available');
+assert.ok(dates.includes('2026-12-15') && dates.includes('2026-12-01'));
+assert.equal(openedId, 'meeting-2026-12-01', 'Legacy meeting anchor resolves to canonical record');
+assert.ok(linked.open && linked.scrolled);
+assert.doesNotMatch(rendered, /<details[^>]*\bopen\b/);
+assert.doesNotMatch(page, /Last 12 months|Latest Meeting Record|Editorial standards|council-briefings-2026\.html|council-meeting-sources\.html/);
+assert.ok(elements['#minutes-compilations'].innerHTML.includes('minutes compilation'));
+for (const path of ['docs/council-meeting-sources.html','docs/council-briefings-2026.html']) {
+  const redirect = read(path);
+  let destination;
+  const script = redirect.match(/<script>([\s\S]*?)<\/script>/)[1];
+  vm.runInNewContext(script, {location: {search: '?source=archive', hash: '#meeting-2025-08-26',replace: url => destination = url}});
+  assert.equal(destination, 'council-intelligence.html?source=archive#meeting-2025-08-26');
+  assert.doesNotMatch(redirect, /id="meeting-source-list"/);
 }
-assert.ok(!dates.includes('2025-12-16') && !dates.includes('2027-01-19'));
-assert.ok(cards.every(card => !card.open));
-assert.ok(cards.find(card => card.dataset.meetingDate === '2026-12-15').original.includes('Golden Triangle'));
-const summaryLink = date => cards.find(card => card.dataset.meetingDate === date).children[0].children[1];
-assert.equal(summaryLink('2026-01-20').href, 'briefings/2026-01-20-sources.html');
-assert.match(summaryLink('2026-01-06').href, /^documents\/viewer\.html\?url=/);
-assert.equal(summaryLink('2026-01-06').textContent, 'Agenda PDF');
-assert.ok(render('2026-12-16T12:00:00').some(card => card.dataset.meetingDate === '2025-12-16'), 'Cutoff date is inclusive');
-assert.ok(!render('2027-01-07T12:00:00').some(card => card.dataset.meetingDate === '2026-01-06'), 'Rolling date window advances');
-console.log('Recent meetings include all archived dates, preserve curated cards, and use the inclusive rolling 12-month cutoff.');
+assert.doesNotMatch(read('docs/index.html'), /Latest completed meeting ·|council-briefings-2026\.html|council-intelligence\.html#upcoming-meeting/);
+console.log('Unified Council Intelligence renders ' + dates.length + ' meetings and preserves legacy URLs and meeting links.');

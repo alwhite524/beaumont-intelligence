@@ -15,7 +15,7 @@
 
   const isCouncilRecord = /\/(?:briefings|transcripts)\//.test(current.pathname);
   const fallback = agenda
-    ? new URL('council-meeting-sources.html#meeting-' + agenda[1], home)
+    ? new URL('council-intelligence.html#meeting-' + agenda[1], home)
     : isCouncilRecord ? new URL('council-intelligence.html', home) : home;
   const bar = document.createElement('div');
   bar.className = 'wrap site-back';

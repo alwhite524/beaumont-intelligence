@@ -175,6 +175,6 @@
     .catch(error => {
       console.error(error);
       latest.textContent = 'Warrant data is temporarily unavailable.';
-      status.append('Open ', link('council-meeting-sources.html', 'Council meeting records'), ' to review the original packets.');
+      status.append('Open ', link('council-intelligence.html', 'Council meeting records'), ' to review the original packets.');
     });
 })();
