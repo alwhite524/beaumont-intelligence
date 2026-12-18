@@ -152,6 +152,14 @@ def main() -> None:
     if replacements != 1:
         raise ValueError('Expected one meeting catalog script reference')
     page.write_text(html, encoding='utf-8', newline='\n')
+    landing = DOCS / 'council-intelligence.html'
+    landing_html, replacements = re.subn(
+        r'council-meeting-sources\.js(?:\?v=[^"\s]*)?',
+        f'council-meeting-sources.js?v={version}', landing.read_text(encoding='utf-8'),
+    )
+    if replacements != 1:
+        raise ValueError('Expected one meeting catalog script reference on Council Intelligence')
+    landing.write_text(landing_html, encoding='utf-8', newline='\n')
     library = DOCS / 'documents/index.html'
     library_html = re.sub(
         r'\.\./council-meeting-sources\.js(?:\?v=[^"\s]*)?',

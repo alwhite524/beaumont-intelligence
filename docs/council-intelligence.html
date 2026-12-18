@@ -134,12 +134,84 @@
 
 
 <div class="status-actions"><a class="btn secondary" href="council-meeting-sources.html">Meeting videos and agenda packets</a></div>
+<script src="council-meeting-sources.js?v=cf55232ab0f8"></script>
 <script>
 (() => {
+  const section = document.querySelector("#past-briefings .wrap");
+  const archiveLink = section.querySelector(":scope > .status-actions");
+  const cards = [...section.querySelectorAll(".council-meeting-card[data-meeting-date]")];
+  // Use local calendar dates, not time-of-day, so the entire cutoff date is included.
   const today = new Date();
-  const cutoff = new Date(today.getFullYear() - 1, today.getMonth(), today.getDate());
-  for (const card of document.querySelectorAll("#past-briefings .council-meeting-card[data-meeting-date]")) {
-    if (new Date(card.dataset.meetingDate + "T00:00:00") < cutoff) card.remove();
+  const dateKey = date => `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
+  const todayKey = dateKey(today);
+  const cutoff = dateKey(new Date(today.getFullYear() - 1, today.getMonth(), Math.min(today.getDate(), new Date(today.getFullYear() - 1, today.getMonth() + 1, 0).getDate())));
+  const byDate = new Map();
+  for (const card of cards) {
+    const date = card.dataset.meetingDate;
+    if (date < cutoff || date > todayKey || byDate.has(date)) card.remove();
+    else byDate.set(date, card);
+  }
+
+  // A briefing card may not yet exist for every archived meeting. Supplement
+  // the curated cards from the same source catalog used by the full archive.
+  const formatDate = date => new Intl.DateTimeFormat("en-US", {
+    year: "numeric", month: "long", day: "numeric", timeZone: "UTC"
+  }).format(new Date(date + "T00:00:00Z"));
+  const viewerUrl = (url, title) => `documents/viewer.html?url=${encodeURIComponent(url)}&title=${encodeURIComponent(title)}`;
+  const element = (tag, className, label) => {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (label) el.textContent = label;
+    return el;
+  };
+  const link = (href, label, className = "btn secondary") => {
+    const el = element("a", className, label);
+    el.href = href;
+    return el;
+  };
+  const warrantDates = new Set(["2026-01-20", "2026-02-03"]);
+  for (const record of window.BI_COUNCIL_MEETING_SOURCES || []) {
+    const date = record.date;
+    if (date < cutoff || date > todayKey || byDate.has(date)) continue;
+    // An agenda alone for today's meeting is not a completed meeting.
+    if (date === todayKey && !record.minutes && !record.transcript) continue;
+    const workshop = record.videoScope === "workshop" || /workshop/i.test(record.transcript || "") ||
+      (record.documents || []).some(doc => /workshop/i.test(doc.title));
+    const title = formatDate(date) + (workshop ? " City Council Workshop" : " City Council Meeting");
+    const card = element("details", "briefing-card council-meeting-card");
+    card.dataset.meetingDate = date;
+    card.id = "meeting-" + date;
+    const summary = element("summary");
+    const heading = element("span");
+    heading.append(element("strong", "", title));
+    summary.append(heading);
+    if (record.interactiveAgenda) {
+      summary.append(link(record.interactiveAgenda, "Interactive agenda", "btn small ghost-light meeting-agenda-action"));
+    } else if (record.agenda || record.packet) {
+      const label = record.packet ? "Agenda packet PDF" : "Agenda PDF";
+      summary.append(link(viewerUrl(record.packet || record.agenda, title + " " + label), label, "btn small ghost-light meeting-agenda-action"));
+    }
+    const toggle = element("i");
+    toggle.setAttribute("aria-hidden", "true");
+    summary.append(toggle);
+    const body = element("div", "briefing-card-body");
+    body.append(element("p", "", "Available meeting records"));
+    const actions = element("div", "status-actions");
+    if (record.briefing) actions.append(link(record.briefing, "View the briefing"));
+    if (warrantDates.has(date)) actions.append(link("warrants.html?meeting=" + date + "#warrant-items", "Warrants", "btn"));
+    if (record.packet && record.interactiveAgenda) actions.append(link(viewerUrl(record.packet, title + " agenda packet"), "Agenda packet PDF"));
+    if (record.agenda && record.interactiveAgenda && !record.packet) actions.append(link(viewerUrl(record.agenda, title + " agenda"), "Agenda PDF"));
+    if (record.minutes) actions.append(link(viewerUrl(record.minutes, title + " minutes"), "Minutes PDF"));
+    if (record.transcript) actions.append(link(record.transcript, "Search transcript"));
+    if (record.video) actions.append(link(record.video, workshop ? "Watch workshop" : "Watch meeting"));
+    actions.append(link("council-meeting-sources.html#meeting-" + date, "All meeting sources"));
+    body.append(actions);
+    card.append(summary, body);
+    byDate.set(date, card);
+  }
+  // Reinsert in chronological order, preserving all existing card content and collapse state.
+  for (const [, card] of [...byDate].sort(([a], [b]) => b.localeCompare(a))) {
+    section.insertBefore(card, archiveLink);
   }
 })();
 </script>
