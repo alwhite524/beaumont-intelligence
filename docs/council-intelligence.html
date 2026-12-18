@@ -8,7 +8,15 @@
   <meta name="theme-color" content="#0b3567">
   <link href="favicon.png" rel="icon" type="image/png">
   <link href="styles.css?v=20261206-council-navigation" rel="stylesheet">
-  <style>.meeting-source-list .council-meeting-card { scroll-margin-top: 8rem; }</style>
+  <style>
+    .meeting-source-list .council-meeting-card, .meeting-source-list summary[id^="year-"] { scroll-margin-top: 8rem; }
+    .meeting-year-jump { margin: 0 0 24px; }
+    .meeting-year-jump strong { display: block; margin-bottom: 8px; color: var(--navy); }
+    .meeting-year-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .meeting-year-link { display: inline-flex; align-items: center; justify-content: center; min-width: 58px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); color: var(--navy); font-weight: 800; text-decoration: none; }
+    .meeting-year-link:hover { background: var(--blue); color: white; }
+    .meeting-year-link:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+  </style>
 </head>
 <body data-page="council-intelligence">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -23,6 +31,10 @@
     <section class="ci-hero"><div class="wrap narrow"><h1>Council Intelligence</h1></div></section>
     <section class="section compact" id="past-briefings"><div class="wrap">
       <div class="section-heading"><h2>City Council meetings</h2><p id="meeting-source-count" aria-live="polite"></p></div>
+      <nav class="meeting-year-jump" aria-label="Jump to meeting year">
+        <strong>Jump to year</strong>
+        <div class="meeting-year-links" id="meeting-year-links"></div>
+      </nav>
       <div class="meeting-source-list" id="meeting-source-list"></div>
     </div></section>
 <section class="section compact"><div class="wrap"><details class="briefing-card council-meeting-card"><summary><span><strong>Historical minutes compilations (2015–2019)</strong></span><i aria-hidden="true"></i></summary><div class="briefing-card-body"><div class="status-actions" id="minutes-compilations"></div></div></details></div></section>
@@ -35,19 +47,37 @@
       const warrantDates = new Set(["2015-03-03", "2015-09-15", "2025-09-02", "2025-09-16", "2025-10-07", "2025-10-21", "2025-11-04", "2025-11-18", "2025-12-02", "2025-12-16", "2026-01-20", "2026-02-03", "2026-03-17", "2026-04-21", "2026-06-02", "2026-06-16", "2026-07-21", "2026-08-04", "2026-08-18", "2026-09-01", "2026-10-06", "2026-10-20", "2026-12-01"]);
       const list = document.querySelector('#meeting-source-list');
       const count = document.querySelector('#meeting-source-count');
+      // Records are newest-first: the first available date for each year is its jump target.
+      const newestByYear = new Map();
+      for (const record of records) {
+        const year = record.date.slice(0, 4);
+        if (!newestByYear.has(year)) newestByYear.set(year, record.date);
+      }
       const formatDate = value => new Intl.DateTimeFormat('en-US', {year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(new Date(`${value}T00:00:00Z`));
+      const yearLinks = document.querySelector('#meeting-year-links');
+      if (yearLinks) yearLinks.innerHTML = [...newestByYear].map(([year, date]) =>
+        `<a class="meeting-year-link" href="#year-${year}" title="Jump to ${formatDate(date)}">${year}</a>`
+      ).join('');
       const viewerUrl = (value, title = 'City Council agenda packet') => `documents/viewer.html?url=${encodeURIComponent(value)}&title=${encodeURIComponent(title)}`;
       count.textContent = `${records.length} meetings with collected videos, agendas, packets, or minutes.`;
       list.innerHTML = records.map(record => {
         const agendaPath = record.interactiveAgenda;
+        const year = record.date.slice(0, 4);
+        const yearAnchor = newestByYear.get(year) === record.date ? ` id="year-${year}"` : '';
         const workshop = record.videoScope === 'workshop' || /workshop/i.test(record.transcript || '') || (record.documents || []).some(doc => /workshop/i.test(doc.title));
         const transcriptLink = record.transcript ? `<a class="btn small secondary" href="${record.transcript}">${workshop ? 'Read workshop transcript' : 'Read transcript'} →</a>` : '';
         const interactiveAgenda = agendaPath ? `<a class="btn small secondary" href="${agendaPath}">Interactive agenda →</a>` : '';
-        return `<details class="briefing-card council-meeting-card" id="meeting-${record.date}"><summary><span><strong>${formatDate(record.date)}${workshop ? ' · Workshop' : ''}</strong></span><i aria-hidden="true"></i></summary><div class="briefing-card-body meeting-source-details"><div class="meeting-source-status"><span class="${record.video ? 'available' : 'unavailable'}">${record.video ? (workshop ? 'Workshop video available' : 'Video available') : 'Video not collected'}</span><span class="${record.packet || record.agenda ? 'available' : 'unavailable'}">${record.packet ? 'Agenda packet available' : record.agenda ? 'Agenda available (not a full packet)' : 'Agenda packet not collected'}</span></div><div class="meeting-source-actions">${record.briefing ? `<a class="btn small secondary" href="${record.briefing}">View the briefing</a>` : ''}${interactiveAgenda}${record.video ? `<a class="btn small" href="${record.video}" target="_blank" rel="noopener">${workshop ? 'Workshop video' : 'Full YouTube video'} ↗</a>` : ''}${warrantDates.has(record.date) ? `<a class="btn small secondary" href="warrants.html?meeting=${record.date}#warrant-items">Review warrants</a>` : ''}${transcriptLink}${record.packet ? `<a class="btn small secondary" href="${viewerUrl(record.packet)}">Agenda packet PDF →</a>` : ''}${!record.packet && record.agenda ? `<a class="btn small secondary" href="${viewerUrl(record.agenda, 'City Council agenda')}">Agenda PDF →</a>` : ''}${record.minutes ? `<a class="btn small secondary" href="${viewerUrl(record.minutes, 'City Council minutes')}">Minutes PDF →</a>` : ''}${(record.documents || []).map(doc => `<a class="btn small secondary" href="${viewerUrl(doc.url, doc.title)}">${doc.title} →</a>`).join('')}</div></div></details>`;
+        return `<details class="briefing-card council-meeting-card" id="meeting-${record.date}"><summary${yearAnchor}><span><strong>${formatDate(record.date)}${workshop ? ' · Workshop' : ''}</strong></span><i aria-hidden="true"></i></summary><div class="briefing-card-body meeting-source-details"><div class="meeting-source-status"><span class="${record.video ? 'available' : 'unavailable'}">${record.video ? (workshop ? 'Workshop video available' : 'Video available') : 'Video not collected'}</span><span class="${record.packet || record.agenda ? 'available' : 'unavailable'}">${record.packet ? 'Agenda packet available' : record.agenda ? 'Agenda available (not a full packet)' : 'Agenda packet not collected'}</span></div><div class="meeting-source-actions">${record.briefing ? `<a class="btn small secondary" href="${record.briefing}">View the briefing</a>` : ''}${interactiveAgenda}${record.video ? `<a class="btn small" href="${record.video}" target="_blank" rel="noopener">${workshop ? 'Workshop video' : 'Full YouTube video'} ↗</a>` : ''}${warrantDates.has(record.date) ? `<a class="btn small secondary" href="warrants.html?meeting=${record.date}#warrant-items">Review warrants</a>` : ''}${transcriptLink}${record.packet ? `<a class="btn small secondary" href="${viewerUrl(record.packet)}">Agenda packet PDF →</a>` : ''}${!record.packet && record.agenda ? `<a class="btn small secondary" href="${viewerUrl(record.agenda, 'City Council agenda')}">Agenda PDF →</a>` : ''}${record.minutes ? `<a class="btn small secondary" href="${viewerUrl(record.minutes, 'City Council minutes')}">Minutes PDF →</a>` : ''}${(record.documents || []).map(doc => `<a class="btn small secondary" href="${viewerUrl(doc.url, doc.title)}">${doc.title} →</a>`).join('')}</div></div></details>`;
       }).join('');
       const openLinkedMeeting = () => {
         // Preserve legacy links to the former recent-meetings page.
         const hash = location.hash.slice(1);
+        const year = /^year-(\d{4})$/.exec(hash)?.[1];
+        if (year && newestByYear.has(year)) {
+          const target = document.getElementById('meeting-' + newestByYear.get(year));
+          if (target && list.contains(target)) requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
+          return; // A year jump changes position only; keep all meeting cards as they are.
+        }
         const legacy = /^(january|february|march|april|may|june|july|august|september|october|november|december)-(\d{1,2})-meeting$/.exec(hash);
         const months = ["january","february","march","april","may","june","july","august","september","october","november","december"];
         const id = legacy ? "meeting-2026-" + String(months.indexOf(legacy[1]) + 1).padStart(2, "0") + "-" + legacy[2].padStart(2, "0") : hash;
