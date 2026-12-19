@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Council Minutes | Beaumont Intelligence</title>
+  <meta name="description" content="Browse archived City of Beaumont Council minutes and annual compilations.">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="styles.css?v=20261206-council-navigation">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="app-header"><div class="wrap header-row">
+    <a aria-label="Beaumont Intelligence home" class="brand" href="index.html">
+      <img class="brand-logo" src="mbf-logo.png" alt="">
+      <span class="brand-copy"><strong><span class="red">BEAUMONT</span> <span class="blue">INTELLIGENCE</span></strong><small>Council Minutes</small></span>
+    </a>
+    <button aria-controls="primary-nav" aria-expanded="false" class="menu-button" id="menu-button">Menu</button>
+    <nav aria-label="Primary navigation" class="primary-nav" id="primary-nav">
+      <a href="index.html">Home</a><a href="council-intelligence.html">Council Intelligence</a><a href="intelligence-centers.html">Intelligence Centers</a><a href="documents/index.html">Research Library</a><a href="about.html">About</a>
+    </nav>
+  </div></header>
+  <div class="breadcrumb-strip"><div class="wrap">
+    <nav aria-label="Breadcrumb" class="breadcrumbs">
+      <a href="index.html">Home</a><span aria-hidden="true">›</span><a href="council-intelligence.html">Council Intelligence</a><span aria-hidden="true">›</span><span aria-current="page">Council Minutes</span>
+    </nav>
+  </div></div>
+  <main id="main">
+    <section class="ci-hero"><div class="wrap narrow"><h1>Council Minutes</h1></div></section>
+    <section class="section compact" aria-labelledby="compilation-heading"><div class="wrap narrow">
+      <h2 id="compilation-heading">Historical minutes compilations</h2>
+      <ul id="minutes-compilations"></ul>
+    </div></section>
+  </main>
+  <script src="council-meeting-sources.js?v=70104515eb03"></script>
+  <script>
+    const compilations = [...(window.BI_COUNCIL_MINUTES_COMPILATIONS || [])]
+      .sort((a, b) => b.year.localeCompare(a.year));
+    const list = document.querySelector('#minutes-compilations');
+    for (const { year, url } of compilations) {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      const title = `${year} Council minutes compilation`;
+      const query = new URLSearchParams({ url, title, returnUrl: '../council-minutes.html', returnLabel: 'Back to Council Minutes' });
+      link.className = 'text-link';
+      link.href = `documents/viewer.html?${query}`;
+      link.textContent = title;
+      item.append(link);
+      list.append(item);
+    }
+  </script>
+  <script src="app.js?v=20261206-council-navigation"></script>
+</body>
+</html>
