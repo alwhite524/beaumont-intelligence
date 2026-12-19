@@ -1,0 +1,418 @@
+{
+  "date": "2015-11-03",
+  "meetingStatus": "held",
+  "agendaUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=1",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf",
+  "agendaPageCount": 7,
+  "packetPages": 767,
+  "items": [
+    {
+      "item": "1",
+      "title": "Public comment",
+      "id": "item-1",
+      "section": "Presentation"
+    },
+    {
+      "item": "2",
+      "title": "Council reports",
+      "id": "item-2",
+      "section": "Reports"
+    },
+    {
+      "item": "3",
+      "title": "City Treasurer report",
+      "id": "item-3",
+      "section": "Reports"
+    },
+    {
+      "item": "4.A",
+      "title": "September 2015 Interim Financial Report",
+      "id": "item-4-a",
+      "section": "Action"
+    },
+    {
+      "item": "4.B",
+      "title": "Budget amendment: part-time public safety dispatcher",
+      "id": "item-4-b",
+      "section": "Action"
+    },
+    {
+      "item": "4.C",
+      "title": "Urban Futures contract amendment: independent accounting and fund reconciliation",
+      "id": "item-4-c",
+      "section": "Action"
+    },
+    {
+      "item": "4.D",
+      "title": "Interim Staffing Services",
+      "id": "item-4-d",
+      "section": "Action"
+    },
+    {
+      "item": "4.E",
+      "title": "Quiet Zones",
+      "id": "item-4-e",
+      "section": "Action"
+    },
+    {
+      "item": "4.F",
+      "title": "Interwest Consulting Contract Amendment",
+      "id": "item-4-f",
+      "section": "Action"
+    },
+    {
+      "item": "4.G",
+      "title": "Fire Engine Use Agreement",
+      "id": "item-4-g",
+      "section": "Action"
+    },
+    {
+      "item": "4.H",
+      "title": "IT Service and Support Contract",
+      "id": "item-4-h",
+      "section": "Action"
+    },
+    {
+      "item": "4.I",
+      "title": "Volunteer Appreciation Awards Sponsorship",
+      "id": "item-4-i",
+      "section": "Action"
+    },
+    {
+      "item": "4.J",
+      "title": "Wildermuth Environmental Project Update",
+      "id": "item-4-j",
+      "section": "Action"
+    },
+    {
+      "item": "5.A.1",
+      "title": "Future agenda items",
+      "id": "item-5-a-1",
+      "section": "Reports"
+    },
+    {
+      "item": "5.A.2",
+      "title": "Sales Tax Update",
+      "id": "item-5-a-2",
+      "section": "Reports"
+    },
+    {
+      "item": "5.A.3",
+      "title": "Yearly Permit Information",
+      "id": "item-5-a-3",
+      "section": "Reports"
+    },
+    {
+      "item": "5.A.4",
+      "title": "Potrero Interchange Workshop — set date",
+      "id": "item-5-a-4",
+      "section": "Reports"
+    },
+    {
+      "item": "5.B.1",
+      "title": "Community Outlook",
+      "id": "item-5-b-1",
+      "section": "Reports"
+    },
+    {
+      "item": "6",
+      "title": "City Clerk report",
+      "id": "item-6",
+      "section": "Reports"
+    },
+    {
+      "item": "7",
+      "title": "City Attorney report",
+      "id": "item-7",
+      "section": "Reports"
+    },
+    {
+      "item": "8.A",
+      "title": "Read ordinances and resolutions by title; publish by summary",
+      "id": "item-8-a",
+      "section": "Consent"
+    },
+    {
+      "item": "8.B",
+      "title": "Warrants November 3, 2015",
+      "id": "item-8-b",
+      "section": "Consent"
+    },
+    {
+      "item": "8.C",
+      "title": "Pump Repair Purchase Ratification",
+      "id": "item-8-c",
+      "section": "Consent"
+    },
+    {
+      "item": "8.D",
+      "title": "Terminate PASIS Joint Powers Authority",
+      "id": "item-8-d",
+      "section": "Consent"
+    },
+    {
+      "item": "8.E",
+      "title": "TPM 36426 Extension",
+      "id": "item-8-e",
+      "section": "Consent"
+    },
+    {
+      "item": "8.F",
+      "title": "TTM 29267 Extension",
+      "id": "item-8-f",
+      "section": "Consent"
+    },
+    {
+      "item": "8.G",
+      "title": "CDBG Supplemental Agreement",
+      "id": "item-8-g",
+      "section": "Consent"
+    },
+    {
+      "item": "8.H",
+      "title": "Sustainable Beaumont Climate Action Plan",
+      "id": "item-8-h",
+      "section": "Consent"
+    },
+    {
+      "item": "8.I",
+      "title": "CV Communities Tolling Agreement Update",
+      "id": "item-8-i",
+      "section": "Consent"
+    },
+    {
+      "item": "8.J",
+      "title": "New job descriptions and salary comparison chart",
+      "id": "item-8-j",
+      "section": "Consent"
+    },
+    {
+      "item": "8.K",
+      "title": "Engine 20 Funding Cooperative Agreement",
+      "id": "item-8-k",
+      "section": "Consent"
+    },
+    {
+      "item": "CS.A",
+      "title": "Anticipated litigation: one potential case",
+      "id": "item-cs-a",
+      "section": "Closed Session"
+    },
+    {
+      "item": "CS.B",
+      "title": "WRCOG v. City of Beaumont — RIC 536164 (appeal filed)",
+      "id": "wrcog",
+      "section": "Closed Session"
+    },
+    {
+      "item": "CS.C",
+      "title": "Potential litigation against third parties: four potential cases",
+      "id": "item-cs-c",
+      "section": "Closed Session"
+    },
+    {
+      "item": "CS.D",
+      "title": "Liability claim: Andy George vehicle accident",
+      "id": "item-cs-d",
+      "section": "Closed Session"
+    },
+    {
+      "item": "CS.E",
+      "title": "Workers compensation claim",
+      "id": "item-cs-e",
+      "section": "Closed Session"
+    },
+    {
+      "item": "CS.F",
+      "title": "Acting City Manager evaluation",
+      "id": "item-cs-f",
+      "section": "Closed Session"
+    },
+    {
+      "item": "CS.G",
+      "title": "Interim City Attorney evaluation",
+      "id": "item-cs-g",
+      "section": "Closed Session"
+    },
+    {
+      "item": "Opening",
+      "title": "Roll call, pledge, invocation, public report-out and recognitions",
+      "id": "item-opening",
+      "section": "Presentation"
+    }
+  ],
+  "documents": [
+    {
+      "item": "4.A",
+      "title": "September 2015 Interim Financial Report",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=8",
+      "packet_page_start": 8,
+      "packet_page_end": 45
+    },
+    {
+      "item": "4.B",
+      "title": "Budget amendment: part-time public safety dispatcher",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=46",
+      "packet_page_start": 46,
+      "packet_page_end": 47
+    },
+    {
+      "item": "4.C",
+      "title": "Urban Futures contract amendment: independent accounting and fund reconciliation",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=48",
+      "packet_page_start": 48,
+      "packet_page_end": 79
+    },
+    {
+      "item": "4.D",
+      "title": "Interim Staffing Services",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=80",
+      "packet_page_start": 80,
+      "packet_page_end": 89
+    },
+    {
+      "item": "4.E",
+      "title": "Quiet Zones",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=90",
+      "packet_page_start": 90,
+      "packet_page_end": 120
+    },
+    {
+      "item": "4.F",
+      "title": "Interwest contract amendment (66-page version)",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=121",
+      "packet_page_start": 121,
+      "packet_page_end": 186
+    },
+    {
+      "item": "4.F",
+      "title": "Interwest contract amendment (67-page version)",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=187",
+      "packet_page_start": 187,
+      "packet_page_end": 253
+    },
+    {
+      "item": "4.G",
+      "title": "Fire Engine Use Agreement",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=254",
+      "packet_page_start": 254,
+      "packet_page_end": 255
+    },
+    {
+      "item": "4.H",
+      "title": "IT Service and Support Contract",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=256",
+      "packet_page_start": 256,
+      "packet_page_end": 475
+    },
+    {
+      "item": "4.I",
+      "title": "Volunteer Appreciation Awards Sponsorship",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=476",
+      "packet_page_start": 476,
+      "packet_page_end": 478
+    },
+    {
+      "item": "4.J",
+      "title": "Wildermuth Environmental Project Update",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=479",
+      "packet_page_start": 479,
+      "packet_page_end": 591
+    },
+    {
+      "item": "5.A.2",
+      "title": "Sales Tax Update",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=592",
+      "packet_page_start": 592,
+      "packet_page_end": 593
+    },
+    {
+      "item": "5.A.3",
+      "title": "Yearly Permit Information",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=594",
+      "packet_page_start": 594,
+      "packet_page_end": 594
+    },
+    {
+      "item": "5.B.1",
+      "title": "Community Outlook",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=595",
+      "packet_page_start": 595,
+      "packet_page_end": 596
+    },
+    {
+      "item": "8.B",
+      "title": "Warrants November 3, 2015",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=597",
+      "packet_page_start": 597,
+      "packet_page_end": 601
+    },
+    {
+      "item": "8.C",
+      "title": "Pump Repair Purchase Ratification",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=602",
+      "packet_page_start": 602,
+      "packet_page_end": 605
+    },
+    {
+      "item": "8.D",
+      "title": "Terminate PASIS Joint Powers Authority",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=606",
+      "packet_page_start": 606,
+      "packet_page_end": 607
+    },
+    {
+      "item": "8.E",
+      "title": "TPM 36426 Extension",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=608",
+      "packet_page_start": 608,
+      "packet_page_end": 610
+    },
+    {
+      "item": "8.F",
+      "title": "TTM 29267 Extension",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=611",
+      "packet_page_start": 611,
+      "packet_page_end": 614
+    },
+    {
+      "item": "8.G",
+      "title": "CDBG Supplemental Agreement",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=615",
+      "packet_page_start": 615,
+      "packet_page_end": 653
+    },
+    {
+      "item": "8.H",
+      "title": "Sustainable Beaumont Climate Action Plan",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=654",
+      "packet_page_start": 654,
+      "packet_page_end": 756
+    },
+    {
+      "item": "8.I",
+      "title": "CV Communities Tolling Agreement Update",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=757",
+      "packet_page_start": 757,
+      "packet_page_end": 757
+    },
+    {
+      "item": "8.K",
+      "title": "Engine 20 Funding Cooperative Agreement",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=758",
+      "packet_page_start": 758,
+      "packet_page_end": 764
+    },
+    {
+      "item": "1",
+      "title": "Public comment handout regarding taxes",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf#page=765",
+      "packet_page_start": 765,
+      "packet_page_end": 767
+    }
+  ],
+  "audit": {
+    "sourceCoverage": "This archive file combines the published agenda and the supplied supporting documents. It includes both Interwest versions and one copy of the public comment handout. No separate supporting PDF was supplied for items 8.A and 8.J.",
+    "archiveComplete": true
+  }
+}

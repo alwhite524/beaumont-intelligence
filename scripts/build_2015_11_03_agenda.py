@@ -9,6 +9,10 @@ DATA = ROOT / 'data/council/2015-11-03.json'
 DOCS = ROOT / 'docs'
 
 def main():
+    if (DATA.parent / '2015-11-03-agenda.json').exists():
+        from build_2025_spring_agendas import build
+        build(['2015-11-03'])
+        return
     data = json.loads(DATA.read_text(encoding='utf-8'))
     sections = []
     for section in ['Closed Session', 'Opening and Reports', 'Action', 'Additional Records', 'Consent']:

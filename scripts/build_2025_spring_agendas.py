@@ -65,7 +65,7 @@ def build_page(date, source_namespace='BI_SPRING'):
         rows=[]
         for item in items:
             if item['section']!=section:continue
-            key=item['item'];title=item['title'];anchor='item-'+key.lower().replace('.','-')
+            key=item['item'];title=item['title'];anchor=escape(item.get('id') or 'item-'+key.lower().replace('.','-'),quote=True)
             docs=[d for d in packet['documents'] if d['item']==key]
             body=''
             if item.get('description'):body+='<p><strong>Published agenda description:</strong> '+escape(item['description'])+'</p>'
@@ -120,6 +120,7 @@ def build_page(date, source_namespace='BI_SPRING'):
     elif date=='2025-03-18':nav='YouTube advertises automatic English captions, but a usable caption track was not retrieved. '+nav
     elif workshop:nav='The available recording and transcript cover the joint Planning Commission workshop. The official minutes document the closed and regular session agenda below.'
     elif not video:nav='A meeting recording is unavailable for this date.'
+    nav=(review or {}).get('timestampBasis') or nav
     recording=''
     if video:
         vid=video.split('v=')[1]
