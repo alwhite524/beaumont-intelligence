@@ -225,5 +225,6 @@
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-12-01/2015-12-01-city-council-agenda-package.pdf",
   "documentsSource": "data/council/2015-12-01-agenda.json",
   "transcriptStatus": "supplied",
-  "timestampBasis": "Offsets use the supplied transcript. The consent calendar shares one timestamp. Item 9.d has its own timestamp because Council pulled it for separate discussion."
+  "timestampBasis": "Offsets use the supplied transcript. The consent calendar shares one timestamp. Item 9.d has its own timestamp because Council pulled it for separate discussion.",
+  "timestampLinksOnly": true
 }

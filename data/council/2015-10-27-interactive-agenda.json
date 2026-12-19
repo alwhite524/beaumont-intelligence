@@ -154,5 +154,6 @@
   ],
   "sourceCoverage": "This archive file assembles the six-page City Council agenda and the 16 supplied PDFs, including a separate Successor Agency agenda and a resident handout. Outcomes are drawn from the City’s 2015 minutes compilation. Recorded decisions are cited to the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf",
-  "documentsSource": "data/council/2015-10-27-agenda.json"
+  "documentsSource": "data/council/2015-10-27-agenda.json",
+  "timestampLinksOnly": true
 }

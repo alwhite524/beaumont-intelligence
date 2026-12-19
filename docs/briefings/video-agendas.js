@@ -12,6 +12,7 @@
     document.querySelector('#agenda-empty').hidden=visible!==0;
   }
   document.addEventListener('click',event=>{
+    if(!dialog)return;
     const button=event.target.closest('[data-minutes-page]')||event.target.closest('[data-document-url]');if(!button)return;
     title.textContent=button.dataset.title;
     const source=button.dataset.documentUrl||config.minutesUrl;
@@ -22,8 +23,8 @@
     frame.src=destination;
     dialog.showModal();
   });
-  document.querySelector('#viewer-close').addEventListener('click',()=>dialog.close());
-  dialog.addEventListener('close',()=>{frame.src='about:blank';});
+  document.querySelector('#viewer-close')?.addEventListener('click',()=>dialog.close());
+  dialog?.addEventListener('close',()=>{frame.src='about:blank';});
   function revealHash(){const row=document.getElementById(location.hash.slice(1));if(row?.matches('.agenda-record')){search.value='';filter.value='all';render();row.open=true;row.scrollIntoView();}}
   search.addEventListener('input',render);filter.addEventListener('change',render);window.addEventListener('hashchange',revealHash);
   render();revealHash();

@@ -58,6 +58,7 @@ def build_page(date, source_namespace='BI_SPRING'):
     if not video and 'videoUrl' not in (review or {}) and transcript.exists():
         match=re.search(r'https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]+',transcript.read_text(encoding='utf-8')[:1500])
         if match:video=match[0]
+    timestamp_links_only=(review or {}).get('timestampLinksOnly',False)
     groups=[]
     consent_time=next((item.get('timestampSeconds') for item in items
                        if item['section']=='Consent' and item['title'].casefold()=='consent calendar'),None)
@@ -72,7 +73,8 @@ def build_page(date, source_namespace='BI_SPRING'):
             if item.get('recommendation'):body+='<p><strong>Published recommendation:</strong> '+escape(item['recommendation'])+'</p>'
             if item.get('outcome'):
                 body+='<p><strong>Minutes record:</strong> '+escape(item['outcome'])+'</p><p class="source-note">Official minutes · PDF page '+str(item['page'])+'.</p>'
-                body+=f'<button class="btn small secondary" data-minutes-page="{item["page"]}" data-title="{escape(label+" minutes · "+key,quote=True)}">View minutes page {item["page"]}</button>'
+                if not timestamp_links_only:
+                    body+=f'<button class="btn small secondary" data-minutes-page="{item["page"]}" data-title="{escape(label+" minutes · "+key,quote=True)}">View minutes page {item["page"]}</button>'
             elif minutes_url:
                 body+='<p class="source-note">See the official minutes for this entry.</p>'
             timestamp=item.get('timestampSeconds')
@@ -83,12 +85,12 @@ def build_page(date, source_namespace='BI_SPRING'):
                 minutes, seconds=divmod(remainder,60)
                 href=escape(f'{video}&t={timestamp}s',quote=True)
                 body+=f'<p><a class="text-link" href="{href}" target="_blank" rel="noopener">Watch at {hours}:{minutes:02d}:{seconds:02d} ↗</a></p>'
-            if docs:
+            if docs and not timestamp_links_only:
                 body+=f'<h3>Staff reports and attachments ({len(docs)})</h3><div class="packet-documents">'
                 for d in docs:
                     body+=f'<article class="packet-document"><div><strong>{escape(d["title"])}</strong><p class="source-note">Packet pages {d["packet_page_start"]}–{d["packet_page_end"]}</p></div><button class="btn small" data-document-url="{escape(d["archiveUrl"],quote=True)}" data-title="{escape(d["title"],quote=True)}">View document</button></article>'
                 body+='</div>'
-            else:body+='<p class="source-note">No supporting material is listed for this entry.</p>'
+            elif not timestamp_links_only:body+='<p class="source-note">No supporting material is listed for this entry.</p>'
             rows.append(f'<details class="agenda-record" id="{anchor}" data-section="{escape(section,quote=True)}"><summary><span class="agenda-number">{escape(key)}</span><strong>{escape(title)}</strong></summary><div class="agenda-body">{body}</div></details>')
         if rows:groups.append(f'<section class="agenda-section"><h2>{escape(section)}</h2>{"".join(rows)}</section>')
     actions='<div class="status-actions">'
@@ -106,6 +108,7 @@ def build_page(date, source_namespace='BI_SPRING'):
         transcript_label='Read workshop transcript' if workshop else 'Read collected transcript'
         actions+=f'<a class="btn secondary" href="../transcripts/reader.html?date={date}">{transcript_label}</a>'
     actions+=f'<a class="btn secondary" href="../council-meeting-sources.html">Available meeting sources</a></div>'
+    if timestamp_links_only:actions=''
     coverage=packet['audit'].get('sourceCoverage') or f'All {len(packet["documents"])} City-listed supporting documents matched item by item to the supplied {packet["packetPages"]:,}-page packet bookmarks. Each report and attachment opens from the document archive and includes its packet page range. This verifies the source inventory, not the substantive accuracy of every page.'
     if review and any(item.get('outcome') for item in review['items']):
         coverage+=' Recorded decisions are cited to the official minutes.'
@@ -120,9 +123,13 @@ def build_page(date, source_namespace='BI_SPRING'):
     elif date=='2025-03-18':nav='YouTube advertises automatic English captions, but a usable caption track was not retrieved. '+nav
     elif workshop:nav='The available recording and transcript cover the joint Planning Commission workshop. The official minutes document the closed and regular session agenda below.'
     elif not video:nav='A meeting recording is unavailable for this date.'
+    if timestamp_links_only:
+        nav='Item timestamps are unavailable for this meeting.'
+        if any(item.get('timestampSeconds') is not None for item in items):
+            nav='Select a timestamp to open the recording at the item or shared discussion.'
     nav=(review or {}).get('timestampBasis') or nav
     recording=''
-    if video:
+    if video and not timestamp_links_only:
         vid=video.split('v=')[1]
         recording=f'<details class="meeting-recording"><summary>Watch the collected meeting recording</summary><iframe title="{escape(label)} City Council recording" loading="lazy" src="https://www.youtube-nocookie.com/embed/{vid}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></details>'
     tree=ast.parse((ROOT/'scripts/build_video_interactive_agendas.py').read_text(encoding='utf-8'))
@@ -137,6 +144,12 @@ def build_page(date, source_namespace='BI_SPRING'):
     template=re.sub(r'<p class="source-note"><strong>Video navigation:</strong>.*?</p>',lambda m:'<p class="source-note"><strong>Video navigation:</strong> '+escape(nav)+'</p>',template)
     template=re.sub(r'<details class="meeting-recording">.*?</details>',lambda m:recording,template)
     template=template.replace('Search items and minutes outcomes','Search agenda items, attachments and minutes outcomes').replace('Outcomes above are attributed to the official minutes.','Published recommendations and cited minutes outcomes are separate.')
+    if timestamp_links_only:
+        template=re.sub(r'<dialog class="viewer-dialog".*?</dialog>', '', template)
+        template=template.replace('Search COUNT agenda entries, expand an item, and open its reports, attachments, minutes or collected video.',
+                                  'Search or filter COUNT agenda entries. Find meeting sources on the Council meeting card.')
+        template=template.replace('Search agenda items, attachments and minutes outcomes','Search agenda items and minutes outcomes')
+        template=template.replace('<p><a href="../council-intelligence.html">Council Intelligence</a> · <a href="../council-meeting-sources.html">Available meeting sources</a></p>','')
     config=json.dumps(dict(date=date,minutesUrl=minutes_url or '',label=label)).replace('<','\\u003c')
     values=dict(LABEL=escape(label),COUNT=str(len(items)),ACTIONS=actions,COVERAGE=escape(coverage),VIDEOID='',OPTIONS=''.join(f'<option>{escape(s)}</option>' for s in SECTIONS),GROUPS=''.join(groups),MINUTESURL=escape(minutes_url or packet['agendaUrl'],quote=True),CONFIG=config)
     page=re.sub(r'\b(?:'+'|'.join(values)+r')\b',lambda m:values[m[0]],template)
