@@ -9,160 +9,221 @@
     {
       "item": "cs",
       "page": 211,
-      "outcome": "Closed session began at 5:04 p.m."
+      "outcome": "Closed session began at 5:04 p.m.",
+      "timestampSeconds": 0
     },
     {
       "item": "cs.a",
       "page": 212,
-      "outcome": "Council approved a $1,074 settlement."
+      "outcome": "Council approved a $1,074 settlement.",
+      "timestampSeconds": 167
     },
     {
       "item": "cs.b",
       "page": 212,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 248
     },
     {
       "item": "cs.c",
       "page": 212,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 248
     },
     {
       "item": "cs.d",
       "page": 213,
-      "outcome": "Council unanimously approved a $6,960 settlement."
+      "outcome": "Council unanimously approved a $6,960 settlement.",
+      "timestampSeconds": 291
     },
     {
       "item": "cs.e",
       "page": 213,
-      "outcome": "The minutes record a unanimous vote on a motion concerning the claim."
+      "outcome": "The minutes record a unanimous vote on a motion concerning the claim.",
+      "timestampSeconds": 315
     },
     {
       "item": "cs.f",
       "page": 213,
-      "outcome": "Council unanimously approved a settlement."
+      "outcome": "Council unanimously approved a settlement.",
+      "timestampSeconds": 355
     },
     {
       "item": "cs.g",
       "page": 213,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 398
     },
     {
       "item": "cs.h",
       "page": 213,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 437
     },
     {
       "item": "opening",
       "page": 214,
-      "outcome": "Item 4.d was pulled for continuation."
+      "outcome": "Item 4.d was pulled for continuation.",
+      "timestampSeconds": 49
     },
     {
       "item": "1",
       "page": 214,
-      "outcome": "Speakers addressed wastewater, growth, traffic and other City issues."
+      "outcome": "Speakers addressed wastewater, growth, traffic and other City issues.",
+      "timestampSeconds": 650
+    },
+    {
+      "item": "2",
+      "timestampSeconds": 2249
     },
     {
       "item": "3.a",
       "page": 216,
-      "outcome": "Council voted unanimously to hold a special meeting on December 14 and invite the top eight applicants."
+      "outcome": "Council voted unanimously to hold a special meeting on December 14 and invite the top eight applicants.",
+      "timestampSeconds": 2724
     },
     {
       "item": "4.a",
       "page": 217,
-      "outcome": "Urban Futures presented the status of its reconciliation and Council discussed access to the supporting bank records."
+      "outcome": "Urban Futures presented the status of its reconciliation and Council discussed access to the supporting bank records.",
+      "timestampSeconds": 4184
     },
     {
       "item": "4.b",
       "page": 218,
-      "outcome": "Council unanimously approved the Work Out Plan and the $97,320 Urban Futures purchase order."
+      "outcome": "Council unanimously approved the Work Out Plan and the $97,320 Urban Futures purchase order.",
+      "timestampSeconds": 6215
     },
     {
       "item": "4.c",
       "page": 221,
-      "outcome": "Council unanimously approved termination effective November 17, 2015, and payment of the $39,470.50 invoice."
+      "outcome": "Council unanimously approved termination effective November 17, 2015, and payment of the $39,470.50 invoice.",
+      "timestampSeconds": 12774
     },
     {
       "item": "4.d",
       "page": 221,
-      "outcome": "Council unanimously continued the item to the next meeting."
+      "outcome": "Council unanimously continued the item to the next meeting.",
+      "timestampSeconds": 13787
     },
     {
       "item": "4.e",
       "page": 222,
-      "outcome": "Council unanimously approved the first reading."
+      "outcome": "Council unanimously approved the first reading.",
+      "timestampSeconds": 13837
     },
     {
       "item": "4.f",
       "page": 222,
-      "outcome": "Council unanimously adopted the resolution authorizing account signers."
+      "outcome": "Council unanimously adopted the resolution authorizing account signers.",
+      "timestampSeconds": 14152
     },
     {
       "item": "4.g",
       "page": 222,
-      "outcome": "Council unanimously adopted the resolution to participate."
+      "outcome": "Council unanimously adopted the resolution to participate.",
+      "timestampSeconds": 14227
     },
     {
       "item": "4.h",
       "page": 220,
-      "outcome": "Council directed two-thirds of eligible nonprofit funding to the Boys and Girls Club and one-third to ARC. Council also approved Stewart Park restroom and ADA parking upgrades, with remaining infrastructure funds for street, sidewalk and pool work."
+      "outcome": "Council directed two-thirds of eligible nonprofit funding to the Boys and Girls Club and one-third to ARC. Council also approved Stewart Park restroom and ADA parking upgrades, with remaining infrastructure funds for street, sidewalk and pool work.",
+      "timestampSeconds": 9042
     },
     {
       "item": "5.a",
       "page": 223,
-      "outcome": "The Successor Agency unanimously adopted the resolution approving the plan."
+      "outcome": "The Successor Agency unanimously adopted the resolution approving the plan.",
+      "timestampSeconds": 14792
+    },
+    {
+      "item": "6.a.1",
+      "timestampSeconds": 16329
+    },
+    {
+      "item": "6.a.2",
+      "timestampSeconds": 16368
+    },
+    {
+      "item": "6.b.1",
+      "timestampSeconds": 16288
+    },
+    {
+      "item": "7",
+      "timestampSeconds": 16531
+    },
+    {
+      "item": "8.a",
+      "timestampSeconds": 16605
+    },
+    {
+      "item": "8.b",
+      "timestampSeconds": 19936
     },
     {
       "item": "9",
       "page": 224,
-      "outcome": "Council unanimously approved the calendar except 9.d, which was pulled and continued separately."
+      "outcome": "Council unanimously approved the calendar except 9.d, which was pulled and continued separately.",
+      "timestampSeconds": 21668
     },
     {
       "item": "9.a",
       "page": 224,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 21668
     },
     {
       "item": "9.b",
       "page": 224,
-      "outcome": "Ratified on consent."
+      "outcome": "Ratified on consent.",
+      "timestampSeconds": 21668
     },
     {
       "item": "9.c",
       "page": 224,
-      "outcome": "Ratified on consent."
+      "outcome": "Ratified on consent.",
+      "timestampSeconds": 21668
     },
     {
       "item": "9.d",
       "page": 224,
-      "outcome": "Pulled and unanimously continued to the next meeting."
+      "outcome": "Pulled and unanimously continued to the next meeting.",
+      "timestampSeconds": 21725
     },
     {
       "item": "9.e",
       "page": 224,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 21668
     },
     {
       "item": "9.f",
       "page": 224,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 21668
     },
     {
       "item": "9.g",
       "page": 224,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 21668
     },
     {
       "item": "9.h",
       "page": 224,
-      "outcome": "Ratified on consent."
+      "outcome": "Ratified on consent.",
+      "timestampSeconds": 21668
     },
     {
       "item": "adjourn",
       "page": 224,
-      "outcome": "Council adjourned at 12:32 a.m."
+      "outcome": "Council adjourned at 12:32 a.m.",
+      "timestampSeconds": 21840
     }
   ],
   "sourceCoverage": "This archive file assembles the six-page City Council agenda and 20 supplied supporting PDFs. Recorded outcomes are linked to the December 1 meeting pages in the City’s 2015 minutes compilation. Recorded decisions are cited to the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-12-01/2015-12-01-city-council-agenda-package.pdf",
-  "documentsSource": "data/council/2015-12-01-agenda.json"
+  "documentsSource": "data/council/2015-12-01-agenda.json",
+  "transcriptStatus": "supplied",
+  "timestampBasis": "Offsets use the supplied transcript. The consent calendar shares one timestamp. Item 9.d has its own timestamp because Council pulled it for separate discussion."
 }
