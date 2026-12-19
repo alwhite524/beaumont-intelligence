@@ -30,5 +30,6 @@
   ],
   "sourceCoverage": "Includes the special-meeting agenda, proposed operating budget and budget presentation. The two supplied agenda copies show the same agenda. Recorded decisions are cited to the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-08-26/2015-08-26-city-council-agenda-package.pdf",
-  "documentsSource": "data/council/2015-08-26-agenda.json"
+  "documentsSource": "data/council/2015-08-26-agenda.json",
+  "itemDocumentLinks": true
 }

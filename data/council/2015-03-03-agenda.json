@@ -1,0 +1,495 @@
+{
+  "date": "2015-03-03",
+  "meetingStatus": "held",
+  "agendaUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=1",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf",
+  "agendaPageCount": 3,
+  "packetPages": 171,
+  "items": [
+    {
+      "item": "opening",
+      "section": "Presentation",
+      "title": "Call to order"
+    },
+    {
+      "item": "2",
+      "section": "Presentation",
+      "title": "Public comment"
+    },
+    {
+      "item": "3",
+      "section": "Reports",
+      "title": "Council reports"
+    },
+    {
+      "item": "3.a",
+      "section": "Reports",
+      "title": "Council Member Fox report"
+    },
+    {
+      "item": "3.b",
+      "section": "Reports",
+      "title": "Mayor Knight report"
+    },
+    {
+      "item": "3.c",
+      "section": "Reports",
+      "title": "Mayor Pro Tem Lara report"
+    },
+    {
+      "item": "3.d",
+      "section": "Reports",
+      "title": "Council Member Orozco report"
+    },
+    {
+      "item": "3.e",
+      "section": "Reports",
+      "title": "Council Member White report"
+    },
+    {
+      "item": "4",
+      "section": "Reports",
+      "title": "City Treasurer reports"
+    },
+    {
+      "item": "4.a",
+      "section": "Reports",
+      "title": "Financial update"
+    },
+    {
+      "item": "4.b",
+      "section": "Reports",
+      "title": "Warrants"
+    },
+    {
+      "item": "4.c",
+      "section": "Reports",
+      "title": "Audit update and workshop"
+    },
+    {
+      "item": "4.d",
+      "section": "Reports",
+      "title": "Treasurer job description"
+    },
+    {
+      "item": "5",
+      "section": "Reports",
+      "title": "City Clerk reports"
+    },
+    {
+      "item": "5.a",
+      "section": "Reports",
+      "title": "Public records requests"
+    },
+    {
+      "item": "5.b",
+      "section": "Reports",
+      "title": "City Clerk job description"
+    },
+    {
+      "item": "6.a.1.a",
+      "section": "Reports",
+      "title": "Rail station"
+    },
+    {
+      "item": "6.a.1.b",
+      "section": "Reports",
+      "title": "Street repair funding"
+    },
+    {
+      "item": "6.a.1.c",
+      "section": "Reports",
+      "title": "General plan schedule"
+    },
+    {
+      "item": "6.a.2.a",
+      "section": "Reports",
+      "title": "OpenGov presentation"
+    },
+    {
+      "item": "6.a.2.b",
+      "section": "Reports",
+      "title": "Mobile command center"
+    },
+    {
+      "item": "6.a.2.c",
+      "section": "Reports",
+      "title": "SCAG GIS"
+    },
+    {
+      "item": "6.a.3.a",
+      "section": "Reports",
+      "title": "Successor Agency update"
+    },
+    {
+      "item": "6.a.3.b",
+      "section": "Reports",
+      "title": "Redevelopment Agency state hearings"
+    },
+    {
+      "item": "6.a.4",
+      "section": "Reports",
+      "title": "Public safety and fire meeting"
+    },
+    {
+      "item": "6.a.5",
+      "section": "Reports",
+      "title": "Chamber of Commerce report"
+    },
+    {
+      "item": "6.a.6",
+      "section": "Reports",
+      "title": "Beaumont Charitable Fund"
+    },
+    {
+      "item": "6.a.7",
+      "section": "Reports",
+      "title": "FY 2015–16 budget decision packages"
+    },
+    {
+      "item": "6.a.8",
+      "section": "Reports",
+      "title": "Electronic waste recycling"
+    },
+    {
+      "item": "6.b.1",
+      "section": "Reports",
+      "title": "CERT training"
+    },
+    {
+      "item": "6.b.2",
+      "section": "Reports",
+      "title": "Boys in Blue Serving You"
+    },
+    {
+      "item": "6.b.3",
+      "section": "Reports",
+      "title": "Low-cost animal care clinic"
+    },
+    {
+      "item": "6.b.4",
+      "section": "Reports",
+      "title": "Planning Commission meeting"
+    },
+    {
+      "item": "6.b.5",
+      "section": "Reports",
+      "title": "Beaumont Care Awareness Team"
+    },
+    {
+      "item": "6.b.6",
+      "section": "Reports",
+      "title": "Community Outlook"
+    },
+    {
+      "item": "6.c",
+      "section": "Reports",
+      "title": "Report on public comments"
+    },
+    {
+      "item": "9.a",
+      "section": "Reports",
+      "title": "Council compensation ordinance"
+    },
+    {
+      "item": "9.b",
+      "section": "Reports",
+      "title": "City Clerk and Treasurer compensation"
+    },
+    {
+      "item": "9.c",
+      "section": "Reports",
+      "title": "Political sign ordinance"
+    },
+    {
+      "item": "9.d",
+      "section": "Reports",
+      "title": "Community facilities district formation and refinancing"
+    },
+    {
+      "item": "9.e",
+      "section": "Reports",
+      "title": "Travel policy"
+    },
+    {
+      "item": "9.f",
+      "section": "Reports",
+      "title": "Councilmember requests"
+    },
+    {
+      "item": "adjourn",
+      "section": "Reports",
+      "title": "Adjournment"
+    },
+    {
+      "item": "7.b",
+      "section": "Public Hearing",
+      "title": "Outdoor lighting ordinance"
+    },
+    {
+      "item": "7.c",
+      "section": "Action",
+      "title": "Fire station public safety ad hoc committee"
+    },
+    {
+      "item": "8",
+      "section": "Action",
+      "title": "Workshop scheduling"
+    },
+    {
+      "item": "7.a",
+      "section": "Consent",
+      "title": "Consent calendar"
+    },
+    {
+      "item": "7.a.1",
+      "section": "Consent",
+      "title": "Read ordinances and resolutions by title"
+    },
+    {
+      "item": "7.a.2",
+      "section": "Consent",
+      "title": "February 17 minutes"
+    },
+    {
+      "item": "7.a.3",
+      "section": "Consent",
+      "title": "February 23 special meeting minutes"
+    },
+    {
+      "item": "7.a.4",
+      "section": "Consent",
+      "title": "March 3 warrant list"
+    },
+    {
+      "item": "7.a.5",
+      "section": "Consent",
+      "title": "Cherry Avenue sewer improvements financial security"
+    },
+    {
+      "item": "7.a.6",
+      "section": "Consent",
+      "title": "Channel and storm drain improvements financial security"
+    },
+    {
+      "item": "7.a.7",
+      "section": "Consent",
+      "title": "Storm drain improvements financial security"
+    },
+    {
+      "item": "7.a.8",
+      "section": "Consent",
+      "title": "American Center completion and bond reduction"
+    },
+    {
+      "item": "7.a.9",
+      "section": "Consent",
+      "title": "Pardee Sundance final maps"
+    },
+    {
+      "item": "7.a.10",
+      "section": "Consent",
+      "title": "Breezin’ Through Beaumont fee waiver"
+    },
+    {
+      "item": "7.a.11",
+      "section": "Consent",
+      "title": "City-maintained landscape area policy"
+    },
+    {
+      "item": "10.a",
+      "section": "Closed Session",
+      "title": "Labor negotiations"
+    },
+    {
+      "item": "10.b.1",
+      "section": "Closed Session",
+      "title": "WRCOG v. City of Beaumont"
+    },
+    {
+      "item": "10.b.2",
+      "section": "Closed Session",
+      "title": "Oak Tree Alternative Care v. City of Beaumont"
+    },
+    {
+      "item": "10.b.3",
+      "section": "Closed Session",
+      "title": "Morgan/Luna v. City of Beaumont"
+    },
+    {
+      "item": "10.b.4",
+      "section": "Closed Session",
+      "title": "City of Beaumont v. WRCOG and RCTC"
+    },
+    {
+      "item": "10.b.5",
+      "section": "Closed Session",
+      "title": "Sontoski v. City of Beaumont"
+    },
+    {
+      "item": "10.b.6",
+      "section": "Closed Session",
+      "title": "Hernandez v. City of Beaumont"
+    },
+    {
+      "item": "10.b.7",
+      "section": "Closed Session",
+      "title": "City of Beaumont v. Beaumont Cherry Valley Water District"
+    },
+    {
+      "item": "10.b.8",
+      "section": "Closed Session",
+      "title": "Pedroza v. City of Beaumont"
+    },
+    {
+      "item": "10.b.9",
+      "section": "Closed Session",
+      "title": "Ellis v. City of Beaumont"
+    },
+    {
+      "item": "10.b.10",
+      "section": "Closed Session",
+      "title": "Bingham v. City of Beaumont"
+    },
+    {
+      "item": "10.b.11",
+      "section": "Closed Session",
+      "title": "Hupp v. City of Beaumont"
+    },
+    {
+      "item": "10.c",
+      "section": "Closed Session",
+      "title": "Anticipated litigation"
+    },
+    {
+      "item": "10.d",
+      "section": "Closed Session",
+      "title": "Evaluation of City Manager and legal counsel"
+    }
+  ],
+  "documents": [
+    {
+      "item": "6.a.1.a",
+      "title": "Rail station",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=4",
+      "packet_page_start": 4,
+      "packet_page_end": 9
+    },
+    {
+      "item": "6.a.8",
+      "title": "Electronic waste recycling",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=10",
+      "packet_page_start": 10,
+      "packet_page_end": 10
+    },
+    {
+      "item": "6.b.2",
+      "title": "Boys in Blue Serving You",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=11",
+      "packet_page_start": 11,
+      "packet_page_end": 11
+    },
+    {
+      "item": "6.b.3",
+      "title": "Low-cost animal care clinic",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=12",
+      "packet_page_start": 12,
+      "packet_page_end": 12
+    },
+    {
+      "item": "6.b.6",
+      "title": "Community Outlook",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=13",
+      "packet_page_start": 13,
+      "packet_page_end": 14
+    },
+    {
+      "item": "7.a.10",
+      "title": "Breezin’ Through Beaumont fee waiver",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=15",
+      "packet_page_start": 15,
+      "packet_page_end": 16
+    },
+    {
+      "item": "7.a.11",
+      "title": "City-maintained landscape area policy",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=17",
+      "packet_page_start": 17,
+      "packet_page_end": 17
+    },
+    {
+      "item": "7.a.4",
+      "title": "March 3 warrant list",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=18",
+      "packet_page_start": 18,
+      "packet_page_end": 22
+    },
+    {
+      "item": "7.a.5",
+      "title": "Cherry Avenue sewer improvements financial security",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=23",
+      "packet_page_start": 23,
+      "packet_page_end": 37
+    },
+    {
+      "item": "7.a.6",
+      "title": "Channel and storm drain improvements financial security",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=38",
+      "packet_page_start": 38,
+      "packet_page_end": 52
+    },
+    {
+      "item": "7.a.7",
+      "title": "Storm drain improvements financial security",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=53",
+      "packet_page_start": 53,
+      "packet_page_end": 67
+    },
+    {
+      "item": "7.a.8",
+      "title": "American Center completion and bond reduction",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=68",
+      "packet_page_start": 68,
+      "packet_page_end": 83
+    },
+    {
+      "item": "7.a.9",
+      "title": "Pardee Sundance final maps",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=84",
+      "packet_page_start": 84,
+      "packet_page_end": 96
+    },
+    {
+      "item": "7.b",
+      "title": "Outdoor lighting ordinance",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=97",
+      "packet_page_start": 97,
+      "packet_page_end": 156
+    },
+    {
+      "item": "9.a",
+      "title": "Council compensation ordinance",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=157",
+      "packet_page_start": 157,
+      "packet_page_end": 157
+    },
+    {
+      "item": "9.b",
+      "title": "City Clerk and Treasurer compensation",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=158",
+      "packet_page_start": 158,
+      "packet_page_end": 158
+    },
+    {
+      "item": "9.c",
+      "title": "Political sign ordinance",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf#page=159",
+      "packet_page_start": 159,
+      "packet_page_end": 171
+    }
+  ],
+  "audit": {
+    "sourceCoverage": "The archived package includes the published agenda and available source files. Item links identify attachments that can be matched to the published agenda.",
+    "archiveComplete": true
+  }
+}

@@ -17,8 +17,10 @@
     event.preventDefault();
     const label = link.dataset.title || link.textContent.trim();
     if (!destination.searchParams.has('title')) destination.searchParams.set('title', label);
-    destination.searchParams.set('returnUrl', location.href);
-    destination.searchParams.set('returnLabel', 'Back to interactive agenda');
+    if (!destination.searchParams.has('returnUrl')) {
+      destination.searchParams.set('returnUrl', location.href);
+      destination.searchParams.set('returnLabel', 'Back to interactive agenda');
+    }
     title.textContent = label;
     if (fallback) {
       fallback.href = destination.href;

@@ -2,10 +2,177 @@
   "date": "2015-11-03",
   "videoUrl": "https://www.youtube.com/watch?v=mokmwjT4ujs",
   "reviewedOn": "2026-12-18",
-  "timestampBasis": "Existing transcript-based timestamps are provided on the interactive agenda.",
-  "items": [],
+  "items": [
+    {
+      "item": "1",
+      "timestampSeconds": 1320
+    },
+    {
+      "item": "2",
+      "timestampSeconds": 1728
+    },
+    {
+      "item": "3",
+      "timestampSeconds": 2086
+    },
+    {
+      "item": "4.A",
+      "timestampSeconds": 2935
+    },
+    {
+      "item": "4.B",
+      "timestampSeconds": 5785
+    },
+    {
+      "item": "4.C",
+      "timestampSeconds": 5819
+    },
+    {
+      "item": "4.D",
+      "timestampSeconds": 7464
+    },
+    {
+      "item": "4.E",
+      "timestampSeconds": 7595
+    },
+    {
+      "item": "4.F",
+      "timestampSeconds": 9087
+    },
+    {
+      "item": "4.G",
+      "timestampSeconds": 10508
+    },
+    {
+      "item": "4.H",
+      "timestampSeconds": 11126
+    },
+    {
+      "item": "4.I",
+      "timestampSeconds": 14146
+    },
+    {
+      "item": "4.J",
+      "timestampSeconds": 14400
+    },
+    {
+      "item": "5.A.1",
+      "timestampSeconds": 16851
+    },
+    {
+      "item": "5.A.2",
+      "timestampSeconds": 16959
+    },
+    {
+      "item": "5.A.3",
+      "timestampSeconds": 2580
+    },
+    {
+      "item": "5.A.4",
+      "timestampSeconds": 16993
+    },
+    {
+      "item": "5.B.1",
+      "timestampSeconds": 16959
+    },
+    {
+      "item": "6",
+      "timestampSeconds": 17415
+    },
+    {
+      "item": "7",
+      "timestampSeconds": 17501
+    },
+    {
+      "item": "8.A",
+      "timestampSeconds": 17721
+    },
+    {
+      "item": "8.B",
+      "timestampSeconds": 17721
+    },
+    {
+      "item": "8.C",
+      "timestampSeconds": 17721
+    },
+    {
+      "item": "8.D",
+      "timestampSeconds": 17721
+    },
+    {
+      "item": "8.E",
+      "timestampSeconds": 17754
+    },
+    {
+      "item": "8.F",
+      "timestampSeconds": 18123
+    },
+    {
+      "item": "8.G",
+      "timestampSeconds": 17721
+    },
+    {
+      "item": "8.H",
+      "timestampSeconds": 17721
+    },
+    {
+      "item": "8.I",
+      "timestampSeconds": 18151
+    },
+    {
+      "item": "8.J",
+      "timestampSeconds": 18151
+    },
+    {
+      "item": "8.K",
+      "timestampSeconds": 17721
+    },
+    {
+      "item": "CS.A",
+      "timestampSeconds": 126
+    },
+    {
+      "item": "CS.B",
+      "timestampSeconds": 155
+    },
+    {
+      "item": "CS.C",
+      "timestampSeconds": 175
+    },
+    {
+      "item": "CS.D",
+      "timestampSeconds": 203
+    },
+    {
+      "item": "CS.E",
+      "timestampSeconds": 232
+    },
+    {
+      "item": "CS.F",
+      "timestampSeconds": 263
+    },
+    {
+      "item": "CS.G",
+      "timestampSeconds": 263
+    },
+    {
+      "item": "Opening",
+      "timestampSeconds": 317
+    },
+    {
+      "item": "8",
+      "section": "Consent",
+      "title": "Consent calendar",
+      "timestampSeconds": 17721
+    },
+    {
+      "item": "adjourn",
+      "timestampSeconds": 18591
+    }
+  ],
   "sourceCoverage": "This archive file combines the published agenda and the supplied supporting documents. It includes both Interwest versions and one copy of the public comment handout. No separate supporting PDF was supplied for items 8.A and 8.J.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-03/2015-11-03-city-council-agenda-package.pdf",
   "documentsSource": "data/council/2015-11-03-agenda.json",
-  "timestampLinksOnly": true
+  "timestampLinksOnly": true,
+  "itemDocumentLinks": true
 }

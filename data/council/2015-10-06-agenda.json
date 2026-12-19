@@ -12,6 +12,26 @@
       "title": "Closed session report-out"
     },
     {
+      "item": "cs.a",
+      "section": "Closed Session",
+      "title": "Anticipated litigation involving Alan Kapanicas"
+    },
+    {
+      "item": "cs.b",
+      "section": "Closed Session",
+      "title": "Labor negotiations"
+    },
+    {
+      "item": "cs.c",
+      "section": "Closed Session",
+      "title": "Chris Ramos v. City of Beaumont et al."
+    },
+    {
+      "item": "cs.d",
+      "section": "Closed Session",
+      "title": "City of Beaumont v. Michael J. Rosten et al."
+    },
+    {
       "item": "opening",
       "section": "Presentation",
       "title": "Regular session call to order"

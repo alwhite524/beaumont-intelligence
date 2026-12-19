@@ -166,7 +166,8 @@ def main():
     timestamp_script = '<script src="agenda-video-times.js" defer></script>'
     for page in sorted(BRIEFINGS.glob('????-??-??-sources.html')):
         updated = standardize(page)
-        if page.name[:10] in timestamp_dates and timestamp_script not in updated:
+        if (page.name[:10] in timestamp_dates and timestamp_script not in updated
+                and 'data-item-document-links' not in updated):
             updated = updated.replace('</body>', timestamp_script + '</body>', 1)
         if updated != page.read_text(encoding='utf-8'):
             page.write_text(updated, encoding='utf-8')

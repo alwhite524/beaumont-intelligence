@@ -193,6 +193,11 @@
       "section": "Consent"
     },
     {
+      "item": "adjourn",
+      "section": "Reports",
+      "title": "Adjournment to closed session"
+    },
+    {
       "item": "CS.A",
       "title": "Anticipated litigation: one potential case",
       "id": "item-cs-a",

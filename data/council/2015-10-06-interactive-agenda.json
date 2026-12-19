@@ -252,9 +252,34 @@
       "page": 186,
       "outcome": "The meeting adjourned at 11:55 p.m.",
       "timestampSeconds": 15722
+    },
+    {
+      "item": "cs.a",
+      "page": 171,
+      "outcome": "No reportable action.",
+      "timestampSeconds": 200
+    },
+    {
+      "item": "cs.b",
+      "page": 171,
+      "outcome": "No reportable action.",
+      "timestampSeconds": 255
+    },
+    {
+      "item": "cs.c",
+      "page": 171,
+      "outcome": "Council unanimously voted to settle the litigation.",
+      "timestampSeconds": 279
+    },
+    {
+      "item": "cs.d",
+      "page": 171,
+      "outcome": "Council unanimously voted to settle, with $55,000 payable to the City.",
+      "timestampSeconds": 306
     }
   ],
   "sourceCoverage": "Includes the published City Council agenda and all 30 supplied supporting PDFs. Recorded decisions are cited to the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-06/2015-10-06-city-council-agenda-package.pdf",
-  "documentsSource": "data/council/2015-10-06-agenda.json"
+  "documentsSource": "data/council/2015-10-06-agenda.json",
+  "itemDocumentLinks": true
 }

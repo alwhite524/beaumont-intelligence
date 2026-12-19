@@ -35,8 +35,8 @@ def merged_items(packet,review):
     rows.extend(i for i in outcomes.values() if i['item'] not in present)
     return rows
 
-def viewer(url,title):
-    return '../documents/viewer.html?'+escape(urlencode(dict(url=url,title=title)),quote=True)
+def viewer(url,title,**options):
+    return '../documents/viewer.html?'+escape(urlencode(dict(url=url,title=title,**options)),quote=True)
 
 def build_page(date, source_namespace='BI_SPRING'):
     packet=load_packet(date);review=load_review(date);items=merged_items(packet,review)
@@ -59,6 +59,7 @@ def build_page(date, source_namespace='BI_SPRING'):
         match=re.search(r'https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]+',transcript.read_text(encoding='utf-8')[:1500])
         if match:video=match[0]
     timestamp_links_only=(review or {}).get('timestampLinksOnly',False)
+    item_document_links=(review or {}).get('itemDocumentLinks',False)
     groups=[]
     consent_time=next((item.get('timestampSeconds') for item in items
                        if item['section']=='Consent' and item['title'].casefold()=='consent calendar'),None)
@@ -91,6 +92,23 @@ def build_page(date, source_namespace='BI_SPRING'):
                     body+=f'<article class="packet-document"><div><strong>{escape(d["title"])}</strong><p class="source-note">Packet pages {d["packet_page_start"]}–{d["packet_page_end"]}</p></div><button class="btn small" data-document-url="{escape(d["archiveUrl"],quote=True)}" data-title="{escape(d["title"],quote=True)}">View document</button></article>'
                 body+='</div>'
             elif not timestamp_links_only:body+='<p class="source-note">No supporting material is listed for this entry.</p>'
+            if item_document_links:
+                def item_viewer(url, title):
+                    return viewer(url,title,agendaDate=date,returnUrl=f'../briefings/{date}-sources.html#{anchor}',returnLabel=f'Return to agenda item {key}')
+
+                if docs:
+                    body+='<h3>Staff reports and attachments</h3><div class="packet-documents">'
+                    for document in docs:
+                        document_title=document['title']
+                        body+=(f'<div class="packet-document"><div><strong>{escape(document_title)}</strong>'
+                               f'<p class="source-note">Packet pages {document["packet_page_start"]}–{document["packet_page_end"]}</p></div>'
+                               f'<a class="btn small" href="{item_viewer(document["archiveUrl"],document_title)}" aria-label="{escape("View "+document_title,quote=True)}">View document</a></div>')
+                    body+='</div>'
+                if item.get('page') and minutes_url:
+                    source=f'{minutes_url.split("#",1)[0]}#page={item["page"]}'
+                    body+=f'<p><a class="text-link" href="{item_viewer(source,"Official meeting minutes")}">View official minutes · page {item["page"]}</a></p>'
+                elif not docs:
+                    body+=f'<p><a class="text-link" href="{item_viewer(packet["agendaUrl"],"Published agenda")}">View published agenda</a></p>'
             rows.append(f'<details class="agenda-record" id="{anchor}" data-section="{escape(section,quote=True)}"><summary><span class="agenda-number">{escape(key)}</span><strong>{escape(title)}</strong></summary><div class="agenda-body">{body}</div></details>')
         if rows:groups.append(f'<section class="agenda-section"><h2>{escape(section)}</h2>{"".join(rows)}</section>')
     actions='<div class="status-actions">'
@@ -145,11 +163,22 @@ def build_page(date, source_namespace='BI_SPRING'):
     template=re.sub(r'<details class="meeting-recording">.*?</details>',lambda m:recording,template)
     template=template.replace('Search items and minutes outcomes','Search agenda items, attachments and minutes outcomes').replace('Outcomes above are attributed to the official minutes.','Published recommendations and cited minutes outcomes are separate.')
     if timestamp_links_only:
-        template=re.sub(r'<dialog class="viewer-dialog".*?</dialog>', '', template)
+        if not item_document_links:
+            template=re.sub(r'<dialog class="viewer-dialog".*?</dialog>', '', template)
         template=template.replace('Search COUNT agenda entries, expand an item, and open its reports, attachments, minutes or collected video.',
                                   'Search or filter COUNT agenda entries. Find meeting sources on the Council meeting card.')
         template=template.replace('Search agenda items, attachments and minutes outcomes','Search agenda items and minutes outcomes')
         template=template.replace('<p><a href="../council-intelligence.html">Council Intelligence</a> · <a href="../council-meeting-sources.html">Available meeting sources</a></p>','')
+    if item_document_links:
+        template=template.replace('<body>','<body data-item-document-links>',1)
+        template=re.sub(r'<p class="lead-copy">.*?</p>',
+                        '<p class="lead-copy">Search or filter COUNT agenda entries. Expand an item to open its supporting documents'
+                        + (' or jump to the recorded discussion' if video else '') + '.</p>',template,count=1)
+        if not video:
+            template=re.sub(r'<p class="source-note"><strong>Video navigation:</strong>.*?</p>','',template)
+        template=template.replace('read official minutes outcomes and open the supplied meeting video.',
+                                  'open archived documents and read recorded outcomes.')
+        template=template.replace('Search agenda items and minutes outcomes','Search agenda items and attachments')
     config=json.dumps(dict(date=date,minutesUrl=minutes_url or '',label=label)).replace('<','\\u003c')
     values=dict(LABEL=escape(label),COUNT=str(len(items)),ACTIONS=actions,COVERAGE=escape(coverage),VIDEOID='',OPTIONS=''.join(f'<option>{escape(s)}</option>' for s in SECTIONS),GROUPS=''.join(groups),MINUTESURL=escape(minutes_url or packet['agendaUrl'],quote=True),CONFIG=config)
     page=re.sub(r'\b(?:'+'|'.join(values)+r')\b',lambda m:values[m[0]],template)
@@ -172,7 +201,11 @@ def build_page(date, source_namespace='BI_SPRING'):
         page = page.replace('aria-label="Official minutes viewer"', 'aria-label="Agenda document viewer"')
         page = page.replace('title="Official minutes PDF viewer"', 'title="Agenda document viewer"')
         page = page.replace('</body>', '<script src="../site-back.js" defer></script></body>') + '\n'
-    (ROOT/f'docs/briefings/{date}-sources.html').write_text(page,encoding='utf-8')
+    page_path=ROOT/f'docs/briefings/{date}-sources.html'
+    page_path.write_text(page,encoding='utf-8')
+    if item_document_links:
+        from standardize_interactive_agendas import standardize
+        page_path.write_text(standardize(page_path),encoding='utf-8')
     name=source_namespace+'_'+date.replace('-','_')+'_SOURCES'
     (ROOT/f'docs/briefings/{date}-sources.js').write_text('window.'+name+'='+json.dumps(packet['documents'],ensure_ascii=False)+';\n',encoding='utf-8')
     print(date,len(items),'entries;',len(packet['documents']),'supporting documents; archive verified:',packet['audit']['archiveComplete'])

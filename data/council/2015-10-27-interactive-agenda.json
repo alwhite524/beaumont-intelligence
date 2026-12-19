@@ -185,5 +185,6 @@
   "documentsSource": "data/council/2015-10-27-agenda.json",
   "timestampLinksOnly": true,
   "transcriptStatus": "generated-from-recording",
-  "timestampBasis": "Timestamps use the recording transcript. The consent calendar has one shared link, with separate links for 8.b and 8.d. The recording ends as Council moves into closed session."
+  "timestampBasis": "Timestamps use the recording transcript. The consent calendar has one shared link, with separate links for 8.b and 8.d. The recording ends as Council moves into closed session.",
+  "itemDocumentLinks": true
 }

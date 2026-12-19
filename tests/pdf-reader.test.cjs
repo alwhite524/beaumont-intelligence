@@ -116,7 +116,9 @@ test('archived Word minutes render as readable text in the document viewer', asy
   assert.equal(panel.querySelectorAll('a').length, 0);
 });
 
-for (const [date, item, expectedRange, explicitAgendaDate] of [
+for (const [date, item, expectedRange, explicitAgendaDate, pageSuffix] of [
+  ['2015-08-26', '2.a', [2, 102], true, ''],
+  ['2015-10-06', '4.b', [28, 31], true, '-sources'],
   ['2021-06-01', '1', [9, 25], true],
   ['2024-11-05', 'G.1', [1, undefined], true],
   ['2025-08-26', 'C.1', [3, 8], true],
@@ -134,10 +136,19 @@ for (const [date, item, expectedRange, explicitAgendaDate] of [
     const catalog = { window: {} };
     vm.runInNewContext(agendaScript, catalog);
     const documents = Array.from(Object.values(catalog.window)[0]).filter(source => source.item === item);
-    const location = new URL('https://beaumontintelligence.com/documents/viewer.html');
-    location.searchParams.set('url', documents[0].archiveUrl);
-    location.searchParams.set('title', documents[0].title);
+    const [selected, ...related] = pageSuffix === '-sources' ? documents.slice().reverse() : documents;
+    let location = new URL('https://beaumontintelligence.com/documents/viewer.html');
+    location.searchParams.set('url', selected.archiveUrl);
+    location.searchParams.set('title', selected.title);
     if (explicitAgendaDate) location.searchParams.set('agendaDate', date);
+    if (pageSuffix !== undefined) {
+      const markup = fs.readFileSync(`docs/briefings/${date}${pageSuffix}.html`, 'utf8');
+      const links = Array.from(markup.matchAll(/href="([^"]*viewer\.html\?[^"]+)"/g),
+        ([, href]) => new URL(href.replaceAll('&amp;', '&'), `https://beaumontintelligence.com/briefings/${date}${pageSuffix}.html`));
+      location = links.find(link => link.searchParams.get('url') === selected.archiveUrl);
+      assert.ok(location, 'The page links to the selected archive document');
+      assert.equal(location.searchParams.get('agendaDate'), date);
+    }
     const elements = new Map();
     const opened = [];
     const document = {
@@ -173,16 +184,16 @@ for (const [date, item, expectedRange, explicitAgendaDate] of [
     });
     vm.runInContext(fs.readFileSync('docs/documents/viewer.js', 'utf8'), context);
     await new Promise(resolve => setImmediate(resolve));
-    assert.deepEqual(opened[0], [documents[0].archiveUrl.split('#')[0], documents[0].title, ...expectedRange]);
+    assert.deepEqual(opened[0], [selected.archiveUrl.split('#')[0], selected.title, ...expectedRange]);
     const links = footer.querySelectorAll('a');
-    assert.deepEqual(links.map(link => link.textContent), documents.slice(1).map(source => source.title));
+    assert.deepEqual(links.map(link => link.textContent), related.map(source => source.title));
     const target = links.at(-1);
     footer.events.click({ target: { closest: () => target }, preventDefault() {} });
     await new Promise(resolve => setImmediate(resolve));
-    const switched = documents.at(-1);
+    const switched = related.at(-1);
     const range = switched.archiveUrl.includes('#page=') ? [switched.packet_page_start, switched.packet_page_end] : [1, undefined];
     assert.deepEqual(opened[1], [switched.archiveUrl.split('#')[0], switched.title, ...range]);
     assert.equal(context.window.history.lastUrl.searchParams.get('url'), switched.archiveUrl);
-    assert.ok(footer.querySelectorAll('a').some(link => link.textContent === documents[0].title));
+    assert.ok(footer.querySelectorAll('a').some(link => link.textContent === selected.title));
   });
 }

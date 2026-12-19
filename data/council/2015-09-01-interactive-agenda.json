@@ -106,9 +106,85 @@
       "item": "adjourn",
       "page": 152,
       "outcome": "The Council returned to closed session before adjourning."
+    },
+    {
+      "item": "cs.a",
+      "page": 146,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "cs.b.1",
+      "page": 146,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "cs.b.2",
+      "page": 146,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "cs.b.3",
+      "page": 147,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "cs.b.4",
+      "page": 147,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "cs.b.5",
+      "page": 147,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "cs.b.6",
+      "page": 147,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "cs.b.7",
+      "page": 147,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "cs.b.8",
+      "page": 147,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "cs.b.9",
+      "page": 147,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "cs.b.10",
+      "page": 147,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "cs.b.11",
+      "page": 148,
+      "outcome": "Council voted unanimously to deny the claim."
+    },
+    {
+      "item": "cs.b.12",
+      "page": 148,
+      "outcome": "Council voted unanimously to deny the claim."
+    },
+    {
+      "item": "cs.b.13",
+      "page": 148,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "cs.b.14",
+      "page": 148,
+      "outcome": "No reportable action."
     }
   ],
   "sourceCoverage": "The archive assembles the four-page City agenda and 12 supplied attachments, including both Community Outlook files. Outcomes link to the official 2015 minutes compilation. Recorded decisions are cited to the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf",
-  "documentsSource": "data/council/2015-09-01-agenda.json"
+  "documentsSource": "data/council/2015-09-01-agenda.json",
+  "itemDocumentLinks": true
 }
