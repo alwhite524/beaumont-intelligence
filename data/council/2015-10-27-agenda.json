@@ -1,0 +1,288 @@
+{
+  "date": "2015-10-27",
+  "meetingStatus": "held",
+  "agendaUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=1",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf",
+  "agendaPageCount": 6,
+  "packetPages": 244,
+  "items": [
+    {
+      "item": "opening",
+      "section": "Presentation",
+      "title": "Special meeting opening"
+    },
+    {
+      "item": "1",
+      "section": "Presentation",
+      "title": "Public comment"
+    },
+    {
+      "item": "2",
+      "section": "Reports",
+      "title": "Council reports"
+    },
+    {
+      "item": "3",
+      "section": "Reports",
+      "title": "City Treasurer report"
+    },
+    {
+      "item": "4.a",
+      "section": "Public Hearing",
+      "title": "Beaumont Electric update"
+    },
+    {
+      "item": "4.b",
+      "section": "Action",
+      "title": "Bond counsel agreement with Stradling Yocca Carlson & Rauth"
+    },
+    {
+      "item": "4.c",
+      "section": "Action",
+      "title": "Beaumont Basin Watermaster representatives"
+    },
+    {
+      "item": "4.d",
+      "section": "Action",
+      "title": "Regional Water Alliance MOU and dues"
+    },
+    {
+      "item": "4.e",
+      "section": "Action",
+      "title": "Citizens Public Safety Committee report"
+    },
+    {
+      "item": "4.f",
+      "section": "Action",
+      "title": "City Attorney invoices through September 30, 2015"
+    },
+    {
+      "item": "4.g",
+      "section": "Action",
+      "title": "Yucaipa Valley Water District wastewater plant tour"
+    },
+    {
+      "item": "4.h",
+      "section": "Action",
+      "title": "Revenue sources: cellular towers on City property"
+    },
+    {
+      "item": "5.a.1",
+      "section": "Reports",
+      "title": "Future agenda items"
+    },
+    {
+      "item": "5.a.2",
+      "section": "Reports",
+      "title": "Community Services update"
+    },
+    {
+      "item": "5.a.3",
+      "section": "Reports",
+      "title": "Beaumont crime statistics"
+    },
+    {
+      "item": "5.a.4",
+      "section": "Reports",
+      "title": "City-owned property list"
+    },
+    {
+      "item": "5.a.5",
+      "section": "Reports",
+      "title": "Solera Mello-Roos update and public comment handout"
+    },
+    {
+      "item": "5.b.1",
+      "section": "Reports",
+      "title": "Community Outlook"
+    },
+    {
+      "item": "6",
+      "section": "Reports",
+      "title": "City Clerk report"
+    },
+    {
+      "item": "7",
+      "section": "Reports",
+      "title": "City Attorney report"
+    },
+    {
+      "item": "8",
+      "section": "Consent",
+      "title": "Consent calendar"
+    },
+    {
+      "item": "8.a",
+      "section": "Consent",
+      "title": "Read ordinances and resolutions by title only"
+    },
+    {
+      "item": "8.b",
+      "section": "Consent",
+      "title": "Ratification of October 20 warrants"
+    },
+    {
+      "item": "8.c",
+      "section": "Consent",
+      "title": "Second reading of ordinance amending Municipal Code section 3.12.020"
+    },
+    {
+      "item": "8.d",
+      "section": "Consent",
+      "title": "Annual MS4 monitoring report"
+    },
+    {
+      "item": "adjourn",
+      "section": "Reports",
+      "title": "Recess of Council special meeting"
+    },
+    {
+      "item": "sa",
+      "section": "Action",
+      "title": "Successor Agency special meeting"
+    },
+    {
+      "item": "sa.1",
+      "section": "Action",
+      "title": "Successor Agency Oversight Board appointment"
+    },
+    {
+      "item": "cs.1.a",
+      "section": "Closed Session",
+      "title": "Existing litigation: WRCOG v. City of Beaumont"
+    },
+    {
+      "item": "cs.1.b",
+      "section": "Closed Session",
+      "title": "Acting City Manager evaluation"
+    },
+    {
+      "item": "cs.1.c",
+      "section": "Closed Session",
+      "title": "Labor negotiations"
+    },
+    {
+      "item": "cs.2",
+      "section": "Closed Session",
+      "title": "Closed-session report and adjournment"
+    }
+  ],
+  "documents": [
+    {
+      "item": "4.a",
+      "title": "Beaumont Electric staff report",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=7",
+      "packet_page_start": 7,
+      "packet_page_end": 9
+    },
+    {
+      "item": "4.b",
+      "title": "Bond counsel agreement and budget amendment",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=10",
+      "packet_page_start": 10,
+      "packet_page_end": 18
+    },
+    {
+      "item": "4.c",
+      "title": "Watermaster appointment materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=19",
+      "packet_page_start": 19,
+      "packet_page_end": 53
+    },
+    {
+      "item": "4.d",
+      "title": "Water Alliance memorandum and dues",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=54",
+      "packet_page_start": 54,
+      "packet_page_end": 64
+    },
+    {
+      "item": "4.e",
+      "title": "Citizens Public Safety Committee report",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=65",
+      "packet_page_start": 65,
+      "packet_page_end": 66
+    },
+    {
+      "item": "4.f",
+      "title": "City Attorney invoices",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=67",
+      "packet_page_start": 67,
+      "packet_page_end": 79
+    },
+    {
+      "item": "4.g",
+      "title": "Yucaipa Valley Water District tour report",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=80",
+      "packet_page_start": 80,
+      "packet_page_end": 81
+    },
+    {
+      "item": "4.h",
+      "title": "Revenue sources staff report",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=82",
+      "packet_page_start": 82,
+      "packet_page_end": 83
+    },
+    {
+      "item": "5.a.4",
+      "title": "City-owned property list",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=84",
+      "packet_page_start": 84,
+      "packet_page_end": 92
+    },
+    {
+      "item": "5.a.5",
+      "title": "Solera public comment handout",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=93",
+      "packet_page_start": 93,
+      "packet_page_end": 95
+    },
+    {
+      "item": "5.b.1",
+      "title": "Community Outlook",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=96",
+      "packet_page_start": 96,
+      "packet_page_end": 97
+    },
+    {
+      "item": "8.b",
+      "title": "October 20 warrants",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=98",
+      "packet_page_start": 98,
+      "packet_page_end": 102
+    },
+    {
+      "item": "8.c",
+      "title": "Ordinance amending section 3.12.020",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=103",
+      "packet_page_start": 103,
+      "packet_page_end": 105
+    },
+    {
+      "item": "8.d",
+      "title": "Annual MS4 monitoring report",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=106",
+      "packet_page_start": 106,
+      "packet_page_end": 242
+    },
+    {
+      "item": "sa",
+      "title": "Separate Successor Agency agenda",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=243",
+      "packet_page_start": 243,
+      "packet_page_end": 243
+    },
+    {
+      "item": "sa.1",
+      "title": "Successor Agency Oversight Board appointment materials",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf#page=244",
+      "packet_page_start": 244,
+      "packet_page_end": 244
+    }
+  ],
+  "audit": {
+    "sourceCoverage": "This archive file assembles the six-page City Council agenda and the 16 supplied PDFs, including a separate Successor Agency agenda and a resident handout. Outcomes are drawn from the City’s 2015 minutes compilation.",
+    "archiveComplete": true
+  }
+}
