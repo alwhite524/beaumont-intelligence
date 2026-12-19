@@ -1,0 +1,185 @@
+{
+  "date": "2015-11-17",
+  "videoUrl": "https://www.youtube.com/watch?v=oi840CngqIE",
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2015/2015-council-minutes.pdf",
+  "minutesFirstPage": 202,
+  "minutesPageCount": 9,
+  "reviewedOn": "2026-12-18",
+  "items": [
+    {
+      "item": "cs",
+      "page": 202,
+      "outcome": "Closed session began at 5:02 p.m.",
+      "timestampSeconds": 3
+    },
+    {
+      "item": "cs.a",
+      "page": 203,
+      "outcome": "No reportable action.",
+      "timestampSeconds": 28
+    },
+    {
+      "item": "cs.b",
+      "page": 210,
+      "outcome": "Council deferred the item until the end of the meeting. No reportable action.",
+      "timestampSeconds": 13450
+    },
+    {
+      "item": "cs.c",
+      "page": 204,
+      "outcome": "No reportable action.",
+      "timestampSeconds": 55
+    },
+    {
+      "item": "opening",
+      "page": 203,
+      "outcome": "Mayor Knight moved Item 7.a to the beginning of the regular session.",
+      "timestampSeconds": 105
+    },
+    {
+      "item": "1",
+      "page": 206,
+      "outcome": "Council heard public comments.",
+      "timestampSeconds": 7898
+    },
+    {
+      "item": "2",
+      "page": 206,
+      "outcome": "No reports.",
+      "timestampSeconds": 8729
+    },
+    {
+      "item": "3",
+      "page": 206,
+      "outcome": "The Treasurer reviewed warrants and Standing Financial Committee applications.",
+      "timestampSeconds": 8729
+    },
+    {
+      "item": "4.a",
+      "page": 207,
+      "outcome": "Council voted 4–1 to extend the application deadline, re-advertise the vacancy and bring the item back at the first January 2016 meeting.",
+      "timestampSeconds": 8968
+    },
+    {
+      "item": "4.b",
+      "page": 207,
+      "outcome": "Council unanimously approved purchase order DS 2016-02 for $73,214.",
+      "timestampSeconds": 10688
+    },
+    {
+      "item": "4.c",
+      "page": 208,
+      "outcome": "Council unanimously approved a $5,000 payment to Beaumont Interact from the CalRecycle grant.",
+      "timestampSeconds": 11394
+    },
+    {
+      "item": "4.d",
+      "page": 208,
+      "outcome": "Council unanimously approved $66,385.37 in invoices. Interim City Attorney John Pinkney recused himself.",
+      "timestampSeconds": 11648
+    },
+    {
+      "item": "5.a.1",
+      "page": 208,
+      "outcome": "The Interim City Manager reviewed upcoming items.",
+      "timestampSeconds": 11727
+    },
+    {
+      "item": "5.a.2",
+      "page": 208,
+      "outcome": "Council directed staff to start an RFP process and include a workshop.",
+      "timestampSeconds": 11787
+    },
+    {
+      "item": "5.a.3",
+      "page": 208,
+      "outcome": "Council directed staff to bring back a resolution at the second December meeting.",
+      "timestampSeconds": 12072
+    },
+    {
+      "item": "5.a.4",
+      "page": 208,
+      "timestampSeconds": 12268
+    },
+    {
+      "item": "5.b.1",
+      "page": 208,
+      "outcome": "Council discussed the community meeting schedule and attendance.",
+      "timestampSeconds": 12299
+    },
+    {
+      "item": "6",
+      "page": 209,
+      "outcome": "Council discussed public records requests and heard a Clerk’s Office update.",
+      "timestampSeconds": 12460
+    },
+    {
+      "item": "7",
+      "page": 209,
+      "outcome": "The Interim City Attorney reviewed meeting rules and motions.",
+      "timestampSeconds": 12912
+    },
+    {
+      "item": "7.a",
+      "page": 206,
+      "outcome": "Council unanimously directed staff to bring the subject back at the second January 2016 meeting for a workshop, including the option of a city-sponsored ordinance.",
+      "timestampSeconds": 435
+    },
+    {
+      "item": "8",
+      "page": 209,
+      "outcome": "Council unanimously approved the consent calendar.",
+      "timestampSeconds": 13395
+    },
+    {
+      "item": "8.a",
+      "page": 209,
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 13395
+    },
+    {
+      "item": "8.b",
+      "page": 209,
+      "outcome": "Ratified on consent.",
+      "timestampSeconds": 13395
+    },
+    {
+      "item": "8.c",
+      "page": 209,
+      "outcome": "Approved on consent after spelling corrections were noted.",
+      "timestampSeconds": 13395
+    },
+    {
+      "item": "8.d",
+      "page": 209,
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 13395
+    },
+    {
+      "item": "8.e",
+      "page": 209,
+      "outcome": "Approved the $40,876 invoice on consent.",
+      "timestampSeconds": 13395
+    },
+    {
+      "item": "8.f",
+      "page": 209,
+      "outcome": "Approved purchase order DS 2016-07 for $85,714 on consent.",
+      "timestampSeconds": 13395
+    },
+    {
+      "item": "8.g",
+      "page": 209,
+      "outcome": "Approved purchase order DS 2016-06 for $71,760 on consent.",
+      "timestampSeconds": 13395
+    },
+    {
+      "item": "adjourn",
+      "page": 210,
+      "outcome": "The minutes record adjournment at 10:36 p.m."
+    }
+  ],
+  "sourceCoverage": "This archive file combines the four-page City Council agenda with 14 supporting documents, including the redacted October invoices. The minutes are in the City’s 2015 compilation. Video offsets use the collected transcript. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-17/2015-11-17-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2015-11-17-agenda.json"
+}
