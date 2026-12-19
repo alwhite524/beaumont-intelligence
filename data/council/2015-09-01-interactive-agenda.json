@@ -1,0 +1,114 @@
+{
+  "date": "2015-09-01",
+  "videoUrl": null,
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2015/2015-council-minutes.pdf",
+  "minutesFirstPage": 146,
+  "minutesPageCount": 7,
+  "reviewedOn": "2026-12-19",
+  "timestampLinksOnly": true,
+  "items": [
+    {
+      "item": "cs",
+      "page": 146,
+      "outcome": "The minutes record no public comment before closed session. See pages 146–148 for the report-out."
+    },
+    {
+      "item": "opening",
+      "page": 148,
+      "outcome": "Staff pulled item 8.d after identifying an error in its published description."
+    },
+    {
+      "item": "1",
+      "page": 148,
+      "outcome": "Speakers addressed the budget, community facilities districts, and other City matters."
+    },
+    {
+      "item": "2",
+      "page": 149,
+      "outcome": "No Council reports."
+    },
+    {
+      "item": "3",
+      "page": 149,
+      "outcome": "The Treasurer discussed warrants, the Standing Financial Committee and bank reconciliation."
+    },
+    {
+      "item": "4.a",
+      "page": 149,
+      "outcome": "Council unanimously continued the budget hearing to September 15."
+    },
+    {
+      "item": "4.b",
+      "page": 150,
+      "outcome": "Council unanimously approved the plan as presented."
+    },
+    {
+      "item": "4.c",
+      "page": 150,
+      "outcome": "Council unanimously continued the item to September 15."
+    },
+    {
+      "item": "4.d",
+      "page": 150,
+      "outcome": "Council unanimously ratified the pump purchase order."
+    },
+    {
+      "item": "6",
+      "page": 151,
+      "outcome": "Nothing to report."
+    },
+    {
+      "item": "7",
+      "page": 151,
+      "outcome": "The City Attorney gave an update on current assignments."
+    },
+    {
+      "item": "8",
+      "page": 151,
+      "outcome": "Council unanimously approved 8.a, 8.c, 8.e and 8.g together. Items 8.b and 8.f were pulled for discussion. Item 8.d was removed."
+    },
+    {
+      "item": "8.a",
+      "page": 151,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "8.b",
+      "page": 151,
+      "outcome": "Council unanimously ratified the warrants after separate discussion."
+    },
+    {
+      "item": "8.c",
+      "page": 151,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "8.d",
+      "page": 148,
+      "outcome": "The posted agenda named City Treasurer duties, while the supplied attachment concerns the Standing Financial Committee. Council took no action on this item at the meeting."
+    },
+    {
+      "item": "8.e",
+      "page": 151,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "8.f",
+      "page": 152,
+      "outcome": "Pulled for separate discussion. The closing minutes use inconsistent item numbers, so the auction vote is unclear in this record."
+    },
+    {
+      "item": "8.g",
+      "page": 151,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "adjourn",
+      "page": 152,
+      "outcome": "The Council returned to closed session before adjourning."
+    }
+  ],
+  "sourceCoverage": "The archive assembles the four-page City agenda and 12 supplied attachments, including both Community Outlook files. Outcomes link to the official 2015 minutes compilation. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2015-09-01-agenda.json"
+}

@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3697,
-  "total_bytes": 38584034825,
+  "document_count": 3699,
+  "total_bytes": 38795297078,
   "documents": [
     {
       "path": "official-documents/2008-01-15/council-minutes.pdf",
@@ -21747,6 +21747,18 @@
       "url": "https://documents.beaumontintelligence.com/official-documents/stewart-park/stewart-park-november-2023-staff-report.pdf",
       "bytes": 155165,
       "sha256": "0876f1df19778e1bbf9b504157d6bf412cdfd346b19e2011242a22ae9dd44e46"
+    },
+    {
+      "path": "records/agenda-packets/2015-08-26/2015-08-26-city-council-agenda-package.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-08-26/2015-08-26-city-council-agenda-package.pdf",
+      "bytes": 79127412,
+      "sha256": "d8ab35d1e7ede8626eaef760eab7e4b476e53dfae4a632145000858b26589d72"
+    },
+    {
+      "path": "records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf",
+      "bytes": 132134841,
+      "sha256": "2c276bf44322a438f5cf43691aa1bea79c8d26b5e08faca8d24a8ac36631aa6d"
     },
     {
       "path": "records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf",

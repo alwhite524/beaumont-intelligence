@@ -1,0 +1,210 @@
+{
+  "date": "2015-09-01",
+  "meetingStatus": "held",
+  "agendaUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf#page=1",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf",
+  "agendaPageCount": 4,
+  "packetPages": 218,
+  "items": [
+    {
+      "item": "cs",
+      "section": "Closed Session",
+      "title": "Closed session and public report-out"
+    },
+    {
+      "item": "opening",
+      "section": "Presentation",
+      "title": "Regular session and agenda adjustments"
+    },
+    {
+      "item": "1",
+      "section": "Presentation",
+      "title": "Public comment"
+    },
+    {
+      "item": "2",
+      "section": "Reports",
+      "title": "Council reports"
+    },
+    {
+      "item": "3",
+      "section": "Reports",
+      "title": "City Treasurer report"
+    },
+    {
+      "item": "4.a",
+      "section": "Public Hearing",
+      "title": "FY 2015–16 operating budget for all funds"
+    },
+    {
+      "item": "4.b",
+      "section": "Public Hearing",
+      "title": "FY 2015–16 Short Range Transit Plan"
+    },
+    {
+      "item": "4.c",
+      "section": "Action",
+      "title": "FY 2015–16 appropriations limit"
+    },
+    {
+      "item": "4.d",
+      "section": "Action",
+      "title": "Wastewater treatment plant influent pump"
+    },
+    {
+      "item": "5.a",
+      "section": "Reports",
+      "title": "Willdan Engineering response to Council questions"
+    },
+    {
+      "item": "5.b",
+      "section": "Reports",
+      "title": "Community Outlook"
+    },
+    {
+      "item": "6",
+      "section": "Reports",
+      "title": "City Clerk report"
+    },
+    {
+      "item": "7",
+      "section": "Reports",
+      "title": "City Attorney report"
+    },
+    {
+      "item": "8",
+      "section": "Consent",
+      "title": "Consent calendar"
+    },
+    {
+      "item": "8.a",
+      "section": "Consent",
+      "title": "Read ordinances and resolutions by title and publish by summary"
+    },
+    {
+      "item": "8.b",
+      "section": "Consent",
+      "title": "September 1 warrants"
+    },
+    {
+      "item": "8.c",
+      "section": "Consent",
+      "title": "Second reading of City Clerk duties ordinance"
+    },
+    {
+      "item": "8.d",
+      "section": "Consent",
+      "title": "Ordinance second reading pulled for agenda error"
+    },
+    {
+      "item": "8.e",
+      "section": "Consent",
+      "title": "Sale of prisoner transport van"
+    },
+    {
+      "item": "8.f",
+      "section": "Consent",
+      "title": "Auction of retired police vehicles"
+    },
+    {
+      "item": "8.g",
+      "section": "Consent",
+      "title": "Release of IT services request for proposals"
+    },
+    {
+      "item": "adjourn",
+      "section": "Reports",
+      "title": "Adjournment"
+    }
+  ],
+  "documents": [
+    {
+      "item": "4.a",
+      "title": "FY 2015–16 operating budget for all funds",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf#page=5",
+      "packet_page_start": 5,
+      "packet_page_end": 107
+    },
+    {
+      "item": "4.b",
+      "title": "FY 2015–16 Short Range Transit Plan",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf#page=108",
+      "packet_page_start": 108,
+      "packet_page_end": 168
+    },
+    {
+      "item": "4.d",
+      "title": "Wastewater treatment plant influent pump",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf#page=169",
+      "packet_page_start": 169,
+      "packet_page_end": 183
+    },
+    {
+      "item": "5.a",
+      "title": "Willdan Engineering response to Council questions",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf#page=184",
+      "packet_page_start": 184,
+      "packet_page_end": 184
+    },
+    {
+      "item": "5.b",
+      "title": "Community Outlook",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf#page=185",
+      "packet_page_start": 185,
+      "packet_page_end": 186
+    },
+    {
+      "item": "5.b",
+      "title": "September Outlook alternate copy",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf#page=187",
+      "packet_page_start": 187,
+      "packet_page_end": 188
+    },
+    {
+      "item": "8.b",
+      "title": "September 1 warrants",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf#page=189",
+      "packet_page_start": 189,
+      "packet_page_end": 193
+    },
+    {
+      "item": "8.c",
+      "title": "Second reading of City Clerk duties ordinance",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf#page=194",
+      "packet_page_start": 194,
+      "packet_page_end": 198
+    },
+    {
+      "item": "8.d",
+      "title": "Standing Financial Committee ordinance attachment",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf#page=199",
+      "packet_page_start": 199,
+      "packet_page_end": 203
+    },
+    {
+      "item": "8.e",
+      "title": "Sale of prisoner transport van",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf#page=204",
+      "packet_page_start": 204,
+      "packet_page_end": 204
+    },
+    {
+      "item": "8.f",
+      "title": "Auction of retired police vehicles",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf#page=205",
+      "packet_page_start": 205,
+      "packet_page_end": 205
+    },
+    {
+      "item": "8.g",
+      "title": "Release of IT services request for proposals",
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf#page=206",
+      "packet_page_start": 206,
+      "packet_page_end": 218
+    }
+  ],
+  "audit": {
+    "sourceCoverage": "The archive assembles the four-page City agenda and 12 supplied attachments, including both Community Outlook files. Outcomes link to the official 2015 minutes compilation.",
+    "archiveComplete": true
+  }
+}

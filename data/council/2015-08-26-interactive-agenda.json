@@ -1,0 +1,34 @@
+{
+  "date": "2015-08-26",
+  "videoUrl": null,
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2015-09-15/item-9-e-minutes-of-august-26-2015.pdf",
+  "minutesFirstPage": 1,
+  "minutesPageCount": 1,
+  "reviewedOn": "2026-12-19",
+  "timestampLinksOnly": true,
+  "items": [
+    {
+      "item": "opening",
+      "page": 1,
+      "outcome": "The special meeting began at 6:05 p.m. All five Council members were present."
+    },
+    {
+      "item": "1",
+      "page": 1,
+      "outcome": "Speakers commented on City staff, the budget and past practices."
+    },
+    {
+      "item": "2.a",
+      "page": 1,
+      "outcome": "Acting City Manager Elizabeth Gibbs-Urtiaga and Michael Busch of Urban Futures presented the proposed budget. Public comments began at 7:47 p.m. and covered City services, Potrero, claims, street lighting and paving, self-insurance, bank reconciliation and the five-year forecast. Council asked questions and took no action."
+    },
+    {
+      "item": "adjourn",
+      "page": 1,
+      "outcome": "The special meeting adjourned at 10:17 p.m."
+    }
+  ],
+  "sourceCoverage": "Includes the special-meeting agenda, proposed operating budget and budget presentation. The two supplied agenda copies show the same agenda. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-08-26/2015-08-26-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2015-08-26-agenda.json"
+}

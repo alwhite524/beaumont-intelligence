@@ -12,11 +12,15 @@
     .meeting-source-list .council-meeting-card, .meeting-source-list summary[id^="year-"] { scroll-margin-top: 8rem; }
     .header-row { gap: 12px; }
     .primary-nav { gap: 18px; }
+    .meeting-header-controls { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; }
     .meeting-year-picker { flex: 0 0 auto; min-height: 44px; padding: 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); color: var(--navy); font: inherit; font-weight: 800; }
     .meeting-year-picker:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
     @media (max-width: 650px) {
       .header-row { gap: 8px; }
-      .meeting-year-picker { font-size: .85rem; }
+      .brand-copy strong { white-space: normal; }
+      .meeting-header-controls { flex-direction: column; align-items: flex-end; gap: 2px; }
+      .meeting-header-controls .menu-button { margin: 0; padding: 5px 10px; }
+      .meeting-year-picker { min-height: 32px; padding: 3px 0 3px 4px; border: 0; background: transparent; color: var(--blue); font-size: .8rem; }
     }
   </style>
 </head>
@@ -25,10 +29,12 @@
   <div class="preview-banner"><strong>★ Council Intelligence</strong></div>
   <header class="app-header"><div class="wrap header-row">
     <a aria-label="Beaumont Intelligence home" class="brand" href="index.html"><img alt="Moving Beaumont Forward logo" class="brand-logo" src="mbf-logo.png"><span class="brand-copy"><strong><span class="red">BEAUMONT</span> <span class="blue">INTELLIGENCE</span></strong><small>Council Intelligence</small><em>Connecting Today's Decisions to Tomorrow's Beaumont.</em></span></a>
-    <select class="meeting-year-picker" id="meeting-year-picker" aria-label="Jump to a Council meeting year" disabled>
-      <option value="">Jump to year</option>
-    </select>
-    <button aria-controls="primary-nav" aria-expanded="false" class="menu-button" id="menu-button">Menu</button>
+    <div class="meeting-header-controls">
+      <button aria-controls="primary-nav" aria-expanded="false" class="menu-button" id="menu-button">Menu</button>
+      <select class="meeting-year-picker" id="meeting-year-picker" aria-label="Jump to a Council meeting year" disabled>
+        <option value="">Jump to year</option>
+      </select>
+    </div>
     <nav aria-label="Primary navigation" class="primary-nav" id="primary-nav"><a href="index.html">Home</a><a aria-current="page" href="council-intelligence.html">Council Intelligence</a><a href="intelligence-centers.html">Intelligence Centers</a><a href="documents/index.html">Research Library</a><a href="about.html">About</a></nav>
   </div></header>
   <div class="breadcrumb-strip"><div class="wrap"><nav aria-label="Breadcrumb" class="breadcrumbs"><a href="index.html">Home</a><span aria-hidden="true">›</span><span aria-current="page">Council Intelligence</span></nav></div></div>
@@ -41,7 +47,7 @@
 <section class="section compact"><div class="wrap"><details class="briefing-card council-meeting-card"><summary><span><strong>Historical minutes compilations (2015–2019)</strong></span><i aria-hidden="true"></i></summary><div class="briefing-card-body"><div class="status-actions" id="minutes-compilations"></div></div></details></div></section>
   </main>
   <footer class="footer"><div class="wrap footer-grid"><div class="footer-brand"><a aria-label="Beaumont Intelligence home" class="footer-home" href="index.html"><img alt="" src="mbf-logo.png"><div><strong>Moving Beaumont Forward</strong><p>Beaumont Intelligence</p></div></a></div><div><strong>Connecting Today's Decisions to Tomorrow's Beaumont.</strong><p>Official records, historical context, and plain-English civic intelligence.</p></div><div><strong>Quick Links</strong><nav aria-label="Footer navigation" class="footer-nav"><a href="index.html">Home</a><a href="council-intelligence.html">Council Intelligence</a><a href="documents/index.html">Research Library</a></nav></div></div></footer>
-  <script src="council-meeting-sources.js?v=0ef60fd2459f"></script>
+  <script src="council-meeting-sources.js?v=667e71e5f75a"></script>
   <script>
     (() => {
       const records = [...new Map((window.BI_COUNCIL_MEETING_SOURCES || []).map(record => [record.date, record])).values()].sort((a, b) => b.date.localeCompare(a.date));
