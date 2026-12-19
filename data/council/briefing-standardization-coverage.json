@@ -1,0 +1,573 @@
+{
+  "scope": "Video and full agenda packet; December 15 template unchanged",
+  "notes": "Outcome coverage represents existing reviewed records and is not a new transcript/attachment audit. Entries without recorded outcomes are explicitly labeled as agenda topics/proposals.",
+  "meetings": [
+    {
+      "date": "2026-12-01",
+      "items": 9,
+      "outcomes": 9,
+      "proposal": 9,
+      "sourceLinks": 9,
+      "sourceDocs": 23,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-11-17",
+      "items": 22,
+      "outcomes": 3,
+      "proposal": 22,
+      "sourceLinks": 22,
+      "sourceDocs": 87,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-10-20",
+      "items": 23,
+      "outcomes": 9,
+      "proposal": 23,
+      "sourceLinks": 23,
+      "sourceDocs": 78,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-10-06",
+      "items": 20,
+      "outcomes": 6,
+      "proposal": 20,
+      "sourceLinks": 20,
+      "sourceDocs": 70,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-09-15",
+      "items": 23,
+      "outcomes": 8,
+      "proposal": 22,
+      "sourceLinks": 22,
+      "sourceDocs": 73,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-09-01",
+      "items": 15,
+      "outcomes": 0,
+      "proposal": 15,
+      "sourceLinks": 15,
+      "sourceDocs": 51,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-08-18",
+      "items": 12,
+      "outcomes": 0,
+      "proposal": 5,
+      "sourceLinks": 12,
+      "sourceDocs": 37,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-08-04",
+      "items": 21,
+      "outcomes": 6,
+      "proposal": 6,
+      "sourceLinks": 21,
+      "sourceDocs": 57,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-07-21",
+      "items": 29,
+      "outcomes": 6,
+      "proposal": 8,
+      "sourceLinks": 29,
+      "sourceDocs": 111,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-06-16",
+      "items": 22,
+      "outcomes": 1,
+      "proposal": 7,
+      "sourceLinks": 22,
+      "sourceDocs": 85,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-06-02",
+      "items": 24,
+      "outcomes": 0,
+      "proposal": 23,
+      "sourceLinks": 24,
+      "sourceDocs": 92,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-05-21",
+      "items": 1,
+      "outcomes": 0,
+      "proposal": 1,
+      "sourceLinks": 1,
+      "sourceDocs": 2,
+      "oldBriefing": false
+    },
+    {
+      "date": "2026-05-05",
+      "items": 27,
+      "outcomes": 10,
+      "proposal": 1,
+      "sourceLinks": 27,
+      "sourceDocs": 97,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-04-21",
+      "items": 16,
+      "outcomes": 3,
+      "proposal": 1,
+      "sourceLinks": 16,
+      "sourceDocs": 57,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-04-07",
+      "items": 27,
+      "outcomes": 9,
+      "proposal": 2,
+      "sourceLinks": 27,
+      "sourceDocs": 84,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-03-17",
+      "items": 16,
+      "outcomes": 6,
+      "proposal": 0,
+      "sourceLinks": 16,
+      "sourceDocs": 45,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-03-03",
+      "items": 19,
+      "outcomes": 9,
+      "proposal": 0,
+      "sourceLinks": 19,
+      "sourceDocs": 77,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-02-17",
+      "items": 19,
+      "outcomes": 10,
+      "proposal": 0,
+      "sourceLinks": 19,
+      "sourceDocs": 53,
+      "oldBriefing": true
+    },
+    {
+      "date": "2026-02-03",
+      "items": 13,
+      "outcomes": 0,
+      "proposal": 0,
+      "sourceLinks": 13,
+      "sourceDocs": 45,
+      "oldBriefing": false
+    },
+    {
+      "date": "2026-01-20",
+      "items": 21,
+      "outcomes": 0,
+      "proposal": 0,
+      "sourceLinks": 21,
+      "sourceDocs": 86,
+      "oldBriefing": false
+    },
+    {
+      "date": "2025-12-16",
+      "items": 28,
+      "outcomes": 0,
+      "proposal": 0,
+      "sourceLinks": 28,
+      "sourceDocs": 118,
+      "oldBriefing": true
+    },
+    {
+      "date": "2025-12-02",
+      "items": 25,
+      "outcomes": 0,
+      "proposal": 0,
+      "sourceLinks": 25,
+      "sourceDocs": 84,
+      "oldBriefing": true
+    },
+    {
+      "date": "2025-11-18",
+      "items": 14,
+      "outcomes": 0,
+      "proposal": 0,
+      "sourceLinks": 14,
+      "sourceDocs": 39,
+      "oldBriefing": true
+    },
+    {
+      "date": "2025-11-04",
+      "items": 22,
+      "outcomes": 0,
+      "proposal": 0,
+      "sourceLinks": 22,
+      "sourceDocs": 81,
+      "oldBriefing": true
+    },
+    {
+      "date": "2025-10-21",
+      "items": 21,
+      "outcomes": 4,
+      "proposal": 4,
+      "sourceLinks": 21,
+      "sourceDocs": 58,
+      "oldBriefing": true
+    },
+    {
+      "date": "2025-10-07",
+      "items": 16,
+      "outcomes": 0,
+      "proposal": 16,
+      "sourceLinks": 16,
+      "sourceDocs": 41,
+      "oldBriefing": true
+    },
+    {
+      "date": "2025-09-16",
+      "items": 14,
+      "outcomes": 0,
+      "proposal": 14,
+      "sourceLinks": 14,
+      "sourceDocs": 14,
+      "oldBriefing": true
+    },
+    {
+      "date": "2025-09-02",
+      "items": 31,
+      "outcomes": 0,
+      "proposal": 31,
+      "sourceLinks": 31,
+      "sourceDocs": 102,
+      "oldBriefing": true
+    },
+    {
+      "date": "2025-08-26",
+      "items": 1,
+      "outcomes": 0,
+      "proposal": 1,
+      "sourceLinks": 1,
+      "sourceDocs": 5,
+      "oldBriefing": false
+    },
+    {
+      "date": "2025-08-19",
+      "items": 47,
+      "outcomes": 47,
+      "proposal": 38,
+      "sourceLinks": 40,
+      "sourceDocs": 130,
+      "oldBriefing": false
+    },
+    {
+      "date": "2025-07-15",
+      "items": 38,
+      "outcomes": 38,
+      "proposal": 29,
+      "sourceLinks": 33,
+      "sourceDocs": 99,
+      "oldBriefing": false
+    },
+    {
+      "date": "2025-06-17",
+      "items": 35,
+      "outcomes": 35,
+      "proposal": 27,
+      "sourceLinks": 29,
+      "sourceDocs": 100,
+      "oldBriefing": false
+    },
+    {
+      "date": "2025-06-03",
+      "items": 40,
+      "outcomes": 40,
+      "proposal": 30,
+      "sourceLinks": 33,
+      "sourceDocs": 124,
+      "oldBriefing": false
+    },
+    {
+      "date": "2025-04-15",
+      "items": 32,
+      "outcomes": 6,
+      "proposal": 28,
+      "sourceLinks": 26,
+      "sourceDocs": 72,
+      "oldBriefing": false
+    },
+    {
+      "date": "2025-04-01",
+      "items": 19,
+      "outcomes": 19,
+      "proposal": 15,
+      "sourceLinks": 10,
+      "sourceDocs": 26,
+      "oldBriefing": false
+    },
+    {
+      "date": "2025-03-18",
+      "items": 36,
+      "outcomes": 36,
+      "proposal": 21,
+      "sourceLinks": 20,
+      "sourceDocs": 68,
+      "oldBriefing": false
+    },
+    {
+      "date": "2025-03-04",
+      "items": 32,
+      "outcomes": 7,
+      "proposal": 29,
+      "sourceLinks": 25,
+      "sourceDocs": 99,
+      "oldBriefing": false
+    },
+    {
+      "date": "2025-02-18",
+      "items": 28,
+      "outcomes": 0,
+      "proposal": 20,
+      "sourceLinks": 28,
+      "sourceDocs": 72,
+      "oldBriefing": false
+    },
+    {
+      "date": "2025-02-04",
+      "items": 36,
+      "outcomes": 1,
+      "proposal": 2,
+      "sourceLinks": 36,
+      "sourceDocs": 60,
+      "oldBriefing": false
+    },
+    {
+      "date": "2024-12-17",
+      "items": 23,
+      "outcomes": 3,
+      "proposal": 19,
+      "sourceLinks": 19,
+      "sourceDocs": 73,
+      "oldBriefing": false
+    },
+    {
+      "date": "2024-12-03",
+      "items": 19,
+      "outcomes": 4,
+      "proposal": 18,
+      "sourceLinks": 16,
+      "sourceDocs": 37,
+      "oldBriefing": false
+    },
+    {
+      "date": "2024-11-19",
+      "items": 21,
+      "outcomes": 7,
+      "proposal": 17,
+      "sourceLinks": 16,
+      "sourceDocs": 51,
+      "oldBriefing": false
+    },
+    {
+      "date": "2024-10-15",
+      "items": 14,
+      "outcomes": 3,
+      "proposal": 13,
+      "sourceLinks": 14,
+      "sourceDocs": 45,
+      "oldBriefing": false
+    },
+    {
+      "date": "2024-10-01",
+      "items": 21,
+      "outcomes": 2,
+      "proposal": 20,
+      "sourceLinks": 16,
+      "sourceDocs": 54,
+      "oldBriefing": false
+    },
+    {
+      "date": "2024-09-17",
+      "items": 31,
+      "outcomes": 1,
+      "proposal": 0,
+      "sourceLinks": 18,
+      "sourceDocs": 18,
+      "oldBriefing": false
+    },
+    {
+      "date": "2024-09-03",
+      "items": 32,
+      "outcomes": 29,
+      "proposal": 0,
+      "sourceLinks": 10,
+      "sourceDocs": 10,
+      "oldBriefing": false
+    },
+    {
+      "date": "2024-08-20",
+      "items": 47,
+      "outcomes": 0,
+      "proposal": 0,
+      "sourceLinks": 47,
+      "sourceDocs": 89,
+      "oldBriefing": false
+    },
+    {
+      "date": "2024-07-16",
+      "items": 43,
+      "outcomes": 36,
+      "proposal": 2,
+      "sourceLinks": 24,
+      "sourceDocs": 24,
+      "oldBriefing": false
+    },
+    {
+      "date": "2024-06-18",
+      "items": 42,
+      "outcomes": 1,
+      "proposal": 0,
+      "sourceLinks": 21,
+      "sourceDocs": 21,
+      "oldBriefing": false
+    },
+    {
+      "date": "2024-06-04",
+      "items": 28,
+      "outcomes": 28,
+      "proposal": 0,
+      "sourceLinks": 0,
+      "sourceDocs": 0,
+      "oldBriefing": false
+    },
+    {
+      "date": "2024-05-21",
+      "items": 30,
+      "outcomes": 25,
+      "proposal": 0,
+      "sourceLinks": 12,
+      "sourceDocs": 12,
+      "oldBriefing": false
+    },
+    {
+      "date": "2024-05-07",
+      "items": 46,
+      "outcomes": 41,
+      "proposal": 6,
+      "sourceLinks": 19,
+      "sourceDocs": 19,
+      "oldBriefing": false
+    },
+    {
+      "date": "2024-04-30",
+      "items": 4,
+      "outcomes": 4,
+      "proposal": 0,
+      "sourceLinks": 1,
+      "sourceDocs": 3,
+      "oldBriefing": false
+    },
+    {
+      "date": "2024-04-16",
+      "items": 37,
+      "outcomes": 37,
+      "proposal": 10,
+      "sourceLinks": 17,
+      "sourceDocs": 17,
+      "oldBriefing": false
+    },
+    {
+      "date": "2023-06-06",
+      "items": 34,
+      "outcomes": 0,
+      "proposal": 0,
+      "sourceLinks": 34,
+      "sourceDocs": 55,
+      "oldBriefing": false
+    },
+    {
+      "date": "2022-04-05",
+      "items": 14,
+      "outcomes": 14,
+      "proposal": 12,
+      "sourceLinks": 14,
+      "sourceDocs": 50,
+      "oldBriefing": false
+    },
+    {
+      "date": "2022-03-15",
+      "items": 18,
+      "outcomes": 18,
+      "proposal": 15,
+      "sourceLinks": 18,
+      "sourceDocs": 41,
+      "oldBriefing": false
+    },
+    {
+      "date": "2022-03-01",
+      "items": 18,
+      "outcomes": 18,
+      "proposal": 18,
+      "sourceLinks": 18,
+      "sourceDocs": 53,
+      "oldBriefing": false
+    },
+    {
+      "date": "2022-02-15",
+      "items": 21,
+      "outcomes": 21,
+      "proposal": 18,
+      "sourceLinks": 20,
+      "sourceDocs": 46,
+      "oldBriefing": false
+    },
+    {
+      "date": "2022-02-01",
+      "items": 16,
+      "outcomes": 16,
+      "proposal": 15,
+      "sourceLinks": 16,
+      "sourceDocs": 34,
+      "oldBriefing": false
+    },
+    {
+      "date": "2022-01-18",
+      "items": 21,
+      "outcomes": 21,
+      "proposal": 21,
+      "sourceLinks": 21,
+      "sourceDocs": 58,
+      "oldBriefing": false
+    },
+    {
+      "date": "2021-06-01",
+      "items": 26,
+      "outcomes": 0,
+      "proposal": 0,
+      "sourceLinks": 26,
+      "sourceDocs": 94,
+      "oldBriefing": false
+    },
+    {
+      "date": "2017-05-16",
+      "items": 6,
+      "outcomes": 0,
+      "proposal": 0,
+      "sourceLinks": 6,
+      "sourceDocs": 0,
+      "oldBriefing": false
+    }
+  ]
+}

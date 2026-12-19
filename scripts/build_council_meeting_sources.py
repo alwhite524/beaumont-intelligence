@@ -148,23 +148,20 @@ def main() -> None:
         stream.write('window.BI_COUNCIL_MINUTES_COMPILATIONS=' + json.dumps([{'year': d['path'].split('/')[1], 'url': d['url']} for d in compilations]) + ';\n')
     # Change the asset URL with the catalog so returning visitors fetch updates.
     version = hashlib.sha256(output.read_bytes()).hexdigest()[:12]
-    page = DOCS / 'council-meeting-sources.html'
-    html = page.read_text(encoding='utf-8')
-    html, replacements = re.subn(
+    landing = DOCS / 'council-intelligence.html'
+    landing_html, replacements = re.subn(
         r'council-meeting-sources\.js(?:\?v=[^"\s]*)?',
-        f'council-meeting-sources.js?v={version}', html,
+        f'council-meeting-sources.js?v={version}', landing.read_text(encoding='utf-8'),
     )
     if replacements != 1:
-        raise ValueError('Expected one meeting catalog script reference')
-    page.write_text(html, encoding='utf-8', newline='\n')
+        raise ValueError('Expected one meeting catalog script reference on Council Intelligence')
+    landing.write_text(landing_html, encoding='utf-8', newline='\n')
     library = DOCS / 'documents/index.html'
     library_html = re.sub(
         r'\.\./council-meeting-sources\.js(?:\?v=[^"\s]*)?',
         f'../council-meeting-sources.js?v={version}', library.read_text(encoding='utf-8'),
     )
     library.write_text(library_html, encoding='utf-8', newline='\n')
-    from build_council_card_links import update_council_card_links
-    update_council_card_links(records)
     print(f"Council meeting sources: {len(records)} meetings")
 
 

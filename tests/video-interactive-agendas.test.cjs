@@ -36,9 +36,9 @@ test('requests, contingent steps and missing vote tallies are not turned into br
   assert.match(june.items.find(i=>i.item==='J.2').outcome,/not interchange construction/);
 });
 
-test('Council overview links to the meeting catalog and all three agendas are in the catalog and Research Library',()=>{
+test('Council Intelligence renders the meeting catalog and all three agendas are in the catalog and Research Library',()=>{
   const councilOverview=read('docs/council-intelligence.html');
-  assert.match(councilOverview,/href="council-meeting-sources\.html"/);
+  assert.match(councilOverview,/id="meeting-source-list"/);
   assert.doesNotMatch(councilOverview,/id="video-agenda-records"/);
   const context=vm.createContext({window:{}});
   vm.runInContext(read('docs/council-meeting-sources.js'),context);

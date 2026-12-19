@@ -14,7 +14,7 @@
     ? [...catalog].sort((a, b) => (b.date || '').localeCompare(a.date || ''))
     : [];
   const sourceDates = new Set((window.BI_COUNCIL_MEETING_SOURCES || []).map(record => record.date));
-  const meetingHref = date => sourceDates.has(date) ? `../council-meeting-sources.html#meeting-${date}` : '';
+  const meetingHref = date => sourceDates.has(date) ? `../council-intelligence.html#meeting-${date}` : '';
   const dateLabel = (date, label) => {
     const href = meetingHref(date);
     return href ? `<a href="${href}">${esc(label)}</a>` : esc(label);

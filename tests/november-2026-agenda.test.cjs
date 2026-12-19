@@ -39,21 +39,17 @@ test('briefing separates proposals, reported amounts and attachment findings',()
   assert.match(p,/Packet p\. 491/);
 });
 
-test('recent completed briefings are reachable and the homepage shows the upcoming meeting',()=>{
-  for(const file of ['docs/council-intelligence.html','docs/council-briefings-2026.html']){
-    const p=read(file);assert.match(p,/briefings\/2026-11-17-sources\.html/);assert.doesNotMatch(p,/View (?:November 17|meeting) placeholder/);
+test('recent completed briefings are available in the unified meeting catalog',()=>{
+  const context = {window:{}};
+  vm.runInNewContext(read('docs/council-meeting-sources.js'),context);
+  const records = context.window.BI_COUNCIL_MEETING_SOURCES;
+  for (const date of ['2026-11-17','2026-12-01','2026-12-15']) {
+    const record = records.find(row => row.date === date);
+    assert.equal(record.interactiveAgenda, 'briefings/' + date + '-sources.html');
+    assert.equal(record.briefing, 'briefings/' + date + '.html');
   }
-  const home = read('docs/index.html');
-  assert.match(home, /data-next-regular-date="2026-12-15"/);
-  assert.match(home, /December 15 City Council meeting/);
-  assert.ok(home.includes('council-intelligence.html#december-1-meeting'));
-  const archive = read('docs/council-intelligence.html');
-  const december = archive.match(/<details[^>]*id="december-1-meeting"[\s\S]*?<\/details>/)?.[0];
-  assert.ok(december);
-  assert.ok(archive.indexOf(december) < archive.indexOf('id="november-17-meeting"'));
-  assert.ok(december.includes('briefings/2026-12-01-sources.html'));
-  assert.ok(december.includes('briefings/2026-12-01.html#meeting-outcomes'));
   assert.match(read('docs/index.html'), /href="council-intelligence\.html"/);
+  assert.match(read('docs/council-intelligence.html'), /id="meeting-source-list"/);
   assert.match(read('scripts/build_october_2026_update.py'),/publish_november_agenda\(\)/);
 });
 
