@@ -78,14 +78,11 @@ def build_page(date, source_namespace='BI_SPRING'):
             timestamp=item.get('timestampSeconds')
             shares_consent_time=(section=='Consent' and consent_time is not None
                                  and timestamp==consent_time and title.casefold()!='consent calendar')
-            if video and not shares_consent_time:
-                if timestamp is None:
-                    body+=f'<p><a class="text-link" href="{escape(video,quote=True)}" target="_blank" rel="noopener">Open meeting video ↗</a> · Item video timestamp not verified.</p>'
-                else:
-                    hours, remainder=divmod(timestamp,3600)
-                    minutes, seconds=divmod(remainder,60)
-                    href=escape(f'{video}&t={timestamp}s',quote=True)
-                    body+=f'<p><a class="text-link" href="{href}" target="_blank" rel="noopener">Watch at {hours}:{minutes:02d}:{seconds:02d} ↗</a></p>'
+            if video and timestamp is not None and not shares_consent_time:
+                hours, remainder=divmod(timestamp,3600)
+                minutes, seconds=divmod(remainder,60)
+                href=escape(f'{video}&t={timestamp}s',quote=True)
+                body+=f'<p><a class="text-link" href="{href}" target="_blank" rel="noopener">Watch at {hours}:{minutes:02d}:{seconds:02d} ↗</a></p>'
             if docs:
                 body+=f'<h3>Staff reports and attachments ({len(docs)})</h3><div class="packet-documents">'
                 for d in docs:
@@ -117,12 +114,12 @@ def build_page(date, source_namespace='BI_SPRING'):
         review['packetArchiveUrl']=packet['packetArchiveUrl']
         review['documentsSource']=f'data/council/{date}-agenda.json'
         (ROOT/f'data/council/{date}-interactive-agenda.json').write_text(json.dumps(review,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    nav='Item-level video timestamps have not been independently verified. Clock times printed in the minutes are not video offsets.'
+    nav='Item timestamps are unavailable. Use the meeting video above to watch the full recording.'
     if any(item.get('timestampSeconds') is not None for item in items):
-        nav='Timestamped links open the meeting video at the identified item or shared discussion. Items without a confirmed offset open the full recording.'
+        nav='Timestamped links open the recording at the item or shared discussion. The full recording is available above.'
     elif date=='2025-03-18':nav='YouTube advertises automatic English captions, but a usable caption track was not retrieved. '+nav
     elif workshop:nav='The available recording and transcript cover the joint Planning Commission workshop. The official minutes document the closed and regular session agenda below.'
-    elif not video:nav+=' No meeting video is linked for this date.'
+    elif not video:nav='A meeting recording is unavailable for this date.'
     recording=''
     if video:
         vid=video.split('v=')[1]
