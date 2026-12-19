@@ -9,151 +9,181 @@
     {
       "item": "opening",
       "page": 187,
-      "outcome": "The regular session opened at 6:04 p.m. Council excused Council Member Fox’s absence."
+      "outcome": "The regular session opened at 6:04 p.m. Council excused Council Member Fox’s absence.",
+      "timestampSeconds": 6
     },
     {
       "item": "1",
       "page": 188,
-      "outcome": "Speakers addressed City Manager recruitment and Solera Mello-Roos assessments."
+      "outcome": "Speakers addressed City Manager recruitment and Solera Mello-Roos assessments.",
+      "timestampSeconds": 317
     },
     {
       "item": "2",
       "page": 188,
-      "outcome": "Council members provided community and committee updates."
+      "outcome": "Council members provided community and committee updates.",
+      "timestampSeconds": 629
     },
     {
       "item": "3",
       "page": 189,
-      "outcome": "The Treasurer reported on financial controls and discussed warrant questions."
+      "outcome": "The Treasurer reported on financial controls and discussed warrant questions.",
+      "timestampSeconds": 930
     },
     {
       "item": "4.a",
       "page": 190,
-      "outcome": "Council unanimously directed staff to invoice Beaumont Electric for $9,234.04, with Fox absent."
+      "outcome": "Council unanimously directed staff to invoice Beaumont Electric for $9,234.04, with Fox absent.",
+      "timestampSeconds": 1857
     },
     {
       "item": "4.b",
       "page": 191,
-      "outcome": "Council approved the agreement and Resolution 2015-47, including $50,000 appropriations from each of the Sewer and CFD fund balances."
+      "outcome": "Council approved the agreement and Resolution 2015-47, including $50,000 appropriations from each of the Sewer and CFD fund balances.",
+      "timestampSeconds": 3450
     },
     {
       "item": "4.c",
       "page": 192,
-      "outcome": "Council tabled the appointments until January and retained the existing representatives in the interim."
+      "outcome": "Council tabled the appointments until January and retained the existing representatives in the interim.",
+      "timestampSeconds": 4159
     },
     {
       "item": "4.d",
       "page": 193,
-      "outcome": "Motions to end and continue participation each received a 2–2 vote."
+      "outcome": "Motions to end and continue participation each received a 2–2 vote.",
+      "timestampSeconds": 5707
     },
     {
       "item": "4.e",
       "page": 194,
-      "outcome": "Council unanimously selected Option 1, pursuing a regional fire services partnership, with Fox absent."
+      "outcome": "Council unanimously selected Option 1, pursuing a regional fire services partnership, with Fox absent.",
+      "timestampSeconds": 6660
     },
     {
       "item": "4.f",
       "page": 194,
-      "outcome": "Council approved the invoices, with Fox absent. Interim City Attorney John Pinkney recused himself."
+      "outcome": "Council approved the invoices, with Fox absent. Interim City Attorney John Pinkney recused himself.",
+      "timestampSeconds": 9108
     },
     {
       "item": "4.g",
       "page": 195,
-      "outcome": "Council received and filed the tour report."
+      "outcome": "Council received and filed the tour report.",
+      "timestampSeconds": 9692
     },
     {
       "item": "4.h",
       "page": 195,
-      "outcome": "Council approved proceeding with Verizon’s request subject to the standard conditional use permit requirements."
+      "outcome": "Council approved proceeding with Verizon’s request subject to the standard conditional use permit requirements.",
+      "timestampSeconds": 9963
     },
     {
       "item": "5.a.1",
       "page": 195,
-      "outcome": "The Acting City Manager gave an update."
+      "outcome": "The Acting City Manager gave an update.",
+      "timestampSeconds": 11288
     },
     {
       "item": "5.a.2",
       "page": 195,
-      "outcome": "Staff provided a status update."
+      "outcome": "Staff provided a status update.",
+      "timestampSeconds": 11340
     },
     {
       "item": "5.a.3",
       "page": 195,
-      "outcome": "Police reported on the work-release program."
+      "outcome": "Police reported on the work-release program.",
+      "timestampSeconds": 11693
     },
     {
       "item": "5.a.4",
       "page": 195,
-      "outcome": "Council discussed potential uses of City property, including a resident proposal for a museum at 500 Grace Street."
+      "outcome": "Council discussed potential uses of City property, including a resident proposal for a museum at 500 Grace Street.",
+      "timestampSeconds": 12510
     },
     {
       "item": "5.a.5",
       "page": 195,
-      "outcome": "Residents provided a handout at the meeting."
+      "outcome": "Residents provided a handout at the meeting.",
+      "timestampSeconds": 12537
     },
     {
       "item": "5.b.1",
       "page": 196,
-      "outcome": "Local Halloween plans and other events were discussed."
+      "outcome": "Local Halloween plans and other events were discussed.",
+      "timestampSeconds": 13500
     },
     {
       "item": "6",
       "page": 196,
-      "outcome": "The City Clerk introduced the Interim Deputy City Clerk."
+      "outcome": "The City Clerk introduced the Interim Deputy City Clerk.",
+      "timestampSeconds": 13500
     },
     {
       "item": "7",
       "page": 196,
-      "outcome": "A report was deferred to the next meeting."
+      "outcome": "A report was deferred to the next meeting.",
+      "timestampSeconds": 13652
     },
     {
       "item": "8",
       "page": 196,
-      "outcome": "Council approved 8.a and 8.c together and voted on 8.b and 8.d separately."
+      "outcome": "Council approved 8.a and 8.c together and voted on 8.b and 8.d separately.",
+      "timestampSeconds": 13680
     },
     {
       "item": "8.a",
       "page": 196,
-      "outcome": "Approved with 8.c."
+      "outcome": "Approved with 8.c.",
+      "timestampSeconds": 13680
     },
     {
       "item": "8.b",
       "page": 197,
-      "outcome": "Council ratified the warrants after discussion."
+      "outcome": "Council ratified the warrants after discussion.",
+      "timestampSeconds": 13738
     },
     {
       "item": "8.c",
       "page": 196,
-      "outcome": "Council approved the second reading with 8.a."
+      "outcome": "Council approved the second reading with 8.a.",
+      "timestampSeconds": 13680
     },
     {
       "item": "8.d",
       "page": 197,
-      "outcome": "Council voted to receive and file the monitoring report."
+      "outcome": "Council voted to receive and file the monitoring report.",
+      "timestampSeconds": 14909
     },
     {
       "item": "adjourn",
       "page": 197,
-      "outcome": "The Council recessed before the Successor Agency and closed-session portions."
+      "outcome": "The Council recessed before the Successor Agency and closed-session portions.",
+      "timestampSeconds": 15018
+    },
+    {
+      "item": "sa",
+      "page": 198,
+      "outcome": "The Successor Agency convened at 10:15 p.m., excused Council Member Fox’s absence, and adjourned at 10:18 p.m.",
+      "timestampSeconds": 15018
+    },
+    {
+      "item": "sa.1",
+      "page": 198,
+      "outcome": "Mayor Knight appointed Mr. Halliwill as the City’s Oversight Board representative. The Successor Agency confirmed the appointment.",
+      "timestampSeconds": 15086
     },
     {
       "item": "cs.2",
       "page": 199,
       "outcome": "No reportable action was taken. The closed-session portion adjourned at 11:26 p.m."
-    },
-    {
-      "item": "sa",
-      "page": 198,
-      "outcome": "The Successor Agency convened at 10:15 p.m., excused Council Member Fox’s absence, and adjourned at 10:18 p.m."
-    },
-    {
-      "item": "sa.1",
-      "page": 198,
-      "outcome": "Mayor Knight appointed Mr. Halliwill as the City’s Oversight Board representative. The Successor Agency confirmed the appointment."
     }
   ],
   "sourceCoverage": "This archive file assembles the six-page City Council agenda and the 16 supplied PDFs, including a separate Successor Agency agenda and a resident handout. Outcomes are drawn from the City’s 2015 minutes compilation. Recorded decisions are cited to the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-10-27/2015-10-27-city-council-agenda-package.pdf",
   "documentsSource": "data/council/2015-10-27-agenda.json",
-  "timestampLinksOnly": true
+  "timestampLinksOnly": true,
+  "transcriptStatus": "generated-from-recording",
+  "timestampBasis": "Timestamps use the recording transcript. The consent calendar has one shared link, with separate links for 8.b and 8.d. The recording ends as Council moves into closed session."
 }
