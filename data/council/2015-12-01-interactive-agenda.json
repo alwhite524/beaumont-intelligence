@@ -1,0 +1,168 @@
+{
+  "date": "2015-12-01",
+  "videoUrl": "https://www.youtube.com/watch?v=DS1F3-vEwsw",
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2015/2015-council-minutes.pdf",
+  "minutesFirstPage": 211,
+  "minutesPageCount": 14,
+  "reviewedOn": "2026-12-18",
+  "items": [
+    {
+      "item": "cs",
+      "page": 211,
+      "outcome": "Closed session began at 5:04 p.m."
+    },
+    {
+      "item": "cs.a",
+      "page": 212,
+      "outcome": "Council approved a $1,074 settlement."
+    },
+    {
+      "item": "cs.b",
+      "page": 212,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "cs.c",
+      "page": 212,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "cs.d",
+      "page": 213,
+      "outcome": "Council unanimously approved a $6,960 settlement."
+    },
+    {
+      "item": "cs.e",
+      "page": 213,
+      "outcome": "The minutes record a unanimous vote on a motion concerning the claim."
+    },
+    {
+      "item": "cs.f",
+      "page": 213,
+      "outcome": "Council unanimously approved a settlement."
+    },
+    {
+      "item": "cs.g",
+      "page": 213,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "cs.h",
+      "page": 213,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "opening",
+      "page": 214,
+      "outcome": "Item 4.d was pulled for continuation."
+    },
+    {
+      "item": "1",
+      "page": 214,
+      "outcome": "Speakers addressed wastewater, growth, traffic and other City issues."
+    },
+    {
+      "item": "3.a",
+      "page": 216,
+      "outcome": "Council voted unanimously to hold a special meeting on December 14 and invite the top eight applicants."
+    },
+    {
+      "item": "4.a",
+      "page": 217,
+      "outcome": "Urban Futures presented the status of its reconciliation and Council discussed access to the supporting bank records."
+    },
+    {
+      "item": "4.b",
+      "page": 218,
+      "outcome": "Council unanimously approved the Work Out Plan and the $97,320 Urban Futures purchase order."
+    },
+    {
+      "item": "4.c",
+      "page": 221,
+      "outcome": "Council unanimously approved termination effective November 17, 2015, and payment of the $39,470.50 invoice."
+    },
+    {
+      "item": "4.d",
+      "page": 221,
+      "outcome": "Council unanimously continued the item to the next meeting."
+    },
+    {
+      "item": "4.e",
+      "page": 222,
+      "outcome": "Council unanimously approved the first reading."
+    },
+    {
+      "item": "4.f",
+      "page": 222,
+      "outcome": "Council unanimously adopted the resolution authorizing account signers."
+    },
+    {
+      "item": "4.g",
+      "page": 222,
+      "outcome": "Council unanimously adopted the resolution to participate."
+    },
+    {
+      "item": "4.h",
+      "page": 220,
+      "outcome": "Council directed two-thirds of eligible nonprofit funding to the Boys and Girls Club and one-third to ARC. Council also approved Stewart Park restroom and ADA parking upgrades, with remaining infrastructure funds for street, sidewalk and pool work."
+    },
+    {
+      "item": "5.a",
+      "page": 223,
+      "outcome": "The Successor Agency unanimously adopted the resolution approving the plan."
+    },
+    {
+      "item": "9",
+      "page": 224,
+      "outcome": "Council unanimously approved the calendar except 9.d, which was pulled and continued separately."
+    },
+    {
+      "item": "9.a",
+      "page": 224,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "9.b",
+      "page": 224,
+      "outcome": "Ratified on consent."
+    },
+    {
+      "item": "9.c",
+      "page": 224,
+      "outcome": "Ratified on consent."
+    },
+    {
+      "item": "9.d",
+      "page": 224,
+      "outcome": "Pulled and unanimously continued to the next meeting."
+    },
+    {
+      "item": "9.e",
+      "page": 224,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "9.f",
+      "page": 224,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "9.g",
+      "page": 224,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "9.h",
+      "page": 224,
+      "outcome": "Ratified on consent."
+    },
+    {
+      "item": "adjourn",
+      "page": 224,
+      "outcome": "Council adjourned at 12:32 a.m."
+    }
+  ],
+  "sourceCoverage": "This archive file assembles the six-page City Council agenda and 20 supplied supporting PDFs. Recorded outcomes are linked to the December 1 meeting pages in the City’s 2015 minutes compilation. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-12-01/2015-12-01-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2015-12-01-agenda.json"
+}
