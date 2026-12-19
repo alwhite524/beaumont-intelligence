@@ -1,0 +1,189 @@
+{
+  "date": "2015-08-18",
+  "videoUrl": null,
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2015-09-15/item-9-c-minutes-of-august-18-2015.pdf",
+  "minutesFirstPage": 1,
+  "minutesPageCount": 22,
+  "reviewedOn": "2026-12-19",
+  "timestampLinksOnly": true,
+  "items": [
+    {
+      "item": "cs",
+      "page": 1,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "opening",
+      "page": 2,
+      "outcome": "Council excused Council Member Fox. No agenda adjustments were recorded."
+    },
+    {
+      "item": "1",
+      "page": 2,
+      "outcome": "Speakers addressed fiscal challenges, investments, electricity and noise complaints."
+    },
+    {
+      "item": "2",
+      "page": 2,
+      "outcome": "Members reported on regional activities and preparations for El Niño."
+    },
+    {
+      "item": "3",
+      "page": 2,
+      "outcome": "The minutes list the report without a summary."
+    },
+    {
+      "item": "4.a",
+      "page": 3,
+      "outcome": "Council continued the item pending answers to its questions."
+    },
+    {
+      "item": "4.b",
+      "page": 3,
+      "outcome": "Council continued the review and asked the Chamber to submit its project priorities."
+    },
+    {
+      "item": "4.c",
+      "page": 4,
+      "outcome": "Council tabled the item pending compliance with Riverside County requirements and proof of insurance."
+    },
+    {
+      "item": "4.d",
+      "page": 4,
+      "outcome": "Council approved the first reading as presented."
+    },
+    {
+      "item": "4.e",
+      "page": 5,
+      "outcome": "Council continued the ordinance with modifications to September 1."
+    },
+    {
+      "item": "4.f",
+      "page": 5,
+      "outcome": "Council approved the first reading as presented."
+    },
+    {
+      "item": "4.g",
+      "page": 5,
+      "outcome": "Council approved the park as presented."
+    },
+    {
+      "item": "4.h",
+      "page": 6,
+      "outcome": "Council approved both the invoice and the agreement amendment."
+    },
+    {
+      "item": "4.i",
+      "page": 7,
+      "outcome": "Council approved the purchase order with not-to-exceed and 30-day termination language."
+    },
+    {
+      "item": "4.j",
+      "page": 8,
+      "outcome": "Council approved the purchase order with 30-day termination language."
+    },
+    {
+      "item": "4.k",
+      "page": 8,
+      "outcome": "Council considered and approved purchase orders individually with modifications. The vote on modified purchase order 2015-17 was 3–1."
+    },
+    {
+      "item": "4.l",
+      "page": 21,
+      "outcome": "Council approved the invoices and requested a cover sheet with totals for future submissions. The interim City Attorney recused himself."
+    },
+    {
+      "item": "5.a.1",
+      "page": 21,
+      "outcome": "Listed in the City Manager report."
+    },
+    {
+      "item": "5.a.2",
+      "page": 21,
+      "outcome": "Listed in the City Manager report."
+    },
+    {
+      "item": "5.b.1",
+      "page": 21,
+      "outcome": "Listed in the City Manager report."
+    },
+    {
+      "item": "6",
+      "page": 21,
+      "outcome": "The City Clerk gave an update on public records."
+    },
+    {
+      "item": "7",
+      "page": 21,
+      "outcome": "The minutes list the report without a summary."
+    },
+    {
+      "item": "8",
+      "page": 22,
+      "outcome": "Council approved 8.a, 8.c–8.h, 8.j and 8.k together and considered 8.b and 8.i separately."
+    },
+    {
+      "item": "8.a",
+      "page": 22,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "8.b",
+      "page": 22,
+      "outcome": "Council approved the minutes with a modification to document outreach to neighboring water districts."
+    },
+    {
+      "item": "8.c",
+      "page": 22,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "8.d",
+      "page": 22,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "8.e",
+      "page": 22,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "8.f",
+      "page": 22,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "8.g",
+      "page": 22,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "8.h",
+      "page": 22,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "8.i",
+      "page": 22,
+      "outcome": "Council continued the item to the meeting following budget adoption."
+    },
+    {
+      "item": "8.j",
+      "page": 22,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "8.k",
+      "page": 22,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "adjourn",
+      "page": 22,
+      "outcome": "The meeting adjourned at 11:08 p.m."
+    }
+  ],
+  "sourceCoverage": "Includes the published agenda and all 30 supplied attachments. Outcomes are based on the official meeting minutes. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-08-18/2015-08-18-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2015-08-18-agenda.json"
+}
