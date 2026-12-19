@@ -10,12 +10,14 @@
   <link href="styles.css?v=20261206-council-navigation" rel="stylesheet">
   <style>
     .meeting-source-list .council-meeting-card, .meeting-source-list summary[id^="year-"] { scroll-margin-top: 8rem; }
-    .meeting-year-jump { margin: 0 0 24px; }
-    .meeting-year-jump strong { display: block; margin-bottom: 8px; color: var(--navy); }
-    .meeting-year-links { display: flex; flex-wrap: wrap; gap: 8px; }
-    .meeting-year-link { display: inline-flex; align-items: center; justify-content: center; min-width: 58px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); color: var(--navy); font-weight: 800; text-decoration: none; }
-    .meeting-year-link:hover { background: var(--blue); color: white; }
-    .meeting-year-link:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+    .header-row { gap: 12px; }
+    .primary-nav { gap: 18px; }
+    .meeting-year-picker { flex: 0 0 auto; min-height: 44px; padding: 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); color: var(--navy); font: inherit; font-weight: 800; }
+    .meeting-year-picker:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+    @media (max-width: 650px) {
+      .header-row { gap: 8px; }
+      .meeting-year-picker { font-size: .85rem; }
+    }
   </style>
 </head>
 <body data-page="council-intelligence">
@@ -23,6 +25,9 @@
   <div class="preview-banner"><strong>★ Council Intelligence</strong></div>
   <header class="app-header"><div class="wrap header-row">
     <a aria-label="Beaumont Intelligence home" class="brand" href="index.html"><img alt="Moving Beaumont Forward logo" class="brand-logo" src="mbf-logo.png"><span class="brand-copy"><strong><span class="red">BEAUMONT</span> <span class="blue">INTELLIGENCE</span></strong><small>Council Intelligence</small><em>Connecting Today's Decisions to Tomorrow's Beaumont.</em></span></a>
+    <select class="meeting-year-picker" id="meeting-year-picker" aria-label="Jump to a Council meeting year" disabled>
+      <option value="">Jump to year</option>
+    </select>
     <button aria-controls="primary-nav" aria-expanded="false" class="menu-button" id="menu-button">Menu</button>
     <nav aria-label="Primary navigation" class="primary-nav" id="primary-nav"><a href="index.html">Home</a><a aria-current="page" href="council-intelligence.html">Council Intelligence</a><a href="intelligence-centers.html">Intelligence Centers</a><a href="documents/index.html">Research Library</a><a href="about.html">About</a></nav>
   </div></header>
@@ -31,10 +36,6 @@
     <section class="ci-hero"><div class="wrap narrow"><h1>Council Intelligence</h1></div></section>
     <section class="section compact" id="past-briefings"><div class="wrap">
       <div class="section-heading"><h2>City Council meetings</h2><p id="meeting-source-count" aria-live="polite"></p></div>
-      <nav class="meeting-year-jump" aria-label="Jump to meeting year">
-        <strong>Jump to year</strong>
-        <div class="meeting-year-links" id="meeting-year-links"></div>
-      </nav>
       <div class="meeting-source-list" id="meeting-source-list"></div>
     </div></section>
 <section class="section compact"><div class="wrap"><details class="briefing-card council-meeting-card"><summary><span><strong>Historical minutes compilations (2015–2019)</strong></span><i aria-hidden="true"></i></summary><div class="briefing-card-body"><div class="status-actions" id="minutes-compilations"></div></div></details></div></section>
@@ -54,10 +55,11 @@
         if (!newestByYear.has(year)) newestByYear.set(year, record.date);
       }
       const formatDate = value => new Intl.DateTimeFormat('en-US', {year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(new Date(`${value}T00:00:00Z`));
-      const yearLinks = document.querySelector('#meeting-year-links');
-      if (yearLinks) yearLinks.innerHTML = [...newestByYear].map(([year, date]) =>
-        `<a class="meeting-year-link" href="#year-${year}" title="Jump to ${formatDate(date)}">${year}</a>`
-      ).join('');
+      const yearPicker = document.querySelector('#meeting-year-picker');
+      for (const year of newestByYear.keys()) {
+        yearPicker.add(new Option(year, year));
+      }
+      yearPicker.disabled = newestByYear.size === 0;
       const viewerUrl = (value, title = 'City Council agenda packet') => `documents/viewer.html?url=${encodeURIComponent(value)}&title=${encodeURIComponent(title)}`;
       count.textContent = `${records.length} meetings with collected videos, agendas, packets, or minutes.`;
       list.innerHTML = records.map(record => {
@@ -87,6 +89,14 @@
         requestAnimationFrame(() => card.scrollIntoView({ block: 'start' }));
       };
       window.addEventListener('hashchange', openLinkedMeeting);
+      yearPicker.addEventListener('change', () => {
+        const year = yearPicker.value;
+        if (!newestByYear.has(year)) return;
+        const hash = `#year-${year}`;
+        yearPicker.selectedIndex = 0;
+        if (location.hash === hash) openLinkedMeeting();
+        else location.hash = hash;
+      });
       openLinkedMeeting();
       const compilations = window.BI_COUNCIL_MINUTES_COMPILATIONS || [];
       document.querySelector('#minutes-compilations').innerHTML = compilations.map(record => `<a class="btn secondary" href="${viewerUrl(record.url, record.year + ' Council minutes compilation')}">${record.year} minutes compilation →</a>`).join('');
