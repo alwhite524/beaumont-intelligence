@@ -1,0 +1,35 @@
+{
+  "date": "2024-03-20",
+  "meetingStatus": "held",
+  "agendaUrl": "https://documents.beaumontintelligence.com/official-documents/2024-03-20/agenda.pdf#page=1",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/official-documents/2024-03-20/agenda.pdf",
+  "agendaPageCount": 1,
+  "packetPages": 1,
+  "items": [
+    {
+      "item": "A",
+      "section": "Presentation",
+      "title": "Call to order"
+    },
+    {
+      "item": "B",
+      "section": "Presentation",
+      "title": "Public comment"
+    },
+    {
+      "item": "C.1",
+      "section": "Closed Session",
+      "title": "Existing litigation involving Urban Logic and Torcal"
+    },
+    {
+      "item": "D",
+      "section": "Reports",
+      "title": "Adjournment"
+    }
+  ],
+  "documents": [],
+  "audit": {
+    "sourceCoverage": "The published special-meeting agenda is one page. Outcomes are based on the official special-meeting minutes.",
+    "archiveComplete": true
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "date": "2024-03-20",
+  "videoUrl": null,
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2024-03-20/special-meeting-minutes.pdf",
+  "minutesPageCount": 1,
+  "reviewedOn": "2026-12-19",
+  "timestampLinksOnly": true,
+  "itemDocumentLinks": true,
+  "items": [
+    {
+      "item": "A",
+      "page": 1,
+      "outcome": "The special meeting began at 5:05 p.m. All five Council members were present."
+    },
+    {
+      "item": "B",
+      "page": 1,
+      "outcome": "The minutes record no public comment."
+    },
+    {
+      "item": "C.1",
+      "page": 1,
+      "outcome": "Council reported no action."
+    },
+    {
+      "item": "D",
+      "page": 1,
+      "outcome": "The meeting adjourned at 6:47 p.m."
+    }
+  ],
+  "sourceCoverage": "The published special-meeting agenda is one page. Outcomes are based on the official special-meeting minutes. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/official-documents/2024-03-20/agenda.pdf",
+  "documentsSource": "data/council/2024-03-20-agenda.json"
+}
