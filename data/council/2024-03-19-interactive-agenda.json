@@ -7,7 +7,7 @@
   "reviewedOn": "2026-12-19",
   "timestampLinksOnly": true,
   "itemDocumentLinks": true,
-  "timestampBasis": "The full recording is available from the Council meeting card. Item timestamps have not been verified.",
+  "timestampBasis": "Recording offsets were matched to the timed transcript and checked against the official minutes. Consent items share one timestamp unless pulled for discussion.",
   "items": [
     {
       "item": "A",
@@ -22,170 +22,204 @@
     {
       "item": "B.1",
       "page": 1,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 4469
     },
     {
       "item": "B.2",
       "page": 1,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 4498
     },
     {
       "item": "B.3",
       "page": 1,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 4498
     },
     {
       "item": "B.4",
       "page": 2,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 452
     },
     {
       "item": "C",
       "page": 2,
-      "outcome": ""
+      "outcome": "",
+      "timestampSeconds": 478
     },
     {
       "item": "D",
       "page": 2,
-      "outcome": "The regular session began at 6:08 p.m."
+      "outcome": "The regular session began at 6:08 p.m.",
+      "timestampSeconds": 4469
     },
     {
       "item": "E",
       "page": 2,
-      "outcome": ""
+      "outcome": "",
+      "timestampSeconds": 4647
     },
     {
       "item": "E.1",
       "page": 2,
-      "outcome": ""
+      "outcome": "",
+      "timestampSeconds": 4647
     },
     {
       "item": "F",
       "page": 2,
-      "outcome": ""
+      "outcome": "",
+      "timestampSeconds": 4831
     },
     {
       "item": "G",
       "page": 3,
-      "outcome": "Council approved all four consent items unanimously."
+      "outcome": "Council approved all four consent items unanimously.",
+      "timestampSeconds": 5106
     },
     {
       "item": "G.1",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 5106
     },
     {
       "item": "G.2",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 5106
     },
     {
       "item": "G.3",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 5106
     },
     {
       "item": "G.4",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 5106
     },
     {
       "item": "H",
       "page": 3,
-      "outcome": ""
+      "outcome": "",
+      "timestampSeconds": 5138
     },
     {
       "item": "I.1",
       "page": 5,
-      "outcome": "After hearing public comment, Council voted unanimously to continue the item to April 16, 2024."
+      "outcome": "After hearing public comment, Council voted unanimously to continue the item to April 16, 2024.",
+      "timestampSeconds": 5163
     },
     {
       "item": "J.1",
       "page": 5,
-      "outcome": "Council approved the Conserve LandCare agreement and $764,838 purchase order. It also authorized up to $76,485 in change orders."
+      "outcome": "Council approved the Conserve LandCare agreement and $764,838 purchase order. It also authorized up to $76,485 in change orders.",
+      "timestampSeconds": 21749
     },
     {
       "item": "J.2",
       "page": 5,
-      "outcome": "Council approved the updated rules and directed staff to establish a no-fee license for Beaumont Nights at Town Center."
+      "outcome": "Council approved the updated rules and directed staff to establish a no-fee license for Beaumont Nights at Town Center.",
+      "timestampSeconds": 21881
     },
     {
       "item": "J.3",
       "page": 6,
-      "outcome": "Council directed staff to proceed with streetlight Option 2. The minutes list four ayes and one no, although the vote summary says 4–0."
+      "outcome": "Council directed staff to proceed with streetlight Option 2. The minutes list four ayes and one no, although the vote summary says 4–0.",
+      "timestampSeconds": 23167
     },
     {
       "item": "J.4",
       "page": 6,
-      "outcome": "Council declined the invitation."
+      "outcome": "Council declined the invitation.",
+      "timestampSeconds": 24154
     },
     {
       "item": "J.5",
       "page": 6,
-      "outcome": "Council reached consensus to hold the workshop on April 30 at 5:00 p.m."
+      "outcome": "Council reached consensus to hold the workshop on April 30 at 5:00 p.m.",
+      "timestampSeconds": 25266
     },
     {
       "item": "J.6",
       "page": 6,
-      "outcome": "Council directed staff to cancel the first meetings in July and August."
+      "outcome": "Council directed staff to cancel the first meetings in July and August.",
+      "timestampSeconds": 25449
     },
     {
       "item": "J.7",
       "page": 6,
-      "outcome": "Council unanimously approved $119,884.45 in invoices."
+      "outcome": "Council unanimously approved $119,884.45 in invoices.",
+      "timestampSeconds": 25611
     },
     {
       "item": "K",
       "page": 7,
-      "outcome": ""
+      "outcome": "",
+      "timestampSeconds": 25648
     },
     {
       "item": "L",
       "page": 7,
-      "outcome": ""
+      "outcome": "",
+      "timestampSeconds": 25679
     },
     {
       "item": "M",
       "page": 7,
-      "outcome": ""
+      "outcome": "",
+      "timestampSeconds": 25709
     },
     {
       "item": "M.1",
       "page": 7,
-      "outcome": ""
+      "outcome": "",
+      "timestampSeconds": 25709
     },
     {
       "item": "N",
       "page": 7,
-      "outcome": ""
+      "outcome": "",
+      "timestampSeconds": 25709
     },
     {
       "item": "O",
       "page": 7,
-      "outcome": ""
+      "outcome": "",
+      "timestampSeconds": 25709
     },
     {
       "item": "P",
       "page": 7,
-      "outcome": ""
+      "outcome": "",
+      "timestampSeconds": 25709
     },
     {
       "item": "Q",
       "page": 7,
-      "outcome": ""
+      "outcome": "",
+      "timestampSeconds": 25831
     },
     {
       "item": "R",
       "page": 7,
-      "outcome": ""
+      "outcome": "",
+      "timestampSeconds": 25866
     },
     {
       "item": "S",
       "page": 8,
-      "outcome": "The meeting adjourned at 12:07 a.m. on March 20."
+      "outcome": "The meeting adjourned at 12:07 a.m. on March 20.",
+      "timestampSeconds": 26009
     }
   ],
   "sourceCoverage": "Item document links use the original packet pagination. Related material is grouped where a single agenda item spans multiple supporting records. Recorded decisions are cited to the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-03-19/2024-03-19-agenda-package.pdf",
-  "documentsSource": "data/council/2024-03-19-agenda.json"
+  "documentsSource": "data/council/2024-03-19-agenda.json",
+  "transcriptStatus": "available"
 }

@@ -7,174 +7,211 @@
   "reviewedOn": "2026-12-19",
   "timestampLinksOnly": true,
   "itemDocumentLinks": true,
-  "timestampBasis": "The full recording is available from the meeting card. Item timestamps have not been verified.",
+  "timestampBasis": "Recording offsets were matched to the timed transcript and checked against the official minutes. Consent items share one timestamp unless pulled for discussion.",
   "items": [
     {
       "item": "A",
       "page": 1,
-      "outcome": "The meeting began at 5:00 p.m."
+      "outcome": "The meeting began at 5:00 p.m.",
+      "timestampSeconds": 102
     },
     {
       "item": "B",
       "page": 1,
-      "outcome": "No comments were recorded."
+      "outcome": "No comments were recorded.",
+      "timestampSeconds": 133
     },
     {
       "item": "B.1",
       "page": 1,
-      "outcome": "Council unanimously approved a settlement agreement."
+      "outcome": "Council unanimously approved a settlement agreement.",
+      "timestampSeconds": 133
     },
     {
       "item": "B.2",
       "page": 2,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 156
     },
     {
       "item": "B.3",
       "page": 2,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 183
     },
     {
       "item": "C",
-      "page": 2
+      "page": 2,
+      "timestampSeconds": 183
     },
     {
       "item": "D",
       "page": 2,
-      "outcome": "The regular session began at 6:37 p.m."
+      "outcome": "The regular session began at 6:37 p.m.",
+      "timestampSeconds": 5919
     },
     {
       "item": "E",
-      "page": 2
+      "page": 2,
+      "timestampSeconds": 6170
     },
     {
       "item": "E.1",
-      "page": 2
+      "page": 2,
+      "timestampSeconds": 6170
     },
     {
       "item": "E.2",
-      "page": 2
+      "page": 2,
+      "timestampSeconds": 6353
     },
     {
       "item": "F",
-      "page": 3
+      "page": 3,
+      "timestampSeconds": 6803
     },
     {
       "item": "G",
       "page": 3,
-      "outcome": "Council unanimously approved the consent calendar."
+      "outcome": "Council unanimously approved the consent calendar.",
+      "timestampSeconds": 6914
     },
     {
       "item": "G.1",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6914
     },
     {
       "item": "G.2",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6914
     },
     {
       "item": "G.3",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6914
     },
     {
       "item": "G.4",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6914
     },
     {
       "item": "G.5",
       "page": 4,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6914
     },
     {
       "item": "G.6",
       "page": 4,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6914
     },
     {
       "item": "H",
-      "page": 4
+      "page": 4,
+      "timestampSeconds": 6950
     },
     {
       "item": "I.1",
       "page": 4,
-      "outcome": "Council unanimously adopted the resolution vacating the specified right-of-way."
+      "outcome": "Council unanimously adopted the resolution vacating the specified right-of-way.",
+      "timestampSeconds": 6950
     },
     {
       "item": "J.1",
       "page": 5,
-      "outcome": "Council directed staff to develop a policy and bring it back for further discussion."
+      "outcome": "Council directed staff to develop a policy and bring it back for further discussion.",
+      "timestampSeconds": 7141
     },
     {
       "item": "J.2",
       "page": 5,
-      "outcome": "Council unanimously approved the agreement with the Riverside County Transportation Commission for up to $5,706,000."
+      "outcome": "Council unanimously approved the agreement with the Riverside County Transportation Commission for up to $5,706,000.",
+      "timestampSeconds": 11821
     },
     {
       "item": "J.3",
       "page": 5,
-      "outcome": "Council unanimously approved the construction agreement and $1,499,350 purchase order."
+      "outcome": "Council unanimously approved the construction agreement and $1,499,350 purchase order.",
+      "timestampSeconds": 11909
     },
     {
       "item": "J.4",
       "page": 6,
-      "outcome": "Council unanimously received and filed the update and provided staff direction as needed."
+      "outcome": "Council unanimously received and filed the update and provided staff direction as needed.",
+      "timestampSeconds": 12125
     },
     {
       "item": "J.5",
       "page": 6,
-      "outcome": "Council unanimously approved the amendment up to $225,000 and extended the contract through July 7, 2025."
+      "outcome": "Council unanimously approved the amendment up to $225,000 and extended the contract through July 7, 2025.",
+      "timestampSeconds": 12425
     },
     {
       "item": "K",
-      "page": 6
+      "page": 6,
+      "timestampSeconds": 12545
     },
     {
       "item": "K.1",
-      "page": 6
+      "page": 6,
+      "timestampSeconds": 12657
     },
     {
       "item": "L",
-      "page": 6
+      "page": 6,
+      "timestampSeconds": 12777
     },
     {
       "item": "M",
-      "page": 6
+      "page": 6,
+      "timestampSeconds": 12837
     },
     {
       "item": "N",
-      "page": 7
+      "page": 7,
+      "timestampSeconds": 12837
     },
     {
       "item": "O",
-      "page": 7
+      "page": 7,
+      "timestampSeconds": 12837
     },
     {
       "item": "P",
-      "page": 7
+      "page": 7,
+      "timestampSeconds": 12982
     },
     {
       "item": "P.1",
       "page": 7,
-      "outcome": "Council unanimously received and filed the report."
+      "outcome": "Council unanimously received and filed the report.",
+      "timestampSeconds": 13065
     },
     {
       "item": "Q",
-      "page": 7
+      "page": 7,
+      "timestampSeconds": 13126
     },
     {
       "item": "R",
-      "page": 7
+      "page": 7,
+      "timestampSeconds": 13126
     },
     {
       "item": "S",
-      "page": 7
+      "page": 7,
+      "timestampSeconds": 13285
     }
   ],
   "sourceCoverage": "The archived packet includes the published agenda, staff reports and supporting materials. Item links use the original packet pagination. Recorded decisions are cited to the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-03-05/2024-03-05-agenda-package.pdf",
-  "documentsSource": "data/council/2024-03-05-agenda.json"
+  "documentsSource": "data/council/2024-03-05-agenda.json",
+  "transcriptStatus": "available"
 }

@@ -7,44 +7,52 @@
   "reviewedOn": "2026-12-19",
   "timestampLinksOnly": true,
   "itemDocumentLinks": true,
-  "timestampBasis": "The full recording is available from the meeting card. Item timestamps have not been verified.",
+  "timestampBasis": "Recording offsets were matched to the timed transcript and checked against the official minutes. Consent items share one timestamp unless pulled for discussion.",
   "items": [
     {
       "item": "A",
       "page": 1,
-      "outcome": "Council convened at 5:03 p.m."
+      "outcome": "Council convened at 5:03 p.m.",
+      "timestampSeconds": 33
     },
     {
       "item": "B",
-      "page": 1
+      "page": 1,
+      "timestampSeconds": 82
     },
     {
       "item": "B.1",
       "page": 1,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 3792
     },
     {
       "item": "B.2",
       "page": 1,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 123
     },
     {
       "item": "B.3",
       "page": 2,
-      "outcome": "Council unanimously approved a settlement."
+      "outcome": "Council unanimously approved a settlement.",
+      "timestampSeconds": 151
     },
     {
       "item": "B.4",
       "page": 2,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 176
     },
     {
-      "item": "C"
+      "item": "C",
+      "timestampSeconds": 176
     },
     {
       "item": "D",
       "page": 2,
-      "outcome": "The regular session began at 6:05 p.m."
+      "outcome": "The regular session began at 6:05 p.m.",
+      "timestampSeconds": 3765
     },
     {
       "item": "E",
@@ -52,152 +60,184 @@
     },
     {
       "item": "F",
-      "page": 2
+      "page": 2,
+      "timestampSeconds": 3980
     },
     {
       "item": "G",
       "page": 3,
-      "outcome": "Council unanimously approved the consent calendar after pulling G.4, G.11 and G.13."
+      "outcome": "Council unanimously approved the consent calendar after pulling G.4, G.11 and G.13.",
+      "timestampSeconds": 4317
     },
     {
       "item": "G.1",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 4317
     },
     {
       "item": "G.2",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 4317
     },
     {
       "item": "G.3",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 4317
     },
     {
       "item": "G.4",
       "page": 5,
-      "outcome": "Pulled and tabled."
+      "outcome": "Pulled and tabled.",
+      "timestampSeconds": 4346
     },
     {
       "item": "G.5",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 4317
     },
     {
       "item": "G.6",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 4317
     },
     {
       "item": "G.7",
       "page": 4,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 4317
     },
     {
       "item": "G.8",
       "page": 4,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 4317
     },
     {
       "item": "G.9",
       "page": 4,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 4317
     },
     {
       "item": "G.10",
       "page": 4,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 4317
     },
     {
       "item": "G.11",
       "page": 5,
-      "outcome": "Pulled and unanimously received and filed."
+      "outcome": "Pulled and unanimously received and filed.",
+      "timestampSeconds": 4404
     },
     {
       "item": "G.12",
       "page": 4,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 4317
     },
     {
       "item": "G.13",
       "page": 5,
-      "outcome": "Pulled and unanimously approved after discussion."
+      "outcome": "Pulled and unanimously approved after discussion.",
+      "timestampSeconds": 4834
     },
     {
       "item": "H",
       "page": 5,
-      "outcome": "The next Youth Council meeting was scheduled for February 13."
+      "outcome": "The next Youth Council meeting was scheduled for February 13.",
+      "timestampSeconds": 4909
     },
     {
       "item": "I.1",
       "page": 6,
-      "outcome": "Council unanimously approved the first readings of both ordinances after a public hearing."
+      "outcome": "Council unanimously approved the first readings of both ordinances after a public hearing.",
+      "timestampSeconds": 4940
     },
     {
       "item": "I.2",
       "page": 6,
-      "outcome": "Council unanimously approved the acquisition resolution and purchase and sale agreement."
+      "outcome": "Council unanimously approved the acquisition resolution and purchase and sale agreement.",
+      "timestampSeconds": 7079
     },
     {
       "item": "J.1",
       "page": 7,
-      "outcome": "Council gave staff direction on the details of the proposed policy."
+      "outcome": "Council gave staff direction on the details of the proposed policy.",
+      "timestampSeconds": 7737
     },
     {
       "item": "J.2",
       "page": 7,
-      "outcome": "Council unanimously approved program participation for eligible equipment at the snack bar."
+      "outcome": "Council unanimously approved program participation for eligible equipment at the snack bar.",
+      "timestampSeconds": 8836
     },
     {
       "item": "J.3",
       "page": 7,
-      "outcome": "Council unanimously adopted the updated policy as presented."
+      "outcome": "Council unanimously adopted the updated policy as presented.",
+      "timestampSeconds": 9118
     },
     {
       "item": "J.4",
       "page": 8,
-      "outcome": "Council unanimously received and filed the report and approved the recommended budget amendments."
+      "outcome": "Council unanimously received and filed the report and approved the recommended budget amendments.",
+      "timestampSeconds": 9942
     },
     {
       "item": "K",
-      "page": 8
+      "page": 8,
+      "timestampSeconds": 10355
     },
     {
       "item": "L",
-      "page": 8
+      "page": 8,
+      "timestampSeconds": 10411
     },
     {
       "item": "M",
-      "page": 8
+      "page": 8,
+      "timestampSeconds": 10434
     },
     {
       "item": "N",
-      "page": 8
+      "page": 8,
+      "timestampSeconds": 10462
     },
     {
       "item": "O",
-      "page": 8
+      "page": 8,
+      "timestampSeconds": 10462
     },
     {
       "item": "P",
-      "page": 8
+      "page": 8,
+      "timestampSeconds": 10718
     },
     {
       "item": "Q",
-      "page": 8
+      "page": 8,
+      "timestampSeconds": 10846
     },
     {
       "item": "R",
-      "page": 9
+      "page": 9,
+      "timestampSeconds": 11027
     },
     {
       "item": "S",
       "page": 9,
-      "outcome": "Council adjourned at 8:16 p.m."
+      "outcome": "Council adjourned at 8:16 p.m.",
+      "timestampSeconds": 11618
     }
   ],
   "sourceCoverage": "The archive includes the published agenda, staff reports and supporting materials. Item links use the original packet pagination. Recorded decisions are cited to the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-02-06/2024-02-06-city-council-agenda-package.pdf",
-  "documentsSource": "data/council/2024-02-06-agenda.json"
+  "documentsSource": "data/council/2024-02-06-agenda.json",
+  "transcriptStatus": "available"
 }

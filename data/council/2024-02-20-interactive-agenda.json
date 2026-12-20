@@ -7,178 +7,216 @@
   "reviewedOn": "2026-12-19",
   "timestampLinksOnly": true,
   "itemDocumentLinks": true,
-  "timestampBasis": "The full recording is available from the meeting card. Item timestamps have not been verified.",
+  "timestampBasis": "Recording offsets were matched to the timed transcript and checked against the official minutes. Consent items share one timestamp unless pulled for discussion.",
   "items": [
     {
       "item": "A",
       "page": 1,
-      "outcome": "The meeting began at 5:00 p.m."
+      "outcome": "The meeting began at 5:00 p.m.",
+      "timestampSeconds": 141
     },
     {
       "item": "B",
-      "page": 1
+      "page": 1,
+      "timestampSeconds": 173
     },
     {
       "item": "B.1",
       "page": 1,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 173
     },
     {
       "item": "B.2",
       "page": 1,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 202
     },
     {
       "item": "C",
-      "page": 1
+      "page": 1,
+      "timestampSeconds": 202
     },
     {
       "item": "D",
-      "page": 2
+      "page": 2,
+      "timestampSeconds": 4692
     },
     {
       "item": "E",
-      "page": 2
+      "page": 2,
+      "timestampSeconds": 4880
     },
     {
       "item": "E.1",
-      "page": 2
+      "page": 2,
+      "timestampSeconds": 4880
     },
     {
       "item": "E.2",
-      "page": 2
+      "page": 2,
+      "timestampSeconds": 5102
     },
     {
       "item": "E.3",
-      "page": 2
+      "page": 2,
+      "timestampSeconds": 5635
     },
     {
       "item": "F",
-      "page": 2
+      "page": 2,
+      "timestampSeconds": 5814
     },
     {
       "item": "G",
       "page": 3,
-      "outcome": "Council unanimously approved the consent calendar."
+      "outcome": "Council unanimously approved the consent calendar.",
+      "timestampSeconds": 6317
     },
     {
       "item": "G.1",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6317
     },
     {
       "item": "G.2",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6317
     },
     {
       "item": "G.3",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6317
     },
     {
       "item": "G.4",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6317
     },
     {
       "item": "G.5",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6317
     },
     {
       "item": "G.6",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6317
     },
     {
       "item": "G.7",
       "page": 4,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6317
     },
     {
       "item": "G.8",
       "page": 4,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6317
     },
     {
       "item": "G.9",
       "page": 4,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6317
     },
     {
       "item": "G.10",
       "page": 4,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 6317
     },
     {
       "item": "H",
-      "page": 4
+      "page": 4,
+      "timestampSeconds": 6377
     },
     {
       "item": "I.1",
       "page": 5,
-      "outcome": "Council unanimously determined the renovation qualified for a categorical exemption from further environmental review."
+      "outcome": "Council unanimously determined the renovation qualified for a categorical exemption from further environmental review.",
+      "timestampSeconds": 6405
     },
     {
       "item": "J.1",
       "page": 5,
-      "outcome": "Council unanimously approved the policy."
+      "outcome": "Council unanimously approved the policy.",
+      "timestampSeconds": 6691
     },
     {
       "item": "J.2",
       "page": 6,
-      "outcome": "Council authorized a purchase order of up to $278,626.07 and change orders of up to $27,863. The vote was 4–0 after Council Member Voigt recused herself."
+      "outcome": "Council authorized a purchase order of up to $278,626.07 and change orders of up to $27,863. The vote was 4–0 after Council Member Voigt recused herself.",
+      "timestampSeconds": 8086
     },
     {
       "item": "J.3",
       "page": 6,
-      "outcome": "Council authorized a letter to Cal Fire supporting a contract amendment to fund nine positions. The vote was 4–0 after Council Member Voigt recused herself."
+      "outcome": "Council authorized a letter to Cal Fire supporting a contract amendment to fund nine positions. The vote was 4–0 after Council Member Voigt recused herself.",
+      "timestampSeconds": 8297
     },
     {
       "item": "J.4",
       "page": 6,
-      "outcome": "Council approved $116,744.25 in invoices by a 4–0 vote with Council Member White absent."
+      "outcome": "Council approved $116,744.25 in invoices by a 4–0 vote with Council Member White absent.",
+      "timestampSeconds": 8788
     },
     {
       "item": "K",
-      "page": 7
+      "page": 7,
+      "timestampSeconds": 8824
     },
     {
       "item": "L",
-      "page": 7
+      "page": 7,
+      "timestampSeconds": 8860
     },
     {
       "item": "M",
-      "page": 7
+      "page": 7,
+      "timestampSeconds": 8860
     },
     {
       "item": "N",
-      "page": 7
+      "page": 7,
+      "timestampSeconds": 8860
     },
     {
       "item": "O",
-      "page": 7
+      "page": 7,
+      "timestampSeconds": 8860
     },
     {
       "item": "P",
-      "page": 7
+      "page": 7,
+      "timestampSeconds": 8889
     },
     {
       "item": "Q",
-      "page": 7
+      "page": 7,
+      "timestampSeconds": 9046
     },
     {
       "item": "R",
-      "page": 7
+      "page": 7,
+      "timestampSeconds": 9102
     },
     {
       "item": "S",
       "page": 8,
-      "outcome": "The meeting adjourned at 7:32 p.m."
+      "outcome": "The meeting adjourned at 7:32 p.m.",
+      "timestampSeconds": 9262
     }
   ],
   "sourceCoverage": "The archived packet includes the published agenda, staff reports and supporting materials. Item links use the original packet pagination. Recorded decisions are cited to the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-02-20/2024-02-20-city-council-agenda-package.pdf",
-  "documentsSource": "data/council/2024-02-20-agenda.json"
+  "documentsSource": "data/council/2024-02-20-agenda.json",
+  "transcriptStatus": "available"
 }
