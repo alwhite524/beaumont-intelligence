@@ -1,0 +1,184 @@
+{
+  "date": "2024-02-20",
+  "videoUrl": "https://www.youtube.com/watch?v=RxcecQt78MM",
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2024-02-20/council-minutes.pdf",
+  "minutesFirstPage": 1,
+  "minutesPageCount": 8,
+  "reviewedOn": "2026-12-19",
+  "timestampLinksOnly": true,
+  "itemDocumentLinks": true,
+  "timestampBasis": "The full recording is available from the meeting card. Item timestamps have not been verified.",
+  "items": [
+    {
+      "item": "A",
+      "page": 1,
+      "outcome": "The meeting began at 5:00 p.m."
+    },
+    {
+      "item": "B",
+      "page": 1
+    },
+    {
+      "item": "B.1",
+      "page": 1,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "B.2",
+      "page": 1,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "C",
+      "page": 1
+    },
+    {
+      "item": "D",
+      "page": 2
+    },
+    {
+      "item": "E",
+      "page": 2
+    },
+    {
+      "item": "E.1",
+      "page": 2
+    },
+    {
+      "item": "E.2",
+      "page": 2
+    },
+    {
+      "item": "E.3",
+      "page": 2
+    },
+    {
+      "item": "F",
+      "page": 2
+    },
+    {
+      "item": "G",
+      "page": 3,
+      "outcome": "Council unanimously approved the consent calendar."
+    },
+    {
+      "item": "G.1",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.2",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.3",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.4",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.5",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.6",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.7",
+      "page": 4,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.8",
+      "page": 4,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.9",
+      "page": 4,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.10",
+      "page": 4,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "H",
+      "page": 4
+    },
+    {
+      "item": "I.1",
+      "page": 5,
+      "outcome": "Council unanimously determined the renovation qualified for a categorical exemption from further environmental review."
+    },
+    {
+      "item": "J.1",
+      "page": 5,
+      "outcome": "Council unanimously approved the policy."
+    },
+    {
+      "item": "J.2",
+      "page": 6,
+      "outcome": "Council authorized a purchase order of up to $278,626.07 and change orders of up to $27,863. The vote was 4–0 after Council Member Voigt recused herself."
+    },
+    {
+      "item": "J.3",
+      "page": 6,
+      "outcome": "Council authorized a letter to Cal Fire supporting a contract amendment to fund nine positions. The vote was 4–0 after Council Member Voigt recused herself."
+    },
+    {
+      "item": "J.4",
+      "page": 6,
+      "outcome": "Council approved $116,744.25 in invoices by a 4–0 vote with Council Member White absent."
+    },
+    {
+      "item": "K",
+      "page": 7
+    },
+    {
+      "item": "L",
+      "page": 7
+    },
+    {
+      "item": "M",
+      "page": 7
+    },
+    {
+      "item": "N",
+      "page": 7
+    },
+    {
+      "item": "O",
+      "page": 7
+    },
+    {
+      "item": "P",
+      "page": 7
+    },
+    {
+      "item": "Q",
+      "page": 7
+    },
+    {
+      "item": "R",
+      "page": 7
+    },
+    {
+      "item": "S",
+      "page": 8,
+      "outcome": "The meeting adjourned at 7:32 p.m."
+    }
+  ],
+  "sourceCoverage": "The archived packet includes the published agenda, staff reports and supporting materials. Item links use the original packet pagination. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-02-20/2024-02-20-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2024-02-20-agenda.json"
+}
