@@ -1,0 +1,191 @@
+{
+  "date": "2024-03-19",
+  "videoUrl": "https://www.youtube.com/watch?v=BLG3gY0wbkg",
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2024-03-19/council-minutes.pdf",
+  "minutesFirstPage": 1,
+  "minutesPageCount": 8,
+  "reviewedOn": "2026-12-19",
+  "timestampLinksOnly": true,
+  "itemDocumentLinks": true,
+  "timestampBasis": "The full recording is available from the Council meeting card. Item timestamps have not been verified.",
+  "items": [
+    {
+      "item": "A",
+      "page": 1,
+      "outcome": "The meeting was called to order at 5:00 p.m."
+    },
+    {
+      "item": "B",
+      "page": 1,
+      "outcome": ""
+    },
+    {
+      "item": "B.1",
+      "page": 1,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "B.2",
+      "page": 1,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "B.3",
+      "page": 1,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "B.4",
+      "page": 2,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "C",
+      "page": 2,
+      "outcome": ""
+    },
+    {
+      "item": "D",
+      "page": 2,
+      "outcome": "The regular session began at 6:08 p.m."
+    },
+    {
+      "item": "E",
+      "page": 2,
+      "outcome": ""
+    },
+    {
+      "item": "E.1",
+      "page": 2,
+      "outcome": ""
+    },
+    {
+      "item": "F",
+      "page": 2,
+      "outcome": ""
+    },
+    {
+      "item": "G",
+      "page": 3,
+      "outcome": "Council approved all four consent items unanimously."
+    },
+    {
+      "item": "G.1",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.2",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.3",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.4",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "H",
+      "page": 3,
+      "outcome": ""
+    },
+    {
+      "item": "I.1",
+      "page": 5,
+      "outcome": "After hearing public comment, Council voted unanimously to continue the item to April 16, 2024."
+    },
+    {
+      "item": "J.1",
+      "page": 5,
+      "outcome": "Council approved the Conserve LandCare agreement and $764,838 purchase order. It also authorized up to $76,485 in change orders."
+    },
+    {
+      "item": "J.2",
+      "page": 5,
+      "outcome": "Council approved the updated rules and directed staff to establish a no-fee license for Beaumont Nights at Town Center."
+    },
+    {
+      "item": "J.3",
+      "page": 6,
+      "outcome": "Council directed staff to proceed with streetlight Option 2. The minutes list four ayes and one no, although the vote summary says 4–0."
+    },
+    {
+      "item": "J.4",
+      "page": 6,
+      "outcome": "Council declined the invitation."
+    },
+    {
+      "item": "J.5",
+      "page": 6,
+      "outcome": "Council reached consensus to hold the workshop on April 30 at 5:00 p.m."
+    },
+    {
+      "item": "J.6",
+      "page": 6,
+      "outcome": "Council directed staff to cancel the first meetings in July and August."
+    },
+    {
+      "item": "J.7",
+      "page": 6,
+      "outcome": "Council unanimously approved $119,884.45 in invoices."
+    },
+    {
+      "item": "K",
+      "page": 7,
+      "outcome": ""
+    },
+    {
+      "item": "L",
+      "page": 7,
+      "outcome": ""
+    },
+    {
+      "item": "M",
+      "page": 7,
+      "outcome": ""
+    },
+    {
+      "item": "M.1",
+      "page": 7,
+      "outcome": ""
+    },
+    {
+      "item": "N",
+      "page": 7,
+      "outcome": ""
+    },
+    {
+      "item": "O",
+      "page": 7,
+      "outcome": ""
+    },
+    {
+      "item": "P",
+      "page": 7,
+      "outcome": ""
+    },
+    {
+      "item": "Q",
+      "page": 7,
+      "outcome": ""
+    },
+    {
+      "item": "R",
+      "page": 7,
+      "outcome": ""
+    },
+    {
+      "item": "S",
+      "page": 8,
+      "outcome": "The meeting adjourned at 12:07 a.m. on March 20."
+    }
+  ],
+  "sourceCoverage": "Item document links use the original packet pagination. Related material is grouped where a single agenda item spans multiple supporting records. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-03-19/2024-03-19-agenda-package.pdf",
+  "documentsSource": "data/council/2024-03-19-agenda.json"
+}
