@@ -157,6 +157,30 @@ def standardize(path):
         page = re.sub(r'(?=<iframe id="viewer-frame")', lambda _: fallback, page, count=1)
     if SCRIPT not in page:
         page = page.replace('</body>', SCRIPT + '</body>')
+    if day.year == 2024:
+        # Keep the source page ranges in the catalog for the PDF viewer, not in the card.
+        page = re.sub(r'<p class="source-note">(?:Packet pages [0-9]+[–-][0-9]+|<small>Packet pp\. [^<]+</small>)</p>', '', page)
+        source = BRIEFINGS.parents[1] / 'data' / 'council' / f'{day.isoformat()}-interactive-agenda.json'
+        outcomes = {}
+        if source.exists():
+            outcomes = {str(item['item']): item['outcome']
+                        for item in json.loads(source.read_text(encoding='utf-8')).get('items', [])
+                        if item.get('outcome')}
+        def tidy_item(match):
+            row = match[0]
+            if 'data-minutes-page=' in row or re.search(r'<a[^>]*>View official minutes', row):
+                row = re.sub(r'<p class="source-note">Official minutes · PDF page [0-9]+\.</p>', '', row)
+                row = re.sub(r'Official minutes · PDF page [0-9]+\. (Video offset from the supplied transcript\.)', r'\1', row)
+            number = re.search(r'class="agenda-number">([^<]+)', row)
+            outcome = outcomes.get(unescape(number[1])) if number else None
+            if outcome:
+                visible = unescape(re.sub('<[^>]+>', ' ', row))
+                if outcome not in visible and not re.search(r'Minutes record:|Recorded outcome:|Minutes outcome:', visible, re.I):
+                    row = row.replace('<div class="agenda-body">',
+                                      f'<div class="agenda-body"><p><strong>Minutes record:</strong> {escape(outcome)}</p>', 1)
+            return row
+        page = ROW.sub(tidy_item, page)
+        page = page.replace(' and includes its packet page range', '')
     return page
 
 
@@ -175,3 +199,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

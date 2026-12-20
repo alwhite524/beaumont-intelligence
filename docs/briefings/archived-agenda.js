@@ -17,6 +17,8 @@
     event.preventDefault();
     const label = link.dataset.title || link.textContent.trim();
     if (!destination.searchParams.has('title')) destination.searchParams.set('title', label);
+    const date = location.pathname.split('/').pop().match(/^(\d{4}-\d{2}-\d{2})-sources\.html$/)?.[1];
+    if (date && !destination.searchParams.has('agendaDate')) destination.searchParams.set('agendaDate', date);
     if (!destination.searchParams.has('returnUrl')) {
       destination.searchParams.set('returnUrl', location.href);
       destination.searchParams.set('returnLabel', 'Back to interactive agenda');
@@ -30,3 +32,4 @@
     dialog.showModal();
   });
 })();
+

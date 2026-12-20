@@ -18,6 +18,7 @@
     const source=button.dataset.documentUrl||config.minutesUrl;
     const query=new URLSearchParams({url:source,title:button.dataset.title,returnUrl:new URL(config.date+'-sources.html',location.href).href,returnLabel:'Back to interactive agenda'});
     if(button.dataset.minutesPage)query.set('page',button.dataset.minutesPage);
+    else query.set('agendaDate',config.date);
     const destination='../documents/viewer.html?'+query;
     const original=document.querySelector('#viewer-original');if(original){original.href=destination;original.textContent='Open viewer in a new tab ↗';}
     frame.src=destination;
@@ -29,3 +30,4 @@
   search.addEventListener('input',render);filter.addEventListener('change',render);window.addEventListener('hashchange',revealHash);
   render();revealHash();
 })();
+
