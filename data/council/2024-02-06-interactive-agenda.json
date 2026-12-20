@@ -1,0 +1,203 @@
+{
+  "date": "2024-02-06",
+  "videoUrl": "https://www.youtube.com/watch?v=cXlEfBaRuiY",
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2024-02-06/council-minutes.pdf",
+  "minutesFirstPage": 1,
+  "minutesPageCount": 9,
+  "reviewedOn": "2026-12-19",
+  "timestampLinksOnly": true,
+  "itemDocumentLinks": true,
+  "timestampBasis": "The full recording is available from the meeting card. Item timestamps have not been verified.",
+  "items": [
+    {
+      "item": "A",
+      "page": 1,
+      "outcome": "Council convened at 5:03 p.m."
+    },
+    {
+      "item": "B",
+      "page": 1
+    },
+    {
+      "item": "B.1",
+      "page": 1,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "B.2",
+      "page": 1,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "B.3",
+      "page": 2,
+      "outcome": "Council unanimously approved a settlement."
+    },
+    {
+      "item": "B.4",
+      "page": 2,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "C"
+    },
+    {
+      "item": "D",
+      "page": 2,
+      "outcome": "The regular session began at 6:05 p.m."
+    },
+    {
+      "item": "E",
+      "page": 2
+    },
+    {
+      "item": "F",
+      "page": 2
+    },
+    {
+      "item": "G",
+      "page": 3,
+      "outcome": "Council unanimously approved the consent calendar after pulling G.4, G.11 and G.13."
+    },
+    {
+      "item": "G.1",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.2",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.3",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.4",
+      "page": 5,
+      "outcome": "Pulled and tabled."
+    },
+    {
+      "item": "G.5",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.6",
+      "page": 3,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.7",
+      "page": 4,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.8",
+      "page": 4,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.9",
+      "page": 4,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.10",
+      "page": 4,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.11",
+      "page": 5,
+      "outcome": "Pulled and unanimously received and filed."
+    },
+    {
+      "item": "G.12",
+      "page": 4,
+      "outcome": "Approved on consent."
+    },
+    {
+      "item": "G.13",
+      "page": 5,
+      "outcome": "Pulled and unanimously approved after discussion."
+    },
+    {
+      "item": "H",
+      "page": 5,
+      "outcome": "The next Youth Council meeting was scheduled for February 13."
+    },
+    {
+      "item": "I.1",
+      "page": 6,
+      "outcome": "Council unanimously approved the first readings of both ordinances after a public hearing."
+    },
+    {
+      "item": "I.2",
+      "page": 6,
+      "outcome": "Council unanimously approved the acquisition resolution and purchase and sale agreement."
+    },
+    {
+      "item": "J.1",
+      "page": 7,
+      "outcome": "Council gave staff direction on the details of the proposed policy."
+    },
+    {
+      "item": "J.2",
+      "page": 7,
+      "outcome": "Council unanimously approved program participation for eligible equipment at the snack bar."
+    },
+    {
+      "item": "J.3",
+      "page": 7,
+      "outcome": "Council unanimously adopted the updated policy as presented."
+    },
+    {
+      "item": "J.4",
+      "page": 8,
+      "outcome": "Council unanimously received and filed the report and approved the recommended budget amendments."
+    },
+    {
+      "item": "K",
+      "page": 8
+    },
+    {
+      "item": "L",
+      "page": 8
+    },
+    {
+      "item": "M",
+      "page": 8
+    },
+    {
+      "item": "N",
+      "page": 8
+    },
+    {
+      "item": "O",
+      "page": 8
+    },
+    {
+      "item": "P",
+      "page": 8
+    },
+    {
+      "item": "Q",
+      "page": 8
+    },
+    {
+      "item": "R",
+      "page": 9
+    },
+    {
+      "item": "S",
+      "page": 9,
+      "outcome": "Council adjourned at 8:16 p.m."
+    }
+  ],
+  "sourceCoverage": "The archive includes the published agenda, staff reports and supporting materials. Item links use the original packet pagination. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-02-06/2024-02-06-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2024-02-06-agenda.json"
+}
