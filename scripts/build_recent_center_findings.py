@@ -22,24 +22,26 @@ def render_findings(page):
     for r in records:
         candidates = [m for m in MINUTES if m.get('date') == r['date']]
         minute = next((m for m in candidates if m.get('kind') == 'regular'), candidates[0] if candidates else None)
-        links = ''
-        if minute:
-            url = minute['url']
-            if url.endswith('.pdf'):
+        links = []
+        minutes_url = r.get('minutesUrl') or (minute['url'] if minute else '')
+        if minutes_url:
+            url = minutes_url
+            if url.split('#', 1)[0].endswith('.pdf'):
                 url = 'documents/viewer.html?url=' + quote(url, safe='')
-            label = 'Minutes (Word)' if minute['url'].endswith('.docx') else 'Minutes'
-            links = f'<a href="{escape(url, quote=True)}">{label}</a>'
+            label = 'Minutes (Word)' if minutes_url.endswith('.docx') else 'Minutes'
+            links.append(f'<a href="{escape(url, quote=True)}">{label}</a>')
         elif r.get('meetingRecordUrl'):
-            links = f'<a href="{escape(r["meetingRecordUrl"], quote=True)}">Transcript-based meeting record</a>'
+            links.append(f'<a href="{escape(r["meetingRecordUrl"], quote=True)}">Transcript-based meeting record</a>')
         if r.get('videoUrl'):
-            links += f' · <a href="{escape(r["videoUrl"], quote=True)}" target="_blank" rel="noopener">' + ('Video at discussion' if '&t=' in r['videoUrl'] else 'Full meeting video') + '</a>'
+            label = r.get('videoLabel', 'Video at discussion' if '&t=' in r['videoUrl'] else 'Full meeting video')
+            links.append(f'<a href="{escape(r["videoUrl"], quote=True)}" target="_blank" rel="noopener">{label}</a>')
         if r.get('agendaUrl'):
-            links += f' · <a href="{escape(r["agendaUrl"], quote=True)}">Agenda and supporting documents</a>'
+            links.append(f'<a href="{escape(r["agendaUrl"], quote=True)}">Agenda and supporting documents</a>')
         if r['transcript']:
             transcript_label = 'Transcript' if r.get('agendaUrl') else 'Supplied transcript'
             transcript_url = ('transcripts/reader.html?date=' + r['date']) if r.get('agendaUrl') else 'transcripts/' + r['transcript']
-            links += f' · <a href="{escape(transcript_url, quote=True)}">{transcript_label}</a>'
-        cards.append(f'<article class="story-card" id="{r["id"]}"><div class="eyebrow">{r["date"]} · Item {escape(r["item"])}</div><h3>{escape(r["title"])}</h3><p>{escape(r["summary"])}</p><p><strong>Evidence limit:</strong> {escape(r["limits"])}</p><p>{links}</p></article>')
+            links.append(f'<a href="{escape(transcript_url, quote=True)}">{transcript_label}</a>')
+        cards.append(f'<article class="story-card" id="{r["id"]}"><div class="eyebrow">{r["date"]} · Item {escape(r["item"])}</div><h3>{escape(r["title"])}</h3><p>{escape(r["summary"])}</p><p><strong>Evidence limit:</strong> {escape(r["limits"])}</p><p>{" · ".join(links)}</p></article>')
     return START + '\n<section class="section compact alt" id="recent-council-findings"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Additional Council evidence</div><h2>Decisions and planning discussions</h2></div></div><p class="source-note">These dated findings use the linked records and transcripts; transcript-only findings are identified and do not substitute for approved minutes. Transcript timestamps are navigation aids; automatic transcription can misidentify names and numbers. Video playback has not been independently checked. Proposals and forecasts remain distinct from adopted budgets, payments and completed work.</p><div class="story-grid">' + '\n'.join(cards) + '</div></div></section>\n' + END
 
 
