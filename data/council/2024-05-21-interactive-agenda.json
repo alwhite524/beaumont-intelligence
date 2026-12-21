@@ -5,130 +5,187 @@
     {
       "item": "A",
       "page": 1,
-      "outcome": "Council convened at 5:02 p.m."
+      "outcome": "Council convened at 5:02 p.m.",
+      "timestampSeconds": 365
     },
     {
       "item": "B",
       "page": 1,
-      "outcome": "No comments."
+      "outcome": "No comments.",
+      "timestampSeconds": 387
     },
     {
       "item": "B.1",
       "page": 1,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 403
     },
     {
       "item": "B.2",
       "page": 1,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 411
     },
     {
       "item": "C",
       "page": 2,
-      "outcome": "Council adjourned to closed session."
+      "outcome": "Council adjourned to closed session.",
+      "timestampSeconds": 426
     },
     {
       "item": "D",
       "page": 2,
-      "outcome": "Council convened at 6:03 p.m."
+      "outcome": "Council convened at 6:03 p.m.",
+      "timestampSeconds": 4024
     },
     {
       "item": "E.1",
       "page": 2,
-      "outcome": "Council presented the Public Works Week proclamation."
+      "outcome": "Council presented the Public Works Week proclamation.",
+      "timestampSeconds": 4315
     },
     {
       "item": "F",
       "page": 2,
-      "outcome": "A speaker raised concerns about warehouse projects."
+      "outcome": "A speaker raised concerns about warehouse projects.",
+      "timestampSeconds": 4639
     },
     {
       "item": "G",
       "page": 2,
-      "outcome": "Council approved the consent calendar unanimously."
+      "outcome": "Council approved the consent calendar unanimously.",
+      "timestampSeconds": 4871
     },
     {
       "item": "G.1",
       "page": 3,
-      "outcome": "Ratified warrants dated April 29 and May 3, 2024."
+      "outcome": "Ratified warrants dated April 29 and May 3, 2024.",
+      "timestampSeconds": 4871
     },
     {
       "item": "G.2",
       "page": 3,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 4871
     },
     {
       "item": "G.3",
       "page": 3,
-      "outcome": "Authorized staff to exonerate bonds and accept maintenance security for Tract 31470-4."
+      "outcome": "Authorized staff to exonerate bonds and accept maintenance security for Tract 31470-4.",
+      "timestampSeconds": 4871
     },
     {
       "item": "G.4",
       "page": 3,
-      "outcome": "Authorized the mayor to execute the TUMF regional arterial improvements funding agreement with RCTC."
+      "outcome": "Authorized the mayor to execute the TUMF regional arterial improvements funding agreement with RCTC.",
+      "timestampSeconds": 4871
     },
     {
       "item": "H",
       "page": 3,
-      "outcome": "The Youth Council reported to the Council."
+      "outcome": "The Youth Council reported to the Council.",
+      "timestampSeconds": 4887
     },
     {
       "item": "I.1",
       "page": 4,
-      "outcome": "The initial approval motion died for lack of a second. Council then unanimously approved the revised motion covering the EIR, annexation, plan of services, land use and zoning changes, specific plan, tentative map, development agreement, and sign program. The motion included edits to the agreement, community benefit fee terms, written Caltrans comments, and a Fourth Street widening requirement."
+      "outcome": "The initial approval motion died for lack of a second. Council then unanimously approved the revised motion covering the EIR, annexation, plan of services, land use and zoning changes, specific plan, tentative map, development agreement, and sign program. The motion included edits to the agreement, community benefit fee terms, written Caltrans comments, and a Fourth Street widening requirement.",
+      "timestampSeconds": 5031
     },
     {
       "item": "J.1",
       "page": 5,
-      "outcome": "Council directed staff to send the draft to the Economic Development Committee for comments."
+      "outcome": "Council directed staff to send the draft to the Economic Development Committee for comments.",
+      "timestampSeconds": 12090
     },
     {
       "item": "J.2",
       "page": 5,
-      "outcome": "Council reached consensus to have staff return with a formal report based on the presentation."
+      "outcome": "Council reached consensus to have staff return with a formal report based on the presentation.",
+      "timestampSeconds": 15126
     },
     {
       "item": "J.3",
       "page": 5,
-      "outcome": "Council unanimously adopted the amended policy, including changes concerning the community benefit fee and development requirements."
+      "outcome": "Council unanimously adopted the amended policy, including changes concerning the community benefit fee and development requirements.",
+      "timestampSeconds": 17969
     },
     {
       "item": "J.4",
       "page": 6,
-      "outcome": "Council unanimously approved the budget adjustments outlined in the attachments."
+      "outcome": "Council unanimously approved the budget adjustments outlined in the attachments.",
+      "timestampSeconds": 18141
     },
     {
       "item": "J.5",
       "page": 6,
-      "outcome": "Council unanimously approved $115,842.02 in invoices. City Attorney John Pinkney recused himself."
+      "outcome": "Council unanimously approved $115,842.02 in invoices. City Attorney John Pinkney recused himself.",
+      "timestampSeconds": 18336
+    },
+    {
+      "item": "K",
+      "page": 6,
+      "timestampSeconds": 18380
+    },
+    {
+      "item": "L",
+      "page": 6,
+      "timestampSeconds": 18403
+    },
+    {
+      "item": "M",
+      "page": 6,
+      "timestampSeconds": 18598
+    },
+    {
+      "item": "M.1",
+      "page": 6,
+      "timestampSeconds": 18606
+    },
+    {
+      "item": "N",
+      "page": 6,
+      "timestampSeconds": 18613
     },
     {
       "item": "O",
       "page": 6,
-      "outcome": "Council received an update on current litigation."
+      "outcome": "Council received an update on current litigation.",
+      "timestampSeconds": 18621
     },
     {
       "item": "P",
       "page": 6,
-      "outcome": "The City Manager gave updates on First Street signals, Stewart Park, and downtown streetlights."
+      "outcome": "The City Manager gave updates on First Street signals, Stewart Park, and downtown streetlights.",
+      "timestampSeconds": 18925
     },
     {
       "item": "Q",
       "page": 7,
-      "outcome": "Listed topics included community center needs, a county annexation agreement, and the arborist report."
+      "outcome": "Listed topics included community center needs, a county annexation agreement, and the arborist report.",
+      "timestampSeconds": 19068
     },
     {
       "item": "R",
       "page": 7,
-      "outcome": "Council members reported on meetings and community events."
+      "outcome": "Council members reported on meetings and community events.",
+      "timestampSeconds": 19078
     },
     {
       "item": "S",
       "page": 7,
-      "outcome": "Council adjourned at 10:19 p.m."
+      "outcome": "Council adjourned at 10:19 p.m.",
+      "timestampSeconds": 19429
     }
   ],
   "sourceCoverage": "The five-page published agenda and supporting materials are preserved in the 2,470-page City packet. Supporting materials are grouped by agenda item. Council outcomes come from the approved minutes. Recorded decisions are cited to the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-05-21/2024-05-21-city-council-agenda-package.pdf",
-  "documentsSource": "data/council/2024-05-21-agenda.json"
+  "documentsSource": "data/council/2024-05-21-agenda.json",
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2024-05-21/council-minutes.pdf",
+  "minutesFirstPage": 1,
+  "minutesPageCount": 7,
+  "reviewedOn": "2026-12-20",
+  "timestampLinksOnly": true,
+  "itemDocumentLinks": true,
+  "timestampBasis": "Timestamps are matched to the City recording’s timed captions. G.1 through G.4 were approved together and use the shared consent vote link."
 }

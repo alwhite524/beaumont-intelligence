@@ -274,8 +274,8 @@
     },
     {
       "path": "data/council/2024-05-21-interactive-agenda.json",
-      "sha256": "b45330079c772f101f6a438930f4e4e6bd09640158c38b1742ec897de7a00ab9",
-      "entries": 25
+      "sha256": "bfb0d851c545eae0e2fa07eeb40d72863ff5525f0bf3b0e5b6c9f91405b85c90",
+      "entries": 30
     },
     {
       "path": "data/council/2024-06-04-interactive-agenda.json",
@@ -11982,55 +11982,60 @@
       "item": "K",
       "title": "Legislative updates and discussion",
       "inputs": [
-        "data/council/2024-05-21-agenda.json"
+        "data/council/2024-05-21-agenda.json",
+        "data/council/2024-05-21-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-05-21-sources.html#item-k",
-      "textHash": "1e11144e1c166638b1479bdfe36e2e7acc8b8da86c356f7d1b05351ecf6d9c75"
+      "textHash": "6532865b384076557eea39eeb9a5b778c39405cc4f1afab28b5e149133b728e5"
     },
     {
       "date": "2024-05-21",
       "item": "L",
       "title": "Economic development update",
       "inputs": [
-        "data/council/2024-05-21-agenda.json"
+        "data/council/2024-05-21-agenda.json",
+        "data/council/2024-05-21-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-05-21-sources.html#item-l",
-      "textHash": "4d54ef1c635a4eb41b2e603ff32c4200bb0994cb4b47bfb07b2f51b39f07689c"
+      "textHash": "5e814243054cb44c3d693cd515c6019256bdb983c90bf4297782cde6cddaf001"
     },
     {
       "date": "2024-05-21",
       "item": "M",
       "title": "City Treasurer report",
       "inputs": [
-        "data/council/2024-05-21-agenda.json"
+        "data/council/2024-05-21-agenda.json",
+        "data/council/2024-05-21-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-05-21-sources.html#item-m",
-      "textHash": "5199462280ea3da5737c24e48bcbcde00edfd127cf40cdbdc7ae08c1be37a0a0"
+      "textHash": "1d37c20ba3ef38246a6843d098e31d055c1e1fab30cf83c531e37aab38c00180"
     },
     {
       "date": "2024-05-21",
       "item": "M.1",
       "title": "Treasurer reports",
       "inputs": [
-        "data/council/2024-05-21-agenda.json"
+        "data/council/2024-05-21-agenda.json",
+        "data/council/2024-05-21-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-05-21-sources.html#item-m-1",
-      "textHash": "db9412fc82d51295b7f13d99c24ac78884de597a99c4397a1fb01560618d49e8"
+      "textHash": "9ce4cacb25ee7d3e3c7d9814d735104af777879bce21557656b04fd9347f6eff"
     },
     {
       "date": "2024-05-21",
       "item": "N",
       "title": "City Clerk report",
       "inputs": [
-        "data/council/2024-05-21-agenda.json"
+        "data/council/2024-05-21-agenda.json",
+        "data/council/2024-05-21-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-05-21-sources.html#item-n",
-      "textHash": "24fa3be0a6c19cc89ad6fec4fecad03a0861ddcd091174acbca58de371e54265"
+      "textHash": "77d70d29f6c9a420960bb6bfa053b7c9d819dceaaeabc51b303c18318a3012ad"
     },
     {
       "date": "2024-05-21",
