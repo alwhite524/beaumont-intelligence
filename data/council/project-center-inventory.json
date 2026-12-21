@@ -449,8 +449,8 @@
     },
     {
       "path": "data/council/recent-center-findings.json",
-      "sha256": "bf2b99db64ab29b712b67d607178d922a519fa27c365b74ebe08a80d5bbaf408",
-      "entries": 195
+      "sha256": "0ce1a131139eeb11cde3c1ae9ee3c482d57a69dee0ce8a663d42de8b496cd070",
+      "entries": 203
     },
     {
       "path": "data/center-recent-actions.json",
@@ -7378,6 +7378,7 @@
         "data/council/2023-09-05-interactive-agenda.json"
       ],
       "centers": [
+        "budget",
         "wrcog-restitution"
       ],
       "url": "briefings/2023-09-05-sources.html#item-g-7",
@@ -7391,7 +7392,9 @@
         "data/council/2023-09-05-agenda.json",
         "data/council/2023-09-05-interactive-agenda.json"
       ],
-      "centers": [],
+      "centers": [
+        "police"
+      ],
       "url": "briefings/2023-09-05-sources.html#item-g-8",
       "textHash": "89de49440ea360c69db71766fccdd01d6bf5790af97863ce341604f16a449663"
     },
@@ -7441,7 +7444,9 @@
         "data/council/2023-09-05-agenda.json",
         "data/council/2023-09-05-interactive-agenda.json"
       ],
-      "centers": [],
+      "centers": [
+        "land-policy"
+      ],
       "url": "briefings/2023-09-05-sources.html#item-i-2",
       "textHash": "652e70c202f0f1b6861f9680160fc0a916b5d414349f4708360582bd4c529be1"
     },
@@ -7453,7 +7458,9 @@
         "data/council/2023-09-05-agenda.json",
         "data/council/2023-09-05-interactive-agenda.json"
       ],
-      "centers": [],
+      "centers": [
+        "land-policy"
+      ],
       "url": "briefings/2023-09-05-sources.html#item-i-3",
       "textHash": "d6d7ec32ffdba1fc707cc8ef70990f4e663d90dd0021a5763f95492409a2c0c6"
     },
@@ -7505,7 +7512,9 @@
         "data/council/2023-09-05-agenda.json",
         "data/council/2023-09-05-interactive-agenda.json"
       ],
-      "centers": [],
+      "centers": [
+        "budget"
+      ],
       "url": "briefings/2023-09-05-sources.html#item-j-3",
       "textHash": "55f7cdc34b78e4a0eb066d52217868b69c2fa25f46b39c9a865b540558bb06ef"
     },

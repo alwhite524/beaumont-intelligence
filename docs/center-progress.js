@@ -26,9 +26,10 @@
     },
     potrero: {
       points: { history: 20, status: 20, sources: 20, finance: 20, followThrough: 10 },
+      evidenceUpdate: 'The September 5, 2023 baseline agreement and funding snapshot clarify the project’s early authorization and reported spending. Construction follow-through remains partially documented.',
       tasks: [
-        'Add current Phase II construction milestones and schedule updates.',
-        'Track change orders, actual spending, traffic impacts, and project closeout.'
+        'Add dated RCTC construction updates, schedule changes, and traffic impacts.',
+        'Reconcile construction change orders and payments with the awarded contract and document final acceptance when available.'
       ]
     },
     pennsylvania: {
@@ -78,6 +79,7 @@
     `<li><strong>${label} · ${config.points[criterion]}/20</strong> ${description}</li>`
   ).join('');
   const tasks = config.tasks.map(task => `<li>${task}</li>`).join('');
+  const evidenceUpdate = config.evidenceUpdate ? `<p>${config.evidenceUpdate}</p>` : '';
   const section = document.createElement('section');
   section.className = 'center-completeness';
   section.setAttribute('aria-label', 'Intelligence Center completeness');
@@ -95,7 +97,7 @@
             <p>Each criterion earns 20 points for well-documented coverage, 10 for partial coverage, or 0 when the reviewed records lack sufficient evidence. The five scores add up to 100 possible points.</p>
             <ul>${scoring}</ul>
           </div>
-          <div><strong>Evidence still needed</strong><ul>${tasks}</ul></div>
+          <div><strong>Evidence still needed</strong>${evidenceUpdate}<ul>${tasks}</ul></div>
         </div>
       </details>
     </div>`;
