@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3775,
-  "total_bytes": 46380573843,
+  "document_count": 3828,
+  "total_bytes": 46948768040,
   "documents": [
     {
       "path": "official-documents/2008-01-15/council-minutes.pdf",
@@ -3023,10 +3023,328 @@
       "sha256": "7577c77bb40f20530df262a84f3700dcd9497e6f345663a9f3a71777a5f46f20"
     },
     {
+      "path": "official-documents/2023-09-05/agenda.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/agenda.pdf",
+      "bytes": 5360591,
+      "sha256": "37128bca17f6817311412be04ad19456a705dbf9072198c732e21fe0536fd6c2"
+    },
+    {
       "path": "official-documents/2023-09-05/council-minutes.pdf",
       "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/council-minutes.pdf",
       "bytes": 5200263,
       "sha256": "fc161a6d4f85f794c5d32aef8a3129cfaf00b22522022b3e5c82e54c5cd33877"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-1-warrant-registers.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-1-warrant-registers.pdf",
+      "bytes": 39395279,
+      "sha256": "9bfd072545d78db0320a3c1cd1d9c798e92cb5b52a8747ca7d94b8a9d1f960f2"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-2-august-15-2023-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-2-august-15-2023-council-minutes.pdf",
+      "bytes": 4077648,
+      "sha256": "1b3168eda92d4732c59e3195a9f8acbec79aa848485db32bbd112ac0aae14793"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-3-grease-interceptor-funding-agreement.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-3-grease-interceptor-funding-agreement.pdf",
+      "bytes": 3368632,
+      "sha256": "4c719a35293dd3dc3364dcc4a923f6cf8f63230f0ff6dac4d987270cda511828"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-3-staff-report-grease-interceptor-funding-agreement-for-704-e-sixth-street.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-3-staff-report-grease-interceptor-funding-agreement-for-704-e-sixth-street.pdf",
+      "bytes": 1381180,
+      "sha256": "70363819a9003b9951b9bc02abaa9e5f9ba2e635bea1783478c637e87f6c0ae2"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-4-fa-ade-funding-agreement.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-4-fa-ade-funding-agreement.pdf",
+      "bytes": 4581597,
+      "sha256": "5e4d9059b3d8e30b73de3f8875f2d8bb93a2ef7dd376fdae1fb3ad8cd86666bd"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-4-project-scope-and-exhibits.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-4-project-scope-and-exhibits.pdf",
+      "bytes": 8885774,
+      "sha256": "15adb8be422e78e583e6fa7b58d36261b2336b4e3ac0ba6574bef31bd3a7c6d3"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-4-staff-report-fa-ade-improvement-funding-agreement-for-960-beaumont-avenue.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-4-staff-report-fa-ade-improvement-funding-agreement-for-960-beaumont-avenue.pdf",
+      "bytes": 1679241,
+      "sha256": "4325bdd3dfad5933e8e77143f3e984466c412f20cfb035deb4e7dd3c0425fcde"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-5-draft-fire-sprinkler-incentive-program.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-5-draft-fire-sprinkler-incentive-program.pdf",
+      "bytes": 497208,
+      "sha256": "e612fe3ff3cdae5156d5d55f7435bd137a53af614dc5cf305f4a223bba2e4b9d"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-5-staff-report-downtown-fire-sprinkler-incentive-program.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-5-staff-report-downtown-fire-sprinkler-incentive-program.pdf",
+      "bytes": 1248406,
+      "sha256": "0c740a8decde3917fbc39ae409653b4f946724eb2563c58a8019afef6f8970cb"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-6-canine-inspection-services-agreement-and-school-calendar.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-6-canine-inspection-services-agreement-and-school-calendar.pdf",
+      "bytes": 4326246,
+      "sha256": "b4db19cc5980238d9b125bd43e9cba27f01e2de3f56bab56d9b8b0d0129b8b11"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-6-staff-report-school-district-canine-inspection-services-agreement.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-6-staff-report-school-district-canine-inspection-services-agreement.pdf",
+      "bytes": 871873,
+      "sha256": "19c97a10171bab3877a2b705ccbe1ec62207e6efc41b9a2d508834d3081e0afb"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-7-proposed-tumf-ordinance.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-7-proposed-tumf-ordinance.pdf",
+      "bytes": 9013641,
+      "sha256": "50c853882e16c0080268bb7ee1c5a57a6d73b6a56bf55dd69da8280c3a1c54a3"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-7-public-notice.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-7-public-notice.pdf",
+      "bytes": 1298192,
+      "sha256": "8bdb01f4ba2d9cce17a68dc42fd46f444ff6d101a4e6371bad1ec3c0b5764603"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-7-staff-report-second-reading-of-the-direct-tumf-collection-ordinance.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-7-staff-report-second-reading-of-the-direct-tumf-collection-ordinance.pdf",
+      "bytes": 1339066,
+      "sha256": "d8e241f76e12b2d8ad22cfa346993de7d7ef8eb39f6dfcccb961f026b45a20bf"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-8-equitable-sharing-agreement-and-certification.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-8-equitable-sharing-agreement-and-certification.pdf",
+      "bytes": 4008179,
+      "sha256": "5dba3edb0efdc708cf300988e71ae88ebc1bf988eb19172c52b8bbfa34dee8fc"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-8-proposed-resolution.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-8-proposed-resolution.pdf",
+      "bytes": 516419,
+      "sha256": "de447b4c01a2495578c85a12f4b204b377c055cfab122f2f3fc96f37b92deb31"
+    },
+    {
+      "path": "official-documents/2023-09-05/g-8-staff-report-federal-equitable-sharing-agreement.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/g-8-staff-report-federal-equitable-sharing-agreement.pdf",
+      "bytes": 1423599,
+      "sha256": "fc23ab547065e7f036f4c427d7a11fe5988cbf0a4ed04c35a2d47aa49421e865"
+    },
+    {
+      "path": "official-documents/2023-09-05/i-1-downtown-districts-map.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/i-1-downtown-districts-map.pdf",
+      "bytes": 676203,
+      "sha256": "8fc4f7f2753a8120e649ebcae172e1042240ea0613b62ddbe2de2c44deb68528"
+    },
+    {
+      "path": "official-documents/2023-09-05/i-1-draft-parking-ordinance.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/i-1-draft-parking-ordinance.pdf",
+      "bytes": 1566773,
+      "sha256": "bfdce399be7df27030d5ba0e33f60790a38e65fb97cf52011ce61c0e22e1934b"
+    },
+    {
+      "path": "official-documents/2023-09-05/i-1-public-notice.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/i-1-public-notice.pdf",
+      "bytes": 411785,
+      "sha256": "41c10f14bc96dec409750b50a8190332e91d58b8a50d44ad028ea99ea33fd8f8"
+    },
+    {
+      "path": "official-documents/2023-09-05/i-1-staff-report-temporary-downtown-off-street-parking-suspension.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/i-1-staff-report-temporary-downtown-off-street-parking-suspension.pdf",
+      "bytes": 2856885,
+      "sha256": "de08cbcdde719fcaf35ddbdf2286c43a5707f111df6fd21f3863a663b7855263"
+    },
+    {
+      "path": "official-documents/2023-09-05/i-2-draft-nonconforming-uses-ordinance.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/i-2-draft-nonconforming-uses-ordinance.pdf",
+      "bytes": 1193317,
+      "sha256": "387cb864d6f55da6f27bbaccecc8269605c175b7dfd1aa24d826974426fe2d03"
+    },
+    {
+      "path": "official-documents/2023-09-05/i-2-proof-of-publication.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/i-2-proof-of-publication.pdf",
+      "bytes": 706619,
+      "sha256": "1a3e846b4ac3838944eb7704b3c329fb59d421f78f18aa1a73f19666544ef31f"
+    },
+    {
+      "path": "official-documents/2023-09-05/i-2-redlined-chapter-17-08.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/i-2-redlined-chapter-17-08.pdf",
+      "bytes": 2112672,
+      "sha256": "83e0a6827bb177770d797cde8ed727c374a02205dfa0d8b50fec9f3f4d66b1ae"
+    },
+    {
+      "path": "official-documents/2023-09-05/i-2-staff-report-nonconforming-uses-ordinance-amendments.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/i-2-staff-report-nonconforming-uses-ordinance-amendments.pdf",
+      "bytes": 2740852,
+      "sha256": "230123f0f697516e653a95cfd85c35f03c91a2b3ebad3fd9fac6383fe0b5f549"
+    },
+    {
+      "path": "official-documents/2023-09-05/i-3-staff-report-objective-design-standards.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/i-3-staff-report-objective-design-standards.pdf",
+      "bytes": 556069,
+      "sha256": "c8775261048b6553e9fc1d02357b281b317178e8b4eeea4e2a2a835cfe0dfa55"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-1-proposed-outdoor-lighting-changes.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-1-proposed-outdoor-lighting-changes.pdf",
+      "bytes": 12147559,
+      "sha256": "bbf97471a08342c92f27f91f494ab23a740ff8c6a712524a40b017bbfd7e844f"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-1-proposed-sign-code.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-1-proposed-sign-code.pdf",
+      "bytes": 20670610,
+      "sha256": "b7a37fa44e317df85dc61ba1ea37b8acc5ee8fa23a6c9c4b8b55e79cbc5d54f7"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-1-redlined-sign-code.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-1-redlined-sign-code.pdf",
+      "bytes": 37218289,
+      "sha256": "536f24dc661cd33367250e11c74f736d5a17cbb6a1b574323c683544bc02175e"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-1-staff-report-proposed-signs-and-outdoor-lighting-amendments.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-1-staff-report-proposed-signs-and-outdoor-lighting-amendments.pdf",
+      "bytes": 1104013,
+      "sha256": "0d64627b563e5b37c4154b7707b3ea318e4f857e1eeeca9d1279ea584b488052"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-2-california-class-registration-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-2-california-class-registration-packet.pdf",
+      "bytes": 4287715,
+      "sha256": "1cfee53547745044a620d1919b4fa284cb711b0b92f1099eef8cc883c59882b5"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-2-staff-report-california-class-investment-account.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-2-staff-report-california-class-investment-account.pdf",
+      "bytes": 1097160,
+      "sha256": "35690ec9daef8b3a49e68d6f3cc2d7d345108601539c67eaf0bfb0f74f4a63a9"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-3-bond-trustee-services-request-for-proposals.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-3-bond-trustee-services-request-for-proposals.pdf",
+      "bytes": 5165183,
+      "sha256": "8ec57dafde7dd82015676f4e41ebba378869555458548db07742388cd4198b89"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-3-staff-report-transfer-of-bond-trustee-powers-to-zions-bank.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-3-staff-report-transfer-of-bond-trustee-powers-to-zions-bank.pdf",
+      "bytes": 1175918,
+      "sha256": "1d50d21173e4bb95ba36207eb4cba60f6c87765007072b8fcb52207b62b5d89b"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-3-zions-bank-proposal.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-3-zions-bank-proposal.pdf",
+      "bytes": 21416404,
+      "sha256": "7c8573f257c0658fe4944f3fd0f66bb446d32c66beb4f31b865bc4b1b8ac40dd"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-4-conflict-of-interest-statement.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-4-conflict-of-interest-statement.pdf",
+      "bytes": 651350,
+      "sha256": "c2342367aa867b958e8c30cfe3b3044effaab0c2c4dc3d684e6a85238de0b2be"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-4-professional-services-agreement.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-4-professional-services-agreement.pdf",
+      "bytes": 8011825,
+      "sha256": "47008918616fd0d4e20ef7a6c776fd19654059d8d5757ad5ee93af342a646769"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-4-renne-public-law-group-proposal-and-exhibits.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-4-renne-public-law-group-proposal-and-exhibits.pdf",
+      "bytes": 18025734,
+      "sha256": "0c9059c5f783e6b24f81adece557b33b2cc9525291d51d59caf373f755950532"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-4-scope-of-work.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-4-scope-of-work.pdf",
+      "bytes": 1612015,
+      "sha256": "ea086e81d06e517a6a94b7ce418c5c3d2642899b9217fc5ce0b00b40784bdacd"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-4-staff-report-renne-public-law-group-lobbying-and-grant-writing-agreement.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-4-staff-report-renne-public-law-group-lobbying-and-grant-writing-agreement.pdf",
+      "bytes": 1132545,
+      "sha256": "39a295c03378abc523f11db9c0e42a6d0b9d9346299efba9086366ce618e82ab"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-4-state-lobbying-request-for-proposals.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-4-state-lobbying-request-for-proposals.pdf",
+      "bytes": 5863621,
+      "sha256": "c5be7a7e1d493ec6d860c509c991bccbe66eb934bb1e2ead9470e7e0db13fe13"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-5-staff-report-citywide-street-rehabilitation-contract-with-vance-corporation.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-5-staff-report-citywide-street-rehabilitation-contract-with-vance-corporation.pdf",
+      "bytes": 1676306,
+      "sha256": "affa9d98f536cb0f12befe4f198d3fd9cf0bdefedd84ec04bb9a93ff80a6de40"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-5-street-maps-specifications-and-plans.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-5-street-maps-specifications-and-plans.pdf",
+      "bytes": 81053416,
+      "sha256": "2de18264a07c9821a422302538f1d5c2076e3cf51f8512a70e0d6d51b6bfa323"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-5-vance-corporation-public-works-agreement.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-5-vance-corporation-public-works-agreement.pdf",
+      "bytes": 11306584,
+      "sha256": "af6ff0505bf472385a666e0056ec249e73e7f7dc4f310d1876336ac3d0819dc0"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-6-2022-tcep-program-of-projects.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-6-2022-tcep-program-of-projects.pdf",
+      "bytes": 1403078,
+      "sha256": "3b2b4e969a44dfcbe41e58fdd23a75a95a5cbaa2114e4e9a695af2cb2fc37662"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-6-phase-ii-baseline-agreement-and-exhibits.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-6-phase-ii-baseline-agreement-and-exhibits.pdf",
+      "bytes": 215785172,
+      "sha256": "26a2095076c185e0114e2ed5d963bfb728732dae7b95c1d2d02e3b906541dea1"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-6-staff-report-and-september-2023-funding-snapshot.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-6-staff-report-and-september-2023-funding-snapshot.pdf",
+      "bytes": 1863372,
+      "sha256": "3544b02a2090774f0906262563d104e88e976b08549689a66c739a7def5a8821"
+    },
+    {
+      "path": "official-documents/2023-09-05/j-6-trade-corridor-enhancement-program-project-materials.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/j-6-trade-corridor-enhancement-program-project-materials.pdf",
+      "bytes": 4191019,
+      "sha256": "2bebf63e7cdf5834d4c7b14b1ccd066c51cd01072cd7ca588fd21b793c67dfac"
+    },
+    {
+      "path": "official-documents/2023-09-05/m-treasurer-s-receipts-disbursements-and-fund-balances.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/m-treasurer-s-receipts-disbursements-and-fund-balances.pdf",
+      "bytes": 927157,
+      "sha256": "ffce9275cb47b9ffcb8a8d1a39f95412d520630c764271a5f24982d38d99ba02"
+    },
+    {
+      "path": "official-documents/2023-09-05/p-1-new-resident-information-staff-report.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/p-1-new-resident-information-staff-report.pdf",
+      "bytes": 496816,
+      "sha256": "c0c29bce57825d58c71b980af001431c507df3a6ce5f6900cb87585cdb917dc2"
+    },
+    {
+      "path": "official-documents/2023-09-05/p-2-first-quarter-2023-sales-tax-report.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/p-2-first-quarter-2023-sales-tax-report.pdf",
+      "bytes": 1610337,
+      "sha256": "d48bc882a6318e71cba6e5c14ccf442595ff62834c2a3a5b6576dc576c3655d2"
+    },
+    {
+      "path": "official-documents/2023-09-05/p-4-park-projects-status-report.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/p-4-park-projects-status-report.pdf",
+      "bytes": 2207053,
+      "sha256": "2ba642b6694512425ec0b30409f4cedbce92dd5e1c80d4fdc28a610c5e3529c2"
     },
     {
       "path": "official-documents/2023-09-19/council-minutes.pdf",
