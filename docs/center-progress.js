@@ -26,7 +26,7 @@
     },
     potrero: {
       points: { history: 20, status: 20, sources: 20, finance: 20, followThrough: 10 },
-      evidenceUpdate: 'The September 5, 2023 baseline agreement and December 19, 2023 reimbursement amendment and design award document early funding and design authority. Construction follow-through remains partially documented.',
+      evidenceUpdate: 'The September 5, 2023 Item J.6 baseline agreement and exhibits are archived, together with the staff report, funding snapshot, and TCEP materials. <a class="text-link" href="documents/viewer.html?url=https%3A%2F%2Fdocuments.beaumontintelligence.com%2Fofficial-documents%2F2023-09-05%2Fj-6-phase-ii-baseline-agreement-and-exhibits.pdf&amp;title=Phase+II+baseline+agreement+and+exhibits&amp;agendaDate=2023-09-05&amp;returnUrl=..%2Fpotrero-interchange.html%23center-completeness&amp;returnLabel=Return+to+Potrero+completeness">View baseline agreement and exhibits</a> or <a class="text-link" href="briefings/2023-09-05-sources.html#item-j-6">review all J.6 documents</a>. The December 19, 2023 reimbursement amendment and design award also document early funding and design authority.',
       tasks: [
         'Add dated RCTC construction updates, schedule changes, and traffic impacts.',
         'Reconcile construction change orders and payments with the awarded contract and document final acceptance when available.'
@@ -79,9 +79,10 @@
     `<li><strong>${label} · ${config.points[criterion]}/20</strong> ${description}</li>`
   ).join('');
   const tasks = config.tasks.map(task => `<li>${task}</li>`).join('');
-  const evidenceUpdate = config.evidenceUpdate ? `<p>${config.evidenceUpdate}</p>` : '';
+  const evidenceUpdate = config.evidenceUpdate ? `<p><strong>Evidence already documented</strong></p><p>${config.evidenceUpdate}</p>` : '';
   const section = document.createElement('section');
   section.className = 'center-completeness';
+  section.id = 'center-completeness';
   section.setAttribute('aria-label', 'Intelligence Center completeness');
   section.innerHTML = `
     <div class="wrap">
@@ -97,7 +98,7 @@
             <p>Each criterion earns 20 points for well-documented coverage, 10 for partial coverage, or 0 when the reviewed records lack sufficient evidence. The five scores add up to 100 possible points.</p>
             <ul>${scoring}</ul>
           </div>
-          <div><strong>Evidence still needed</strong>${evidenceUpdate}<ul>${tasks}</ul></div>
+          <div>${evidenceUpdate}<strong>Evidence still needed</strong><ul>${tasks}</ul></div>
         </div>
       </details>
     </div>`;
@@ -105,4 +106,5 @@
   const firstSection = main.querySelector(':scope > section');
   if (firstSection && (firstSection.classList.contains('budget-hero') || firstSection.classList.contains('project-section'))) firstSection.insertAdjacentElement('afterend', section);
   else main.insertAdjacentElement('afterbegin', section);
+  if (location.hash === '#center-completeness') section.querySelector('details').open = true;
 })();
