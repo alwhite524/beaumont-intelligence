@@ -24,6 +24,7 @@ scripts = [
     "build_2015_11_03_agenda.py",
     "build_research_library_index.py",
     "route_archived_documents.py",
+    "remove_meeting_minutes_links.py",
     "validate_database.py",
 ]
 for script in scripts:

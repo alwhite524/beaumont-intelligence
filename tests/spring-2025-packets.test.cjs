@@ -40,10 +40,11 @@ test('all supporting documents render in the agenda and original City links rema
   }
 });
 
-test('March 18 retains all reviewed outcomes, page links, source limitations and the supplied video',()=>{
+test('March 18 retains reviewed outcomes, source limitations and the supplied video without minutes controls',()=>{
   const reviewed=JSON.parse(read('data/council/2025-03-18-interactive-agenda.json')),page=read('docs/briefings/2025-03-18-sources.html');
   assert.equal(reviewed.items.length,36);assert.match(reviewed.videoUrl,/UdHDF5Q8o3U/);
-  for(const item of reviewed.items){assert.ok(page.includes(`id="item-${item.item.toLowerCase().replace('.','-')}"`));assert.ok(page.includes(`data-minutes-page="${item.page}"`));}
+  for(const item of reviewed.items){assert.ok(page.includes(`id="item-${item.item.toLowerCase().replace('.','-')}"`));}
+  assert.doesNotMatch(page,/data-minutes-page=/);
   assert.match(page,/Minutes record:/);assert.match(page,/budgeted \$100,000/);assert.match(page,/request was \$350,000/);
   assert.match(page,/caption track was not retrieved/);assert.doesNotMatch(page,/Complete agenda packets and item attachments are not inventoried/);
   assert.match(read('scripts/build_video_interactive_agendas.py'),/build_page\(date\)/);

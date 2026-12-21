@@ -31,22 +31,54 @@
       <h2 id="compilation-heading">Historical minutes compilations</h2>
       <ul id="minutes-compilations"></ul>
     </div></section>
+    <section class="section compact" aria-labelledby="meeting-minutes-heading"><div class="wrap narrow">
+      <h2 id="meeting-minutes-heading">Minutes by meeting date</h2>
+      <div id="meeting-minutes"></div>
+    </div></section>
   </main>
   <script src="council-meeting-sources.js?v=a05a0e64738e"></script>
   <script>
     const compilations = [...(window.BI_COUNCIL_MINUTES_COMPILATIONS || [])]
       .sort((a, b) => b.year.localeCompare(a.year));
-    const list = document.querySelector('#minutes-compilations');
-    for (const { year, url } of compilations) {
+    function minutesLink(url, title) {
       const item = document.createElement('li');
       const link = document.createElement('a');
-      const title = `${year} Council minutes compilation`;
       const query = new URLSearchParams({ url, title, returnUrl: '../council-minutes.html', returnLabel: 'Back to Council Minutes' });
       link.className = 'text-link';
       link.href = `documents/viewer.html?${query}`;
       link.textContent = title;
       item.append(link);
-      list.append(item);
+      return item;
+    }
+    const list = document.querySelector('#minutes-compilations');
+    for (const { year, url } of compilations) {
+      list.append(minutesLink(url, `${year} Council minutes compilation`));
+    }
+    const archive = document.querySelector('#meeting-minutes');
+    const years = new Map();
+    for (const meeting of window.BI_COUNCIL_MEETING_SOURCES || []) {
+      const date = new Date(meeting.date + 'T12:00:00').toLocaleDateString('en-US', {
+        year: 'numeric', month: 'long', day: 'numeric'
+      });
+      const documents = (meeting.documents || []).filter(doc => /\bminutes\b/i.test(doc.title + ' ' + doc.url));
+      if (meeting.minutes) documents.unshift({ url: meeting.minutes, title: 'Council minutes' });
+      if (!documents.length) continue;
+      const year = meeting.date.slice(0, 4);
+      if (!years.has(year)) {
+        const group = document.createElement('details');
+        const heading = document.createElement('summary');
+        const entries = document.createElement('ul');
+        heading.textContent = year;
+        group.append(heading, entries);
+        archive.append(group);
+        years.set(year, entries);
+      }
+      const seen = new Set();
+      for (const { url, title } of documents) {
+        if (seen.has(url)) continue;
+        seen.add(url);
+        years.get(year).append(minutesLink(url, `${date} · ${title}`));
+      }
     }
   </script>
   <script src="app.js?v=20261206-council-navigation"></script>

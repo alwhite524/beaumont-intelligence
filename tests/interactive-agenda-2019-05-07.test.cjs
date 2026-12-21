@@ -9,7 +9,8 @@ assert.ok(data.items.some(item => item.item === '16' && item.timestampSeconds ==
 assert.ok(data.items.some(item => item.item === '3' && item.section === 'Closed Session' && item.timestampSeconds === 196));
 assert.equal([...page.matchAll(/&amp;t=4689s/g)].length, 1);
 assert.doesNotMatch(page, /Open meeting video/);
-assert.match(page, /View minutes page 71/);
+assert.doesNotMatch(page, /data-minutes-page=|View minutes page 71/);
+assert.ok(data.items.some(item => item.page === 71));
 assert.match(page, /c9LrT--e3iY/);
 assert.match(page, /Urban Logic/);
 console.log('May 7, 2019 interactive agenda passed.');
