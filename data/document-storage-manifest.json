@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3713,
-  "total_bytes": 45717319952,
+  "document_count": 3775,
+  "total_bytes": 46380573843,
   "documents": [
     {
       "path": "official-documents/2008-01-15/council-minutes.pdf",
@@ -3077,10 +3077,382 @@
       "sha256": "3251c637fbbff3cedf90cdec9d782007beffc8fa75b61cd55d20fe52e81b83c0"
     },
     {
+      "path": "official-documents/2023-12-19/agenda.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/agenda.pdf",
+      "bytes": 5334864,
+      "sha256": "e1d2559a431ed117b74a9142b3c404201670a3feddb2d41d5b4c9b43dfae4f46"
+    },
+    {
       "path": "official-documents/2023-12-19/council-minutes.pdf",
       "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/council-minutes.pdf",
       "bytes": 8139022,
       "sha256": "740ce5588e81b7e5c593cf2009b93b1e1d5824958710fa2422420e1e107667e9"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-1-warrant-registers.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-1-warrant-registers.pdf",
+      "bytes": 28140359,
+      "sha256": "f858e0f553a3e9f79e83b789e9907666c035407194a873ed612cbe7ddbd3ca32"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-10-potrero-tumf-amendment-1.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-10-potrero-tumf-amendment-1.pdf",
+      "bytes": 1856052,
+      "sha256": "ada6e99668c4871d95c5a67c12be6b42ccb812cc052d5b3e9f8a8e9e288b9a91"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-10-potrero-tumf-original-agreement.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-10-potrero-tumf-original-agreement.pdf",
+      "bytes": 13986160,
+      "sha256": "2fd3de2d2609262c8751a015c40f034118a4818942e65582cafbf36cfc04fbb0"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-10-potrero-tumf-staff-report.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-10-potrero-tumf-staff-report.pdf",
+      "bytes": 769258,
+      "sha256": "1bae93ed080499e71eb30c5ac9abb6b64f3c3b26d3bd646a14c850308f58f243"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-11-fy-2023-popular-annual-financial-report.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-11-fy-2023-popular-annual-financial-report.pdf",
+      "bytes": 9721282,
+      "sha256": "8f193d1f76a92c3761d1b3302bf9475c5ffbdbdd63a798149971193e0e0fcbf4"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-11-staff-report-fy-2023-popular-annual-financial-report.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-11-staff-report-fy-2023-popular-annual-financial-report.pdf",
+      "bytes": 836262,
+      "sha256": "28b9a06f4a0b2f4714ac87d82cb484e3bc6c88174dc27337987120e8b2d4dfff"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-2-december-5-regular-meeting-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-2-december-5-regular-meeting-minutes.pdf",
+      "bytes": 2970449,
+      "sha256": "d875edd011866a7cac70085929d3449cf0f89056b5a5d9550ad2eb533aa0a71d"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-2-december-5-special-meeting-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-2-december-5-special-meeting-minutes.pdf",
+      "bytes": 421206,
+      "sha256": "4d8f1908b55e37971e619531c8429edc4719b6b87a84d494d095985a4a4346c8"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-2-december-7-workshop-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-2-december-7-workshop-minutes.pdf",
+      "bytes": 683109,
+      "sha256": "d857b9d0099c73f7b5962cfa4f2af6c8720f738be2acffb5cd7f9ca5b2080081"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-3-original-professional-services-agreement-and-exhibits.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-3-original-professional-services-agreement-and-exhibits.pdf",
+      "bytes": 25167706,
+      "sha256": "d8c5f7151c3dd782aee867ff26880391b6afdc640a1fbbaa4e47016ec72eaf6f"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-3-proposed-retail-coach-amendment.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-3-proposed-retail-coach-amendment.pdf",
+      "bytes": 985801,
+      "sha256": "b167912f88742a4c0b941dc8af2c69e94c0671a134f599ceef39806d7040092f"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-3-staff-report-proposed-extension-of-the-retail-coach-agreement.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-3-staff-report-proposed-extension-of-the-retail-coach-agreement.pdf",
+      "bytes": 1262694,
+      "sha256": "cc3994469f239d0b048893c1250157dfddd6e46a44cbdf01183934256b23ec8c"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-4-funding-agreement-for-271-east-sixth-street.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-4-funding-agreement-for-271-east-sixth-street.pdf",
+      "bytes": 4910853,
+      "sha256": "3e15e5459c5cf31ed9ecbd114a95f0bb70a8dc7195e14dd84ed35d38553765f2"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-4-staff-report-grease-interceptor-funding-agreement-for-271-e-sixth-street.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-4-staff-report-grease-interceptor-funding-agreement-for-271-e-sixth-street.pdf",
+      "bytes": 1332208,
+      "sha256": "82c7df635e2b37093a032d5389d680bf87510015406f66eb69db6dd7eac12435"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-5-funding-agreement-for-652-east-sixth-street.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-5-funding-agreement-for-652-east-sixth-street.pdf",
+      "bytes": 3927386,
+      "sha256": "62963fa6c1484486115abf68846a974d0b668491325d71f47181fee82822d58b"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-5-staff-report-grease-interceptor-funding-agreement-for-652-e-sixth-street-suite-a.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-5-staff-report-grease-interceptor-funding-agreement-for-652-e-sixth-street-suite-a.pdf",
+      "bytes": 1338371,
+      "sha256": "64cb9fef288b572171bde135460c2916146a48d52ae0627c4c9782d1bbfa7bdc"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-6-notice-of-completion.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-6-notice-of-completion.pdf",
+      "bytes": 743500,
+      "sha256": "6e935aa3f558ebfcfa8b3bfd9a061d1c1528d0519efeb6098138cb0c2d7d3459"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-6-plc-change-order-and-cover-sheet.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-6-plc-change-order-and-cover-sheet.pdf",
+      "bytes": 980465,
+      "sha256": "8a23e3a6604842469fd55780f2bbb7d4c1475fae920eee4999474aaf2b6b9f63"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-6-staff-report-plc-upgrades-change-order-and-notice-of-completion.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-6-staff-report-plc-upgrades-change-order-and-notice-of-completion.pdf",
+      "bytes": 1424791,
+      "sha256": "9f79d44a7ad0eb32f5702da6cdef9a19dadf6f61e526afdde5fcbf0734a23c38"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-7-beaumont-local-hazard-mitigation-plan.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-7-beaumont-local-hazard-mitigation-plan.pdf",
+      "bytes": 52755755,
+      "sha256": "64c656de083bf22eca197adc0b8cae03b72845e5816941693b00e6ca7d798fc2"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-7-fema-correspondence.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-7-fema-correspondence.pdf",
+      "bytes": 1387005,
+      "sha256": "acaebb0485d699a26d140eccb501418ea6e38499f563b1cf80f08449f7eab586"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-7-proposed-hazard-mitigation-resolution.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-7-proposed-hazard-mitigation-resolution.pdf",
+      "bytes": 1062921,
+      "sha256": "798b726a8d068a23e8233ff5e9a7855195f756c6163fa8953b50b9ba56df071c"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-7-staff-report-local-hazard-mitigation-plan-update.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-7-staff-report-local-hazard-mitigation-plan-update.pdf",
+      "bytes": 1068658,
+      "sha256": "3ecf668c736757d6c902c5962cdc1b85174f9700467fa368e3a1a43285cfa286"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-8-fy-2023-sb-165-report.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-8-fy-2023-sb-165-report.pdf",
+      "bytes": 26957272,
+      "sha256": "461ded2d88d42621231376459b8bf1db18d9e7b445f93e1cf73f2b99b78a336f"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-8-staff-report-fy-2023-special-tax-and-bond-accountability-report.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-8-staff-report-fy-2023-special-tax-and-bond-accountability-report.pdf",
+      "bytes": 804026,
+      "sha256": "507f6d9ee2b6a1adce35d08f543ae6bdfb59ed70041a0c6b461017b12949009e"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-9-proposed-records-retention-resolution.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-9-proposed-records-retention-resolution.pdf",
+      "bytes": 682618,
+      "sha256": "c669e545f0267a9cae04f8895c228719dfa7d1d885cf20873ac080dfe3b5f7dc"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-9-records-destruction-exhibit.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-9-records-destruction-exhibit.pdf",
+      "bytes": 9036196,
+      "sha256": "71199f66a70c3ec37bf9341e8c3216f82955ef3740f5a33afec3ba2daaa3cac0"
+    },
+    {
+      "path": "official-documents/2023-12-19/g-9-staff-report-destruction-of-records-that-met-retention-requirements.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/g-9-staff-report-destruction-of-records-that-met-retention-requirements.pdf",
+      "bytes": 558482,
+      "sha256": "161c216b751d389337ea5a4d9beffe664cbb9b1492607145ec4349d7a451ba37"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-1-draft-bond-indenture.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-1-draft-bond-indenture.pdf",
+      "bytes": 62239630,
+      "sha256": "18716c226068cf1613acfff23146cce8b8bfdf5544096c60fc78692763228b7d"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-1-draft-bond-purchase-agreement-and-exhibits.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-1-draft-bond-purchase-agreement-and-exhibits.pdf",
+      "bytes": 29880514,
+      "sha256": "7e8a70103f57ddb49b560394ef10fad43c8de1e2e610b70cbd05654989be05ed"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-1-draft-continuing-disclosure-certificate.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-1-draft-continuing-disclosure-certificate.pdf",
+      "bytes": 6363353,
+      "sha256": "a167c7606bb0afc1ec9306f4294c9ddedc97a89d8e1796227c6c917dec49155b"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-1-fairway-canyon-appraisal.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-1-fairway-canyon-appraisal.pdf",
+      "bytes": 77399990,
+      "sha256": "e17933ce8374716ebc53bcc0c7f292972b4b91584f291b2851c3261bb1529af1"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-1-preliminary-official-statement.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-1-preliminary-official-statement.pdf",
+      "bytes": 82677832,
+      "sha256": "7c7b71a3a912f144658fb5ed662d38d7dc29b2a6337e80a185c6257c145c6fa9"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-1-proposed-authorizing-resolution.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-1-proposed-authorizing-resolution.pdf",
+      "bytes": 4073439,
+      "sha256": "109fe08430a390bb3bfa3209d1b3b0eedda44cca8da1e4b9eba10964e822d2a2"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-1-staff-report-and-good-faith-estimates.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-1-staff-report-and-good-faith-estimates.pdf",
+      "bytes": 4680064,
+      "sha256": "a018f4da24741868cd88a1fe37ff2c4be5675256eed55c754148c1fdbdf5cdf0"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-10-november-2023-city-attorney-invoices.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-10-november-2023-city-attorney-invoices.pdf",
+      "bytes": 5414494,
+      "sha256": "f11cf624e23af2d7868ab0e43881e8fd14d9ba55f73b94d510997ac6b22dfb93"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-2-stax-property-finder-presentation-staff-report.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-2-stax-property-finder-presentation-staff-report.pdf",
+      "bytes": 578542,
+      "sha256": "28b87363621fd238794e0a1029135ab4afe5aae2345645ab515a7d2e36b02fd5"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-3-board-of-administrative-appeals-application.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-3-board-of-administrative-appeals-application.pdf",
+      "bytes": 585039,
+      "sha256": "88e19570165438381790757dfed9a006aa41ee7ddcaf5ad09fa9a3c13aaacf9f"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-3-economic-development-committee-correspondence.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-3-economic-development-committee-correspondence.pdf",
+      "bytes": 1117940,
+      "sha256": "883f5180c839de1ad08826163b7e03de389ed87fd2f73701e33a4c34ab4f46e4"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-3-financial-and-audit-committee-application-materials.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-3-financial-and-audit-committee-application-materials.pdf",
+      "bytes": 1761784,
+      "sha256": "826b5c8070cc92f0882e554f96ce00df7d39f21db134a5a2b4cc7e9e05e65924"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-3-parks-and-recreation-committee-applications.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-3-parks-and-recreation-committee-applications.pdf",
+      "bytes": 12442745,
+      "sha256": "738e0e19177e97dcf814147726e24c2534d546355120ef401e51d641b74d9b33"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-3-staff-report-appointments-to-city-committees.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-3-staff-report-appointments-to-city-committees.pdf",
+      "bytes": 1011218,
+      "sha256": "52ba9580d5e284c825625ec7212a28cc3edb46e83d2f7759b31fcbe933d98e4d"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-4-auditor-communication-and-management-representation-letter.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-4-auditor-communication-and-management-representation-letter.pdf",
+      "bytes": 8067197,
+      "sha256": "ee29279017af229678b307efb1837cd901fd776737695a6bc25f786a75d8cb07"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-4-fy-2023-annual-comprehensive-financial-report.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-4-fy-2023-annual-comprehensive-financial-report.pdf",
+      "bytes": 92074865,
+      "sha256": "520b083711ff3a5ace984f10481928f13f7d4f40420872ff4a2efaa627946980"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-4-fy-2023-audit-presentation.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-4-fy-2023-audit-presentation.pdf",
+      "bytes": 6335549,
+      "sha256": "09b7159c29c1457a3e52184ccb13edd643d6f8889f237bfe63d933d66bdc78c5"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-4-fy-2023-financial-highlights.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-4-fy-2023-financial-highlights.pdf",
+      "bytes": 1476903,
+      "sha256": "9b2f22bfe490a3a316edaf525a3babeea826a58400c328ad923bee468efcc332"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-4-report-on-internal-control-over-financial-reporting.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-4-report-on-internal-control-over-financial-reporting.pdf",
+      "bytes": 1375448,
+      "sha256": "63f8892c580d0acc265a364c3419ef3337d3d18cf3b6f66683bc58453395e658"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-4-staff-report-fy-2023-acfr-and-report-on-internal-control.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-4-staff-report-fy-2023-acfr-and-report-on-internal-control.pdf",
+      "bytes": 1303040,
+      "sha256": "7f4952b1ee1e1efe0b2eac8f597edf916b0bcfd261e1a2259b529e8987e6aa43"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-5-cost-proposal-and-rate-schedule.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-5-cost-proposal-and-rate-schedule.pdf",
+      "bytes": 2473051,
+      "sha256": "22ac5cbe32e377a7450a3a08ee57eabd5d123d5547d81092107b4ec9703f81a7"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-5-mark-thomas-professional-services-agreement-c23-139.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-5-mark-thomas-professional-services-agreement-c23-139.pdf",
+      "bytes": 8211100,
+      "sha256": "f32d3bd73514f4ca68107a966ce5fd1fe43d33e330b6daaa7f4e46cc6db48ab3"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-5-mark-thomas-proposal-and-scope-of-work.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-5-mark-thomas-proposal-and-scope-of-work.pdf",
+      "bytes": 11123255,
+      "sha256": "fbf9cde6827c5b545201f860b1a9a8552810bec24f6047227e47d404bf2f1b21"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-5-staff-report-and-design-budget.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-5-staff-report-and-design-budget.pdf",
+      "bytes": 3000268,
+      "sha256": "e927ab7650c5c33398ae5b1419e0c18f871d73cb3f380af4cff7f29a3ff276a9"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-6-proposed-2023-2026-strategic-communications-plan.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-6-proposed-2023-2026-strategic-communications-plan.pdf",
+      "bytes": 12465184,
+      "sha256": "91ee5ae73d26828b5ae2470fc1fe1e33dc1d627683d9ffa00b4f89f9f42b8811"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-6-staff-report-2023-2026-strategic-communications-plan.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-6-staff-report-2023-2026-strategic-communications-plan.pdf",
+      "bytes": 858014,
+      "sha256": "ae6cfcd55f16ae92ca30e4a0388727755ff6ea8e8e028fc11f097a92d7f90cf3"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-7-plus-policy-and-proposed-revisions.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-7-plus-policy-and-proposed-revisions.pdf",
+      "bytes": 4074574,
+      "sha256": "41768e66c437022d928e8acd3c3bafc99008e01e02a78d3e0f5980895547edc7"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-7-staff-report-plus-community-benefit-fee.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-7-staff-report-plus-community-benefit-fee.pdf",
+      "bytes": 1111523,
+      "sha256": "69a04b700bcfd311a4858a02fd4f92af85857ac445513b23b3c096c44b8a0332"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-8-board-and-committee-appointments.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-8-board-and-committee-appointments.pdf",
+      "bytes": 2554498,
+      "sha256": "e148638597a5875e68c910b8166095de3a4e554683a3425b1815dcb71387f482"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-8-staff-report-mayoral-appointments-to-boards-and-commissions.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-8-staff-report-mayoral-appointments-to-boards-and-commissions.pdf",
+      "bytes": 844132,
+      "sha256": "92143a546ecf2c02aa75cb3c6cbb0fb420dd448f02dd0223db3836d508cb8208"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-9-draft-utility-undergrounding-ordinance.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-9-draft-utility-undergrounding-ordinance.pdf",
+      "bytes": 9073205,
+      "sha256": "6ae2b55a34493e4ea1a40ce8846d46bdb9cf71abaaedd6402ec0fb5dd340f51d"
+    },
+    {
+      "path": "official-documents/2023-12-19/j-9-staff-report-utility-undergrounding-requirements.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/j-9-staff-report-utility-undergrounding-requirements.pdf",
+      "bytes": 4333520,
+      "sha256": "5d85e07e53724e59728c3a492e616fd1b2a46b0fa9ee6d343cb02859308089ae"
+    },
+    {
+      "path": "official-documents/2023-12-19/m-1-treasurer-reports.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/m-1-treasurer-reports.pdf",
+      "bytes": 1166272,
+      "sha256": "83269366e02250e3fc964a0755ed5d33a109d16e72227ec225fad44cef488f98"
     },
     {
       "path": "official-documents/2024-01-16/council-minutes.pdf",
