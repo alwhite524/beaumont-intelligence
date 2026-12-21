@@ -182,6 +182,17 @@ def build_page(date, source_namespace='BI_SPRING'):
     config=json.dumps(dict(date=date,minutesUrl=minutes_url or '',label=label)).replace('<','\\u003c')
     values=dict(LABEL=escape(label),COUNT=str(len(items)),ACTIONS=actions,COVERAGE=escape(coverage),VIDEOID='',OPTIONS=''.join(f'<option>{escape(s)}</option>' for s in SECTIONS),GROUPS=''.join(groups),MINUTESURL=escape(minutes_url or packet['agendaUrl'],quote=True),CONFIG=config)
     page=re.sub(r'\b(?:'+'|'.join(values)+r')\b',lambda m:values[m[0]],template)
+    workshop_timestamp=(review or {}).get('workshopTimestamp')
+    if workshop and workshop_timestamp:
+        seconds=workshop_timestamp['seconds']
+        hours,remainder=divmod(seconds,3600)
+        minutes,seconds_part=divmod(remainder,60)
+        href=escape(f'{workshop}&t={seconds}s',quote=True)
+        title=escape(workshop_timestamp['title'])
+        section=('<section class="agenda-section"><h2>Joint workshop recording</h2>'
+                 f'<p><a class="text-link" href="{href}" target="_blank" rel="noopener">'
+                 f'{title} ({hours}:{minutes:02d}:{seconds_part:02d}) ↗</a></p></section>')
+        page=page.replace('</main>',section+'\n</main>',1)
     version=hashlib.sha256((ROOT/'docs/briefings/video-agendas.js').read_bytes()).hexdigest()[:12]
     page=page.replace('src="video-agendas.js"',f'src="video-agendas.js?v={version}"')
     if date != '2025-04-01':

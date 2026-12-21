@@ -1,42 +1,69 @@
 {
   "date": "2024-07-16",
-  "videoUrl": null,
+  "videoUrl": "https://www.youtube.com/watch?v=G9AkPFIz8BA",
   "workshopVideoUrl": "https://www.youtube.com/watch?v=sc4JenZV1TE",
+  "workshopTimestamp": {
+    "seconds": 454,
+    "title": "C.1 · Zoning code update workshop"
+  },
   "items": [
+    {
+      "item": "A",
+      "timestampSeconds": 49
+    },
     {
       "item": "B",
       "page": 1,
-      "outcome": "No comments."
+      "outcome": "No comments.",
+      "timestampSeconds": 65
     },
     {
       "item": "B.1",
       "page": 1,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 96
     },
     {
       "item": "B.2",
       "page": 1,
-      "outcome": "Council authorized counsel to defend the matter after the claim expired."
+      "outcome": "Council authorized counsel to defend the matter after the claim expired.",
+      "timestampSeconds": 112
     },
     {
       "item": "B.3",
       "page": 2,
-      "outcome": "Council unanimously authorized counsel to defend both cases."
+      "outcome": "Council unanimously authorized counsel to defend both cases.",
+      "timestampSeconds": 129
     },
     {
       "item": "B.4",
       "page": 2,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 145
+    },
+    {
+      "item": "C",
+      "timestampSeconds": 161
+    },
+    {
+      "item": "D",
+      "timestampSeconds": 4349
+    },
+    {
+      "item": "E.1",
+      "timestampSeconds": 4638
     },
     {
       "item": "F",
       "page": 3,
-      "outcome": "A speaker requested a soccer field for their recreation program."
+      "outcome": "A speaker requested a soccer field for their recreation program.",
+      "timestampSeconds": 5322
     },
     {
       "item": "G",
       "page": 3,
-      "outcome": "Approved G.1–G.5, G.7–G.8 and G.10–G.12 unanimously. Council heard G.6 and G.9 separately and approved them in one motion."
+      "outcome": "Approved G.1–G.5, G.7–G.8 and G.10–G.12 unanimously. Council heard G.6 and G.9 separately and approved them in one motion.",
+      "timestampSeconds": 5558
     },
     {
       "item": "G.1",
@@ -66,7 +93,8 @@
     {
       "item": "G.6",
       "page": 10,
-      "outcome": "Ratified change-order authority up to $938,500 in a separate vote with G.9."
+      "outcome": "Ratified change-order authority up to $938,500 in a separate vote with G.9.",
+      "timestampSeconds": 15924
     },
     {
       "item": "G.7",
@@ -81,7 +109,8 @@
     {
       "item": "G.9",
       "page": 10,
-      "outcome": "Ratified change-order authority up to $317,731 in the vote with G.6."
+      "outcome": "Ratified change-order authority up to $317,731 in the vote with G.6.",
+      "timestampSeconds": 15984
     },
     {
       "item": "G.10",
@@ -101,90 +130,122 @@
     {
       "item": "H",
       "page": 5,
-      "outcome": "No report."
+      "outcome": "No report.",
+      "timestampSeconds": 5612
     },
     {
       "item": "I.1",
       "page": 6,
-      "outcome": "Unanimously approved the environmental determination and specified entitlements with revised conditions."
+      "outcome": "Unanimously approved the environmental determination and specified entitlements with revised conditions.",
+      "timestampSeconds": 5621
     },
     {
       "item": "I.2",
       "page": 6,
-      "outcome": "Continued unanimously to August 20, 2024."
+      "outcome": "Continued unanimously to August 20, 2024.",
+      "timestampSeconds": 8291
     },
     {
       "item": "I.3",
       "page": 7,
-      "outcome": "Adopted unanimously with parcel 419-260-094 excluded."
+      "outcome": "Adopted unanimously with parcel 419-260-094 excluded.",
+      "timestampSeconds": 8951
     },
     {
       "item": "I.4",
       "page": 7,
-      "outcome": "Adopted unanimously."
+      "outcome": "Adopted unanimously.",
+      "timestampSeconds": 9588
     },
     {
       "item": "J.1",
       "page": 8,
-      "outcome": "Directed staff to start the purchase process with Riverside County. Voigt recused."
+      "outcome": "Directed staff to start the purchase process with Riverside County. Voigt recused.",
+      "timestampSeconds": 10433
     },
     {
       "item": "J.2",
       "page": 8,
-      "outcome": "Received and filed the project update."
+      "outcome": "Received and filed the project update.",
+      "timestampSeconds": 14339
     },
     {
       "item": "J.3",
       "page": 8,
-      "outcome": "Approved the $1,108,250 design agreement and authorized up to $110,825 in change orders."
+      "outcome": "Approved the $1,108,250 design agreement and authorized up to $110,825 in change orders.",
+      "timestampSeconds": 15225
     },
     {
       "item": "J.4",
       "page": 9,
-      "outcome": "Awarded $2,575,400 to Matich Corporation and authorized up to $515,080 in change orders."
+      "outcome": "Awarded $2,575,400 to Matich Corporation and authorized up to $515,080 in change orders.",
+      "timestampSeconds": 15320
     },
     {
       "item": "J.5",
       "page": 9,
-      "outcome": "Approved the $55,989.85 agreement. Voigt recused."
+      "outcome": "Approved the $55,989.85 agreement. Voigt recused.",
+      "timestampSeconds": 15416
     },
     {
       "item": "J.6",
       "page": 9,
-      "outcome": "Approved $138,594.27 in invoices."
+      "outcome": "Approved $138,594.27 in invoices.",
+      "timestampSeconds": 15828
+    },
+    {
+      "item": "K",
+      "timestampSeconds": 16488
     },
     {
       "item": "L",
       "page": 10,
-      "outcome": "Council received an update on recruitment for an Economic Development Manager."
+      "outcome": "Council received an update on recruitment for an Economic Development Manager.",
+      "timestampSeconds": 16669
+    },
+    {
+      "item": "M.1",
+      "timestampSeconds": 16804
     },
     {
       "item": "N",
       "page": 10,
-      "outcome": "Nomination period announced through August 9."
+      "outcome": "Nomination period announced through August 9.",
+      "timestampSeconds": 16812
     },
     {
       "item": "O",
       "page": 10,
-      "outcome": "No report."
+      "outcome": "No report.",
+      "timestampSeconds": 16836
     },
     {
       "item": "P",
       "page": 11,
-      "outcome": "Reported on July 4 and announced National Night Out, DeForge Park ribbon cutting and Stewart Park groundbreaking."
+      "outcome": "Reported on July 4 and announced National Night Out, DeForge Park ribbon cutting and Stewart Park groundbreaking.",
+      "timestampSeconds": 16843
     },
     {
       "item": "Q",
       "page": 11,
-      "outcome": "Added the Grace Street building for the next meeting."
+      "outcome": "Added the Grace Street building for the next meeting.",
+      "timestampSeconds": 16973
+    },
+    {
+      "item": "R",
+      "timestampSeconds": 17115
     },
     {
       "item": "S",
       "page": 11,
-      "outcome": "The meeting adjourned at 9:57 p.m."
+      "outcome": "The meeting adjourned at 9:57 p.m.",
+      "timestampSeconds": 17478
     }
   ],
   "sourceCoverage": "The eight-page published agenda and item-level packet ranges are preserved in the 1,230-page City packet. Each document button opens the relevant packet page. Recorded decisions are cited to the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-07-16/2024-07-16-city-council-agenda-package.pdf",
-  "documentsSource": "data/council/2024-07-16-agenda.json"
+  "documentsSource": "data/council/2024-07-16-agenda.json",
+  "itemDocumentLinks": true,
+  "timestampLinksOnly": true,
+  "timestampBasis": "Timestamps use the closed and regular session recording. Consent items share the consent motion link. G.6 and G.9 were pulled, discussed together, and approved in a separate motion."
 }

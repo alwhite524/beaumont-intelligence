@@ -299,8 +299,8 @@
     },
     {
       "path": "data/council/2024-07-16-interactive-agenda.json",
-      "sha256": "af74bf1b8d87b78b4788ca68aab32c99ad489a4288a7f3cb818b0538c9980406",
-      "entries": 36
+      "sha256": "a5a2f4088a4121e589d1106b181e04909fb87c84319770c66d3be354ebb18b92",
+      "entries": 43
     },
     {
       "path": "data/council/2024-09-03-agenda.json",
@@ -12938,11 +12938,12 @@
       "item": "A",
       "title": "Closed session call to order",
       "inputs": [
-        "data/council/2024-07-16-agenda.json"
+        "data/council/2024-07-16-agenda.json",
+        "data/council/2024-07-16-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-07-16-sources.html#item-a",
-      "textHash": "0d93952968e105555e318ce00f2868da55ed9b6e0bfd86e1621f404f5f7ce6d1"
+      "textHash": "a0da923b574080abcf250f70c39e3601a7c7316e7a9ce114f63953ba47ca542a"
     },
     {
       "date": "2024-07-16",
@@ -13009,33 +13010,36 @@
       "item": "C",
       "title": "Adjourn to closed session",
       "inputs": [
-        "data/council/2024-07-16-agenda.json"
+        "data/council/2024-07-16-agenda.json",
+        "data/council/2024-07-16-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-07-16-sources.html#item-c",
-      "textHash": "94d3692d314e2d5c8922eb5fe70b5c82b966bdee43d36f6eb5830289587ec0f1"
+      "textHash": "3b01c85fe94b22aca1f82f54def712f0e9dda62a9caf45617fd787619eefee2f"
     },
     {
       "date": "2024-07-16",
       "item": "D",
       "title": "Regular session call to order and report-out",
       "inputs": [
-        "data/council/2024-07-16-agenda.json"
+        "data/council/2024-07-16-agenda.json",
+        "data/council/2024-07-16-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-07-16-sources.html#item-d",
-      "textHash": "849cc38667a225f0a9cf89dbf48c59993568db5e0f76d0718918fc1cb3654c39"
+      "textHash": "fa03392fb970657db6b5a852635cd9fde19839078d6b058bf5924235e6c44f5b"
     },
     {
       "date": "2024-07-16",
       "item": "E.1",
       "title": "Parks and Recreation Month",
       "inputs": [
-        "data/council/2024-07-16-agenda.json"
+        "data/council/2024-07-16-agenda.json",
+        "data/council/2024-07-16-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-07-16-sources.html#item-e-1",
-      "textHash": "c42e7c114f5cf4e68e102c8594fdaf8c367a1bac515e633a51c7506de2f4de9e"
+      "textHash": "8e036dc7982c6aa753159f081e6d3b9787ef7accadce2ad0b746c077f66a7fe5"
     },
     {
       "date": "2024-07-16",
@@ -13352,11 +13356,12 @@
       "item": "K",
       "title": "Legislative updates",
       "inputs": [
-        "data/council/2024-07-16-agenda.json"
+        "data/council/2024-07-16-agenda.json",
+        "data/council/2024-07-16-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-07-16-sources.html#item-k",
-      "textHash": "04e7823039a0700566646de80913309f6b2bc538b27186f0bb670fd8d02c8b54"
+      "textHash": "e35e4963a1651c44a939238bb05ed843bb29efb2cec2327d9139127828cf94e3"
     },
     {
       "date": "2024-07-16",
@@ -13375,11 +13380,12 @@
       "item": "M.1",
       "title": "Treasurer reports",
       "inputs": [
-        "data/council/2024-07-16-agenda.json"
+        "data/council/2024-07-16-agenda.json",
+        "data/council/2024-07-16-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-07-16-sources.html#item-m-1",
-      "textHash": "db9412fc82d51295b7f13d99c24ac78884de597a99c4397a1fb01560618d49e8"
+      "textHash": "9ce4cacb25ee7d3e3c7d9814d735104af777879bce21557656b04fd9347f6eff"
     },
     {
       "date": "2024-07-16",
@@ -13436,11 +13442,12 @@
       "item": "R",
       "title": "Council reports",
       "inputs": [
-        "data/council/2024-07-16-agenda.json"
+        "data/council/2024-07-16-agenda.json",
+        "data/council/2024-07-16-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-07-16-sources.html#item-r",
-      "textHash": "7a673706d374b0358845c21b04500091be4efc18a763938b3784f0650592bc41"
+      "textHash": "c4fe7df687c47139a2e343acac880247194f867c218afff11fa81e8e60d3e804"
     },
     {
       "date": "2024-07-16",

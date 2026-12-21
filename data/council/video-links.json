@@ -347,6 +347,12 @@
       "durationSeconds": 21907,
       "verificationStatus": "verified-youtube-title-and-official-minutes-date",
       "transcriptStatus": "YouTube automatic captions collected and used for agenda timestamps"
+    },
+    {
+      "date": "2024-07-16",
+      "url": "https://www.youtube.com/watch?v=G9AkPFIz8BA",
+      "title": "City Council Meeting | July 16, 24",
+      "verificationStatus": "verified-youtube-metadata"
     }
   ]
 }

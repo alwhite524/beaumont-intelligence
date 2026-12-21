@@ -107,11 +107,14 @@ def meeting_records() -> list[dict[str, str | None]]:
             record = meetings.setdefault(date, {'date': date, 'video': None, 'packet': None})
             if not record.get('minutes'):
                 record['minutes'] = f"{agenda_data['minutesUrl']}#page={agenda_data['minutesFirstPage']}"
-        if agenda_data.get('workshopVideoUrl') and not agenda_data.get('videoUrl'):
+        if agenda_data.get('workshopVideoUrl'):
             date = source.name[:10]
             record = meetings.setdefault(date, {'date': date, 'video': None, 'packet': None})
-            record['video'] = agenda_data['workshopVideoUrl']
-            record['videoScope'] = 'workshop'
+            if agenda_data.get('videoUrl'):
+                record['workshopVideo'] = agenda_data['workshopVideoUrl']
+            else:
+                record['video'] = agenda_data['workshopVideoUrl']
+                record['videoScope'] = 'workshop'
     for agenda in sorted((DOCS / 'briefings').glob('????-??-??-sources.html')):
         date = agenda.name[:10]
         record = meetings.setdefault(date, {'date': date, 'video': None, 'packet': None})

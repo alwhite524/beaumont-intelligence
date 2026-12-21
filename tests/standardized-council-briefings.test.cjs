@@ -31,6 +31,22 @@ test('restored meeting timestamps appear on both pages and collapse the consent 
     }
   }
 });
+test('July 16 keeps both recordings and links only the shared consent motion and pulled items',()=>{
+  const meeting = meetings.find(record => record.date === '2024-07-16');
+  assert.equal(meeting.video, 'https://www.youtube.com/watch?v=G9AkPFIz8BA');
+  assert.equal(meeting.workshopVideo, 'https://www.youtube.com/watch?v=sc4JenZV1TE');
+  assert.equal(meeting.videoScope, undefined);
+  for (const page of [meeting.interactiveAgenda, meeting.briefing]) {
+    const html = read('docs/'+page);
+    const offsets = [...html.matchAll(/href="https:\/\/www\.youtube\.com\/watch\?v=G9AkPFIz8BA&amp;t=(\d+)s"/g)]
+      .map(match => Number(match[1]));
+    assert.equal(offsets.length, 33, page);
+    for (const offset of [5558,15924,15984]) {
+      assert.equal(offsets.filter(time => time === offset).length, 1, page);
+    }
+    assert.ok(html.includes(meeting.workshopVideo+'&amp;t=454s'), page);
+  }
+});
 test('standardized dates retain their distinct briefing and interactive agenda',()=>{
   assert.equal(coverage.meetings.length,63);
   for (const {date,items} of coverage.meetings) {
