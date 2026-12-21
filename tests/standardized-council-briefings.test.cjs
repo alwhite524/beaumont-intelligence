@@ -9,6 +9,28 @@ const coverage = JSON.parse(read('data/council/briefing-standardization-coverage
 const catalog = {window:{}};
 vm.runInNewContext(read('docs/council-meeting-sources.js'),catalog);
 const meetings = catalog.window.BI_COUNCIL_MEETING_SOURCES;
+test('restored meeting timestamps appear on both pages and collapse the consent vote',()=>{
+  const dates=['2024-02-06','2024-02-20','2024-03-05','2024-03-19','2024-04-30','2024-05-07','2024-09-03'];
+  for (const date of dates) {
+    const review=JSON.parse(read(`data/council/${date}-interactive-agenda.json`));
+    const timed=review.items.filter(i=>Number.isInteger(i.timestampSeconds));
+    const consent=timed.find(i=>i.item==='G');
+    const distinct=timed.filter(i=>!consent||!i.item.startsWith('G.')||i.timestampSeconds!==consent.timestampSeconds);
+    const agenda=read(`docs/briefings/${date}-sources.html`);
+    const briefing=read(`docs/briefings/${date}.html`);
+    const offsets=html=>[...html.matchAll(/href="https:\/\/www\.youtube\.com\/watch\?v=[^"&]+&amp;t=(\d+)s"/g)].map(m=>Number(m[1]));
+    assert.deepEqual(offsets(agenda).sort((a,b)=>a-b),distinct.map(i=>i.timestampSeconds).sort((a,b)=>a-b),date);
+    if (consent) {
+      assert.equal(offsets(briefing).filter(t=>t===consent.timestampSeconds).length,1,date);
+      for (const item of distinct.filter(i=>i.item.startsWith('G.'))) {
+        assert.ok(offsets(briefing).includes(item.timestampSeconds),`${date} ${item.item}`);
+      }
+    }
+    for (const item of distinct.filter(i=>/^[IJ]\.|^C\.1$/.test(i.item))) {
+      assert.ok(offsets(briefing).includes(item.timestampSeconds),`${date} ${item.item}`);
+    }
+  }
+});
 test('standardized dates retain their distinct briefing and interactive agenda',()=>{
   assert.equal(coverage.meetings.length,63);
   for (const {date,items} of coverage.meetings) {

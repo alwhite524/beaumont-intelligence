@@ -119,7 +119,7 @@
     },
     {
       "path": "data/council/2019-05-07-interactive-agenda.json",
-      "sha256": "9c4b449233ce1c09ccf566e344c6a9ab0fac47c86bb8a75510630b25c2093d4d",
+      "sha256": "da2aeaecbd492c7be3a29f0dd3782af00c8e54ef0b62fe974209112cddb3def9",
       "entries": 37
     },
     {
@@ -254,7 +254,7 @@
     },
     {
       "path": "data/council/2024-04-30-interactive-agenda.json",
-      "sha256": "4204a17f0599b921f8277d485eda2e4f7500088ea8e806e1f774b6f4989a46f9",
+      "sha256": "61900425e9b8c22d951afeed662c8d01ec08866dcbecffb73274aca054eb2731",
       "entries": 4
     },
     {
@@ -264,8 +264,8 @@
     },
     {
       "path": "data/council/2024-05-07-interactive-agenda.json",
-      "sha256": "c95cd2997c349237d801ce465d2987474a36e709e5136b99dc278a9fbfc5501e",
-      "entries": 41
+      "sha256": "f0cd7fe0c29ebee51149b60fa80fa5166ec23f6d3ea4a396a08f567a87f32773",
+      "entries": 46
     },
     {
       "path": "data/council/2024-05-21-agenda.json",
@@ -309,8 +309,8 @@
     },
     {
       "path": "data/council/2024-09-03-interactive-agenda.json",
-      "sha256": "b88b771211e9fdc33a0c09e9a66231364589fd6847807d616339f80517194b71",
-      "entries": 29
+      "sha256": "8a498db48472758ea595174c2227fd7e1a21779f9d44b02dd4a763ce6e4006bd",
+      "entries": 32
     },
     {
       "path": "data/council/2024-09-17-agenda.json",
@@ -11175,11 +11175,12 @@
       "item": "B",
       "title": "Closed-session public comment",
       "inputs": [
-        "data/council/2024-05-07-agenda.json"
+        "data/council/2024-05-07-agenda.json",
+        "data/council/2024-05-07-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-05-07-sources.html#item-b",
-      "textHash": "2b066d83fb604ea6d635fcf6a4e0b4d6bfbe698e2d63e01b469558cd4221af76"
+      "textHash": "36ebde85eead2340c7110af43a1abfe3c52b4d08d59b2d6ef911557ecd8d05af"
     },
     {
       "date": "2024-05-07",
@@ -11282,11 +11283,12 @@
       "item": "C",
       "title": "Adjournment to closed session",
       "inputs": [
-        "data/council/2024-05-07-agenda.json"
+        "data/council/2024-05-07-agenda.json",
+        "data/council/2024-05-07-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-05-07-sources.html#item-c",
-      "textHash": "77664adcc911db9ce709f881dbae286e7df4aa7553ba7ccbf35f72a6c48318bd"
+      "textHash": "829c3c52cbfb977bee897ca1e04d91012c13ffb2c2f469748981683c5cd5bd29"
     },
     {
       "date": "2024-05-07",
@@ -11305,11 +11307,12 @@
       "item": "E.1",
       "title": "Introduction of economic development consultant Rob Steele",
       "inputs": [
-        "data/council/2024-05-07-agenda.json"
+        "data/council/2024-05-07-agenda.json",
+        "data/council/2024-05-07-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-05-07-sources.html#item-e-1",
-      "textHash": "372a09121445570a051a44baa353515a09ee86b98c433f990c3f4829e6143811"
+      "textHash": "8056fdbc641c4e3c839461c8a957088f8117724d10fa8cf53a5f66b719c1f15e"
     },
     {
       "date": "2024-05-07",
@@ -11612,11 +11615,12 @@
       "item": "K",
       "title": "Legislative updates and discussion",
       "inputs": [
-        "data/council/2024-05-07-agenda.json"
+        "data/council/2024-05-07-agenda.json",
+        "data/council/2024-05-07-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-05-07-sources.html#item-k",
-      "textHash": "1e11144e1c166638b1479bdfe36e2e7acc8b8da86c356f7d1b05351ecf6d9c75"
+      "textHash": "6532865b384076557eea39eeb9a5b778c39405cc4f1afab28b5e149133b728e5"
     },
     {
       "date": "2024-05-07",
@@ -11685,11 +11689,12 @@
       "item": "P.1",
       "title": "Fifth District Homeless Symposium update",
       "inputs": [
-        "data/council/2024-05-07-agenda.json"
+        "data/council/2024-05-07-agenda.json",
+        "data/council/2024-05-07-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-05-07-sources.html#item-p-1",
-      "textHash": "402d6250edffce325178efae5190585d53c79b0ecc6969e2ddb1a37a4c0e20cc"
+      "textHash": "5eff97e1a6fd80b4757c9b91323300a5584a7e59e9a5976b17796f4aa34d3cc5"
     },
     {
       "date": "2024-05-07",
@@ -13466,11 +13471,12 @@
       "item": "B",
       "title": "Public comments regarding closed session",
       "inputs": [
-        "data/council/2024-09-03-agenda.json"
+        "data/council/2024-09-03-agenda.json",
+        "data/council/2024-09-03-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-09-03-sources.html#item-b",
-      "textHash": "9bb0a8ee6f89b19d4ba3c50609d32ce46a33811a104696c13c617aadfd56f6f7"
+      "textHash": "fc2ce2a3085b40aae912cced17dcaaaf8c0a805b6c7eb171a6e8a5f4500b9ba1"
     },
     {
       "date": "2024-09-03",
@@ -13549,11 +13555,12 @@
       "item": "C",
       "title": "Adjournment to closed session",
       "inputs": [
-        "data/council/2024-09-03-agenda.json"
+        "data/council/2024-09-03-agenda.json",
+        "data/council/2024-09-03-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-09-03-sources.html#item-c",
-      "textHash": "77664adcc911db9ce709f881dbae286e7df4aa7553ba7ccbf35f72a6c48318bd"
+      "textHash": "829c3c52cbfb977bee897ca1e04d91012c13ffb2c2f469748981683c5cd5bd29"
     },
     {
       "date": "2024-09-03",
@@ -13730,11 +13737,12 @@
       "item": "K.1",
       "title": "2024 legislative updates — public safety",
       "inputs": [
-        "data/council/2024-09-03-agenda.json"
+        "data/council/2024-09-03-agenda.json",
+        "data/council/2024-09-03-interactive-agenda.json"
       ],
       "centers": [],
       "url": "briefings/2024-09-03-sources.html#item-k-1",
-      "textHash": "03683dcdfb4d7dc4743c09705028bb3382c41ac05620689f10e40a31d92e0ab1"
+      "textHash": "ebe0963146f0adf83962253641898159ed080e0bf038ff8513eaa3c6d1927ddb"
     },
     {
       "date": "2024-09-03",

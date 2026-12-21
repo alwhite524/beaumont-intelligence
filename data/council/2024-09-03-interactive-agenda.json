@@ -8,150 +8,196 @@
     {
       "item": "A",
       "page": 1,
-      "outcome": "Called to order at 4:30 p.m."
+      "outcome": "Called to order at 4:30 p.m.",
+      "timestampSeconds": 346
+    },
+    {
+      "item": "B",
+      "timestampSeconds": 362
     },
     {
       "item": "B.1",
       "page": 1,
-      "outcome": "Council Member Voigt recused. No reportable action."
+      "outcome": "Council Member Voigt recused. No reportable action.",
+      "timestampSeconds": 378
     },
     {
       "item": "B.2",
       "page": 1,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 411
     },
     {
       "item": "B.3",
       "page": 7,
-      "outcome": "Deferred until after regular session. No reportable action."
+      "outcome": "Deferred until after regular session. No reportable action.",
+      "timestampSeconds": 429
     },
     {
       "item": "B.4",
       "page": 2,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 437
     },
     {
       "item": "B.5",
       "page": 2,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 446
     },
     {
       "item": "B.6",
       "page": 2,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 462
+    },
+    {
+      "item": "C",
+      "timestampSeconds": 485
     },
     {
       "item": "D",
       "page": 2,
-      "outcome": "Called to order at 6:29 p.m. No agenda adjustments or conflict disclosures."
+      "outcome": "Called to order at 6:29 p.m. No agenda adjustments or conflict disclosures.",
+      "timestampSeconds": 7514
     },
     {
       "item": "E.1",
       "page": 3,
-      "outcome": "Melanie Arechiga and Hugo Escobedo were introduced."
+      "outcome": "Melanie Arechiga and Hugo Escobedo were introduced.",
+      "timestampSeconds": 7787
     },
     {
       "item": "F",
       "page": 3,
-      "outcome": "No comments."
+      "outcome": "No comments.",
+      "timestampSeconds": 8096
     },
     {
       "item": "G",
       "page": 3,
-      "outcome": "Approved unanimously as one motion."
+      "outcome": "Approved unanimously as one motion.",
+      "timestampSeconds": 8127
     },
     {
       "item": "G.1",
       "page": 3,
-      "outcome": "August 9, 2024 warrants ratified with the consent calendar."
+      "outcome": "August 9, 2024 warrants ratified with the consent calendar.",
+      "timestampSeconds": 8127
     },
     {
       "item": "G.2",
       "page": 3,
-      "outcome": "August 20, 2024 minutes approved with the consent calendar."
+      "outcome": "August 20, 2024 minutes approved with the consent calendar.",
+      "timestampSeconds": 8127
     },
     {
       "item": "G.3",
       "page": 3,
-      "outcome": "Plot Plan 2018-0119 street improvements agreement approved with the consent calendar."
+      "outcome": "Plot Plan 2018-0119 street improvements agreement approved with the consent calendar.",
+      "timestampSeconds": 8127
     },
     {
       "item": "G.4",
       "page": 3,
-      "outcome": "Bond exoneration letters authorized with the consent calendar."
+      "outcome": "Bond exoneration letters authorized with the consent calendar.",
+      "timestampSeconds": 8127
     },
     {
       "item": "H",
       "page": 4,
-      "outcome": "Applications had been received and meetings were expected to begin the following week."
+      "outcome": "Applications had been received and meetings were expected to begin the following week.",
+      "timestampSeconds": 8150
     },
     {
       "item": "I.1",
       "page": 4,
-      "outcome": "The hearing drew no comments. Council adopted the urgency ordinance unanimously."
+      "outcome": "The hearing drew no comments. Council adopted the urgency ordinance unanimously.",
+      "timestampSeconds": 8229
     },
     {
       "item": "J.1",
       "page": 5,
-      "outcome": "Council unanimously authorized the City Manager to execute the agreement."
+      "outcome": "Council unanimously authorized the City Manager to execute the agreement.",
+      "timestampSeconds": 9636
     },
     {
       "item": "J.2",
       "page": 5,
-      "outcome": "Council unanimously approved $1,515,440 in reappropriations and rollover of all open prior-year projects."
+      "outcome": "Council unanimously approved $1,515,440 in reappropriations and rollover of all open prior-year projects.",
+      "timestampSeconds": 10499
     },
     {
       "item": "J.3",
       "page": 5,
-      "outcome": "Council unanimously approved the funding agreement with David Shimshon."
+      "outcome": "Council unanimously approved the funding agreement with David Shimshon.",
+      "timestampSeconds": 10681
     },
     {
       "item": "J.4",
       "page": 6,
-      "outcome": "Council unanimously approved the permit deposit and temporary sign fee waiver for HCN Bank’s annual Trunk or Treat."
+      "outcome": "Council unanimously approved the permit deposit and temporary sign fee waiver for HCN Bank’s annual Trunk or Treat.",
+      "timestampSeconds": 10901
+    },
+    {
+      "item": "K.1",
+      "timestampSeconds": 11156
     },
     {
       "item": "L",
       "page": 6,
-      "outcome": "The next committee meeting was announced for September 11."
+      "outcome": "The next committee meeting was announced for September 11.",
+      "timestampSeconds": 11504
     },
     {
       "item": "M",
       "page": 6,
-      "outcome": "No report."
+      "outcome": "No report.",
+      "timestampSeconds": 11545
     },
     {
       "item": "N",
       "page": 6,
-      "outcome": "No report."
+      "outcome": "No report.",
+      "timestampSeconds": 11553
     },
     {
       "item": "O",
       "page": 6,
-      "outcome": "No report."
+      "outcome": "No report.",
+      "timestampSeconds": 11553
     },
     {
       "item": "P",
       "page": 6,
-      "outcome": "The City Manager announced veterans parade applications, community center events and an editorial about the City."
+      "outcome": "The City Manager announced veterans parade applications, community center events and an editorial about the City.",
+      "timestampSeconds": 11562
     },
     {
       "item": "Q",
       "page": 7,
-      "outcome": "Added a truck routes discussion with Banning and Calimesa. Lara and Voigt will represent Beaumont."
+      "outcome": "Added a truck routes discussion with Banning and Calimesa. Lara and Voigt will represent Beaumont.",
+      "timestampSeconds": 11649
     },
     {
       "item": "R",
       "page": 7,
-      "outcome": "Voigt reported attending the Banning Chamber luncheon. Lara reported attending the Student of the Month event."
+      "outcome": "Voigt reported attending the Banning Chamber luncheon. Lara reported attending the Student of the Month event.",
+      "timestampSeconds": 11715
     },
     {
       "item": "S",
       "page": 7,
-      "outcome": "Council returned to closed session and adjourned at 8:57 p.m."
+      "outcome": "Council returned to closed session and adjourned at 8:57 p.m.",
+      "timestampSeconds": 16338
     }
   ],
   "sourceCoverage": "The first five pages of the supplied 437-page packet contain the published agenda. The agenda’s page references identify ten supporting-material ranges in the stored PDF. Recorded decisions are cited to the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-09-03/2024-09-03-city-council-agenda-package.pdf",
-  "documentsSource": "data/council/2024-09-03-agenda.json"
+  "documentsSource": "data/council/2024-09-03-agenda.json",
+  "minutesFirstPage": 1,
+  "reviewedOn": "2026-12-20",
+  "timestampLinksOnly": true,
+  "itemDocumentLinks": true,
+  "timestampBasis": "Timestamps were matched to the City recording’s timed captions. The consent calendar has one shared vote link."
 }

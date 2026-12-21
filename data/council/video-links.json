@@ -30,13 +30,17 @@
       "url": "https://www.youtube.com/watch?v=XTsVPKER1bQ",
       "title": "City Council Workshop | April 30, 2024",
       "verificationStatus": "verified-youtube-metadata",
-      "scope": "workshop"
+      "scope": "workshop",
+      "durationSeconds": 10187,
+      "transcriptStatus": "YouTube automatic captions collected and used for agenda timestamps"
     },
     {
       "date": "2024-05-07",
       "url": "https://www.youtube.com/watch?v=yiKOHj9xcV8",
       "title": "City Council Meeting | May 07, 2024",
-      "verificationStatus": "verified-youtube-metadata"
+      "verificationStatus": "verified-youtube-metadata",
+      "durationSeconds": 15754,
+      "transcriptStatus": "YouTube automatic captions collected and used for agenda timestamps"
     },
     {
       "date": "2024-05-21",
@@ -305,7 +309,7 @@
       "date": "2024-09-03",
       "url": "https://www.youtube.com/watch?v=Z2vSTPCuqZo",
       "verificationStatus": "verified-youtube-oembed-and-player-metadata",
-      "transcriptStatus": "Transcript and video offsets not verified",
+      "transcriptStatus": "YouTube automatic captions collected and used for agenda timestamps",
       "title": "City Council Meeting | September 3, 2024",
       "durationSeconds": 16398
     },

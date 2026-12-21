@@ -5,26 +5,36 @@
     {
       "item": "A",
       "page": 1,
-      "outcome": "Council convened at 5:01 p.m. and approved Mayor Fenn’s request to participate by Zoom."
+      "outcome": "Council convened at 5:01 p.m. and approved Mayor Fenn’s request to participate by Zoom.",
+      "timestampSeconds": 522
     },
     {
       "item": "B",
       "page": 1,
-      "outcome": "No comments."
+      "outcome": "No comments.",
+      "timestampSeconds": 621
     },
     {
       "item": "C.1",
       "page": 2,
-      "outcome": "Council reviewed the proposed Wastewater and General Fund budgets and the five-year Capital Improvement Plan. Council reached consensus to bring the budget back for approval on June 4, 2024."
+      "outcome": "Council reviewed the proposed Wastewater and General Fund budgets and the five-year Capital Improvement Plan. Council reached consensus to bring the budget back for approval on June 4, 2024.",
+      "timestampSeconds": 660
     },
     {
       "item": "D",
       "page": 2,
-      "outcome": "Council adjourned at 7:40 p.m."
+      "outcome": "Council adjourned at 7:40 p.m.",
+      "timestampSeconds": 10115
     }
   ],
   "sourceCoverage": "The 67-page packet contains the two-page workshop agenda, the proposed budget and supporting schedules, and the draft capital plan. The official workshop minutes record Council’s direction to bring the budget back for a later approval vote. Recorded decisions are cited to the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-04-30/2024-04-30-city-council-agenda-package.pdf",
   "documentsSource": "data/council/2024-04-30-agenda.json",
-  "reviewedOn": "2026-12-16"
+  "reviewedOn": "2026-12-20",
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2024-04-30/workshop-minutes.pdf",
+  "minutesFirstPage": 1,
+  "minutesPageCount": 2,
+  "timestampLinksOnly": true,
+  "itemDocumentLinks": true,
+  "timestampBasis": "Timestamps were matched to the City recording’s timed captions."
 }

@@ -5,210 +5,278 @@
     {
       "item": "A",
       "page": 1,
-      "outcome": "Council convened at 4:30 p.m."
+      "outcome": "Council convened at 4:30 p.m.",
+      "timestampSeconds": 352
+    },
+    {
+      "item": "B",
+      "timestampSeconds": 368
     },
     {
       "item": "B.1",
       "page": 1,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 393
     },
     {
       "item": "B.2",
       "page": 1,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 400
     },
     {
       "item": "B.3",
       "page": 2,
-      "outcome": "Council unanimously authorized defending the case and filing a cross-complaint against Cross Town Electrical and another driver involved in the accident."
+      "outcome": "Council unanimously authorized defending the case and filing a cross-complaint against Cross Town Electrical and another driver involved in the accident.",
+      "timestampSeconds": 417
     },
     {
       "item": "B.4",
       "page": 2,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 425
     },
     {
       "item": "B.5",
       "page": 2,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 432
     },
     {
       "item": "B.6",
       "page": 2,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 440
     },
     {
       "item": "B.7",
       "page": 2,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 447
     },
     {
       "item": "B.8",
       "page": 3,
-      "outcome": "No reportable action."
+      "outcome": "No reportable action.",
+      "timestampSeconds": 456
+    },
+    {
+      "item": "C",
+      "timestampSeconds": 470
     },
     {
       "item": "D",
       "page": 3,
-      "outcome": "Council convened at 6:04 p.m."
+      "outcome": "Council convened at 6:04 p.m.",
+      "timestampSeconds": 6032
+    },
+    {
+      "item": "E.1",
+      "timestampSeconds": 6256
     },
     {
       "item": "E.2",
       "page": 3,
-      "outcome": "Council recognized Eileen Rodriguez and Jack Huntsman."
+      "outcome": "Council recognized Eileen Rodriguez and Jack Huntsman.",
+      "timestampSeconds": 6428
     },
     {
       "item": "F",
       "page": 3,
-      "outcome": "No comments."
+      "outcome": "No comments.",
+      "timestampSeconds": 6954
     },
     {
       "item": "G",
       "page": 3,
-      "outcome": "Council unanimously approved G.1–G.4 and G.6–G.7 together. G.5 was taken separately."
+      "outcome": "Council unanimously approved G.1–G.4 and G.6–G.7 together. G.5 was taken separately.",
+      "timestampSeconds": 7002
     },
     {
       "item": "G.1",
       "page": 4,
-      "outcome": "Ratified warrants dated April 12 and April 18, 2024."
+      "outcome": "Ratified warrants dated April 12 and April 18, 2024.",
+      "timestampSeconds": 7002
     },
     {
       "item": "G.2",
       "page": 4,
-      "outcome": "Approved on consent."
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 7002
     },
     {
       "item": "G.3",
       "page": 4,
-      "outcome": "Received and filed."
+      "outcome": "Received and filed.",
+      "timestampSeconds": 7002
     },
     {
       "item": "G.4",
       "page": 4,
-      "outcome": "Approved $1,142,729.60 in reimbursement for Transportation Uniform Mitigation Fees through PayGo."
+      "outcome": "Approved $1,142,729.60 in reimbursement for Transportation Uniform Mitigation Fees through PayGo.",
+      "timestampSeconds": 7002
     },
     {
       "item": "G.5",
       "page": 4,
-      "outcome": "Council unanimously approved the manual by a separate vote."
+      "outcome": "Council unanimously approved the manual by a separate vote.",
+      "timestampSeconds": 7016
     },
     {
       "item": "G.6",
       "page": 4,
-      "outcome": "Approved the funding agreement with the Beaumont-Cherry Valley Recreation and Parks District."
+      "outcome": "Approved the funding agreement with the Beaumont-Cherry Valley Recreation and Parks District.",
+      "timestampSeconds": 7002
     },
     {
       "item": "G.7",
       "page": 4,
-      "outcome": "Received and filed."
+      "outcome": "Received and filed.",
+      "timestampSeconds": 7002
     },
     {
       "item": "H",
       "page": 5,
-      "outcome": "The next meeting was scheduled for May 14, 2024."
+      "outcome": "The next meeting was scheduled for May 14, 2024.",
+      "timestampSeconds": 7197
     },
     {
       "item": "I.1",
       "page": 5,
-      "outcome": "Council unanimously continued both hearings to June 18, 2024."
+      "outcome": "Council unanimously continued both hearings to June 18, 2024.",
+      "timestampSeconds": 7239
     },
     {
       "item": "I.2",
       "page": 6,
-      "outcome": "Council unanimously adopted the resolution amending the five-year plan."
+      "outcome": "Council unanimously adopted the resolution amending the five-year plan.",
+      "timestampSeconds": 11817
     },
     {
       "item": "J.1",
       "page": 6,
-      "outcome": "Council unanimously approved the draft reimbursement agreement with the Beaumont Cherry Valley Recreation and Park District and authorized the City Manager to execute it. The agreement is capped at $100,000."
+      "outcome": "Council unanimously approved the draft reimbursement agreement with the Beaumont Cherry Valley Recreation and Park District and authorized the City Manager to execute it. The agreement is capped at $100,000.",
+      "timestampSeconds": 12051
     },
     {
       "item": "J.2",
       "page": 8,
-      "outcome": "Council directed staff to look at the use of City assets and remove the cannabis tax option."
+      "outcome": "Council directed staff to look at the use of City assets and remove the cannabis tax option.",
+      "timestampSeconds": 12601
     },
     {
       "item": "J.3",
       "page": 8,
-      "outcome": "Council unanimously authorized the mayor to sign the agreement for use of the Beaumont High School pool facility."
+      "outcome": "Council unanimously authorized the mayor to sign the agreement for use of the Beaumont High School pool facility.",
+      "timestampSeconds": 13332
     },
     {
       "item": "J.4",
       "page": 6,
-      "outcome": "Council unanimously awarded KGG Concrete, Inc. a contract up to $390,000 and authorized up to $10,000 in change orders, for a $400,000 total."
+      "outcome": "Council unanimously awarded KGG Concrete, Inc. a contract up to $390,000 and authorized up to $10,000 in change orders, for a $400,000 total.",
+      "timestampSeconds": 12353
     },
     {
       "item": "J.5",
       "page": 7,
-      "outcome": "Council unanimously approved a contract with Jennings Environmental, LLC for up to $124,802 as part of the combined J.5–J.8 vote."
+      "outcome": "Council unanimously approved a contract with Jennings Environmental, LLC for up to $124,802 as part of the combined J.5–J.8 vote.",
+      "timestampSeconds": 12316
     },
     {
       "item": "J.6",
       "page": 7,
-      "outcome": "Council awarded CT&T Concrete Paving, Inc. up to $428,355 with $110,381 in change-order authority, for a $538,736 total, as part of the combined J.5–J.8 vote."
+      "outcome": "Council awarded CT&T Concrete Paving, Inc. up to $428,355 with $110,381 in change-order authority, for a $538,736 total, as part of the combined J.5–J.8 vote.",
+      "timestampSeconds": 12316
     },
     {
       "item": "J.7",
       "page": 7,
-      "outcome": "Council approved an additional $45,359 for Albert A. Webb Associates and authorized contingencies up to 5% of the original contract as part of the combined J.5–J.8 vote."
+      "outcome": "Council approved an additional $45,359 for Albert A. Webb Associates and authorized contingencies up to 5% of the original contract as part of the combined J.5–J.8 vote.",
+      "timestampSeconds": 12316
     },
     {
       "item": "J.8",
       "page": 8,
-      "outcome": "Council authorized the mayor to sign the West Coast Arborists agreement up to $1,720,000 as part of the combined J.5–J.8 vote."
+      "outcome": "Council authorized the mayor to sign the West Coast Arborists agreement up to $1,720,000 as part of the combined J.5–J.8 vote.",
+      "timestampSeconds": 12316
     },
     {
       "item": "J.9",
       "page": 8,
-      "outcome": "Council unanimously authorized the Stache Inc. agreement and a $175,000 purchase order."
+      "outcome": "Council unanimously authorized the Stache Inc. agreement and a $175,000 purchase order.",
+      "timestampSeconds": 13502
     },
     {
       "item": "J.10",
       "page": 9,
-      "outcome": "Council unanimously authorized purchasing 130 Airwave radios for up to $295,000."
+      "outcome": "Council unanimously authorized purchasing 130 Airwave radios for up to $295,000.",
+      "timestampSeconds": 14492
+    },
+    {
+      "item": "K",
+      "timestampSeconds": 14561
     },
     {
       "item": "L",
       "page": 9,
-      "outcome": "The committee was scheduled to meet the next day."
+      "outcome": "The committee was scheduled to meet the next day.",
+      "timestampSeconds": 14672
     },
     {
       "item": "M",
       "page": 9,
-      "outcome": "The previous Finance and Audit Committee meeting lacked a quorum."
+      "outcome": "The previous Finance and Audit Committee meeting lacked a quorum.",
+      "timestampSeconds": 14697
     },
     {
       "item": "N",
       "page": 9,
-      "outcome": "No report."
+      "outcome": "No report.",
+      "timestampSeconds": 14715
     },
     {
       "item": "O",
       "page": 9,
-      "outcome": "No report."
+      "outcome": "No report.",
+      "timestampSeconds": 14723
     },
     {
       "item": "P",
       "page": 9,
-      "outcome": "The City Manager announced an upcoming compost training event."
+      "outcome": "The City Manager announced an upcoming compost training event.",
+      "timestampSeconds": 14723
+    },
+    {
+      "item": "P.1",
+      "timestampSeconds": 14778
     },
     {
       "item": "Q",
       "page": 9,
-      "outcome": "Topics included community center needs, an annexation agreement, and an arborist report."
+      "outcome": "Topics included community center needs, an annexation agreement, and an arborist report.",
+      "timestampSeconds": 14863
     },
     {
       "item": "R",
       "page": 10,
-      "outcome": "Council members reported on meetings and community events."
+      "outcome": "Council members reported on meetings and community events.",
+      "timestampSeconds": 15208
     },
     {
       "item": "S",
       "page": 10,
-      "outcome": "Council adjourned at 8:46 p.m."
+      "outcome": "Council adjourned at 8:46 p.m.",
+      "timestampSeconds": 15702
     }
   ],
   "sourceCoverage": "The eight-page published agenda and supporting materials are preserved in the 2,805-page City packet. Supporting materials are grouped by agenda item. Council outcomes come from the approved minutes. Recorded decisions are cited to the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-05-07/2024-05-07-city-council-agenda-package.pdf",
-  "documentsSource": "data/council/2024-05-07-agenda.json"
+  "documentsSource": "data/council/2024-05-07-agenda.json",
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2024-05-07/council-minutes.pdf",
+  "minutesFirstPage": 1,
+  "minutesPageCount": 10,
+  "reviewedOn": "2026-12-20",
+  "timestampLinksOnly": true,
+  "itemDocumentLinks": true,
+  "timestampBasis": "Timestamps were matched to the City recording’s timed captions. The consent calendar has one shared vote link. Pulled item G.5 links to its separate discussion. J.5–J.8 share their combined action vote."
 }
