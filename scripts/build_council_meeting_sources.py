@@ -102,6 +102,10 @@ def meeting_records() -> list[dict[str, str | None]]:
                 record['videoScope'] = video['scope']
     for source in (ROOT / 'data/council').glob('*-interactive-agenda.json'):
         agenda_data = json.loads(source.read_text(encoding='utf-8'))
+        if agenda_data.get('showMinutesLinks') is False:
+            date = source.name[:10]
+            record = meetings.setdefault(date, {'date': date, 'video': None, 'packet': None})
+            record['showMinutesLinks'] = False
         if agenda_data.get('minutesUrl') and agenda_data.get('minutesFirstPage',1)>1:
             date = source.name[:10]
             record = meetings.setdefault(date, {'date': date, 'video': None, 'packet': None})

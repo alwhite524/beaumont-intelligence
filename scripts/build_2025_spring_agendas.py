@@ -51,6 +51,7 @@ def build_page(date, source_namespace='BI_SPRING'):
     minute_kind='workshop' if workshop_session else 'regular'
     minute=next((m for m in minutes if m['date']==date and m['kind']==minute_kind),None)
     minutes_url=minute['url'] if minute else (review or {}).get('minutesUrl')
+    show_minutes_links=(review or {}).get('showMinutesLinks',True)
     minutes_first_page=1 if minute else (review or {}).get('minutesFirstPage',1)
     minutes_count=len(minute['textPages']) if minute else (review or {}).get('minutesPageCount')
     video=(review or {}).get('videoUrl')
@@ -69,12 +70,14 @@ def build_page(date, source_namespace='BI_SPRING'):
             if item['section']!=section:continue
             key=item['item'];title=item['title'];anchor=escape(item.get('id') or 'item-'+key.lower().replace('.','-'),quote=True)
             docs=[d for d in packet['documents'] if d['item']==key]
+            if not show_minutes_links:
+                docs=[d for d in docs if not re.search(r'\bminutes\b',d['title'],re.I)]
             body=''
             if item.get('description'):body+='<p><strong>Published agenda description:</strong> '+escape(item['description'])+'</p>'
             if item.get('recommendation'):body+='<p><strong>Published recommendation:</strong> '+escape(item['recommendation'])+'</p>'
             if item.get('outcome'):
                 body+='<p><strong>Minutes record:</strong> '+escape(item['outcome'])+'</p><p class="source-note">Official minutes · PDF page '+str(item['page'])+'.</p>'
-                if not timestamp_links_only:
+                if show_minutes_links and not timestamp_links_only:
                     body+=f'<button class="btn small secondary" data-minutes-page="{item["page"]}" data-title="{escape(label+" minutes · "+key,quote=True)}">View minutes page {item["page"]}</button>'
             elif minutes_url:
                 body+='<p class="source-note">See the official minutes for this entry.</p>'
@@ -104,7 +107,7 @@ def build_page(date, source_namespace='BI_SPRING'):
                                f'<p class="source-note">Packet pages {document["packet_page_start"]}–{document["packet_page_end"]}</p></div>'
                                f'<a class="btn small" href="{item_viewer(document["archiveUrl"],document_title)}" aria-label="{escape("View "+document_title,quote=True)}">View document</a></div>')
                     body+='</div>'
-                if item.get('page') and minutes_url:
+                if show_minutes_links and item.get('page') and minutes_url:
                     source=f'{minutes_url.split("#",1)[0]}#page={item["page"]}'
                     body+=f'<p><a class="text-link" href="{item_viewer(source,"Official meeting minutes")}">View official minutes · page {item["page"]}</a></p>'
                 elif not docs:
@@ -116,7 +119,7 @@ def build_page(date, source_namespace='BI_SPRING'):
         video_label='Open workshop video' if workshop_session else 'Open meeting video'
         actions+=f'<a class="btn" href="{escape(video,quote=True)}" target="_blank" rel="noopener">{video_label} ↗</a>'
     actions+=f'<button class="btn secondary" data-document-url="{packet["agendaUrl"]}" data-title="{escape(label+" published agenda",quote=True)}">View published agenda ({packet["agendaPageCount"]} pages)</button><button class="btn secondary" data-document-url="{packet["packetArchiveUrl"]}" data-title="{escape(label+" full agenda packet",quote=True)}">View full packet ({packet["packetPages"]:,} pages)</button>'
-    if minutes_url:
+    if show_minutes_links and minutes_url:
         page_count=f' ({minutes_count} pages)' if minutes_count else ''
         actions+=f'<button class="btn secondary" data-minutes-page="{minutes_first_page}" data-title="{escape(label+" official minutes",quote=True)}">View official minutes{page_count}</button>'
     workshop=(review or {}).get('workshopVideoUrl')
@@ -163,7 +166,7 @@ def build_page(date, source_namespace='BI_SPRING'):
     template=re.sub(r'<details class="meeting-recording">.*?</details>',lambda m:recording,template)
     template=template.replace('Search items and minutes outcomes','Search agenda items, attachments and minutes outcomes').replace('Outcomes above are attributed to the official minutes.','Published recommendations and cited minutes outcomes are separate.')
     if timestamp_links_only:
-        if not item_document_links:
+        if not item_document_links or not show_minutes_links:
             template=re.sub(r'<dialog class="viewer-dialog".*?</dialog>', '', template)
         template=template.replace('Search COUNT agenda entries, expand an item, and open its reports, attachments, minutes or collected video.',
                                   'Search or filter COUNT agenda entries. Find meeting sources on the Council meeting card.')
@@ -179,7 +182,7 @@ def build_page(date, source_namespace='BI_SPRING'):
         template=template.replace('read official minutes outcomes and open the supplied meeting video.',
                                   'open archived documents and read recorded outcomes.')
         template=template.replace('Search agenda items and minutes outcomes','Search agenda items and attachments')
-    config=json.dumps(dict(date=date,minutesUrl=minutes_url or '',label=label)).replace('<','\\u003c')
+    config=json.dumps(dict(date=date,minutesUrl=(minutes_url or '') if show_minutes_links else '',label=label)).replace('<','\\u003c')
     values=dict(LABEL=escape(label),COUNT=str(len(items)),ACTIONS=actions,COVERAGE=escape(coverage),VIDEOID='',OPTIONS=''.join(f'<option>{escape(s)}</option>' for s in SECTIONS),GROUPS=''.join(groups),MINUTESURL=escape(minutes_url or packet['agendaUrl'],quote=True),CONFIG=config)
     page=re.sub(r'\b(?:'+'|'.join(values)+r')\b',lambda m:values[m[0]],template)
     workshop_timestamp=(review or {}).get('workshopTimestamp')
