@@ -168,6 +168,16 @@
       "entries": 48
     },
     {
+      "path": "data/council/2023-12-19-agenda.json",
+      "sha256": "22241e7d0b733b64b92c0a6bbeb3c6ae4d18ca6aba9ed7652a1b3bca8f7a0335",
+      "entries": 49
+    },
+    {
+      "path": "data/council/2023-12-19-interactive-agenda.json",
+      "sha256": "4c2794772ed9599b3476163f13a964af0d1b006b18e957e7c3a393513890c45c",
+      "entries": 49
+    },
+    {
       "path": "data/council/2024-02-06-agenda.json",
       "sha256": "7b3fc81001593c00e71cec21238a617677c71556a45a7c753229887bc6fd5cf4",
       "entries": 40
@@ -449,8 +459,8 @@
     },
     {
       "path": "data/council/recent-center-findings.json",
-      "sha256": "0ce1a131139eeb11cde3c1ae9ee3c482d57a69dee0ce8a663d42de8b496cd070",
-      "entries": 203
+      "sha256": "5417d077072f5f3377ff9fe1b2d82e65625bd871f0b9c4283dc26ab0ab7e859b",
+      "entries": 215
     },
     {
       "path": "data/center-recent-actions.json",
@@ -473,8 +483,8 @@
       "entries": 215
     }
   ],
-  "agendaMeetingCount": 62,
-  "agendaItemCount": 1568,
+  "agendaMeetingCount": 63,
+  "agendaItemCount": 1617,
   "minutesDocumentCount": 215,
   "entries": [
     {
@@ -7740,6 +7750,616 @@
       ],
       "url": "council-meeting-sources.html?year=2023",
       "textHash": "a3b38210eec8d57d1d4a57c088d1d6ee859e9ac17439484c57ee2d39c6ac2ad0"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "A",
+      "title": "Closed session call to order",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-a",
+      "textHash": "dc11c641dcabf51664a2c75a1bafddeec8565e86895e25639167d0162c59c5cd"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "B",
+      "title": "Public comments on closed session",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-b",
+      "textHash": "318f575d1397a2be98383671e20587199bdda8027c56f87f45dd29d2504dcb94"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "B.1",
+      "title": "Existing litigation involving Urban Logic and Torcal",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-b-1",
+      "textHash": "fe11de6a265bc804aafe257418b96a95cfd35bc923c6a0c3b66b4b1ad644a0c8"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "B.2",
+      "title": "Real property negotiations at 514–516 N. California Avenue",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-b-2",
+      "textHash": "067faba04d3952af943769cf06e8e4f75c0c42437d7f70bc90b9796d1fd86973"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "B.3",
+      "title": "Potential initiation of litigation",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-b-3",
+      "textHash": "63eeaa60da48e10915b1d4557cd8b120cb28bffb83373a8720b48e6062c7ac03"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "B.4",
+      "title": "City Manager labor negotiations and benefit amendment",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-b-4",
+      "textHash": "2e50bff573c0abb8cc40596fc37df93e61631103a3b9afe2dd26cbd9b1a22946"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "B.5",
+      "title": "Real property negotiations south of Cougar Way",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-b-5",
+      "textHash": "64778a89f367531cb2e0f2f6a1ff6e55578cbeb1371b5e5dec6ec7b41f28158b"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "C",
+      "title": "Adjournment to closed session",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-c",
+      "textHash": "829c3c52cbfb977bee897ca1e04d91012c13ffb2c2f469748981683c5cd5bd29"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "D",
+      "title": "Regular session call to order",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-d",
+      "textHash": "065383c5efadadaa2504bde2bdf81249a93b5e8f94c110bd454904f63984b6d1"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "E",
+      "title": "Announcements and recognition",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-e",
+      "textHash": "d92fcaf72b3882e69b4bf02e987234a5f67d02e341ec7248f7035f6184265d49"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "E.1",
+      "title": "GFOA Excellence in Financial Reporting award",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [
+        "budget"
+      ],
+      "url": "briefings/2023-12-19-sources.html#item-e-1",
+      "textHash": "e50bde0b67a02d83a23a3389c6bc02386da9e6ec86b5615475dd411cc0f5a771"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "E.2",
+      "title": "Retirement of Lorenzo Robert Aceves",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-e-2",
+      "textHash": "ac7c92307c3cae539b113580d1980a56076573a38d6f450e7cc0c80d307f8fde"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "E.3",
+      "title": "CHP 10851 award",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-e-3",
+      "textHash": "e4d95e011791e82a2e9117e33f7ce71c19254a93e090e80db7328214c9eca841"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "F",
+      "title": "Public comment on matters outside the agenda",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-f",
+      "textHash": "65fc9202cad8eab3c8d27652cb90e89a829b6209ff480a00d4a532c6b91cc9b8"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "G",
+      "title": "Consent calendar",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-g",
+      "textHash": "08a1a5f96ddeac73eb0346efa5820d46845909c72d7f94613500e1703b5a388c"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "G.1",
+      "title": "Ratification of warrants",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-g-1",
+      "textHash": "b9f8f10350410d4b08210f600adda3166ec2bf54d7b0ddef71facd59fee156f8"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "G.10",
+      "title": "First Potrero TUMF reimbursement amendment",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [
+        "potrero-interchange"
+      ],
+      "url": "briefings/2023-12-19-sources.html#item-g-10",
+      "textHash": "59f40559939cc57e28729661716e0eaba9d2915126b035c5781cd1da6e1ee276"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "G.11",
+      "title": "FY 2023 Popular Annual Financial Report",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [
+        "budget"
+      ],
+      "url": "briefings/2023-12-19-sources.html#item-g-11",
+      "textHash": "81980da4f20b63ad42e6001b1fbfab9f4affccd9100b2ab8400edd1224bb109f"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "G.2",
+      "title": "Approval of December 5 and December 7 minutes",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-g-2",
+      "textHash": "f5b081f4863dcad3ffdebf6ba32f2c792447fd49dc9ea6eb28bd05abc235c6c9"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "G.3",
+      "title": "Proposed extension of The Retail Coach agreement",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-g-3",
+      "textHash": "2abb999f7267ab4d9f130608ea10b9e62adba9bfe41b36de62d41f9b7044bca3"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "G.4",
+      "title": "Grease interceptor funding agreement for 271 E. Sixth Street",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-g-4",
+      "textHash": "175b4a37f3feee163a781d3120bfff3d154426320aa239d3b3890a6ea050a61e"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "G.5",
+      "title": "Grease interceptor funding agreement for 652 E. Sixth Street, Suite A",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-g-5",
+      "textHash": "072e6a62c5cbe6d4e2c80d4949e75153ff75db8830bd7bb41201f49395ae3d3c"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "G.6",
+      "title": "PLC upgrades change order and notice of completion",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-g-6",
+      "textHash": "49b75ab3cef94fa032739ff6686bb0662dcc99b6f5eff5a1216f5e7051d9ee26"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "G.7",
+      "title": "Local Hazard Mitigation Plan update",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-g-7",
+      "textHash": "c922e87ad31e81cafb28b1608e7bacdd0e37ae2ac28f02f0bbd3de7484a2b423"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "G.8",
+      "title": "FY 2023 special tax and bond accountability report",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [
+        "budget"
+      ],
+      "url": "briefings/2023-12-19-sources.html#item-g-8",
+      "textHash": "2050b57d44be4c19a3048be93365cb7f010a2fec2b45649b34f14e273bd7e9ad"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "G.9",
+      "title": "Destruction of records that met retention requirements",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-g-9",
+      "textHash": "3ed34d123f19ddc6d12075de635e63b81cfea4ad8de6281c13d06d5995f23240"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "H",
+      "title": "Youth Council report",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-h",
+      "textHash": "944025370b2b4cdbe4016f6ae050898701064bdb091277ffccb1524df93b6b3b"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "I",
+      "title": "Public hearings",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-i",
+      "textHash": "acc42ffed6dbc57fb1515a306a1d1b140cca7b1783815ad30f50b76e18853601"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "J",
+      "title": "Action items",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-j",
+      "textHash": "094a23313301a31068627151d584afe6b17e585764b248e3b0147a1051453a33"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "J.1",
+      "title": "Fairway Canyon CFD 2024 special tax bonds",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [
+        "budget"
+      ],
+      "url": "briefings/2023-12-19-sources.html#item-j-1",
+      "textHash": "1959dd71cc809dfec2ac21dc162bf1b167093a89e7df1824b326471adce9c32e"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "J.10",
+      "title": "November 2023 City Attorney invoices",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-j-10",
+      "textHash": "3811c94996ed5819c67b45af1f596eb6ed21af6daeea91502d2263a5b7b0d24e"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "J.2",
+      "title": "Spicer Consulting Group STAX Property Finder presentation",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-j-2",
+      "textHash": "9c032476147f14623870154378e9958f2a5590dcbc8166b48774b4cf4ca7f4cf"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "J.3",
+      "title": "Appointments to City committees",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [
+        "budget"
+      ],
+      "url": "briefings/2023-12-19-sources.html#item-j-3",
+      "textHash": "b650273670b6afa39a4e9afcb2235309821733db99c69a79641413bb0fd21313"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "J.4",
+      "title": "FY 2023 ACFR and report on internal control",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [
+        "budget"
+      ],
+      "url": "briefings/2023-12-19-sources.html#item-j-4",
+      "textHash": "53930f610d60aa8d21bf507e6fc1e3d9f2b8adab06c62376e8df0b7098b75517"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "J.5",
+      "title": "Mark Thomas professional services agreement for Potrero Phase II",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [
+        "potrero-interchange"
+      ],
+      "url": "briefings/2023-12-19-sources.html#item-j-5",
+      "textHash": "70b0a453bc66209557cfedb911d30859d36517928b9ca466d317985520acee95"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "J.6",
+      "title": "2023–2026 Strategic Communications Plan",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-j-6",
+      "textHash": "fe4c76da587d141beb7611bf59ad1ae5a2b837f45b5192bab5246788a6a81afa"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "J.7",
+      "title": "PLUS community benefit fee",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [
+        "land-policy"
+      ],
+      "url": "briefings/2023-12-19-sources.html#item-j-7",
+      "textHash": "9b020788f7df803d6862958368e541ffbc5346b769c1f3ef15c67f5fcab27763"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "J.8",
+      "title": "Mayoral appointments to boards and commissions",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-j-8",
+      "textHash": "fdcf05c4e5282267fc611119aceb9e7515267e8b98cf238543843a8df6d7ccd7"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "J.9",
+      "title": "Utility undergrounding requirements",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [
+        "land-policy"
+      ],
+      "url": "briefings/2023-12-19-sources.html#item-j-9",
+      "textHash": "2917f16e64a5b301abb17ac64d6426e40349621652985e57203a8eea42a80a25"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "K",
+      "title": "Legislative update",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-k",
+      "textHash": "0b65a719ecd2f8ea115b3bd97e0c721edcd10c147175e00ada57d4a0ef3138c6"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "L",
+      "title": "Economic development update",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [
+        "downtown-revitalization"
+      ],
+      "url": "briefings/2023-12-19-sources.html#item-l",
+      "textHash": "b792c68fd4bc5e86cad16fe8b2863c30cb192741678d147bc0feb02a6c2bcdb1"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "M",
+      "title": "City Treasurer report",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-m",
+      "textHash": "888dd8ff13c2154b47588835a3d52c10b07e163bb247bf384aa65c58f9d5436e"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "M.1",
+      "title": "Treasurer reports",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-m-1",
+      "textHash": "9ce4cacb25ee7d3e3c7d9814d735104af777879bce21557656b04fd9347f6eff"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "N",
+      "title": "City Clerk report",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-n",
+      "textHash": "840e8f4acd16a4205b8a50a0ee4f3e6dd76aefc4b858f20b084f8b0fdb756c85"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "O",
+      "title": "City Attorney report",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-o",
+      "textHash": "49d8d2d1b2ca31b1b067eca870366f0ffa088f481d86be9c07fd0384d0ff825e"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "P",
+      "title": "City Manager report",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-p",
+      "textHash": "44b8f3c77b24229bd9d20a96f761392ec1877a157290ec921b5009aeaec522d9"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "Q",
+      "title": "Future agenda items",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-q",
+      "textHash": "948ed1acc2e0e2c8cac0a2c13457fe026fa4983cee393c3500b510404d2378a3"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "R",
+      "title": "Council reports",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-r",
+      "textHash": "c4fe7df687c47139a2e343acac880247194f867c218afff11fa81e8e60d3e804"
+    },
+    {
+      "date": "2023-12-19",
+      "item": "S",
+      "title": "Adjournment",
+      "inputs": [
+        "data/council/2023-12-19-agenda.json",
+        "data/council/2023-12-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-12-19-sources.html#item-s",
+      "textHash": "a92cef68896568e0a740ef8a7b5a028f2a855784ab407609b41490cc8c3c4ebe"
     },
     {
       "date": "2024-02-06",

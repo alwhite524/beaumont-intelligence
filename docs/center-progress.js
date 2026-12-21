@@ -26,7 +26,7 @@
     },
     potrero: {
       points: { history: 20, status: 20, sources: 20, finance: 20, followThrough: 10 },
-      evidenceUpdate: 'The September 5, 2023 baseline agreement and funding snapshot clarify the project’s early authorization and reported spending. Construction follow-through remains partially documented.',
+      evidenceUpdate: 'The September 5, 2023 baseline agreement and December 19, 2023 reimbursement amendment and design award document early funding and design authority. Construction follow-through remains partially documented.',
       tasks: [
         'Add dated RCTC construction updates, schedule changes, and traffic impacts.',
         'Reconcile construction change orders and payments with the awarded contract and document final acceptance when available.'

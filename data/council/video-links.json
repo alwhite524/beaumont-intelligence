@@ -333,6 +333,14 @@
       "durationSeconds": 9521,
       "verificationStatus": "verified-youtube-title-and-official-minutes-date",
       "transcriptStatus": "YouTube automatic captions collected and used for agenda timestamps"
+    },
+    {
+      "date": "2023-12-19",
+      "url": "https://www.youtube.com/watch?v=dmed5mEVByk",
+      "title": "CITY COUNCIL MEETING | December 19, 2023",
+      "durationSeconds": 21907,
+      "verificationStatus": "verified-youtube-title-and-official-minutes-date",
+      "transcriptStatus": "YouTube automatic captions collected and used for agenda timestamps"
     }
   ]
 }

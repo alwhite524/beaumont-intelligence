@@ -1,0 +1,296 @@
+{
+  "date": "2023-12-19",
+  "videoUrl": "https://www.youtube.com/watch?v=dmed5mEVByk",
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2023-12-19/council-minutes.pdf",
+  "minutesFirstPage": 1,
+  "minutesPageCount": 15,
+  "reviewedOn": "2026-12-20",
+  "timestampLinksOnly": true,
+  "itemDocumentLinks": true,
+  "timestampBasis": "Video offsets are matched to the City recording’s timed captions. The nine routine consent items share one timestamp. Items G.3 and G.10 have separate timestamps for their discussions.",
+  "items": [
+    {
+      "item": "A",
+      "page": 1,
+      "outcome": "The meeting convened at 5:00 p.m.",
+      "timestampSeconds": 130
+    },
+    {
+      "item": "B",
+      "page": 1,
+      "outcome": "No comments were recorded.",
+      "timestampSeconds": 153
+    },
+    {
+      "item": "B.1",
+      "page": 1,
+      "outcome": "No reportable action.",
+      "timestampSeconds": 168
+    },
+    {
+      "item": "B.2",
+      "page": 1,
+      "outcome": "No reportable action.",
+      "timestampSeconds": 176
+    },
+    {
+      "item": "B.3",
+      "page": 2,
+      "outcome": "No reportable action.",
+      "timestampSeconds": 207
+    },
+    {
+      "item": "B.4",
+      "page": 2,
+      "outcome": "No reportable action in closed session. In open session, Council unanimously approved updating the City Manager cafeteria plan benefit to match that of other employees.",
+      "timestampSeconds": 4811
+    },
+    {
+      "item": "B.5",
+      "page": 2,
+      "outcome": "No reportable action."
+    },
+    {
+      "item": "C",
+      "page": 2
+    },
+    {
+      "item": "D",
+      "page": 2,
+      "outcome": "The regular session convened at 6:14 p.m.",
+      "timestampSeconds": 4580
+    },
+    {
+      "item": "E",
+      "page": 2,
+      "timestampSeconds": 5027
+    },
+    {
+      "item": "E.1",
+      "page": 2,
+      "timestampSeconds": 5027
+    },
+    {
+      "item": "E.2",
+      "page": 2,
+      "timestampSeconds": 5165
+    },
+    {
+      "item": "E.3",
+      "page": 2,
+      "timestampSeconds": 5355
+    },
+    {
+      "item": "F",
+      "page": 3,
+      "timestampSeconds": 5655
+    },
+    {
+      "item": "G",
+      "page": 3,
+      "outcome": "Council unanimously approved G.1–G.2, G.4–G.9, and G.11 together. G.3 and G.10 were pulled.",
+      "timestampSeconds": 5780
+    },
+    {
+      "item": "G.1",
+      "page": 3,
+      "outcome": "Ratified on consent.",
+      "timestampSeconds": 5780
+    },
+    {
+      "item": "G.2",
+      "page": 3,
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 5780
+    },
+    {
+      "item": "G.3",
+      "page": 4,
+      "outcome": "Council pulled the item and unanimously directed staff to seek bids for the services instead of approving the extension.",
+      "timestampSeconds": 5804
+    },
+    {
+      "item": "G.4",
+      "page": 3,
+      "outcome": "Council approved the agreement with Anthony Colindres on consent.",
+      "timestampSeconds": 5780
+    },
+    {
+      "item": "G.5",
+      "page": 3,
+      "outcome": "Council approved the agreement with Dora Cortez on consent.",
+      "timestampSeconds": 5780
+    },
+    {
+      "item": "G.6",
+      "page": 4,
+      "outcome": "Council authorized executing Change Order No. 3 and signing the notice of completion on consent.",
+      "timestampSeconds": 5780
+    },
+    {
+      "item": "G.7",
+      "page": 4,
+      "outcome": "Council adopted the City annex to the Riverside County multi-jurisdictional hazard mitigation plan on consent.",
+      "timestampSeconds": 5780
+    },
+    {
+      "item": "G.8",
+      "page": 4,
+      "outcome": "Council received and filed the SB 165 report on consent.",
+      "timestampSeconds": 5780
+    },
+    {
+      "item": "G.9",
+      "page": 4,
+      "outcome": "Council adopted the records retention resolution on consent.",
+      "timestampSeconds": 5780
+    },
+    {
+      "item": "G.10",
+      "page": 5,
+      "outcome": "Council pulled the item and voted 4–1 to authorize the mayor to execute Amendment No. 1. Council Member White voted no.",
+      "timestampSeconds": 6429
+    },
+    {
+      "item": "G.11",
+      "page": 4,
+      "outcome": "Council received and filed the report on consent.",
+      "timestampSeconds": 5780
+    },
+    {
+      "item": "H",
+      "page": 5,
+      "outcome": "The report noted a wastewater division presentation.",
+      "timestampSeconds": 6620
+    },
+    {
+      "item": "I",
+      "page": 5,
+      "outcome": "No public hearings were scheduled."
+    },
+    {
+      "item": "J",
+      "page": 5,
+      "outcome": "Council moved appointments under J.3 ahead of J.1."
+    },
+    {
+      "item": "J.1",
+      "page": 6,
+      "outcome": "Council unanimously authorized issuance of up to $16 million in principal.",
+      "timestampSeconds": 10473
+    },
+    {
+      "item": "J.2",
+      "page": 6,
+      "outcome": "The presentation was received and filed. Council Member White recused himself.",
+      "timestampSeconds": 11741
+    },
+    {
+      "item": "J.3",
+      "page": 5,
+      "outcome": "Council made appointments to the Board of Administrative Appeals, Financial and Audit Committee, Economic Development Committee, and Parks and Recreation Committee through separate motions.",
+      "timestampSeconds": 6670
+    },
+    {
+      "item": "J.4",
+      "page": 7,
+      "outcome": "Council unanimously received and filed the annual report and associated audit reports.",
+      "timestampSeconds": 13327
+    },
+    {
+      "item": "J.5",
+      "page": 7,
+      "outcome": "Council unanimously awarded the agreement up to $2,724,388 and authorized amendments up to $408,658.",
+      "timestampSeconds": 14243
+    },
+    {
+      "item": "J.6",
+      "page": 7,
+      "outcome": "Council directed staff to incorporate its input and return for formal adoption.",
+      "timestampSeconds": 16704
+    },
+    {
+      "item": "J.7",
+      "page": 7,
+      "outcome": "Council directed staff to amend the PLUS language as presented.",
+      "timestampSeconds": 18108
+    },
+    {
+      "item": "J.8",
+      "page": 7,
+      "outcome": "The minutes list the appointments and assignments.",
+      "timestampSeconds": 19799
+    },
+    {
+      "item": "J.9",
+      "page": 13,
+      "outcome": "Council unanimously directed staff to advertise a public hearing and proceed with drafting exemptions and an in-lieu-fee waiver process.",
+      "timestampSeconds": 20515
+    },
+    {
+      "item": "J.10",
+      "page": 13,
+      "outcome": "Council unanimously approved $122,806.51 in invoices after the City Attorney recused himself.",
+      "timestampSeconds": 21040
+    },
+    {
+      "item": "K",
+      "page": 14,
+      "timestampSeconds": 21087
+    },
+    {
+      "item": "L",
+      "page": 14,
+      "outcome": "The committee report covered downtown revitalization and marketing options for incentive programs.",
+      "timestampSeconds": 21111
+    },
+    {
+      "item": "M",
+      "page": 14,
+      "outcome": "The recording notes the treasurer was absent.",
+      "timestampSeconds": 21155
+    },
+    {
+      "item": "M.1",
+      "page": 14
+    },
+    {
+      "item": "N",
+      "page": 14,
+      "outcome": "No report.",
+      "timestampSeconds": 21163
+    },
+    {
+      "item": "O",
+      "page": 14,
+      "outcome": "No report.",
+      "timestampSeconds": 21172
+    },
+    {
+      "item": "P",
+      "page": 14,
+      "outcome": "The City Manager announced holiday hours and cancellation of the January 2 meeting.",
+      "timestampSeconds": 21180
+    },
+    {
+      "item": "Q",
+      "page": 14,
+      "outcome": "The agenda listed potential items on billboard marketing, traffic level-of-service standards, and City Market Night.",
+      "timestampSeconds": 21203
+    },
+    {
+      "item": "R",
+      "page": 14,
+      "timestampSeconds": 21211
+    },
+    {
+      "item": "S",
+      "page": 15,
+      "outcome": "The meeting adjourned at 10:59 p.m.",
+      "timestampSeconds": 21683
+    }
+  ],
+  "sourceCoverage": "The supplied packet contains eight agenda pages and 1,056 pages of supporting material. The linked ranges cover every page of the packet. Attachments embedded within a larger exhibit open with that exhibit. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2023-12-19-agenda.json"
+}

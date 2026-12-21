@@ -1,0 +1,749 @@
+{
+  "date": "2023-12-19",
+  "meetingStatus": "held",
+  "agendaUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=1",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf",
+  "agendaPageCount": 8,
+  "packetPages": 1064,
+  "items": [
+    {
+      "item": "A",
+      "section": "Closed Session",
+      "title": "Closed session call to order"
+    },
+    {
+      "item": "B",
+      "section": "Closed Session",
+      "title": "Public comments on closed session"
+    },
+    {
+      "item": "B.1",
+      "section": "Closed Session",
+      "title": "Existing litigation involving Urban Logic and Torcal"
+    },
+    {
+      "item": "B.2",
+      "section": "Closed Session",
+      "title": "Real property negotiations at 514–516 N. California Avenue"
+    },
+    {
+      "item": "B.3",
+      "section": "Closed Session",
+      "title": "Potential initiation of litigation"
+    },
+    {
+      "item": "B.4",
+      "section": "Closed Session",
+      "title": "City Manager labor negotiations and benefit amendment"
+    },
+    {
+      "item": "B.5",
+      "section": "Closed Session",
+      "title": "Real property negotiations south of Cougar Way"
+    },
+    {
+      "item": "C",
+      "section": "Closed Session",
+      "title": "Adjournment to closed session"
+    },
+    {
+      "item": "D",
+      "section": "Presentation",
+      "title": "Regular session call to order"
+    },
+    {
+      "item": "E",
+      "section": "Presentation",
+      "title": "Announcements and recognition"
+    },
+    {
+      "item": "E.1",
+      "section": "Presentation",
+      "title": "GFOA Excellence in Financial Reporting award"
+    },
+    {
+      "item": "E.2",
+      "section": "Presentation",
+      "title": "Retirement of Lorenzo Robert Aceves"
+    },
+    {
+      "item": "E.3",
+      "section": "Presentation",
+      "title": "CHP 10851 award"
+    },
+    {
+      "item": "F",
+      "section": "Presentation",
+      "title": "Public comment on matters outside the agenda"
+    },
+    {
+      "item": "G",
+      "section": "Consent",
+      "title": "Consent calendar"
+    },
+    {
+      "item": "G.1",
+      "section": "Consent",
+      "title": "Ratification of warrants"
+    },
+    {
+      "item": "G.2",
+      "section": "Consent",
+      "title": "Approval of December 5 and December 7 minutes"
+    },
+    {
+      "item": "G.3",
+      "section": "Consent",
+      "title": "Proposed extension of The Retail Coach agreement"
+    },
+    {
+      "item": "G.4",
+      "section": "Consent",
+      "title": "Grease interceptor funding agreement for 271 E. Sixth Street"
+    },
+    {
+      "item": "G.5",
+      "section": "Consent",
+      "title": "Grease interceptor funding agreement for 652 E. Sixth Street, Suite A"
+    },
+    {
+      "item": "G.6",
+      "section": "Consent",
+      "title": "PLC upgrades change order and notice of completion"
+    },
+    {
+      "item": "G.7",
+      "section": "Consent",
+      "title": "Local Hazard Mitigation Plan update"
+    },
+    {
+      "item": "G.8",
+      "section": "Consent",
+      "title": "FY 2023 special tax and bond accountability report"
+    },
+    {
+      "item": "G.9",
+      "section": "Consent",
+      "title": "Destruction of records that met retention requirements"
+    },
+    {
+      "item": "G.10",
+      "section": "Consent",
+      "title": "First Potrero TUMF reimbursement amendment"
+    },
+    {
+      "item": "G.11",
+      "section": "Consent",
+      "title": "FY 2023 Popular Annual Financial Report"
+    },
+    {
+      "item": "H",
+      "section": "Reports",
+      "title": "Youth Council report"
+    },
+    {
+      "item": "I",
+      "section": "Public Hearing",
+      "title": "Public hearings"
+    },
+    {
+      "item": "J",
+      "section": "Action",
+      "title": "Action items"
+    },
+    {
+      "item": "J.1",
+      "section": "Action",
+      "title": "Fairway Canyon CFD 2024 special tax bonds"
+    },
+    {
+      "item": "J.2",
+      "section": "Action",
+      "title": "Spicer Consulting Group STAX Property Finder presentation"
+    },
+    {
+      "item": "J.3",
+      "section": "Action",
+      "title": "Appointments to City committees"
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "title": "FY 2023 ACFR and report on internal control"
+    },
+    {
+      "item": "J.5",
+      "section": "Action",
+      "title": "Mark Thomas professional services agreement for Potrero Phase II"
+    },
+    {
+      "item": "J.6",
+      "section": "Action",
+      "title": "2023–2026 Strategic Communications Plan"
+    },
+    {
+      "item": "J.7",
+      "section": "Action",
+      "title": "PLUS community benefit fee"
+    },
+    {
+      "item": "J.8",
+      "section": "Action",
+      "title": "Mayoral appointments to boards and commissions"
+    },
+    {
+      "item": "J.9",
+      "section": "Action",
+      "title": "Utility undergrounding requirements"
+    },
+    {
+      "item": "J.10",
+      "section": "Action",
+      "title": "November 2023 City Attorney invoices"
+    },
+    {
+      "item": "K",
+      "section": "Reports",
+      "title": "Legislative update"
+    },
+    {
+      "item": "L",
+      "section": "Reports",
+      "title": "Economic development update"
+    },
+    {
+      "item": "M",
+      "section": "Reports",
+      "title": "City Treasurer report"
+    },
+    {
+      "item": "M.1",
+      "section": "Reports",
+      "title": "Treasurer reports"
+    },
+    {
+      "item": "N",
+      "section": "Reports",
+      "title": "City Clerk report"
+    },
+    {
+      "item": "O",
+      "section": "Reports",
+      "title": "City Attorney report"
+    },
+    {
+      "item": "P",
+      "section": "Reports",
+      "title": "City Manager report"
+    },
+    {
+      "item": "Q",
+      "section": "Reports",
+      "title": "Future agenda items"
+    },
+    {
+      "item": "R",
+      "section": "Reports",
+      "title": "Council reports"
+    },
+    {
+      "item": "S",
+      "section": "Reports",
+      "title": "Adjournment"
+    }
+  ],
+  "documents": [
+    {
+      "item": "G.1",
+      "section": "Consent",
+      "title": "Warrant registers",
+      "packet_page_start": 9,
+      "packet_page_end": 52,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=9"
+    },
+    {
+      "item": "G.2",
+      "section": "Consent",
+      "title": "December 5 special meeting minutes",
+      "packet_page_start": 53,
+      "packet_page_end": 53,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=53"
+    },
+    {
+      "item": "G.2",
+      "section": "Consent",
+      "title": "December 5 regular meeting minutes",
+      "packet_page_start": 54,
+      "packet_page_end": 59,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=54"
+    },
+    {
+      "item": "G.2",
+      "section": "Consent",
+      "title": "December 7 workshop minutes",
+      "packet_page_start": 60,
+      "packet_page_end": 61,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=60"
+    },
+    {
+      "item": "G.3",
+      "section": "Consent",
+      "title": "Staff report · Proposed extension of The Retail Coach agreement",
+      "packet_page_start": 62,
+      "packet_page_end": 63,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=62"
+    },
+    {
+      "item": "G.3",
+      "section": "Consent",
+      "title": "Proposed Retail Coach amendment",
+      "packet_page_start": 64,
+      "packet_page_end": 65,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=64"
+    },
+    {
+      "item": "G.3",
+      "section": "Consent",
+      "title": "Original professional services agreement and exhibits",
+      "packet_page_start": 66,
+      "packet_page_end": 104,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=66"
+    },
+    {
+      "item": "G.4",
+      "section": "Consent",
+      "title": "Staff report · Grease interceptor funding agreement for 271 E. Sixth Street",
+      "packet_page_start": 105,
+      "packet_page_end": 106,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=105"
+    },
+    {
+      "item": "G.4",
+      "section": "Consent",
+      "title": "Funding agreement for 271 East Sixth Street",
+      "packet_page_start": 107,
+      "packet_page_end": 114,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=107"
+    },
+    {
+      "item": "G.5",
+      "section": "Consent",
+      "title": "Staff report · Grease interceptor funding agreement for 652 E. Sixth Street, Suite A",
+      "packet_page_start": 115,
+      "packet_page_end": 116,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=115"
+    },
+    {
+      "item": "G.5",
+      "section": "Consent",
+      "title": "Funding agreement for 652 East Sixth Street",
+      "packet_page_start": 117,
+      "packet_page_end": 123,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=117"
+    },
+    {
+      "item": "G.6",
+      "section": "Consent",
+      "title": "Staff report · PLC upgrades change order and notice of completion",
+      "packet_page_start": 124,
+      "packet_page_end": 126,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=124"
+    },
+    {
+      "item": "G.6",
+      "section": "Consent",
+      "title": "PLC change order and cover sheet",
+      "packet_page_start": 127,
+      "packet_page_end": 128,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=127"
+    },
+    {
+      "item": "G.6",
+      "section": "Consent",
+      "title": "Notice of completion",
+      "packet_page_start": 129,
+      "packet_page_end": 130,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=129"
+    },
+    {
+      "item": "G.7",
+      "section": "Consent",
+      "title": "Staff report · Local Hazard Mitigation Plan update",
+      "packet_page_start": 131,
+      "packet_page_end": 132,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=131"
+    },
+    {
+      "item": "G.7",
+      "section": "Consent",
+      "title": "Proposed hazard mitigation resolution",
+      "packet_page_start": 133,
+      "packet_page_end": 134,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=133"
+    },
+    {
+      "item": "G.7",
+      "section": "Consent",
+      "title": "FEMA correspondence",
+      "packet_page_start": 135,
+      "packet_page_end": 137,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=135"
+    },
+    {
+      "item": "G.7",
+      "section": "Consent",
+      "title": "Beaumont Local Hazard Mitigation Plan",
+      "packet_page_start": 138,
+      "packet_page_end": 220,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=138"
+    },
+    {
+      "item": "G.8",
+      "section": "Consent",
+      "title": "Staff report · FY 2023 special tax and bond accountability report",
+      "packet_page_start": 221,
+      "packet_page_end": 222,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=221"
+    },
+    {
+      "item": "G.8",
+      "section": "Consent",
+      "title": "FY 2023 SB 165 report",
+      "packet_page_start": 223,
+      "packet_page_end": 262,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=223"
+    },
+    {
+      "item": "G.9",
+      "section": "Consent",
+      "title": "Staff report · Destruction of records that met retention requirements",
+      "packet_page_start": 263,
+      "packet_page_end": 263,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=263"
+    },
+    {
+      "item": "G.9",
+      "section": "Consent",
+      "title": "Proposed records retention resolution",
+      "packet_page_start": 264,
+      "packet_page_end": 265,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=264"
+    },
+    {
+      "item": "G.9",
+      "section": "Consent",
+      "title": "Records destruction exhibit",
+      "packet_page_start": 266,
+      "packet_page_end": 280,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=266"
+    },
+    {
+      "item": "G.10",
+      "section": "Consent",
+      "title": "Staff report · First Potrero TUMF reimbursement amendment",
+      "packet_page_start": 281,
+      "packet_page_end": 282,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=281"
+    },
+    {
+      "item": "G.10",
+      "section": "Consent",
+      "title": "TUMF reimbursement amendment and exhibits",
+      "packet_page_start": 283,
+      "packet_page_end": 288,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=283"
+    },
+    {
+      "item": "G.10",
+      "section": "Consent",
+      "title": "Original Potrero reimbursement agreement",
+      "packet_page_start": 289,
+      "packet_page_end": 311,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=289"
+    },
+    {
+      "item": "G.11",
+      "section": "Consent",
+      "title": "Staff report · FY 2023 Popular Annual Financial Report",
+      "packet_page_start": 312,
+      "packet_page_end": 313,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=312"
+    },
+    {
+      "item": "G.11",
+      "section": "Consent",
+      "title": "FY 2023 Popular Annual Financial Report",
+      "packet_page_start": 314,
+      "packet_page_end": 331,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=314"
+    },
+    {
+      "item": "J.1",
+      "section": "Action",
+      "title": "Staff report and good-faith estimates",
+      "packet_page_start": 332,
+      "packet_page_end": 338,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=332"
+    },
+    {
+      "item": "J.1",
+      "section": "Action",
+      "title": "Proposed authorizing resolution",
+      "packet_page_start": 339,
+      "packet_page_end": 343,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=339"
+    },
+    {
+      "item": "J.1",
+      "section": "Action",
+      "title": "Preliminary official statement",
+      "packet_page_start": 344,
+      "packet_page_end": 442,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=344"
+    },
+    {
+      "item": "J.1",
+      "section": "Action",
+      "title": "Draft bond indenture",
+      "packet_page_start": 443,
+      "packet_page_end": 511,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=443"
+    },
+    {
+      "item": "J.1",
+      "section": "Action",
+      "title": "Draft continuing disclosure certificate",
+      "packet_page_start": 512,
+      "packet_page_end": 519,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=512"
+    },
+    {
+      "item": "J.1",
+      "section": "Action",
+      "title": "Draft bond purchase agreement and exhibits",
+      "packet_page_start": 520,
+      "packet_page_end": 556,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=520"
+    },
+    {
+      "item": "J.1",
+      "section": "Action",
+      "title": "Fairway Canyon appraisal",
+      "packet_page_start": 557,
+      "packet_page_end": 691,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=557"
+    },
+    {
+      "item": "J.2",
+      "section": "Action",
+      "title": "STAX Property Finder presentation staff report",
+      "packet_page_start": 692,
+      "packet_page_end": 692,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=692"
+    },
+    {
+      "item": "J.3",
+      "section": "Action",
+      "title": "Staff report · Appointments to City committees",
+      "packet_page_start": 693,
+      "packet_page_end": 694,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=693"
+    },
+    {
+      "item": "J.3",
+      "section": "Action",
+      "title": "Board of Administrative Appeals application",
+      "packet_page_start": 695,
+      "packet_page_end": 696,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=695"
+    },
+    {
+      "item": "J.3",
+      "section": "Action",
+      "title": "Financial and Audit Committee application materials",
+      "packet_page_start": 697,
+      "packet_page_end": 700,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=697"
+    },
+    {
+      "item": "J.3",
+      "section": "Action",
+      "title": "Economic Development Committee correspondence",
+      "packet_page_start": 701,
+      "packet_page_end": 703,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=701"
+    },
+    {
+      "item": "J.3",
+      "section": "Action",
+      "title": "Parks and Recreation Committee applications",
+      "packet_page_start": 704,
+      "packet_page_end": 730,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=704"
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "title": "Staff report · FY 2023 ACFR and report on internal control",
+      "packet_page_start": 731,
+      "packet_page_end": 732,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=731"
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "title": "FY 2023 financial highlights",
+      "packet_page_start": 733,
+      "packet_page_end": 735,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=733"
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "title": "FY 2023 Annual Comprehensive Financial Report",
+      "packet_page_start": 736,
+      "packet_page_end": 923,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=736"
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "title": "Auditor communication and management representation letter",
+      "packet_page_start": 924,
+      "packet_page_end": 933,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=924"
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "title": "Report on internal control over financial reporting",
+      "packet_page_start": 934,
+      "packet_page_end": 935,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=934"
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "title": "FY 2023 audit presentation",
+      "packet_page_start": 936,
+      "packet_page_end": 948,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=936"
+    },
+    {
+      "item": "J.5",
+      "section": "Action",
+      "title": "Staff report and design budget",
+      "packet_page_start": 949,
+      "packet_page_end": 953,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=949"
+    },
+    {
+      "item": "J.5",
+      "section": "Action",
+      "title": "Mark Thomas professional services agreement C23-139",
+      "packet_page_start": 954,
+      "packet_page_end": 964,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=954"
+    },
+    {
+      "item": "J.5",
+      "section": "Action",
+      "title": "Mark Thomas proposal and scope of work",
+      "packet_page_start": 965,
+      "packet_page_end": 980,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=965"
+    },
+    {
+      "item": "J.5",
+      "section": "Action",
+      "title": "Cost proposal and rate schedule",
+      "packet_page_start": 981,
+      "packet_page_end": 982,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=981"
+    },
+    {
+      "item": "J.6",
+      "section": "Action",
+      "title": "Staff report · 2023–2026 Strategic Communications Plan",
+      "packet_page_start": 983,
+      "packet_page_end": 984,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=983"
+    },
+    {
+      "item": "J.6",
+      "section": "Action",
+      "title": "Proposed 2023–2026 Strategic Communications Plan",
+      "packet_page_start": 985,
+      "packet_page_end": 1009,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=985"
+    },
+    {
+      "item": "J.7",
+      "section": "Action",
+      "title": "Staff report · PLUS community benefit fee",
+      "packet_page_start": 1010,
+      "packet_page_end": 1011,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=1010"
+    },
+    {
+      "item": "J.7",
+      "section": "Action",
+      "title": "PLUS policy and proposed revisions",
+      "packet_page_start": 1012,
+      "packet_page_end": 1017,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=1012"
+    },
+    {
+      "item": "J.8",
+      "section": "Action",
+      "title": "Staff report · Mayoral appointments to boards and commissions",
+      "packet_page_start": 1018,
+      "packet_page_end": 1019,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=1018"
+    },
+    {
+      "item": "J.8",
+      "section": "Action",
+      "title": "Board and committee appointments",
+      "packet_page_start": 1020,
+      "packet_page_end": 1025,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=1020"
+    },
+    {
+      "item": "J.9",
+      "section": "Action",
+      "title": "Staff report · Utility undergrounding requirements",
+      "packet_page_start": 1026,
+      "packet_page_end": 1032,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=1026"
+    },
+    {
+      "item": "J.9",
+      "section": "Action",
+      "title": "Draft utility undergrounding ordinance",
+      "packet_page_start": 1033,
+      "packet_page_end": 1043,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=1033"
+    },
+    {
+      "item": "J.10",
+      "section": "Action",
+      "title": "November 2023 City Attorney invoices",
+      "packet_page_start": 1044,
+      "packet_page_end": 1061,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=1044"
+    },
+    {
+      "item": "M.1",
+      "section": "Reports",
+      "title": "Treasurer reports",
+      "packet_page_start": 1062,
+      "packet_page_end": 1064,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-19/2023-12-19-city-council-agenda-package.pdf#page=1062"
+    }
+  ],
+  "audit": {
+    "archiveComplete": true,
+    "sourceCoverage": "The supplied packet contains eight agenda pages and 1,056 pages of supporting material. The linked ranges cover every page of the packet. Attachments embedded within a larger exhibit open with that exhibit."
+  }
+}
