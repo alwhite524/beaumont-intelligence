@@ -1,12 +1,68 @@
 (() => {
+  const criteria = {
+    history: ['Historical coverage', 'Key milestones and decisions are dated and explained.'],
+    status: ['Current status', 'The overview reflects the latest documented project stage or service status.'],
+    sources: ['Primary-source support', 'Key claims link to records such as minutes, packets, agreements, or official reports.'],
+    finance: ['Financial reconciliation', 'Funding sources, authorizations, estimates, and actual spending are reconciled where records are available.'],
+    followThrough: ['Documented follow-through', 'Later records show how decisions were carried out and what resulted.']
+  };
+
   const configs = {
-    'stewart-park': { percent: 97, level: 'Advanced', tasks: ['Add Phase I and Phase II substantial-completion, punch-list, closeout, and Council acceptance records as construction finishes.', 'Reconcile actual project expenditures, change orders, ORLP reimbursements, retained balances, and final funding by phase.', 'Publish completed-feature verification, opening dates, and post-construction use and maintenance outcomes.'] },
-    'animal-control': { percent: 80, level: 'Strong', tasks: ['Add current service-volume, response-time, sheltering, and outcome trends.', 'Track municipal-shelter design, construction cost, operating plan, and transition milestones.', 'Complete multi-year staffing, contract-performance, complaint, and enforcement records.'] },
-    'potrero': { percent: 85, level: 'Strong', tasks: ['Verify the current delivery and construction schedule through primary records.', 'Reconcile grants, local contributions, contracts, amendments, expenditures, and remaining need.', 'Add construction milestones, traffic impacts, change orders, and completion evidence.'] },
-    'pennsylvania': { percent: 90, level: 'Advanced', tasks: ['Verify the final funding plan and any remaining gap after the RCTC delivery transition.', 'Track right-of-way, utility, environmental, bid, and construction-readiness milestones.', 'Add construction award, notice-to-proceed, change-order, and completion records when available.'] },
-    'budget': { percent: 75, level: 'Developing', tasks: ['Complete the FY 2026–27 adoption source set and reconcile the published June 16 adoption record with the budget book, resolution, and workshop changes.', 'Publish fund-level trends and comparisons between budgets, interim reports, and audited actuals.', 'Expand prior-year budgets, audits, amendments, debt results, and project-accounting reconciliations.'] },
-    'police': { percent: 90, level: 'Advanced', tasks: ['Complete current sworn authorized-versus-filled staffing, vacancies, shift deployment, multi-year workload, response-time, clearance, use-of-force, and complaint trends.', 'Obtain the new station’s current parcel record, space program, LPA scope and deliverables, estimate basis, financing strategy, environmental path, delivery method, and schedule.', 'Complete technology implementation, audit, complaint, retention, data-sharing, invoice, and measured-outcome records.'] },
-    'downtown': { percent: 85, level: 'Strong', tasks: ['Reconcile GHD contract activity and payments before the terminated preliminary-design effort.', 'Complete the project-level reconciliation behind the January 2026 spending summary, including CD03 and related property accounts.', 'Track the measured implementation program directed in January 2026 and any later design, funding, mobility, or construction decisions.'] }
+    'stewart-park': {
+      points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 10 },
+      tasks: [
+        'Verify the current bid and construction schedule by phase.',
+        'Reconcile actual spending, change orders, grant reimbursements, and remaining funding by phase.',
+        'Add completion, Council acceptance, and opening records as they become available.'
+      ]
+    },
+    'animal-control': {
+      points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 0 },
+      tasks: [
+        'Add recent service volumes, response times, shelter outcomes, and contract performance.',
+        'Document municipal shelter design, construction and operating costs, and transition milestones.',
+        'Complete multi-year staffing, complaints, and enforcement records.'
+      ]
+    },
+    potrero: {
+      points: { history: 20, status: 20, sources: 20, finance: 20, followThrough: 10 },
+      tasks: [
+        'Add current Phase II construction milestones and schedule updates.',
+        'Track change orders, actual spending, traffic impacts, and project closeout.'
+      ]
+    },
+    pennsylvania: {
+      points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 0 },
+      tasks: [
+        'Verify the final funding plan and remaining gap after the RCTC delivery transition.',
+        'Document right-of-way, utilities, environmental approvals, bidding, and construction readiness.',
+        'Add the construction award and notice to proceed when available.'
+      ]
+    },
+    budget: {
+      points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 10 },
+      tasks: [
+        'Connect adopted budgets and amendments to actual spending and audited results by fund.',
+        'Reconcile FY 2026–27 adoption documents with workshop changes and the final budget book.',
+        'Expand prior-year budget, debt, and project-accounting comparisons.'
+      ]
+    },
+    police: {
+      points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 10 },
+      tasks: [
+        'Add current staffing and vacancies, workload, response times, clearance rates, use-of-force reports, and complaints.',
+        'Document final station financing, design scope, delivery schedule, and later-phase decisions.',
+        'Add technology implementation records, audits, invoices, and measured outcomes.'
+      ]
+    },
+    downtown: {
+      points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 10 },
+      tasks: [
+        'Update the main overview with the December 15 façade and property actions.',
+        'Reconcile design contract payments and the project accounts behind the January 2026 spending summary.',
+        'Track funding, construction, and the results of later downtown improvements.'
+      ]
+    }
   };
 
   const filename = location.pathname.split('/').pop().replace(/\.html$/, '') || '';
@@ -17,11 +73,32 @@
   if (!key || !main || document.querySelector('.center-completeness')) return;
 
   const config = configs[key];
+  const percent = Object.values(config.points).reduce((total, points) => total + points, 0);
+  const scoring = Object.entries(criteria).map(([criterion, [label, description]]) =>
+    `<li><strong>${label} · ${config.points[criterion]}/20</strong> ${description}</li>`
+  ).join('');
   const tasks = config.tasks.map(task => `<li>${task}</li>`).join('');
   const section = document.createElement('section');
   section.className = 'center-completeness';
   section.setAttribute('aria-label', 'Intelligence Center completeness');
-  section.innerHTML = `<div class="wrap"><details><summary><span><strong>Center completeness</strong><small>Published content and evidence coverage</small></span><span class="center-completeness-score"><strong>${config.percent}%</strong><small>${config.level}</small></span><span class="center-completeness-action">What remains <span aria-hidden="true">⌄</span></span></summary><div class="center-completeness-body"><div><strong>What this measures</strong><p>An editorial estimate of the center's published research, source coverage, historical context, and accountability reporting. It is not the City's project-completion percentage.</p></div><div><strong>Needed to complete this center</strong><ul>${tasks}</ul></div></div></details></div>`;
+  section.innerHTML = `
+    <div class="wrap">
+      <details>
+        <summary>
+          <span><strong>Center completeness</strong><small>Published research and evidence coverage</small></span>
+          <span class="center-completeness-score"><strong>${percent}%</strong></span>
+          <span class="center-completeness-action">Scoring and evidence gaps <span aria-hidden="true">⌄</span></span>
+        </summary>
+        <div class="center-completeness-body">
+          <div>
+            <strong>How this score was calculated</strong>
+            <p>Each criterion earns 20 points for well-documented coverage, 10 for partial coverage, or 0 when the reviewed records lack sufficient evidence. The five scores add up to 100 possible points.</p>
+            <ul>${scoring}</ul>
+          </div>
+          <div><strong>Evidence still needed</strong><ul>${tasks}</ul></div>
+        </div>
+      </details>
+    </div>`;
 
   const firstSection = main.querySelector(':scope > section');
   if (firstSection && (firstSection.classList.contains('budget-hero') || firstSection.classList.contains('project-section'))) firstSection.insertAdjacentElement('afterend', section);
