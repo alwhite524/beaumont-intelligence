@@ -1,0 +1,287 @@
+{
+  "date": "2023-09-05",
+  "videoUrl": "https://www.youtube.com/watch?v=em6_q9cWY1I",
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2023-09-05/council-minutes.pdf",
+  "minutesFirstPage": 1,
+  "minutesPageCount": 9,
+  "reviewedOn": "2026-12-20",
+  "timestampLinksOnly": true,
+  "itemDocumentLinks": true,
+  "timestampBasis": "Video offsets are matched to the City recording’s timed captions. The eight consent items share the consent vote timestamp. Items J.2 through J.6 share the separate combined action vote.",
+  "items": [
+    {
+      "item": "A",
+      "page": 1,
+      "outcome": "The meeting convened at 5:02 p.m.",
+      "timestampSeconds": 241
+    },
+    {
+      "item": "B",
+      "page": 1,
+      "outcome": "No comments were recorded.",
+      "timestampSeconds": 264
+    },
+    {
+      "item": "B.1",
+      "page": 1,
+      "outcome": "No reportable action.",
+      "timestampSeconds": 289
+    },
+    {
+      "item": "B.2",
+      "page": 1,
+      "outcome": "No reportable action.",
+      "timestampSeconds": 299
+    },
+    {
+      "item": "B.3",
+      "page": 2,
+      "outcome": "No reportable action.",
+      "timestampSeconds": 307
+    },
+    {
+      "item": "B.4",
+      "page": 2,
+      "outcome": "No reportable action.",
+      "timestampSeconds": 316
+    },
+    {
+      "item": "B.5",
+      "page": 2,
+      "outcome": "No reportable action.",
+      "timestampSeconds": 331
+    },
+    {
+      "item": "C",
+      "page": 2,
+      "timestampSeconds": 346
+    },
+    {
+      "item": "D",
+      "page": 2,
+      "outcome": "The regular session convened at 6:20 p.m.",
+      "timestampSeconds": 4915
+    },
+    {
+      "item": "E",
+      "page": 2,
+      "timestampSeconds": 5071
+    },
+    {
+      "item": "E.1",
+      "page": 2,
+      "timestampSeconds": 5071
+    },
+    {
+      "item": "E.2",
+      "page": 2,
+      "timestampSeconds": 5295
+    },
+    {
+      "item": "F",
+      "page": 3,
+      "outcome": "Mary Daniel spoke about Beaumont ZIP Code Day.",
+      "timestampSeconds": 5464
+    },
+    {
+      "item": "G",
+      "page": 3,
+      "outcome": "Council unanimously approved G.1 through G.8 together.",
+      "timestampSeconds": 5691
+    },
+    {
+      "item": "G.1",
+      "page": 3,
+      "outcome": "Ratified on consent.",
+      "timestampSeconds": 5691
+    },
+    {
+      "item": "G.2",
+      "page": 3,
+      "outcome": "Approved on consent.",
+      "timestampSeconds": 5691
+    },
+    {
+      "item": "G.3",
+      "page": 3,
+      "outcome": "Council approved the funding agreement with Raul Naranjo on consent.",
+      "timestampSeconds": 5691
+    },
+    {
+      "item": "G.4",
+      "page": 3,
+      "outcome": "Council approved the funding agreement with Dave Corey on consent.",
+      "timestampSeconds": 5691
+    },
+    {
+      "item": "G.5",
+      "page": 3,
+      "outcome": "Council approved the program as presented on consent.",
+      "timestampSeconds": 5691
+    },
+    {
+      "item": "G.6",
+      "page": 4,
+      "outcome": "Council authorized the mayor to execute the agreement on consent.",
+      "timestampSeconds": 5691
+    },
+    {
+      "item": "G.7",
+      "page": 4,
+      "outcome": "Council adopted the ordinance on consent to allow WRCOG to calculate and collect fees directly.",
+      "timestampSeconds": 5691
+    },
+    {
+      "item": "G.8",
+      "page": 4,
+      "outcome": "Council adopted the resolution authorizing execution of the agreement on consent.",
+      "timestampSeconds": 5691
+    },
+    {
+      "item": "H",
+      "page": 4,
+      "outcome": "A new Youth Council session was expected to start soon.",
+      "timestampSeconds": 5710
+    },
+    {
+      "item": "I",
+      "page": 4
+    },
+    {
+      "item": "I.1",
+      "page": 5,
+      "outcome": "Council unanimously approved the first reading for a suspension of up to 18 months for existing nonresidential buildings in the defined district.",
+      "timestampSeconds": 5737
+    },
+    {
+      "item": "I.2",
+      "page": 5,
+      "outcome": "Council unanimously approved the first reading of amendments to Chapter 17.08.",
+      "timestampSeconds": 6079
+    },
+    {
+      "item": "I.3",
+      "page": 6,
+      "outcome": "Council continued the hearing to September 19, 2023.",
+      "timestampSeconds": 6329
+    },
+    {
+      "item": "J",
+      "page": 6
+    },
+    {
+      "item": "J.1",
+      "page": 6,
+      "outcome": "Council directed staff to make adjustments and return for a public hearing.",
+      "timestampSeconds": 6453
+    },
+    {
+      "item": "J.2",
+      "page": 6,
+      "outcome": "Council unanimously authorized establishment of the account in the combined J.2–J.6 vote.",
+      "timestampSeconds": 7405
+    },
+    {
+      "item": "J.3",
+      "page": 7,
+      "outcome": "Council unanimously authorized proceeding with the replacement agreement in the combined J.2–J.6 vote.",
+      "timestampSeconds": 7405
+    },
+    {
+      "item": "J.4",
+      "page": 7,
+      "outcome": "Council unanimously approved up to $113,000 annually for an initial five years in the combined J.2–J.6 vote.",
+      "timestampSeconds": 7405
+    },
+    {
+      "item": "J.5",
+      "page": 7,
+      "outcome": "Council unanimously approved up to $4,857,405 plus $971,481 in change-order authority in the combined J.2–J.6 vote.",
+      "timestampSeconds": 7405
+    },
+    {
+      "item": "J.6",
+      "page": 7,
+      "outcome": "Council unanimously approved the baseline agreement with the California Transportation Commission and Caltrans in the combined J.2–J.6 vote.",
+      "timestampSeconds": 7405
+    },
+    {
+      "item": "K",
+      "page": 7,
+      "timestampSeconds": 7434
+    },
+    {
+      "item": "L",
+      "page": 7,
+      "outcome": "The report noted 17 applications for downtown improvement programs.",
+      "timestampSeconds": 8103
+    },
+    {
+      "item": "M",
+      "page": 8,
+      "timestampSeconds": 8232
+    },
+    {
+      "item": "N",
+      "page": 8,
+      "outcome": "No report.",
+      "timestampSeconds": 8305
+    },
+    {
+      "item": "O",
+      "page": 8,
+      "outcome": "The City Attorney updated Council on current litigation.",
+      "timestampSeconds": 8313
+    },
+    {
+      "item": "P",
+      "page": 8,
+      "timestampSeconds": 8444
+    },
+    {
+      "item": "P.1",
+      "page": 8,
+      "outcome": "Council received and filed the report.",
+      "timestampSeconds": 8454
+    },
+    {
+      "item": "P.2",
+      "page": 8,
+      "timestampSeconds": 8564
+    },
+    {
+      "item": "P.3",
+      "page": 8,
+      "timestampSeconds": 8580
+    },
+    {
+      "item": "P.4",
+      "page": 8,
+      "timestampSeconds": 8612
+    },
+    {
+      "item": "P.5",
+      "page": 8,
+      "timestampSeconds": 8618
+    },
+    {
+      "item": "Q",
+      "page": 8,
+      "timestampSeconds": 8739
+    },
+    {
+      "item": "R",
+      "page": 8,
+      "timestampSeconds": 8900
+    },
+    {
+      "item": "S",
+      "page": 9,
+      "outcome": "The meeting adjourned at 7:34 p.m.",
+      "timestampSeconds": 9386
+    }
+  ],
+  "sourceCoverage": "The supplied packet contains seven agenda pages and 662 pages of supporting material. The linked ranges cover every page of the packet. Attachments embedded within a larger exhibit open with that exhibit. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2023-09-05-agenda.json"
+}

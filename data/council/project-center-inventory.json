@@ -158,6 +158,16 @@
       "entries": 14
     },
     {
+      "path": "data/council/2023-09-05-agenda.json",
+      "sha256": "60d63fc1de4db1eb7c9f4ecd54a046810b8f4bbc6460be0e42f7a877bfa8d026",
+      "entries": 48
+    },
+    {
+      "path": "data/council/2023-09-05-interactive-agenda.json",
+      "sha256": "5f4408ee82188c3ba70a5061b386405139560709da78bb93cacc77aa7c442e7b",
+      "entries": 48
+    },
+    {
       "path": "data/council/2024-02-06-agenda.json",
       "sha256": "7b3fc81001593c00e71cec21238a617677c71556a45a7c753229887bc6fd5cf4",
       "entries": 40
@@ -439,8 +449,8 @@
     },
     {
       "path": "data/council/recent-center-findings.json",
-      "sha256": "b885b5ee9231f76e37d1cc01fca5db35db3aea4c00a7c5cd87dbab744bf924e6",
-      "entries": 188
+      "sha256": "bf2b99db64ab29b712b67d607178d922a519fa27c365b74ebe08a80d5bbaf408",
+      "entries": 195
     },
     {
       "path": "data/center-recent-actions.json",
@@ -463,8 +473,8 @@
       "entries": 215
     }
   ],
-  "agendaMeetingCount": 61,
-  "agendaItemCount": 1520,
+  "agendaMeetingCount": 62,
+  "agendaItemCount": 1568,
   "minutesDocumentCount": 215,
   "entries": [
     {
@@ -7112,6 +7122,602 @@
       ],
       "url": "council-meeting-sources.html?year=2023",
       "textHash": "dafec9d632c5cf841dd2b0adaae0e10f046588e8daeb5cfdd0ba926750b23807"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "A",
+      "title": "Closed session call to order",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-a",
+      "textHash": "c914ea4c7f96d231e250b3c36bbb7a5b0948ebf3b2f056d894f48e7ee475cb3a"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "B",
+      "title": "Public comments on closed session",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-b",
+      "textHash": "318f575d1397a2be98383671e20587199bdda8027c56f87f45dd29d2504dcb94"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "B.1",
+      "title": "Real property negotiations at 514–516 N. California Avenue",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-b-1",
+      "textHash": "067faba04d3952af943769cf06e8e4f75c0c42437d7f70bc90b9796d1fd86973"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "B.2",
+      "title": "Real property negotiations at 105 W. Sixth Street",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [
+        "downtown-revitalization"
+      ],
+      "url": "briefings/2023-09-05-sources.html#item-b-2",
+      "textHash": "f18962c0b631a3299638bc0430da1c12fa004754da7cc86e76a5e2d058247fa0"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "B.3",
+      "title": "Existing litigation involving Urban Logic and Torcal",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-b-3",
+      "textHash": "fe11de6a265bc804aafe257418b96a95cfd35bc923c6a0c3b66b4b1ad644a0c8"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "B.4",
+      "title": "Anticipated litigation and late claim application",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-b-4",
+      "textHash": "c1c9a26bfc550adec503188ef34152dbe8167b7324464bb1b3a02ca76860eab4"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "B.5",
+      "title": "Potential initiation of litigation",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-b-5",
+      "textHash": "63eeaa60da48e10915b1d4557cd8b120cb28bffb83373a8720b48e6062c7ac03"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "C",
+      "title": "Adjournment to closed session",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-c",
+      "textHash": "829c3c52cbfb977bee897ca1e04d91012c13ffb2c2f469748981683c5cd5bd29"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "D",
+      "title": "Regular session call to order and closed-session report",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-d",
+      "textHash": "176943b44909b21a4fc49f004e7ed870ec843a0244cf8700a968c3049e904b04"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "E",
+      "title": "Announcements and recognition",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-e",
+      "textHash": "d92fcaf72b3882e69b4bf02e987234a5f67d02e341ec7248f7035f6184265d49"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "E.1",
+      "title": "Introduction of K-9 Mando",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-e-1",
+      "textHash": "709a2beb4fc13edb5cc35f87932272fe6ce104df89d12a79f73e219928f3d277"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "E.2",
+      "title": "Introduction of the City Public Information Officer",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-e-2",
+      "textHash": "ebf053cf0de200df8f60e6fd4825552b057906d5024e2619bf0e343558773909"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "F",
+      "title": "Public comment on matters outside the agenda",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-f",
+      "textHash": "90f151f4aa74250866ad7fa16bc576ff5cfebdf737e3e095130705ea8291d904"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "G",
+      "title": "Consent calendar",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-g",
+      "textHash": "8433ec4f26449def4a61448cc9fdff9286a0ff3f489177786820cf9fa71eccef"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "G.1",
+      "title": "Ratification of August warrants",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-g-1",
+      "textHash": "bdf3fa53101c8dc896b9047d933274feb373fb54319d89a60c500fa51a57a5e9"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "G.2",
+      "title": "Approval of August 15 minutes",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-g-2",
+      "textHash": "163e12da6989a7c5b73ce5bbad44dc3d4f57ef53c200c5d1bc8cf6de58f5ef6d"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "G.3",
+      "title": "Grease interceptor funding agreement for 704 E. Sixth Street",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-g-3",
+      "textHash": "39fd81031592b8fcdb6b0e712428e697f7d60ef4a77a2eb96792d9d2ef47d0cd"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "G.4",
+      "title": "Façade improvement funding agreement for 960 Beaumont Avenue",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-g-4",
+      "textHash": "0e3a671c843796e87ef540d7bf99cfc52d793e76ad10d36d056e19881b21198e"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "G.5",
+      "title": "Downtown fire sprinkler incentive program",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [
+        "downtown-revitalization"
+      ],
+      "url": "briefings/2023-09-05-sources.html#item-g-5",
+      "textHash": "b3482cfeb3700b8ec13b23df31deab3678ae08c6acc4a51eb25fbe53a9856bcc"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "G.6",
+      "title": "School district canine inspection services agreement",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [
+        "police"
+      ],
+      "url": "briefings/2023-09-05-sources.html#item-g-6",
+      "textHash": "c86638aea56df005c17c66da9500ec0d475a93db3cfed503bf1b30712c514867"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "G.7",
+      "title": "Second reading of the direct TUMF collection ordinance",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [
+        "wrcog-restitution"
+      ],
+      "url": "briefings/2023-09-05-sources.html#item-g-7",
+      "textHash": "fcb2b4ab75ab9fdcbf51fc42fa152e969fdc53f653f2b02e265c083aee29f198"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "G.8",
+      "title": "Federal Equitable Sharing Agreement",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-g-8",
+      "textHash": "89de49440ea360c69db71766fccdd01d6bf5790af97863ce341604f16a449663"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "H",
+      "title": "Youth Council report",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-h",
+      "textHash": "3a6d4b78e852c5cad7609cde3aaad492466b4860ab8e8484f51b8cfd8bdf0622"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "I",
+      "title": "Public hearings",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-i",
+      "textHash": "be9b2a78a601f513b14bf143452e4952add03413477e2fd2a2cb3521e5e97209"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "I.1",
+      "title": "Temporary downtown off-street parking suspension",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [
+        "downtown-revitalization"
+      ],
+      "url": "briefings/2023-09-05-sources.html#item-i-1",
+      "textHash": "b328bc45f51c9980120752021f5e46b8d6712d87d2d8f50f7716ddde5df2613e"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "I.2",
+      "title": "Nonconforming uses ordinance amendments",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-i-2",
+      "textHash": "652e70c202f0f1b6861f9680160fc0a916b5d414349f4708360582bd4c529be1"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "I.3",
+      "title": "Objective design standards",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-i-3",
+      "textHash": "d6d7ec32ffdba1fc707cc8ef70990f4e663d90dd0021a5763f95492409a2c0c6"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "J",
+      "title": "Action items",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-j",
+      "textHash": "d95d5c61eec631b8cc01db42f5d2a758d144de8a0b6c817ab4854bcdebe56c86"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "J.1",
+      "title": "Proposed signs and outdoor lighting amendments",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [
+        "land-policy"
+      ],
+      "url": "briefings/2023-09-05-sources.html#item-j-1",
+      "textHash": "faffa038ae69758d61621b37751f9462d6d1897aa5073cd7ef4bb171959be2d2"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "J.2",
+      "title": "California CLASS investment account",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [
+        "budget"
+      ],
+      "url": "briefings/2023-09-05-sources.html#item-j-2",
+      "textHash": "8b7491dc0ddcc5675bc2a4324dfba2c2c344db1d04d1e818a62e258d42a95314"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "J.3",
+      "title": "Transfer of bond trustee powers to Zions Bank",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-j-3",
+      "textHash": "55f7cdc34b78e4a0eb066d52217868b69c2fa25f46b39c9a865b540558bb06ef"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "J.4",
+      "title": "Renne Public Law Group lobbying and grant writing agreement",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [
+        "budget"
+      ],
+      "url": "briefings/2023-09-05-sources.html#item-j-4",
+      "textHash": "2a8f5dc947b83f23a8ace642b2f1c00fc39d620dd4cf38a40fbe0f8f5c797b2e"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "J.5",
+      "title": "Citywide street rehabilitation contract with Vance Corporation",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-j-5",
+      "textHash": "ac0fded445152bd2b7903c8ba050e19b062224b1dd936f73384b964b4fec82ac"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "J.6",
+      "title": "Potrero Interchange Phase II baseline agreement",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [
+        "potrero-interchange"
+      ],
+      "url": "briefings/2023-09-05-sources.html#item-j-6",
+      "textHash": "4fe696bb752f4386f77c65b32202db491256321140acddb0996bdea759aab4f5"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "K",
+      "title": "Legislative update",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-k",
+      "textHash": "0b65a719ecd2f8ea115b3bd97e0c721edcd10c147175e00ada57d4a0ef3138c6"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "L",
+      "title": "Economic development update",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [
+        "downtown-revitalization"
+      ],
+      "url": "briefings/2023-09-05-sources.html#item-l",
+      "textHash": "181ea90b8155a9b7bf18d4ae2eb853ba758f052dc0b9a5a1635b8f32b2883913"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "M",
+      "title": "City Treasurer report",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-m",
+      "textHash": "1d37c20ba3ef38246a6843d098e31d055c1e1fab30cf83c531e37aab38c00180"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "N",
+      "title": "City Clerk report",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-n",
+      "textHash": "840e8f4acd16a4205b8a50a0ee4f3e6dd76aefc4b858f20b084f8b0fdb756c85"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "O",
+      "title": "City Attorney report",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-o",
+      "textHash": "4bd708143fd5b0cd05d4e9bcd1817c0f5d307c99e794d9099cef5319c9c44b48"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "P",
+      "title": "City Manager report",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-p",
+      "textHash": "ab6a05fff05c28524a84555166f7a88cd716289effaf91c526e199b2367f3996"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "P.1",
+      "title": "New resident information",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-p-1",
+      "textHash": "18349f029579baec66d247571524f427f4ca13b3497577e7f4c0872f8c5683a0"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "P.2",
+      "title": "First-quarter 2023 sales tax",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-p-2",
+      "textHash": "62e0302574687473ea50291dc06e8d464c5fa524d98b34bce21953b832f63029"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "P.3",
+      "title": "Annual business meeting and voting delegate",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-p-3",
+      "textHash": "7b22bff0b5e89bb6553115ab82ae315988604fd8ba300414b5e5459ac342a845"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "P.4",
+      "title": "Park projects update",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-p-4",
+      "textHash": "f6aa1ee44b6b99a09c1db34c78ff652c08efe497e62ee62b67d70109bc8ec535"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "P.5",
+      "title": "First aid training memorandum",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-p-5",
+      "textHash": "855db0ba31b476bb6a52b3a1fb75e214322f7974085e794688cb39770fcacafb"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "Q",
+      "title": "Future agenda items",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-q",
+      "textHash": "1593457e7b4ed76d8614129f4a494dbcf9e528450e42d96b11cb20caa4636098"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "R",
+      "title": "Council reports",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-r",
+      "textHash": "c4fe7df687c47139a2e343acac880247194f867c218afff11fa81e8e60d3e804"
+    },
+    {
+      "date": "2023-09-05",
+      "item": "S",
+      "title": "Adjournment",
+      "inputs": [
+        "data/council/2023-09-05-agenda.json",
+        "data/council/2023-09-05-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2023-09-05-sources.html#item-s",
+      "textHash": "59d3da7c5842777e73de4a9c72cafcf86cf0f1d77b7688aed17980c85eb79d32"
     },
     {
       "date": "2023-11-21",

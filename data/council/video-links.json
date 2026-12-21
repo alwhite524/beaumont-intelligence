@@ -325,6 +325,14 @@
       "url": "https://www.youtube.com/watch?v=DS1F3-vEwsw",
       "title": "City of Beaumont - City Council Meeting (December 1, 2015)",
       "verificationStatus": "verified-youtube-metadata"
+    },
+    {
+      "date": "2023-09-05",
+      "url": "https://www.youtube.com/watch?v=em6_q9cWY1I",
+      "title": "CITY COUNCIL MEETING | September 5, 2023",
+      "durationSeconds": 9521,
+      "verificationStatus": "verified-youtube-title-and-official-minutes-date",
+      "transcriptStatus": "YouTube automatic captions collected and used for agenda timestamps"
     }
   ]
 }

@@ -1,0 +1,672 @@
+{
+  "date": "2023-09-05",
+  "meetingStatus": "held",
+  "agendaUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=1",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf",
+  "agendaPageCount": 7,
+  "packetPages": 669,
+  "items": [
+    {
+      "item": "A",
+      "section": "Closed Session",
+      "title": "Closed session call to order"
+    },
+    {
+      "item": "B",
+      "section": "Closed Session",
+      "title": "Public comments on closed session"
+    },
+    {
+      "item": "B.1",
+      "section": "Closed Session",
+      "title": "Real property negotiations at 514–516 N. California Avenue"
+    },
+    {
+      "item": "B.2",
+      "section": "Closed Session",
+      "title": "Real property negotiations at 105 W. Sixth Street"
+    },
+    {
+      "item": "B.3",
+      "section": "Closed Session",
+      "title": "Existing litigation involving Urban Logic and Torcal"
+    },
+    {
+      "item": "B.4",
+      "section": "Closed Session",
+      "title": "Anticipated litigation and late claim application"
+    },
+    {
+      "item": "B.5",
+      "section": "Closed Session",
+      "title": "Potential initiation of litigation"
+    },
+    {
+      "item": "C",
+      "section": "Closed Session",
+      "title": "Adjournment to closed session"
+    },
+    {
+      "item": "D",
+      "section": "Presentation",
+      "title": "Regular session call to order and closed-session report"
+    },
+    {
+      "item": "E",
+      "section": "Presentation",
+      "title": "Announcements and recognition"
+    },
+    {
+      "item": "E.1",
+      "section": "Presentation",
+      "title": "Introduction of K-9 Mando"
+    },
+    {
+      "item": "E.2",
+      "section": "Presentation",
+      "title": "Introduction of the City Public Information Officer"
+    },
+    {
+      "item": "F",
+      "section": "Presentation",
+      "title": "Public comment on matters outside the agenda"
+    },
+    {
+      "item": "G",
+      "section": "Consent",
+      "title": "Consent calendar"
+    },
+    {
+      "item": "G.1",
+      "section": "Consent",
+      "title": "Ratification of August warrants"
+    },
+    {
+      "item": "G.2",
+      "section": "Consent",
+      "title": "Approval of August 15 minutes"
+    },
+    {
+      "item": "G.3",
+      "section": "Consent",
+      "title": "Grease interceptor funding agreement for 704 E. Sixth Street"
+    },
+    {
+      "item": "G.4",
+      "section": "Consent",
+      "title": "Façade improvement funding agreement for 960 Beaumont Avenue"
+    },
+    {
+      "item": "G.5",
+      "section": "Consent",
+      "title": "Downtown fire sprinkler incentive program"
+    },
+    {
+      "item": "G.6",
+      "section": "Consent",
+      "title": "School district canine inspection services agreement"
+    },
+    {
+      "item": "G.7",
+      "section": "Consent",
+      "title": "Second reading of the direct TUMF collection ordinance"
+    },
+    {
+      "item": "G.8",
+      "section": "Consent",
+      "title": "Federal Equitable Sharing Agreement"
+    },
+    {
+      "item": "H",
+      "section": "Reports",
+      "title": "Youth Council report"
+    },
+    {
+      "item": "I",
+      "section": "Public Hearing",
+      "title": "Public hearings"
+    },
+    {
+      "item": "I.1",
+      "section": "Public Hearing",
+      "title": "Temporary downtown off-street parking suspension"
+    },
+    {
+      "item": "I.2",
+      "section": "Public Hearing",
+      "title": "Nonconforming uses ordinance amendments"
+    },
+    {
+      "item": "I.3",
+      "section": "Public Hearing",
+      "title": "Objective design standards"
+    },
+    {
+      "item": "J",
+      "section": "Action",
+      "title": "Action items"
+    },
+    {
+      "item": "J.1",
+      "section": "Action",
+      "title": "Proposed signs and outdoor lighting amendments"
+    },
+    {
+      "item": "J.2",
+      "section": "Action",
+      "title": "California CLASS investment account"
+    },
+    {
+      "item": "J.3",
+      "section": "Action",
+      "title": "Transfer of bond trustee powers to Zions Bank"
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "title": "Renne Public Law Group lobbying and grant writing agreement"
+    },
+    {
+      "item": "J.5",
+      "section": "Action",
+      "title": "Citywide street rehabilitation contract with Vance Corporation"
+    },
+    {
+      "item": "J.6",
+      "section": "Action",
+      "title": "Potrero Interchange Phase II baseline agreement"
+    },
+    {
+      "item": "K",
+      "section": "Reports",
+      "title": "Legislative update"
+    },
+    {
+      "item": "L",
+      "section": "Reports",
+      "title": "Economic development update"
+    },
+    {
+      "item": "M",
+      "section": "Reports",
+      "title": "City Treasurer report"
+    },
+    {
+      "item": "N",
+      "section": "Reports",
+      "title": "City Clerk report"
+    },
+    {
+      "item": "O",
+      "section": "Reports",
+      "title": "City Attorney report"
+    },
+    {
+      "item": "P",
+      "section": "Reports",
+      "title": "City Manager report"
+    },
+    {
+      "item": "P.1",
+      "section": "Reports",
+      "title": "New resident information"
+    },
+    {
+      "item": "P.2",
+      "section": "Reports",
+      "title": "First-quarter 2023 sales tax"
+    },
+    {
+      "item": "P.3",
+      "section": "Reports",
+      "title": "Annual business meeting and voting delegate"
+    },
+    {
+      "item": "P.4",
+      "section": "Reports",
+      "title": "Park projects update"
+    },
+    {
+      "item": "P.5",
+      "section": "Reports",
+      "title": "First aid training memorandum"
+    },
+    {
+      "item": "Q",
+      "section": "Reports",
+      "title": "Future agenda items"
+    },
+    {
+      "item": "R",
+      "section": "Reports",
+      "title": "Council reports"
+    },
+    {
+      "item": "S",
+      "section": "Reports",
+      "title": "Adjournment"
+    }
+  ],
+  "documents": [
+    {
+      "item": "G.1",
+      "section": "Consent",
+      "title": "Warrant registers",
+      "packet_page_start": 8,
+      "packet_page_end": 77,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=8"
+    },
+    {
+      "item": "G.2",
+      "section": "Consent",
+      "title": "August 15, 2023 Council minutes",
+      "packet_page_start": 78,
+      "packet_page_end": 85,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=78"
+    },
+    {
+      "item": "G.3",
+      "section": "Consent",
+      "title": "Staff report · Grease interceptor funding agreement for 704 E. Sixth Street",
+      "packet_page_start": 86,
+      "packet_page_end": 87,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=86"
+    },
+    {
+      "item": "G.3",
+      "section": "Consent",
+      "title": "Grease interceptor funding agreement",
+      "packet_page_start": 88,
+      "packet_page_end": 93,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=88"
+    },
+    {
+      "item": "G.4",
+      "section": "Consent",
+      "title": "Staff report · Façade improvement funding agreement for 960 Beaumont Avenue",
+      "packet_page_start": 94,
+      "packet_page_end": 96,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=94"
+    },
+    {
+      "item": "G.4",
+      "section": "Consent",
+      "title": "Façade funding agreement",
+      "packet_page_start": 97,
+      "packet_page_end": 103,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=97"
+    },
+    {
+      "item": "G.4",
+      "section": "Consent",
+      "title": "Project scope and exhibits",
+      "packet_page_start": 104,
+      "packet_page_end": 114,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=104"
+    },
+    {
+      "item": "G.5",
+      "section": "Consent",
+      "title": "Staff report · Downtown fire sprinkler incentive program",
+      "packet_page_start": 115,
+      "packet_page_end": 116,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=115"
+    },
+    {
+      "item": "G.5",
+      "section": "Consent",
+      "title": "Draft fire sprinkler incentive program",
+      "packet_page_start": 117,
+      "packet_page_end": 117,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=117"
+    },
+    {
+      "item": "G.6",
+      "section": "Consent",
+      "title": "Staff report · School district canine inspection services agreement",
+      "packet_page_start": 118,
+      "packet_page_end": 119,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=118"
+    },
+    {
+      "item": "G.6",
+      "section": "Consent",
+      "title": "Canine inspection services agreement and school calendar",
+      "packet_page_start": 120,
+      "packet_page_end": 126,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=120"
+    },
+    {
+      "item": "G.7",
+      "section": "Consent",
+      "title": "Staff report · Second reading of the direct TUMF collection ordinance",
+      "packet_page_start": 127,
+      "packet_page_end": 128,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=127"
+    },
+    {
+      "item": "G.7",
+      "section": "Consent",
+      "title": "Proposed TUMF ordinance",
+      "packet_page_start": 129,
+      "packet_page_end": 139,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=129"
+    },
+    {
+      "item": "G.7",
+      "section": "Consent",
+      "title": "Public notice",
+      "packet_page_start": 140,
+      "packet_page_end": 141,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=140"
+    },
+    {
+      "item": "G.8",
+      "section": "Consent",
+      "title": "Staff report · Federal Equitable Sharing Agreement",
+      "packet_page_start": 142,
+      "packet_page_end": 143,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=142"
+    },
+    {
+      "item": "G.8",
+      "section": "Consent",
+      "title": "Proposed resolution",
+      "packet_page_start": 144,
+      "packet_page_end": 144,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=144"
+    },
+    {
+      "item": "G.8",
+      "section": "Consent",
+      "title": "Equitable sharing agreement and certification",
+      "packet_page_start": 145,
+      "packet_page_end": 149,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=145"
+    },
+    {
+      "item": "I.1",
+      "section": "Public Hearing",
+      "title": "Staff report · Temporary downtown off-street parking suspension",
+      "packet_page_start": 150,
+      "packet_page_end": 153,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=150"
+    },
+    {
+      "item": "I.1",
+      "section": "Public Hearing",
+      "title": "Draft parking ordinance",
+      "packet_page_start": 154,
+      "packet_page_end": 156,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=154"
+    },
+    {
+      "item": "I.1",
+      "section": "Public Hearing",
+      "title": "Downtown Districts map",
+      "packet_page_start": 157,
+      "packet_page_end": 157,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=157"
+    },
+    {
+      "item": "I.1",
+      "section": "Public Hearing",
+      "title": "Public notice",
+      "packet_page_start": 158,
+      "packet_page_end": 158,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=158"
+    },
+    {
+      "item": "I.2",
+      "section": "Public Hearing",
+      "title": "Staff report · Nonconforming uses ordinance amendments",
+      "packet_page_start": 159,
+      "packet_page_end": 162,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=159"
+    },
+    {
+      "item": "I.2",
+      "section": "Public Hearing",
+      "title": "Draft nonconforming uses ordinance",
+      "packet_page_start": 163,
+      "packet_page_end": 164,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=163"
+    },
+    {
+      "item": "I.2",
+      "section": "Public Hearing",
+      "title": "Redlined Chapter 17.08",
+      "packet_page_start": 165,
+      "packet_page_end": 167,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=165"
+    },
+    {
+      "item": "I.2",
+      "section": "Public Hearing",
+      "title": "Proof of publication",
+      "packet_page_start": 168,
+      "packet_page_end": 168,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=168"
+    },
+    {
+      "item": "I.3",
+      "section": "Public Hearing",
+      "title": "Staff report · Objective design standards",
+      "packet_page_start": 169,
+      "packet_page_end": 169,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=169"
+    },
+    {
+      "item": "J.1",
+      "section": "Action",
+      "title": "Staff report · Proposed signs and outdoor lighting amendments",
+      "packet_page_start": 170,
+      "packet_page_end": 171,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=170"
+    },
+    {
+      "item": "J.1",
+      "section": "Action",
+      "title": "Proposed sign code",
+      "packet_page_start": 172,
+      "packet_page_end": 197,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=172"
+    },
+    {
+      "item": "J.1",
+      "section": "Action",
+      "title": "Redlined sign code",
+      "packet_page_start": 198,
+      "packet_page_end": 240,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=198"
+    },
+    {
+      "item": "J.1",
+      "section": "Action",
+      "title": "Proposed outdoor lighting changes",
+      "packet_page_start": 241,
+      "packet_page_end": 255,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=241"
+    },
+    {
+      "item": "J.2",
+      "section": "Action",
+      "title": "Staff report · California CLASS investment account",
+      "packet_page_start": 256,
+      "packet_page_end": 257,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=256"
+    },
+    {
+      "item": "J.2",
+      "section": "Action",
+      "title": "California CLASS registration packet",
+      "packet_page_start": 258,
+      "packet_page_end": 266,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=258"
+    },
+    {
+      "item": "J.3",
+      "section": "Action",
+      "title": "Staff report · Transfer of bond trustee powers to Zions Bank",
+      "packet_page_start": 267,
+      "packet_page_end": 268,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=267"
+    },
+    {
+      "item": "J.3",
+      "section": "Action",
+      "title": "Bond trustee services request for proposals",
+      "packet_page_start": 269,
+      "packet_page_end": 275,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=269"
+    },
+    {
+      "item": "J.3",
+      "section": "Action",
+      "title": "Zions Bank proposal",
+      "packet_page_start": 276,
+      "packet_page_end": 299,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=276"
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "title": "Staff report · Renne Public Law Group lobbying and grant writing agreement",
+      "packet_page_start": 300,
+      "packet_page_end": 301,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=300"
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "title": "State lobbying request for proposals",
+      "packet_page_start": 302,
+      "packet_page_end": 309,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=302"
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "title": "Scope of work",
+      "packet_page_start": 310,
+      "packet_page_end": 312,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=310"
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "title": "Professional services agreement",
+      "packet_page_start": 313,
+      "packet_page_end": 323,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=313"
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "title": "Renne Public Law Group proposal and exhibits",
+      "packet_page_start": 324,
+      "packet_page_end": 346,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=324"
+    },
+    {
+      "item": "J.4",
+      "section": "Action",
+      "title": "Conflict of interest statement",
+      "packet_page_start": 347,
+      "packet_page_end": 347,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=347"
+    },
+    {
+      "item": "J.5",
+      "section": "Action",
+      "title": "Staff report · Citywide street rehabilitation contract with Vance Corporation",
+      "packet_page_start": 348,
+      "packet_page_end": 350,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=348"
+    },
+    {
+      "item": "J.5",
+      "section": "Action",
+      "title": "Street maps, specifications and plans",
+      "packet_page_start": 351,
+      "packet_page_end": 389,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=351"
+    },
+    {
+      "item": "J.5",
+      "section": "Action",
+      "title": "Vance Corporation public works agreement",
+      "packet_page_start": 390,
+      "packet_page_end": 406,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=390"
+    },
+    {
+      "item": "J.6",
+      "section": "Action",
+      "title": "Staff report and September 2023 funding snapshot",
+      "packet_page_start": 407,
+      "packet_page_end": 409,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=407"
+    },
+    {
+      "item": "J.6",
+      "section": "Action",
+      "title": "Phase II baseline agreement and exhibits",
+      "packet_page_start": 410,
+      "packet_page_end": 653,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=410"
+    },
+    {
+      "item": "J.6",
+      "section": "Action",
+      "title": "Trade Corridor Enhancement Program project materials",
+      "packet_page_start": 654,
+      "packet_page_end": 661,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=654"
+    },
+    {
+      "item": "J.6",
+      "section": "Action",
+      "title": "2022 TCEP Program of Projects",
+      "packet_page_start": 662,
+      "packet_page_end": 662,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=662"
+    },
+    {
+      "item": "M",
+      "section": "Reports",
+      "title": "Treasurer’s receipts, disbursements and fund balances",
+      "packet_page_start": 663,
+      "packet_page_end": 664,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=663"
+    },
+    {
+      "item": "P.1",
+      "section": "Reports",
+      "title": "New resident information staff report",
+      "packet_page_start": 665,
+      "packet_page_end": 665,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=665"
+    },
+    {
+      "item": "P.2",
+      "section": "Reports",
+      "title": "First-quarter 2023 sales tax report",
+      "packet_page_start": 666,
+      "packet_page_end": 667,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=666"
+    },
+    {
+      "item": "P.4",
+      "section": "Reports",
+      "title": "Park projects status report",
+      "packet_page_start": 668,
+      "packet_page_end": 669,
+      "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf#page=668"
+    }
+  ],
+  "audit": {
+    "archiveComplete": true,
+    "sourceCoverage": "The supplied packet contains seven agenda pages and 662 pages of supporting material. The linked ranges cover every page of the packet. Attachments embedded within a larger exhibit open with that exhibit."
+  }
+}

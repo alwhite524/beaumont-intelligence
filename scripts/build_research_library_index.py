@@ -89,12 +89,14 @@ historical = json.loads((ROOT / 'data/council/2015-11-03.json').read_text(encodi
 for agenda_path in sorted((ROOT / 'data/council').glob('*-agenda.json')):
     agenda = json.loads(agenda_path.read_text(encoding='utf-8'))
     for doc in agenda.get('documents', []):
-        url = doc.get('archiveUrl') or doc['officialUrl']
+        official_url = doc.get('officialUrl')
+        url = doc.get('archiveUrl') or official_url
+        source = {'officialUrl': official_url} if official_url else {}
         existing = next((record for record in records if record['url'] == url), None)
         if existing:
-            existing.update(title=doc['title'], item=doc['item'], body=doc['title'] + ' ' + doc.get('itemTitle', ''), officialUrl=doc['officialUrl'])
+            existing.update(title=doc['title'], item=doc['item'], body=doc['title'] + ' ' + doc.get('itemTitle', ''), **source)
             continue
-        records.append({'title': doc['title'], 'url': url, 'officialUrl': doc['officialUrl'],
+        records.append({'title': doc['title'], 'url': url, **source,
                         'date': agenda['date'], 'item': doc['item'],
                         'topic': topic_for(doc['title']), 'type': 'Official City document',
                         'body': doc['title']})
@@ -106,10 +108,12 @@ for date in ['2025-03-18', '2024-04-02', '2024-06-04']:
     agenda = json.loads(source.read_text(encoding='utf-8'))
     for item in agenda['items']:
         anchor = 'item-' + item['item'].lower().replace('.', '-')
+        outcome = item.get('outcome')
+        body = item['title'] + (' Official minutes record: ' + outcome if outcome else '')
         records.append({'title': item['title'], 'url': f'../briefings/{date}-sources.html#{anchor}',
                         'date': date, 'item': item['item'], 'topic': topic_for(item['title']),
                         'type': 'Agenda item', 'videoUrl': agenda['videoUrl'],
-                        'body': item['title'] + ' Official minutes record: ' + item['outcome']})
+                        'body': body})
 
 quarter_review = load_reviews()
 for date in ['2025-03-04', '2025-04-01', '2025-04-15', '2024-10-01', '2024-10-15', '2024-11-19', '2024-12-03', '2024-12-17']:
