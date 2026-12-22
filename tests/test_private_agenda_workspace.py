@@ -37,25 +37,25 @@ class WorkspaceTests(unittest.TestCase):
         out=io.BytesIO();writer.write(out);return out.getvalue()
 
     def test_user_created_meeting_upload_validation_dedup_and_review_reset(self):
-        self.store.create_meeting('2026-11-17','Council meeting')
-        self.assertIn('2026-11-17',self.store.dates())
-        self.assertEqual(self.store.meeting('2026-11-17')['items'][0]['item'],'MEETING')
-        self.store.add_item('2026-11-17','J.1','Example budget decision','Action')
+        self.store.create_meeting('2098-11-17','Council meeting')
+        self.assertIn('2098-11-17',self.store.dates())
+        self.assertEqual(self.store.meeting('2098-11-17')['items'][0]['item'],'MEETING')
+        self.store.add_item('2098-11-17','J.1','Example budget decision','Action')
         review=dict(self.review(),status='ready')
-        self.store.save('2026-11-17','J.1',review)
-        result=self.store.upload('2026-11-17','J.1','../../example.pdf','Staff report',self.pdf())
+        self.store.save('2098-11-17','J.1',review)
+        result=self.store.upload('2098-11-17','J.1','../../example.pdf','Staff report',self.pdf())
         self.assertFalse(result['duplicate']);self.assertEqual(result['document']['filename'],'example.pdf')
         self.assertTrue(self.store.document_path(result['document']).is_relative_to(Path(self.temp.name)))
-        self.assertTrue(self.store.upload('2026-11-17','J.1','example.pdf','Staff report',self.pdf())['duplicate'])
-        meeting=self.store.meeting('2026-11-17')
+        self.assertTrue(self.store.upload('2098-11-17','J.1','example.pdf','Staff report',self.pdf())['duplicate'])
+        meeting=self.store.meeting('2098-11-17')
         self.assertEqual(len(next(i for i in meeting['items'] if i['item']=='J.1')['documents']),1)
-        saved=self.store.read('2026-11-17')['items']['J.1']
+        saved=self.store.read('2098-11-17')['items']['J.1']
         self.assertEqual(saved['status'],'in-progress');self.assertEqual(saved['version'],2)
-        self.assertIsNone(self.store.save('2026-11-17','J.1',dict(review,version=1)))
+        self.assertIsNone(self.store.save('2098-11-17','J.1',dict(review,version=1)))
         for payload in [b'<html>not a PDF</html>',b'%PDF-fake']:
-            with self.assertRaises(ValueError):self.store.upload('2026-11-17','J.1','bad.pdf','Bad',payload)
+            with self.assertRaises(ValueError):self.store.upload('2098-11-17','J.1','bad.pdf','Bad',payload)
         with self.assertRaises(ValueError):self.store.create_meeting('2026-02-31','Bad date')
-        with self.assertRaises(ValueError):self.store.add_item('2026-11-17','../../bad','Bad','Action')
+        with self.assertRaises(ValueError):self.store.add_item('2098-11-17','../../bad','Bad','Action')
 
     def test_sources_flags_and_outcomes_are_separate_from_private_status(self):
         meeting=module.load_meeting(ROOT,'2026-10-20')
@@ -105,9 +105,9 @@ class WorkspaceTests(unittest.TestCase):
             cookie=response.headers['Set-Cookie'].split(';')[0]
             self.assertIn('HttpOnly',response.headers['Set-Cookie'])
             self.assertTrue(json.load(call('/api/meetings',cookie=cookie))['meetings'])
-            self.assertEqual(call('/api/create-meeting',{'date':'2026-11-17','title':'New private meeting'},cookie=cookie).status,200)
-            self.assertEqual(call('/api/add-item',{'date':'2026-11-17','item':'J.1','title':'New item','section':'Action'},cookie=cookie).status,200)
-            upload_url='/api/upload?date=2026-11-17&item=J.1&filename=report.pdf&title=Report'
+            self.assertEqual(call('/api/create-meeting',{'date':'2098-11-17','title':'New private meeting'},cookie=cookie).status,200)
+            self.assertEqual(call('/api/add-item',{'date':'2098-11-17','item':'J.1','title':'New item','section':'Action'},cookie=cookie).status,200)
+            upload_url='/api/upload?date=2098-11-17&item=J.1&filename=report.pdf&title=Report'
             self.assertEqual(call('/api/create-meeting',{'date':'2026-12-01','title':'Unauthorized'}).status,401)
             upload_request=Request(base+upload_url,data=self.pdf(),headers={'Cookie':cookie,'Origin':base,'Content-Type':'application/pdf'})
             uploaded=json.load(opener.open(upload_request))['document']

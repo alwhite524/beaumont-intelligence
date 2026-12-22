@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3830,
-  "total_bytes": 47213476979,
+  "document_count": 3831,
+  "total_bytes": 47368256657,
   "documents": [
     {
       "path": "official-documents/2008-01-15/council-minutes.pdf",
@@ -22527,6 +22527,12 @@
       "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2017-05-16/2017-05-16-city-council-agenda-package.pdf",
       "bytes": 1341489137,
       "sha256": "11b37c2fe766391cc7586dfe84b6e960050c97cb3e7f9844bfc7380dd449545c"
+    },
+    {
+      "path": "records/agenda-packets/2017-09-19/2017-09-19-city-council-agenda-package.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2017-09-19/2017-09-19-city-council-agenda-package.pdf",
+      "bytes": 154779678,
+      "sha256": "b8b398ea818900a96510d15827bcf67e188420d9e5687daad3aaee392d65b86d"
     },
     {
       "path": "records/agenda-packets/2021/2021-06-01_City-Council_Agenda-Packet.pdf",

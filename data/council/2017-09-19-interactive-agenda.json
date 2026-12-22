@@ -1,0 +1,174 @@
+{
+  "date": "2017-09-19",
+  "label": "September 19, 2017",
+  "videoUrl": "https://www.youtube.com/watch?v=7s8tVWxa86M",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2017-09-19/2017-09-19-city-council-agenda-package.pdf",
+  "packetPages": 248,
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2017/2017-council-minutes.pdf",
+  "minutesFirstPage": 135,
+  "showMinutesLinks": false,
+  "transcriptStatus": "Automatic English captions; wording and timestamps require verification against the recording.",
+  "items": [
+    {
+      "item": "1",
+      "section": "Financing Authority",
+      "title": "Independent consultant for SEC settlement",
+      "packet_page_start": 7,
+      "packet_page_end": 8,
+      "outcome": "Council pulled the item and directed staff to conduct an RFP and return with results.",
+      "limit": "Consensus; no contract award.",
+      "timestampSeconds": 342
+    },
+    {
+      "item": "2",
+      "section": "Consent",
+      "title": "September 14 warrant ratification",
+      "packet_page_start": 9,
+      "packet_page_end": 15,
+      "outcome": "Approved with items 3 and 4.",
+      "limit": "4–0.",
+      "timestampSeconds": 1492
+    },
+    {
+      "item": "3",
+      "section": "Consent",
+      "title": "August 15 minutes",
+      "packet_page_start": 17,
+      "packet_page_end": 25,
+      "outcome": "Approved with items 2 and 4.",
+      "limit": "4–0.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "4",
+      "section": "Consent",
+      "title": "September 5 minutes",
+      "packet_page_start": 27,
+      "packet_page_end": 34,
+      "outcome": "Approved with items 2 and 3.",
+      "limit": "4–0.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "5",
+      "section": "Consent",
+      "title": "Unmanned aerial system proposal",
+      "packet_page_start": 35,
+      "packet_page_end": 39,
+      "outcome": "Council approved the UAS program and equipment purchase up to $15,000 from the supplemental law-enforcement account.",
+      "limit": "4–0; authorization is not proof of delivery or operation.",
+      "timestampSeconds": 1509
+    },
+    {
+      "item": "6",
+      "section": "Consent",
+      "title": "School resource officer agreement",
+      "packet_page_start": 41,
+      "packet_page_end": 56,
+      "outcome": "A motion authorized the FY 2017–2020 school resource officer agreement and one officer above authorized positions. Martinez recused himself.",
+      "limit": "Minutes do not state the motion result or vote total; actual hiring requires separate evidence.",
+      "timestampSeconds": 2326
+    },
+    {
+      "item": "7",
+      "section": "Consent",
+      "title": "Transit system FY 2015–16 audit",
+      "packet_page_start": 57,
+      "packet_page_end": 93,
+      "outcome": "The item was pulled for discussion; the minutes record public comments.",
+      "limit": "The supplied minutes do not state an outcome.",
+      "timestampSeconds": 2470
+    },
+    {
+      "item": "8",
+      "section": "Consent",
+      "title": "July 2017 preliminary financial report",
+      "packet_page_start": 95,
+      "packet_page_end": 99,
+      "outcome": "The report was listed on the consent calendar.",
+      "limit": "The printed motion lists items 2–4 and the minutes do not state a separate action for item 8.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "9",
+      "section": "Action",
+      "title": "Billboard ordinance and digital displays",
+      "packet_page_start": 101,
+      "packet_page_end": 102,
+      "outcome": "Council directed staff by consensus to develop further information and send the proposal to the Planning Commission before returning to Council.",
+      "limit": "Direction, not ordinance adoption.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "10",
+      "section": "Action",
+      "title": "Parking citation processing solicitation",
+      "packet_page_start": 103,
+      "packet_page_end": 126,
+      "outcome": "Council authorized a request for proposals for parking and administrative citation processing.",
+      "limit": "4–0; solicitation authority is not a contract award.",
+      "timestampSeconds": 4799
+    },
+    {
+      "item": "11",
+      "section": "Action",
+      "title": "Stormwater and urban runoff ordinance",
+      "packet_page_start": 127,
+      "packet_page_end": 149,
+      "outcome": "Council approved the first reading of amendments to Municipal Code section 13.24.",
+      "limit": "4–0; first reading is not final adoption.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "12",
+      "section": "Action",
+      "title": "Pennsylvania interchange and widening design",
+      "packet_page_start": 151,
+      "packet_page_end": 176,
+      "outcome": "Council approved Kimley-Horn design agreements up to $667,037 for the interchange and $279,889 for the widening project.",
+      "limit": "4–0; these are separate project authorizations, not grade-separation expenditures.",
+      "timestampSeconds": 5497
+    },
+    {
+      "item": "13",
+      "section": "Action",
+      "title": "Pennsylvania environmental and right-of-way solicitation",
+      "packet_page_start": 177,
+      "packet_page_end": 218,
+      "outcome": "Council authorized an RFQ/RFP for environmental and right-of-way services for Pennsylvania Avenue improvement projects and future transportation projects.",
+      "limit": "4–0; the shared scope does not establish a grade-separation-only cost.",
+      "timestampSeconds": 6072
+    },
+    {
+      "item": "14",
+      "section": "Action",
+      "title": "Highland Springs storm drain agreement",
+      "packet_page_start": 219,
+      "packet_page_end": 226,
+      "outcome": "Council approved a cooperative agreement with Loma Linda University and the Sun Lakes HOA. White recused himself.",
+      "limit": "3–0; execution and construction require separate evidence.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "15",
+      "section": "Action",
+      "title": "Blue Ribbon advisory committee recruitment",
+      "packet_page_start": 227,
+      "packet_page_end": 229,
+      "outcome": "Council directed recruitment for an ad hoc citizens advisory committee by consensus.",
+      "limit": "Recruitment direction, not appointments.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "16",
+      "section": "Action",
+      "title": "August City Attorney invoices",
+      "packet_page_start": 231,
+      "packet_page_end": 248,
+      "outcome": "Council approved $49,698.32 in invoices.",
+      "limit": "4–0; approval does not establish payment.",
+      "timestampSeconds": null
+    }
+  ],
+  "sourceCoverage": "The agenda lists 16 regular-session items with page ranges; packet attachment boundaries have not been individually audited. Minutes are in the 2017 compilation, pages 135–141."
+}

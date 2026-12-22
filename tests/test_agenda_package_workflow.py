@@ -34,7 +34,7 @@ class PackageTests(unittest.TestCase):
     def setUp(self):
         self.base=ROOT/'tmp/package-tests';self.base.mkdir(parents=True,exist_ok=True)
         self.temp=tempfile.TemporaryDirectory(dir=self.base)
-        self.store=Store(ROOT,Path(self.temp.name)/'reviews');self.flow=self.store.packages;self.date='2026-12-01'
+        self.store=Store(ROOT,Path(self.temp.name)/'reviews');self.flow=self.store.packages;self.date='2098-12-01'
     def tearDown(self):
         self.assertTrue(Path(self.temp.name).resolve().is_relative_to(self.base.resolve()));self.temp.cleanup()
     def intake(self,data,label='Draft'):

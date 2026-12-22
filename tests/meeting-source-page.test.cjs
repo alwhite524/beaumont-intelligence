@@ -10,6 +10,7 @@ const version = crypto.createHash('sha256').update(catalog.toString().replace(/\
 assert.ok(page.includes(`council-meeting-sources.js?v=${version}`), 'Page must request the current catalog version');
 
 const elements = Object.fromEntries(['#meeting-source-list', '#meeting-source-count', '#minutes-compilations'].map(id => [id, {}]));
+elements['#meeting-year-picker'] = {add() {}, addEventListener() {}};
 const linkedCard = { open: false, scrolled: false, scrollIntoView() { this.scrolled = true; } };
 elements['#meeting-source-list'].contains = node => node === linkedCard;
 const context = vm.createContext({
@@ -20,7 +21,7 @@ const context = vm.createContext({
   },
   location: { hash: '#meeting-2025-08-26' },
   requestAnimationFrame: callback => callback(),
-  Intl,
+  Intl, Option: function(text, value) { this.text = text; this.value = value; },
 });
 vm.runInContext(catalog.toString(), context);
 for (const script of page.matchAll(/<script>([\s\S]*?)<\/script>/g)) vm.runInContext(script[1], context);

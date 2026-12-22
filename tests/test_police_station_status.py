@@ -34,8 +34,12 @@ class StationStatusTests(unittest.TestCase):
     def test_rebuild_is_idempotent(self):
         paths = [ROOT / 'docs' / f'{page}.html' for page in station.PAGES]
         before = [p.read_bytes() for p in paths]
-        station.main()
-        self.assertEqual(before, [p.read_bytes() for p in paths])
+        try:
+            station.main()
+            self.assertEqual(before, [p.read_bytes() for p in paths])
+        finally:
+            for path, content in zip(paths, before):
+                path.write_bytes(content)
 
 
 if __name__ == '__main__':

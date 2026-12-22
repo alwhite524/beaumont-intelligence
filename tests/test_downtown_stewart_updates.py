@@ -61,9 +61,14 @@ class RecentCenterUpdatesTests(unittest.TestCase):
         paths += [ROOT / p for p in ['data/center-recent-actions.json', 'docs/search-index.js',
                                     'docs/data.js', 'data/stewart-park/source-catalog.json',
                                     'data/stewart-park/source-catalog.csv']]
-        before = [hashlib.sha256(p.read_bytes()).hexdigest() for p in paths]
-        updates.main()
-        self.assertEqual(before, [hashlib.sha256(p.read_bytes()).hexdigest() for p in paths])
+        original = [p.read_bytes() for p in paths]
+        before = [hashlib.sha256(content).hexdigest() for content in original]
+        try:
+            updates.main()
+            self.assertEqual(before, [hashlib.sha256(p.read_bytes()).hexdigest() for p in paths])
+        finally:
+            for path, content in zip(paths, original):
+                path.write_bytes(content)
         prefix = 'window.BI_SEARCH_INDEX = '
         raw = (ROOT / 'docs/search-index.js').read_text(encoding='utf-8')
         entries = json.loads(raw[len(prefix):].strip().removesuffix(';'))
