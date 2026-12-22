@@ -24,23 +24,34 @@ class Element {
 function setup(fail = false) {
   let destroyed = 0;
   const requested = [];
+  const sources = [];
   const lib = {
     GlobalWorkerOptions: {},
-    getDocument: () => ({ destroy: async () => { destroyed++; }, promise: fail ? Promise.reject(new Error('blocked host')) : Promise.resolve({
+    getDocument(options) {
+      sources.push(options);
+      return { destroy: async () => { destroyed++; }, promise: fail ? Promise.reject(new Error('blocked host')) : Promise.resolve({
       numPages: 1000,
       getPage: async number => {
         requested.push(number);
         return { getViewport: ({ scale }) => ({ width: 600 * scale, height: 800 * scale }), render: () => ({ promise: Promise.resolve(), cancel() {} }), cleanup() {} };
       }
-    }) })
+      }) };
+    },
   };
   const source = fs.readFileSync('docs/documents/pdf-reader.js', 'utf8').replace(/import\('https:[^']+'\)/, 'Promise.resolve(mockLibrary)');
   const document = { body: new Element('body'), createElement: tag => new Element(tag), addEventListener() {}, removeEventListener() {} };
   class IntersectionObserver { observe() {} disconnect() {} }
   const context = { IntersectionObserver, window: { devicePixelRatio: 3 }, document, mockLibrary: lib, console: { error() {} } };
   vm.runInNewContext(source, context);
-  return { reader: context.window.BIPdfReader, container: new Element('div'), requested, document, destroyed: () => destroyed };
+  return { reader: context.window.BIPdfReader, container: new Element('div'), requested, sources, document, destroyed: () => destroyed };
 }
+test('annual minutes render the requested page with on-demand byte ranges', async () => {
+  const { reader, container, requested, sources } = setup();
+  await reader.open(container, 'https://documents.beaumontintelligence.com/official-documents/2015/2015-council-minutes.pdf', '2015 minutes', { startPage: 187 });
+  assert.equal(sources[0].disableStream, true);
+  assert.equal(sources[0].disableAutoFetch, true);
+  assert.deepEqual(requested, [187]);
+});
 test('creates continuous page slots within the requested policy range', async () => {
   const { reader, container, requested } = setup();
   await reader.open(container, '/policy.pdf', 'Policy', { startPage: 400, endPage: 410 });

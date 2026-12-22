@@ -63,8 +63,8 @@
         .catch(error => { library = null; throw error; });
       const lib = await library;
       if (session.closed) return;
-      const packet = archived && /\/records\/agenda-packets\//i.test(url);
-      session.task = lib.getDocument({ url, disableStream: packet, disableAutoFetch: packet });
+      const useRanges = archived && /\/records\/agenda-packets\/|\/official-documents\/\d{4}\/\d{4}-council-minutes\.pdf(?:[?#]|$)/i.test(url);
+      session.task = lib.getDocument({ url, disableStream: useRanges, disableAutoFetch: useRanges });
       const pdf = await session.task.promise;
       if (session.closed) return;
       const first = Math.max(1, Math.min(options.startPage || 1, pdf.numPages));
