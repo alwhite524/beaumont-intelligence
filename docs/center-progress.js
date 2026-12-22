@@ -45,10 +45,10 @@
     },
     budget: {
       points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 10 },
-      evidenceUpdate: 'The June 16 meeting record documents unanimous adoption of the FY 2026–27 operating budget and five-year CIP. The center also includes an FY 2025–26 audit briefing. <a class="text-link" href="budget-evidence.html#src-0024">Review adoption</a> and <a class="text-link" href="budget-audits.html">the audit</a>.',
+      evidenceUpdate: 'The June 16 meeting record documents unanimous adoption of the FY 2026–27 operating budget and five-year CIP; the <a class="text-link" href="briefings/2026-06-16-sources.html">agenda archive</a> indexes the staff report, proposed resolutions, fund schedules and CIP. The September agenda archive indexes the final FY 2026–27 budget book and Budget in Brief, and the City publishes a digital budget book. The center also includes an FY 2025–26 audit briefing. <a class="text-link" href="budget-evidence.html#src-0024">Review adoption</a> and <a class="text-link" href="budget-audits.html">the audit</a>.',
       tasks: [
         'Connect adopted budgets and amendments to actual spending and audited results by fund.',
-        'Obtain the FY 2026–27 adopted budget book, staff report, and resolutions, and reconcile them with workshop changes.',
+        'Reconcile the published FY 2026–27 budget book and archived agenda schedules with workshop changes; obtain executed adoption records.',
         'Expand prior-year budget, debt, and project-accounting comparisons.'
       ]
     },
