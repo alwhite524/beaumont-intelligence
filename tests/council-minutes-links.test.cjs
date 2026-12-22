@@ -38,4 +38,24 @@ assert.match(get('2021-05-18').minutes, /2021-05-18\/council-minutes\.pdf$/);
 assert.match(get('2026-08-04').minutes, /g-2-cc-minutes-08-04-2026\.pdf$/);
 assert.ok(!get('2026-08-04').documents?.some(d => /minutes|Word original/i.test(d.title)));
 assert.ok(records.every(record => !record.minutes || !(record.documents || []).some(d => /Regular Council minutes|Word original/i.test(d.title))));
+const element = () => ({ children: [], append(...children) { this.children.push(...children); } });
+const compilationList = element();
+const meetingList = element();
+const archivePage = fs.readFileSync('docs/council-minutes.html', 'utf8');
+Object.assign(context, {
+  URL, URLSearchParams,
+  document: {
+    baseURI: 'https://beaumontintelligence.com/council-minutes.html',
+    createElement: element,
+    querySelector: selector => selector === '#minutes-compilations' ? compilationList : meetingList,
+  },
+});
+vm.runInContext(archivePage.match(/<script>([\s\S]*?)<\/script>/)[1], context);
+const archiveLinks = meetingList.children.flatMap(year => year.children[1].children.map(item => item.children[0]));
+const wordLink = archiveLinks.find(link => link.textContent.includes('October 20, 2026'));
+const wordSource = new URL(wordLink.href, context.document.baseURI).searchParams.get('url');
+const wordIndex = JSON.parse(fs.readFileSync('docs/documents/word-minutes.json', 'utf8'));
+assert.ok(wordIndex.some(item => new URL(item.url, 'https://beaumontintelligence.com/documents/viewer.html').href === wordSource && item.text.trim()));
+assert.ok(archiveLinks.some(link => new URL(link.href, context.document.baseURI).searchParams.get('url').endsWith('#page=187')));
+assert.equal(compilationList.children.length, 7);
 console.log('Meeting dates, regular/special minutes and annual links passed.');

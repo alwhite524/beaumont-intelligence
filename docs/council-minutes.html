@@ -43,7 +43,8 @@
     function minutesLink(url, title) {
       const item = document.createElement('li');
       const link = document.createElement('a');
-      const query = new URLSearchParams({ url, title, returnUrl: '../council-minutes.html', returnLabel: 'Back to Council Minutes' });
+      const source = new URL(url, document.baseURI);
+      const query = new URLSearchParams({ url: source.href, title, returnUrl: '../council-minutes.html', returnLabel: 'Back to Council Minutes' });
       link.className = 'text-link';
       link.href = `documents/viewer.html?${query}`;
       link.textContent = title;
