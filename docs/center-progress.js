@@ -34,30 +34,34 @@
     },
     pennsylvania: {
       points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 0 },
+      evidenceUpdate: 'The overview documents the transition to RCTC, approximately 65% design, and unresolved delivery risks. <a class="text-link" href="pennsylvania-grade-separation.html">Review the project overview</a> and <a class="text-link" href="pennsylvania-grade-separation-evidence.html">remaining evidence gaps</a>.',
       tasks: [
         'Verify the final funding plan and remaining gap after the RCTC delivery transition.',
-        'Document right-of-way, utilities, environmental approvals, bidding, and construction readiness.',
+        'Obtain current right-of-way certification, utility relocation, environmental approvals, and construction-readiness records.',
         'Add the construction award and notice to proceed when available.'
       ]
     },
     budget: {
       points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 10 },
+      evidenceUpdate: 'The June 16 meeting record documents unanimous adoption of the FY 2026–27 operating budget and five-year CIP. <a class="text-link" href="budget-evidence.html#src-0024">Review the adoption record</a>.',
       tasks: [
         'Connect adopted budgets and amendments to actual spending and audited results by fund.',
-        'Reconcile FY 2026–27 adoption documents with workshop changes and the final budget book.',
+        'Obtain the FY 2026–27 adopted budget book, staff report, and resolutions, and reconcile them with workshop changes.',
         'Expand prior-year budget, debt, and project-accounting comparisons.'
       ]
     },
     police: {
       points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 10 },
+      evidenceUpdate: 'The center documents a City dispatch staffing snapshot and FY2025 reported calls, priority-one response time, and cleared cases. <a class="text-link" href="police-staffing.html">Review staffing</a> and <a class="text-link" href="police-operations.html">operations evidence</a>.',
       tasks: [
-        'Add current staffing and vacancies, workload, response times, clearance rates, use-of-force reports, and complaints.',
+        'Obtain department-wide filled positions and vacancies, and comparable multi-year workload, response, clearance, use-of-force, and complaint records.',
         'Document final station financing, design scope, delivery schedule, and later-phase decisions.',
         'Add technology implementation records, audits, invoices, and measured outcomes.'
       ]
     },
     downtown: {
       points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 10 },
+      evidenceUpdate: 'The Council actions page documents the December 15 façade reimbursement and property actions. <a class="text-link" href="downtown-revitalization-council-actions.html">Review the actions</a>.',
       tasks: [
         'Update the main overview with the December 15 façade and property actions.',
         'Reconcile design contract payments and the project accounts behind the January 2026 spending summary.',
