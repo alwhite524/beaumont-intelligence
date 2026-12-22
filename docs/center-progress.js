@@ -9,10 +9,10 @@
 
   const configs = {
     'stewart-park': {
-      evidenceUpdate: 'The center documents July 2026 phase forecasts and a later October bid forecast that does not identify the phase. <a class="text-link" href="stewart-park.html">Review the schedule evidence</a>.',
+      evidenceUpdate: 'The City’s Phase II invitation to bid was published November 24, 2026, with bids due January 11, 2027. A third-party copy of the invitation is available; current addenda and the later bid outcome remain to be verified. <a class="text-link" href="stewart-park.html">Review the schedule evidence</a>.',
       points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 10 },
       tasks: [
-        'Obtain the bid documents and a current construction schedule identifying each phase.',
+        'Obtain current Phase II addenda and bid results, and a construction schedule identifying each phase.',
         'Reconcile actual spending, change orders, grant reimbursements, and remaining funding by phase.',
         'Add completion, Council acceptance, and opening records as they become available.'
       ]
@@ -36,10 +36,10 @@
     },
     pennsylvania: {
       points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 0 },
-      evidenceUpdate: 'The overview documents the transition to RCTC, approximately 65% design and reported environmental clearance. The August staff estimate and funding figures are documented, but the post-withdrawal funding plan remains unresolved. <a class="text-link" href="pennsylvania-grade-separation.html">Review the project overview</a> and <a class="text-link" href="pennsylvania-grade-separation-evidence.html">remaining evidence gaps</a>.',
+      evidenceUpdate: 'The overview documents the transition to RCTC, approximately 65% design and reported environmental clearance. CEQAnet provides the filed November 2025 exemption notice; its signature and any separate underlying determination remain to be verified. The August staff estimate and funding figures are documented, but the post-withdrawal funding plan remains unresolved. <a class="text-link" href="pennsylvania-grade-separation.html">Review the project overview</a> and <a class="text-link" href="pennsylvania-grade-separation-evidence.html">remaining evidence gaps</a>.',
       tasks: [
         'Verify the final funding plan and remaining gap after the RCTC delivery transition.',
-        'Obtain right-of-way certification, utility relocation status, the signed environmental determination, outstanding permits, and current construction-readiness records.',
+        'Obtain right-of-way certification, utility relocation status, verified signed environmental and outstanding permit records, and current construction-readiness records.',
         'Add the construction award and notice to proceed when available.'
       ]
     },
