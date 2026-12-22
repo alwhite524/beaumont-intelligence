@@ -16,6 +16,13 @@ test('September 2017 card connects the packet, meeting, agenda, briefing and tra
   assert.equal(meeting.transcript, 'transcripts/reader.html?date=2017-09-19');
   assert.equal(data.items.length, 16);
   const agenda = read('docs/' + meeting.interactiveAgenda);
+  const briefing = read('docs/' + meeting.briefing);
+  assert.match(briefing, /<h1>September 19, 2017 Council briefing<\/h1>/);
+  assert.match(briefing, /<details class="card consent-card" id="consent-calendar">/);
+  assert.match(briefing, /id="menu-button"/);
+  assert.match(agenda, /<dialog class="viewer-dialog" id="viewer-dialog"/);
+  assert.match(agenda, /data-url="https:\/\/documents\.beaumontintelligence\.com\/records\/agenda-packets\/2017-09-19\//);
+  assert.match(agenda, /id="menu-button"/);
   for (const item of data.items) {
     assert.ok(agenda.includes(`id="item-${item.item}"`));
     assert.ok(item.packet_page_start >= 1 && item.packet_page_end <= data.packetPages);
