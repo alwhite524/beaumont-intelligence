@@ -23,10 +23,12 @@ test('September 2017 card connects the packet, meeting, agenda, briefing and tra
   assert.match(agenda, /<dialog class="viewer-dialog" id="viewer-dialog"/);
   assert.match(agenda, /data-url="https:\/\/documents\.beaumontintelligence\.com\/records\/agenda-packets\/2017-09-19\//);
   assert.match(agenda, /id="menu-button"/);
-  assert.doesNotMatch(agenda, /class="agenda-number"/);
+  assert.match(agenda, /\.agenda-record summary\{display:grid;grid-template-columns:70px minmax\(0,1fr\) auto/);
+  assert.match(agenda, /@media\(max-width:650px\)\{\.agenda-record summary\{grid-template-columns:50px minmax\(0,1fr\) auto/);
   assert.match(agenda, /class="agenda-document"/);
   for (const item of data.items) {
     assert.ok(agenda.includes(`id="item-${item.item}"`));
+    assert.ok(agenda.includes(`<summary><span class="agenda-number">${item.item}</span><span class="agenda-title">`), `separate number and title for item ${item.item}`);
     assert.ok(item.packet_page_start >= 1 && item.packet_page_end <= data.packetPages);
     const body = briefing.match(new RegExp(`<(?:(?:article class="card briefing-item")|(?:div class="consent-item")) id="item-${item.item}">([\\s\\S]*?)<\\/(?:article|div)>`))?.[1];
     assert.ok(body, `briefing item ${item.item}`);
