@@ -63,7 +63,7 @@
       points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 10 },
       evidenceUpdate: 'The Council actions page documents the December 15 façade reimbursement and property actions. <a class="text-link" href="downtown-revitalization-council-actions.html">Review the actions</a>.',
       tasks: [
-        'Update the main overview with the December 15 façade and property actions.',
+        'Track reimbursement payment and the outcome of negotiations for 105 W. Sixth Street.',
         'Reconcile design contract payments and the project accounts behind the January 2026 spending summary.',
         'Track funding, construction, and the results of later downtown improvements.'
       ]
