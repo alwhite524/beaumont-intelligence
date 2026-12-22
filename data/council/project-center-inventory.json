@@ -299,7 +299,7 @@
     },
     {
       "path": "data/council/2024-06-18-interactive-agenda.json",
-      "sha256": "fccd40bfa3a7b7a77ef4c3663ccba5c0a32e7a37a4ecf934ff5c5a8e9bb4cb50",
+      "sha256": "7b7c838eb777b13c2706d7b8b403105a04b80d95d61e630e497b82950f046a07",
       "entries": 42
     },
     {
@@ -13157,7 +13157,7 @@
         "potrero-interchange"
       ],
       "url": "briefings/2024-06-18-sources.html#item-g-7",
-      "textHash": "167a1bc425f81d86ef5ca1279a132ef941e471d77a036b4da55d5ce7342d23e1"
+      "textHash": "3c6cd574087dd4d451790178576e27595d04c61f84e116b2e1243b2da3bdad31"
     },
     {
       "date": "2024-06-18",
@@ -13270,7 +13270,7 @@
         "stewart-park"
       ],
       "url": "briefings/2024-06-18-sources.html#item-j-3",
-      "textHash": "71cb2cab567c07e2a061bc6ae0af9cf949e264badc827f808c76aa0d2d052dcc"
+      "textHash": "d74a82967113cf523c63bbe0e9338484eef1ba3d644225b99136d7cb2b8523af"
     },
     {
       "date": "2024-06-18",
@@ -13285,7 +13285,7 @@
         "stewart-park"
       ],
       "url": "briefings/2024-06-18-sources.html#item-j-4",
-      "textHash": "6cecaac6f41839db3801bb799687a8837a36b52257b67dd5206fedfffd57bacd"
+      "textHash": "0fb3fb98561c8f36d8e3bf61c9f7fd0901ab5b2938955f0f42be17ece7486d84"
     },
     {
       "date": "2024-06-18",

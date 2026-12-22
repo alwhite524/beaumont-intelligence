@@ -84,7 +84,9 @@
     },
     {
       "item": "G.7",
-      "timestampSeconds": 6089
+      "timestampSeconds": 6089,
+      "page": 4,
+      "outcome": "Accepted Parcel A right-of-way for Potrero Boulevard north of State Route 60 as part of Phase II. The item passed with the consent calendar."
     },
     {
       "item": "G.8",
@@ -120,11 +122,15 @@
     },
     {
       "item": "J.3",
-      "timestampSeconds": 15380
+      "timestampSeconds": 15449,
+      "page": 9,
+      "outcome": "Unanimously authorized an Act 1 Construction purchase order of $11,464,148 and up to $1,146,414 in contingency, totaling up to $12,610,562 for Phase I."
     },
     {
       "item": "J.4",
-      "timestampSeconds": 15838
+      "timestampSeconds": 15838,
+      "page": 9,
+      "outcome": "Unanimously approved the $154,235 PlaceWorks construction administration amendment. The original minutes authorize contingency up to 10%, capped at $15,424."
     },
     {
       "item": "J.5",
