@@ -1,0 +1,230 @@
+{
+  "date": "2022-07-19",
+  "videoUrl": "https://www.youtube.com/watch?v=NK_nqqcLQ_I",
+  "showMinutesLinks": false,
+  "itemDocumentLinks": true,
+  "timestampLinksOnly": true,
+  "timestampBasis": "Links use the archived recording. Items 3–8 and 10 share the consent vote; item 9 was pulled and is linked separately.",
+  "items": [
+    {
+      "item": "CS",
+      "timestampSeconds": 440,
+      "page": 1,
+      "outcome": "Closed session convened at 5:00 p.m."
+    },
+    {
+      "item": "CS-P",
+      "timestampSeconds": 490,
+      "page": 1,
+      "outcome": "No public comment."
+    },
+    {
+      "item": "CS-1",
+      "timestampSeconds": 502,
+      "page": 1,
+      "outcome": "Unanimously approved the SEIU general unit MOU."
+    },
+    {
+      "item": "CS-2",
+      "timestampSeconds": 518,
+      "page": 2,
+      "outcome": "Unanimously appointed Elizabeth Gibbs as City Manager."
+    },
+    {
+      "item": "CS-3",
+      "timestampSeconds": 543,
+      "page": 2,
+      "outcome": "No discussion."
+    },
+    {
+      "item": "CS-A",
+      "timestampSeconds": 543
+    },
+    {
+      "item": "D",
+      "timestampSeconds": 4962,
+      "page": 2,
+      "outcome": "Regular session convened at 6:15 p.m."
+    },
+    {
+      "item": "1",
+      "timestampSeconds": 5132
+    },
+    {
+      "item": "2",
+      "timestampSeconds": 5325
+    },
+    {
+      "item": "F",
+      "timestampSeconds": 5430,
+      "page": 2,
+      "outcome": "The owners of Marla’s reported on fire damage to their business."
+    },
+    {
+      "item": "G",
+      "timestampSeconds": 5732,
+      "page": 4,
+      "outcome": "Items 3–8 and 10 passed unanimously in one consent vote. Item 9 was pulled."
+    },
+    {
+      "item": "3",
+      "page": 4,
+      "outcome": "Approved unanimously on the shared consent calendar."
+    },
+    {
+      "item": "4",
+      "page": 4,
+      "outcome": "Approved unanimously on the shared consent calendar."
+    },
+    {
+      "item": "5",
+      "page": 4,
+      "outcome": "Approved unanimously on the shared consent calendar."
+    },
+    {
+      "item": "6",
+      "page": 4,
+      "outcome": "Approved unanimously on the shared consent calendar."
+    },
+    {
+      "item": "7",
+      "page": 4,
+      "outcome": "Approved unanimously on the shared consent calendar."
+    },
+    {
+      "item": "8",
+      "page": 4,
+      "outcome": "Approved unanimously on the shared consent calendar."
+    },
+    {
+      "item": "9",
+      "timestampSeconds": 5814,
+      "page": 4,
+      "outcome": "Voted 4–1 to keep the existing emergency declaration in place. Mayor White voted no."
+    },
+    {
+      "item": "10",
+      "page": 4,
+      "outcome": "Approved unanimously on the shared consent calendar."
+    },
+    {
+      "item": "11",
+      "timestampSeconds": 6270,
+      "page": 4,
+      "outcome": "Received and filed by consensus."
+    },
+    {
+      "item": "12",
+      "timestampSeconds": 6809,
+      "page": 4,
+      "outcome": "Unanimously adopted the resolution approving the closing of the Orum Capital sale."
+    },
+    {
+      "item": "13",
+      "timestampSeconds": 7148,
+      "page": 4,
+      "outcome": "Unanimously continued the matter to the next meeting’s closed session."
+    },
+    {
+      "item": "14",
+      "timestampSeconds": 8245,
+      "page": 5,
+      "outcome": "Unanimously approved up to $1,069,018 for signals and an expanded crossing, with future annual maintenance fees of $21,550. Items 14–16 passed in one motion."
+    },
+    {
+      "item": "15",
+      "timestampSeconds": 8850,
+      "page": 5,
+      "outcome": "Unanimously approved up to $131,615 for the Kimley-Horn widening amendment in the combined motion on items 14–16."
+    },
+    {
+      "item": "16",
+      "timestampSeconds": 8917,
+      "page": 5,
+      "outcome": "Unanimously approved the $1,294,849 IDC second amendment for grade-separation design in the combined motion on items 14–16."
+    },
+    {
+      "item": "17",
+      "timestampSeconds": 9160,
+      "page": 5,
+      "outcome": "Unanimously approved the four-year Intrensic body-worn camera agreement for $170,813.45."
+    },
+    {
+      "item": "18",
+      "timestampSeconds": 9777,
+      "page": 5,
+      "outcome": "Unanimously approved $169,683.29 for workstations plus up to $8,485 in change orders, for a $178,168.29 cap."
+    },
+    {
+      "item": "19",
+      "timestampSeconds": 10037,
+      "page": 6,
+      "outcome": "Unanimously approved and ratified $45,860 for Stewart Park electrical maintenance. The purchase order and ratification cover the same work."
+    },
+    {
+      "item": "20",
+      "timestampSeconds": 10438,
+      "page": 6,
+      "outcome": "Unanimously approved $81,355.64 in legal invoices. The City Attorney recused himself."
+    },
+    {
+      "item": "K",
+      "timestampSeconds": 10490
+    },
+    {
+      "item": "L",
+      "timestampSeconds": 11196,
+      "page": 6,
+      "outcome": "Next committee meeting announced for August 10."
+    },
+    {
+      "item": "M",
+      "timestampSeconds": 11196,
+      "page": 6,
+      "outcome": "Next committee meeting announced for August 8."
+    },
+    {
+      "item": "N",
+      "timestampSeconds": 11196,
+      "page": 6,
+      "outcome": "No report."
+    },
+    {
+      "item": "O",
+      "timestampSeconds": 11196,
+      "page": 6,
+      "outcome": "No report."
+    },
+    {
+      "item": "P",
+      "timestampSeconds": 11244
+    },
+    {
+      "item": "21",
+      "timestampSeconds": 11244
+    },
+    {
+      "item": "22",
+      "timestampSeconds": 11244
+    },
+    {
+      "item": "Q",
+      "timestampSeconds": 11344,
+      "page": 7,
+      "outcome": "Future discussion requested on City staff first aid and a summer concert series."
+    },
+    {
+      "item": "R",
+      "timestampSeconds": 11526
+    },
+    {
+      "item": "S",
+      "timestampSeconds": 11977,
+      "page": 7,
+      "outcome": "Adjourned at 8:12 p.m."
+    }
+  ],
+  "sourceCoverage": "The supplied 369-page packet is preserved in the document archive. The six-page published agenda and item-level document ranges are indexed; recorded outcomes are cited to the official minutes. Recorded decisions are cited to the official minutes.",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-07-19/2022-07-19-city-council-agenda-package.pdf",
+  "documentsSource": "data/council/2022-07-19-agenda.json"
+}

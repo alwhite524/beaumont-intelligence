@@ -158,6 +158,16 @@
       "entries": 14
     },
     {
+      "path": "data/council/2022-07-19-agenda.json",
+      "sha256": "849e1aafe24559b5fd6fe9452403294845717cfa3516f6a12676e81b32b1b35e",
+      "entries": 40
+    },
+    {
+      "path": "data/council/2022-07-19-interactive-agenda.json",
+      "sha256": "4fef019c8db074563c10fcea7210a4f6b07d055be349e6a6987d06c50cc6bc48",
+      "entries": 40
+    },
+    {
       "path": "data/council/2023-09-05-agenda.json",
       "sha256": "53a3c0210f24911c5bd57789c84d1f1ad10bf1a127bb168bda09de1f9b028a00",
       "entries": 48
@@ -483,8 +493,8 @@
       "entries": 215
     }
   ],
-  "agendaMeetingCount": 63,
-  "agendaItemCount": 1617,
+  "agendaMeetingCount": 64,
+  "agendaItemCount": 1657,
   "minutesDocumentCount": 215,
   "entries": [
     {
@@ -7095,6 +7105,494 @@
       ],
       "url": "briefings/2022-04-05-sources.html#item-9",
       "textHash": "2edc4f27781c112a6f480607ff39e171ed04ab6fe64955d385b8da22189d40e5"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "1",
+      "title": "Parks and Recreation Month Proclamation",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-1",
+      "textHash": "bd97718ea2cc6f90f13ad94f588a60a55a54f1c4d8d29a9058100e607f8e4784"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "10",
+      "title": "Consideration of Re-Ratification of Local Emergency and Re- Authorizing the Use of Teleconferencing to Conduct Public Meetings",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-10",
+      "textHash": "467b8a15ab1dbacc9a92613fe5e93651a97412b9492806116ceafe99a62b1d6d"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "11",
+      "title": "July 4, 2022, Fireworks Enforcement",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-11",
+      "textHash": "5d4e37f4061145e6b391daee012ff1352cdb4254e6994b8a08c39f08ea16d130"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "12",
+      "title": "Resolution: Approving the Closing of a Purchase and Sale Agreement for Certain Land Exempt from the Surplus Land Act ( APNs: Portions of 418- 190- 004 and 418- 190- 005) with Orum Capital",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-12",
+      "textHash": "e55ec526b43de9906daf1c129d0996d46e65094a9857551309a57cf187490d2f"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "13",
+      "title": "Resolution: Approving the Sale of Surplus Land ( APNs 418- 190- 007, 418- 140- 028, 418- 140- 029, and Portions of 418- 190- 004 and 418- 190- 005) with 5th Street Development, LLC",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-13",
+      "textHash": "ccc3d861d2a93c5d40ba260779b94caa1002dacd599f4e63dfa432b70b388c30"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "14",
+      "title": "Agreement with Union Pacific Railroad for Construction of New Signals and an Expanded Railroad Crossing on Pennsylvania Avenue in an Amount Not to Exceed 1,069, 018; and Future Annual Maintenance Fees in the Amount of $ 21,550 Per Year",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-14",
+      "textHash": "fea4da119695cab6cfbdd0d1c0655f417ced0ed108b0d2c06cc6dd0c605298be"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "15",
+      "title": "Third Amendment to the Professional Services Agreement with Kimley Horn for the Pennsylvania Avenue Widening Project, in an Amount Not to Exceed $ 131, 615",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-15",
+      "textHash": "4c2ea2f3396f2ce4f4a1c25ff0abe89be4e16341a4fc4d95d5f0ced9b398fad6"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "16",
+      "title": "Second Amendment to the Professional Services Agreement with IDC Consulting Engineers, Inc. for the Pennsylvania Grade Separation Project, in an Amount Not to Exceed $ 1,294, 849",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [
+        "pennsylvania-grade-separation"
+      ],
+      "url": "briefings/2022-07-19-sources.html#item-16",
+      "textHash": "df7d31566baa8cf45035e821fc0b35d7d1c25134d2d21606f913ae764916c67e"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "17",
+      "title": "Approval of Agreement with Intrensic, LLC for Body Worn Camera Services and Upgrade",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-17",
+      "textHash": "d426e8c62828f69facac1a4f90a73cdd6e5de7fbea8b1ad77a03c96b0d72d5de"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "18",
+      "title": "Approve the Purchase of Hon Accelerate Workstations in the Amount Not to Exceed 169, 683. 29 from Bluespace Interiors and Authorize the City Manager to Sign Change Orders in the Amount of $ 8,485 for a Total Amount Not to Exceed $ 178, 168. 29",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-18",
+      "textHash": "07af5fc2b023ea5ddc1588dc3aa4d9ad979d0b06e1d1e27f977d341b27975a04"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "19",
+      "title": "Approve a Purchase Order in the Amount Not to Exceed $ 45,860 for M. Brey Electric, Inc. dba MBE Construction for Electrical Maintenance at Stewart Park and Ratify a Maintenance Agreement to M. Brey Electric, Inc. dba MBE Construction in the amount of 45,860",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [
+        "stewart-park"
+      ],
+      "url": "briefings/2022-07-19-sources.html#item-19",
+      "textHash": "cc334853f7c1e65455cb0e579c44bba6425ff9c2289d974a7c1f87be8010e465"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "2",
+      "title": "Recognition of David Valdivia Sr. and David Valdivia Jr.",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-2",
+      "textHash": "6121b16bccab93ae453feacdc79a1424c6221df5082592dfd364ad73f4312c50"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "20",
+      "title": "Approval of City Attorney Invoices for the Month of June 2022",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-20",
+      "textHash": "368ae2cda17e5141d2337b4d37ad4a0a66b3a9e1b44fc90b860da43fa8c9a3c9"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "21",
+      "title": "Transportation Projects at a Glance",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-21",
+      "textHash": "1c4e4eec6aa575cfa74367e8b71d2efea6f2e94e50f4419f7062aaa77eee9bf3"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "22",
+      "title": "Department Project Schedule Updates - June 2022",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-22",
+      "textHash": "02a38d57ca780cd91e9ca0bf87f28e58a8053faf59ba1fec0b3a2fb4c47d7bed"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "3",
+      "title": "Approval of Minutes",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-3",
+      "textHash": "16ea3d8f708db1bdefceddf8c2014fdca8473dcd03c4698cc9c720ce9c747876"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "4",
+      "title": "Ratification of Warrants",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-4",
+      "textHash": "3340e0da672c4e7051056f9dc8899781b73ff58a75b5867e29f435a05dd414e0"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "5",
+      "title": "Authorize Mayor to Execute a Grant Deed and Lot Line Adjustment 2021 -LLA- 0028",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [
+        "budget"
+      ],
+      "url": "briefings/2022-07-19-sources.html#item-5",
+      "textHash": "3af8c6ebc98f61b47697336ccc336b8b233650a4b90dd086c0e966b91774c3de"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "6",
+      "title": "Canine Inspection Services Agreement 2022/ 23",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [
+        "police"
+      ],
+      "url": "briefings/2022-07-19-sources.html#item-6",
+      "textHash": "07d5997245cc128ae13426fafcf2530bdb14ceffc4139047814fc83df6440b1e"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "7",
+      "title": "Final Approval of Parcel Map No. 38090",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-7",
+      "textHash": "52b1ca91ca95c93a1413c83d9654b9ff1c3059eb772b55c421bb0a775d1b8dee"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "8",
+      "title": "Beaumont Unified School District Fingerprinting Agreement",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-8",
+      "textHash": "6a61a4e3b73eb446a8cdf6a982124a9ae2fcde0ca9ab0affd6d837b6ecbe46f0"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "9",
+      "title": "Review of Local Emergency Declaration Established via the Adoption of City of Beaumont Resolution No. 2020- 07 Adopted on March 17, 2020",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-9",
+      "textHash": "887a486efaf6c64ede5ea4a3ad9e8c8c6dd3e104d30c2c734f072bdcc1bdaa9d"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "CS",
+      "title": "Closed session call to order",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-cs",
+      "textHash": "e9d67d39954728804a0c93f84d7fd7bf2e02631ef70d64c739d71a79343176d0"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "CS-1",
+      "title": "Labor negotiations with SEIU",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-cs-1",
+      "textHash": "3643ea943102411160bd439fffac9b6d84e219169437d76ca260404291a85d46"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "CS-2",
+      "title": "Appointment of City Manager",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-cs-2",
+      "textHash": "a6a0a2be4ab8098a8ef0f087cb717da89b3852e381e3309dcc658cf94442c5d3"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "CS-3",
+      "title": "City Manager labor negotiations",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-cs-3",
+      "textHash": "b47038945e8e1b642d5de3bbf0060c6eff67345db2aa0274830e03a7f5eabbf9"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "CS-A",
+      "title": "Adjourn to closed session",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-cs-a",
+      "textHash": "3b01c85fe94b22aca1f82f54def712f0e9dda62a9caf45617fd787619eefee2f"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "CS-P",
+      "title": "Closed session public comment",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-cs-p",
+      "textHash": "39db7695e1629070da28a95b233b7ef7f2c79fc79b06464eac206b97ba5116b4"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "D",
+      "title": "Regular session call to order and closed-session report",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-d",
+      "textHash": "ce4274bac4422879f7cf4138af3121da54c32d6304fcff7fe11cfb87c8e02861"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "F",
+      "title": "Public comment",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-f",
+      "textHash": "90eb60ee8a93e35f2ff91b4b0097867c391f1824840fcaf60fdbce86d07588a2"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "G",
+      "title": "Consent calendar",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-g",
+      "textHash": "ad12cb140cd3420ddae342f4ccb09015a5f6f772bd9e41ac875df3abe4c4c3d0"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "K",
+      "title": "Legislative updates and discussion",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-k",
+      "textHash": "6532865b384076557eea39eeb9a5b778c39405cc4f1afab28b5e149133b728e5"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "L",
+      "title": "Economic development update",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-l",
+      "textHash": "196096ef97801d5b4f456c03f0aba8130ce551807c5715c6351a3fe3cd0871e2"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "M",
+      "title": "City Treasurer report",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-m",
+      "textHash": "23a712c5aa64eb2b7cc4cc2b83c8352640515b2c8ac0ebab8cab66e65205fc28"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "N",
+      "title": "City Clerk report",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-n",
+      "textHash": "840e8f4acd16a4205b8a50a0ee4f3e6dd76aefc4b858f20b084f8b0fdb756c85"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "O",
+      "title": "City Attorney report",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-o",
+      "textHash": "49d8d2d1b2ca31b1b067eca870366f0ffa088f481d86be9c07fd0384d0ff825e"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "P",
+      "title": "City Manager report",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-p",
+      "textHash": "ab6a05fff05c28524a84555166f7a88cd716289effaf91c526e199b2367f3996"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "Q",
+      "title": "Future agenda items",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-q",
+      "textHash": "e0694c516276eb7e25cd4d0706835043c843e4e5f88595f2c944bdd6d8fc13ff"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "R",
+      "title": "Council reports",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-r",
+      "textHash": "c4fe7df687c47139a2e343acac880247194f867c218afff11fa81e8e60d3e804"
+    },
+    {
+      "date": "2022-07-19",
+      "item": "S",
+      "title": "Adjournment",
+      "inputs": [
+        "data/council/2022-07-19-agenda.json",
+        "data/council/2022-07-19-interactive-agenda.json"
+      ],
+      "centers": [],
+      "url": "briefings/2022-07-19-sources.html#item-s",
+      "textHash": "80c6ed459b273aa2d174a2e0287ad35bf1273a9b3eb332ca92d0c7e3b5f8988d"
     },
     {
       "date": "2022-08-16",
