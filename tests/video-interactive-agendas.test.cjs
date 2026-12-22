@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
 const read=p=>fs.readFileSync(p,'utf8');
-const entries=[['2025-03-18','UdHDF5Q8o3U',36],['2024-04-02','mJsVkhQDrVo',30],['2024-06-04','bwWuHfdi07k',27]];
+const entries=[['2025-03-18','UdHDF5Q8o3U',36],['2024-04-02','mJsVkhQDrVo',36],['2024-06-04','bwWuHfdi07k',28]];
 const load=date=>JSON.parse(read(`data/council/${date}-interactive-agenda.json`));
 
 test('each supplied video has a complete minutes-backed agenda with valid page references',()=>{
@@ -15,9 +15,24 @@ test('each supplied video has a complete minutes-backed agenda with valid page r
     assert.equal(data.minutesUrl,minutes.url);assert.equal(data.minutesSha256,minutes.sha256);
     assert.equal(data.minutesPageCount,minutes.textPages.length);
     const page=read(`docs/briefings/${date}-sources.html`);
-    assert.match(page,/caption track was not retrieved/);assert.match(page,/Clock times printed in the minutes are not video offsets/);
-    assert.ok(page.includes('youtube-nocookie.com/embed/'+id));
-    for(const item of data.items){assert.ok(item.page>=1&&item.page<=data.minutesPageCount);assert.equal(item.timestampSeconds,null);assert.ok(page.includes(`id="item-${item.item.toLowerCase().replace('.','-')}"`));}
+    const timed=data.items.filter(item=>Number.isInteger(item.timestampSeconds));
+    if(!timed.length){
+      assert.match(page,/caption track was not retrieved/);
+      assert.match(page,/Clock times printed in the minutes are not video offsets/);
+      assert.ok(page.includes('youtube-nocookie.com/embed/'+id));
+    } else {
+      const consent=timed.find(item=>item.item==='G');
+      const distinct=timed.filter(item=>!consent||!item.item.startsWith('G.')||item.timestampSeconds!==consent.timestampSeconds);
+      const offsets=[...page.matchAll(/href="https:\/\/www\.youtube\.com\/watch\?v=([^"&]+)&amp;t=(\d+)s"/g)];
+      assert.ok(offsets.every(match=>match[1]===id),date);
+      assert.deepEqual(offsets.map(match=>Number(match[2])).sort((a,b)=>a-b),distinct.map(item=>item.timestampSeconds).sort((a,b)=>a-b),date);
+    }
+    for(const item of data.items){
+      if(item.page!=null) assert.ok(item.page>=1&&item.page<=data.minutesPageCount,`${date} ${item.item}`);
+      else assert.match(item.item,/^[A-Z]$/,`${date} ${item.item} missing minutes page`);
+      assert.ok(page.includes(`id="item-${item.item.toLowerCase().replaceAll('.','-')}"`),`${date} ${item.item}`);
+    }
+    assert.doesNotMatch(page,/data-minutes-page=/);
     assert.doesNotMatch(page,/\b(?:LABEL|COUNT|GROUPS|CONFIG|MINUTESURL)\b/);
     assert.ok(page.indexOf('<h2>Action</h2>')<page.indexOf('<h2>Consent</h2>'));
   }

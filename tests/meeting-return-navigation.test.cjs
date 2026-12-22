@@ -39,11 +39,18 @@ test('document viewer keeps its ordinary return behavior',()=>{
   assert.equal(control.href,origin+'/briefings/2026-12-15.html');
   assert.equal(control.backCalls,1);
 });
-test('all 22 December 15 briefing source links return to their own item',()=>{
+test('December 15 briefing source links return to their own item',()=>{
   const page=read('docs/briefings/2026-12-15.html');
-  const matches=[...page.matchAll(/<(?:article class="card briefing-item"|div class="consent-item") id="([igj]-\d+)">[\s\S]*?<p class="briefing-source"><a href="([^"]+)"/g)];
-  assert.equal(matches.length,22);
-  for(const [,id,href] of matches){
+  const items=[...page.matchAll(/<(article class="card briefing-item"|div class="consent-item") id="([igj]-\d+)">([\s\S]*?)<\/(?:article|div)>/g)];
+  assert.equal(items.length,22);
+  for(const [,kind,id,body] of items){
+    const source=body.match(/<p class="briefing-source"><a href="([^"]+)"/);
+    if(id==='g-1'){
+      assert.equal(source,null,'meeting minutes links belong in the Council Minutes archive');
+      continue;
+    }
+    assert.ok(source,`${id} is missing its source link`);
+    const href=source[1];
     const viewer=new URL(href.replaceAll('&amp;','&'),origin+'/briefings/2026-12-15.html');
     const back=new URL(viewer.searchParams.get('returnUrl'),viewer);
     assert.equal(back.href,origin+'/briefings/2026-12-15.html#'+id);
