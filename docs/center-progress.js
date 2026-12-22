@@ -9,41 +9,43 @@
 
   const configs = {
     'stewart-park': {
+      evidenceUpdate: 'The center documents July 2026 phase forecasts and a later October bid forecast that does not identify the phase. <a class="text-link" href="stewart-park.html">Review the schedule evidence</a>.',
       points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 10 },
       tasks: [
-        'Verify the current bid and construction schedule by phase.',
+        'Obtain the bid documents and a current construction schedule identifying each phase.',
         'Reconcile actual spending, change orders, grant reimbursements, and remaining funding by phase.',
         'Add completion, Council acceptance, and opening records as they become available.'
       ]
     },
     'animal-control': {
+      evidenceUpdate: 'The center reports 2,428 calls for FY 2024–25 and documents interim sheltering and authorization to design a 24-kennel City shelter. <a class="text-link" href="animal-control-performance.html">Review workload</a> and <a class="text-link" href="animal-control.html">the shelter transition</a>.',
       points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 0 },
       tasks: [
-        'Add recent service volumes, response times, shelter outcomes, and contract performance.',
-        'Document municipal shelter design, construction and operating costs, and transition milestones.',
+        'Obtain further comparable service volumes, response times, shelter outcomes, and contract performance.',
+        'Obtain completed shelter design, construction and operating costs, and transition milestones.',
         'Complete multi-year staffing, complaints, and enforcement records.'
       ]
     },
     potrero: {
       points: { history: 20, status: 20, sources: 20, finance: 20, followThrough: 10 },
-      evidenceUpdate: 'The September 5, 2023 Item J.6 baseline agreement and exhibits are archived, together with the staff report, funding snapshot, and TCEP materials. <a class="text-link" href="documents/viewer.html?url=https%3A%2F%2Fdocuments.beaumontintelligence.com%2Fofficial-documents%2F2023-09-05%2Fj-6-phase-ii-baseline-agreement-and-exhibits.pdf&amp;title=Phase+II+baseline+agreement+and+exhibits&amp;agendaDate=2023-09-05&amp;returnUrl=..%2Fpotrero-interchange.html%23center-completeness&amp;returnLabel=Return+to+Potrero+completeness">View baseline agreement and exhibits</a> or <a class="text-link" href="briefings/2023-09-05-sources.html#item-j-6">review all J.6 documents</a>. The December 19, 2023 reimbursement amendment and design award also document early funding and design authority.',
+      evidenceUpdate: 'The September 5, 2023 Item J.6 baseline agreement and exhibits are archived, together with the staff report, funding snapshot, and TCEP materials. <a class="text-link" href="documents/viewer.html?url=https%3A%2F%2Fdocuments.beaumontintelligence.com%2Fofficial-documents%2F2023-09-05%2Fj-6-phase-ii-baseline-agreement-and-exhibits.pdf&amp;title=Phase+II+baseline+agreement+and+exhibits&amp;agendaDate=2023-09-05&amp;returnUrl=..%2Fpotrero-interchange.html%23center-completeness&amp;returnLabel=Return+to+Potrero+completeness">View baseline agreement and exhibits</a> or <a class="text-link" href="briefings/2023-09-05-sources.html#item-j-6">review all J.6 documents</a>. The December 19, 2023 reimbursement amendment and design award also document early funding and design authority. The center records the April 2026 groundbreaking, reported May construction start and anticipated 2028 opening. <a class="text-link" href="potrero-interchange-construction.html">Review the construction record</a>.',
       tasks: [
-        'Add dated RCTC construction updates, schedule changes, and traffic impacts.',
+        'Add subsequent dated RCTC progress reports, schedule changes, and actual traffic impacts.',
         'Reconcile construction change orders and payments with the awarded contract and document final acceptance when available.'
       ]
     },
     pennsylvania: {
       points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 0 },
-      evidenceUpdate: 'The overview documents the transition to RCTC, approximately 65% design, and unresolved delivery risks. <a class="text-link" href="pennsylvania-grade-separation.html">Review the project overview</a> and <a class="text-link" href="pennsylvania-grade-separation-evidence.html">remaining evidence gaps</a>.',
+      evidenceUpdate: 'The overview documents the transition to RCTC, approximately 65% design and reported environmental clearance. The August staff estimate and funding figures are documented, but the post-withdrawal funding plan remains unresolved. <a class="text-link" href="pennsylvania-grade-separation.html">Review the project overview</a> and <a class="text-link" href="pennsylvania-grade-separation-evidence.html">remaining evidence gaps</a>.',
       tasks: [
         'Verify the final funding plan and remaining gap after the RCTC delivery transition.',
-        'Obtain current right-of-way certification, utility relocation, environmental approvals, and construction-readiness records.',
+        'Obtain right-of-way certification, utility relocation status, the signed environmental determination, outstanding permits, and current construction-readiness records.',
         'Add the construction award and notice to proceed when available.'
       ]
     },
     budget: {
       points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 10 },
-      evidenceUpdate: 'The June 16 meeting record documents unanimous adoption of the FY 2026–27 operating budget and five-year CIP. <a class="text-link" href="budget-evidence.html#src-0024">Review the adoption record</a>.',
+      evidenceUpdate: 'The June 16 meeting record documents unanimous adoption of the FY 2026–27 operating budget and five-year CIP. The center also includes an FY 2025–26 audit briefing. <a class="text-link" href="budget-evidence.html#src-0024">Review adoption</a> and <a class="text-link" href="budget-audits.html">the audit</a>.',
       tasks: [
         'Connect adopted budgets and amendments to actual spending and audited results by fund.',
         'Obtain the FY 2026–27 adopted budget book, staff report, and resolutions, and reconcile them with workshop changes.',
@@ -52,16 +54,16 @@
     },
     police: {
       points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 10 },
-      evidenceUpdate: 'The center documents a City dispatch staffing snapshot and FY2025 reported calls, priority-one response time, and cleared cases. <a class="text-link" href="police-staffing.html">Review staffing</a> and <a class="text-link" href="police-operations.html">operations evidence</a>.',
+      evidenceUpdate: 'The center documents a City dispatch staffing snapshot, FY2025 reported calls and response time, and the audited report’s account of CAD and records-management implementation. <a class="text-link" href="police-staffing.html">Review staffing</a> and <a class="text-link" href="police-operations.html">operations evidence</a>.',
       tasks: [
         'Obtain department-wide filled positions and vacancies, and comparable multi-year workload, response, clearance, use-of-force, and complaint records.',
         'Document final station financing, design scope, delivery schedule, and later-phase decisions.',
-        'Add technology implementation records, audits, invoices, and measured outcomes.'
+        'Obtain further technology implementation records, audits, invoices, and measured outcomes.'
       ]
     },
     downtown: {
       points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 10 },
-      evidenceUpdate: 'The Council actions page documents the December 15 façade reimbursement and property actions. <a class="text-link" href="downtown-revitalization-council-actions.html">Review the actions</a>.',
+      evidenceUpdate: 'October 20 Council minutes confirm the Phase I design motion; corrected cost figures come from the transcript. The Council actions page documents the December 15 façade reimbursement and property actions. <a class="text-link" href="downtown-revitalization-council-actions.html">Review the actions</a>.',
       tasks: [
         'Track reimbursement payment and the outcome of negotiations for 105 W. Sixth Street.',
         'Reconcile design contract payments and the project accounts behind the January 2026 spending summary.',
