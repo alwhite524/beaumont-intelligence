@@ -7,6 +7,14 @@
   <meta name="description" content="Browse archived City of Beaumont Council minutes and annual compilations.">
   <link rel="icon" href="favicon.png">
   <link rel="stylesheet" href="styles.css?v=20261206-council-navigation">
+  <style>
+    .minutes-group { margin: 12px 0; border: 1px solid var(--line); border-radius: 10px; background: #fff; overflow: hidden; }
+    .minutes-group > summary { padding: 16px 20px; color: var(--navy); font-weight: 900; cursor: pointer; }
+    .minutes-group > summary:hover, .minutes-group > summary:focus-visible { background: var(--soft); }
+    .minutes-group > ul { margin: 0; padding: 0 24px 18px 44px; }
+    .minutes-compilation-content { padding: 0 20px 12px; }
+    .minutes-compilation-content .minutes-group { background: var(--soft); }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -27,14 +35,18 @@
   </div></div>
   <main id="main">
     <section class="ci-hero"><div class="wrap narrow"><h1>Council Minutes</h1></div></section>
-    <section class="section compact" aria-labelledby="compilation-heading"><div class="wrap narrow">
-      <h2 id="compilation-heading">Historical minutes compilations</h2>
-      <p class="source-note">Date labels reflect the archive files. Compilations may be incomplete and can include records from adjacent years.</p>
-      <ul id="minutes-compilations"></ul>
-    </div></section>
     <section class="section compact" aria-labelledby="meeting-minutes-heading"><div class="wrap narrow">
       <h2 id="meeting-minutes-heading">Minutes by meeting date</h2>
       <div id="meeting-minutes"></div>
+    </div></section>
+    <section class="section compact" aria-label="Historical minutes compilations"><div class="wrap narrow">
+      <details class="minutes-group" name="minutes-sections" id="historical-minutes">
+        <summary>Historical Minutes Compilation</summary>
+        <div class="minutes-compilation-content">
+          <p class="source-note">Date labels reflect the archive files. Compilations may be incomplete and can include records from adjacent years.</p>
+          <div id="minutes-compilations"></div>
+        </div>
+      </details>
     </div></section>
   </main>
   <script src="council-meeting-sources.js?v=852096ca41c9"></script>
@@ -53,12 +65,34 @@
       return item;
     }
     const list = document.querySelector('#minutes-compilations');
-    for (const { year, label, url } of compilations) {
-      list.append(minutesLink(url, `${label || year} Council minutes compilation`));
+    for (const [heading, matches] of [
+      ['2010s', year => /^201\d$/.test(year)],
+      ['2000s', year => /^200\d$/.test(year)],
+      ['1990s', year => /^199\d$/.test(year)],
+      ['1980s', year => /^198\d$/.test(year)],
+      ['1945-1973 (1974-1979 not available)', year => year.includes('-')],
+    ]) {
+      const group = document.createElement('details');
+      const summary = document.createElement('summary');
+      const entries = document.createElement('ul');
+      group.className = 'minutes-group';
+      group.name = 'compilation-decades';
+      summary.textContent = heading;
+      for (const { year, label, url } of compilations.filter(item => matches(item.year))) {
+        entries.append(minutesLink(url, `${label || year} Council minutes compilation`));
+      }
+      group.append(summary, entries);
+      list.append(group);
     }
+    document.querySelector('#historical-minutes').ontoggle = function () {
+      if (!this.open) {
+        for (const group of list.children) group.open = false;
+      }
+    };
     const archive = document.querySelector('#meeting-minutes');
     const years = new Map();
     for (const meeting of window.BI_COUNCIL_MEETING_SOURCES || []) {
+      if (['1981', '2008'].includes(meeting.date.slice(0, 4))) continue;
       const date = new Date(meeting.date + 'T12:00:00').toLocaleDateString('en-US', {
         year: 'numeric', month: 'long', day: 'numeric'
       });
@@ -70,6 +104,8 @@
         const group = document.createElement('details');
         const heading = document.createElement('summary');
         const entries = document.createElement('ul');
+        group.className = 'minutes-group';
+        group.name = 'minutes-sections';
         heading.textContent = year;
         group.append(heading, entries);
         archive.append(group);

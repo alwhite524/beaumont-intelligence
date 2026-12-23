@@ -79,13 +79,14 @@ assert.ok(records.every(record => !record.minutes || !(record.documents || []).s
 const element = () => ({ children: [], append(...children) { this.children.push(...children); } });
 const compilationList = element();
 const meetingList = element();
+const historical = element();
 const archivePage = fs.readFileSync('docs/council-minutes.html', 'utf8');
 Object.assign(context, {
   URL, URLSearchParams,
   document: {
     baseURI: 'https://beaumontintelligence.com/council-minutes.html',
     createElement: element,
-    querySelector: selector => selector === '#minutes-compilations' ? compilationList : meetingList,
+    querySelector: selector => selector === '#minutes-compilations' ? compilationList : selector === '#historical-minutes' ? historical : meetingList,
   },
 });
 vm.runInContext(archivePage.match(/<script>([\s\S]*?)<\/script>/)[1], context);
@@ -95,5 +96,15 @@ const wordSource = new URL(wordLink.href, context.document.baseURI).searchParams
 const wordIndex = JSON.parse(fs.readFileSync('docs/documents/word-minutes.json', 'utf8'));
 assert.ok(wordIndex.some(item => new URL(item.url, 'https://beaumontintelligence.com/documents/viewer.html').href === wordSource && item.text.trim()));
 assert.ok(archiveLinks.some(link => new URL(link.href, context.document.baseURI).searchParams.get('url').endsWith('#page=187')));
-assert.equal(compilationList.children.length, 48);
+assert.deepEqual(compilationList.children.map(group => group.children[0].textContent), [
+  '2010s', '2000s', '1990s', '1980s', '1945-1973 (1974-1979 not available)',
+]);
+assert.equal(compilationList.children.reduce((total, group) => total + group.children[1].children.length, 0), 48);
+assert.ok(!meetingList.children.some(group => ['1981', '2008'].includes(group.children[0].textContent)));
+assert.ok(meetingList.children.every(group => group.name === 'minutes-sections'));
+assert.ok(compilationList.children.every(group => group.name === 'compilation-decades'));
+compilationList.children[0].open = true;
+historical.open = false;
+historical.ontoggle();
+assert.ok(compilationList.children.every(group => !group.open));
 console.log('Meeting dates, regular/special minutes and annual links passed.');
