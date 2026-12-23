@@ -21,6 +21,11 @@ for (const [date, page] of Object.entries(annualMinutesPages)) {
   assert.match(compilation.textPages[page - 1], /MINUTES/i);
 }
 assert.match(get('2026-11-17').minutes, /2026-12-01-city-council-agenda-package-889c59880751\.pdf#page=4$/);
+const decemberAgenda = { window: {} };
+vm.runInNewContext(fs.readFileSync('docs/briefings/2026-12-15-sources.js', 'utf8'), decemberAgenda);
+const decemberMinutes = Object.values(decemberAgenda.window).flat().find(doc => doc.title === 'CC Minutes 12.01.2026');
+assert.equal(get('2026-12-01').minutes, decemberMinutes.archiveUrl);
+assert.equal(decemberMinutes.packet_page_start, 7);
 assert.match(get('2025-10-21').minutes,/2025-10-21\/council-minutes/);
 assert.match(get('2025-09-02').minutes,/2025-09-02\/council-minutes/);
 assert.match(get('2020-03-17').minutes,/council-minutes/);
