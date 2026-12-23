@@ -71,7 +71,6 @@
       const last = Math.max(first, Math.min(options.endPage || pdf.numPages, pdf.numPages));
       const firstPage = await pdf.getPage(first);
       const base = firstPage.getViewport({ scale: 1 });
-      firstPage.cleanup();
       const slots = [];
       for (let number = first; number <= last; number++) {
         const slot = document.createElement('div');
@@ -99,7 +98,7 @@
         (slot === slots[0] || Boolean(slot.dataset.visible));
       const render = async slot => {
         if (!shouldRender(slot) || slot.firstChild) return;
-        const page = await pdf.getPage(Number(slot.dataset.page));
+        const page = slot === slots[0] ? firstPage : await pdf.getPage(Number(slot.dataset.page));
         if (!shouldRender(slot)) { page.cleanup(); return; }
         const baseViewport = page.getViewport({ scale: 1 });
         const width = Math.max(1, Math.min(container.clientWidth - 24, 1200));

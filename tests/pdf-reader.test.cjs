@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 
 class Element {
-  constructor(tag) { this.tag = tag; this.children = []; this.style = {}; this.dataset = {}; this.attrs = {}; this.events = {}; this.clientWidth = 360; }
+  constructor(tag) { this.tag = tag; this.children = []; this.style = {}; this.dataset = {}; this.attrs = {}; this.events = {}; this.clientWidth = 360; this.isConnected = true; }
   append(...children) { this.children.push(...children); }
   appendChild(child) { this.append(child); return child; }
   replaceChildren(...children) { this.children = children; }
@@ -25,6 +25,7 @@ function setup(fail = false) {
   let destroyed = 0;
   const requested = [];
   const sources = [];
+  const pageEvents = [];
   const lib = {
     GlobalWorkerOptions: {},
     getDocument(options) {
@@ -33,7 +34,7 @@ function setup(fail = false) {
       numPages: 1000,
       getPage: async number => {
         requested.push(number);
-        return { getViewport: ({ scale }) => ({ width: 600 * scale, height: 800 * scale }), render: () => ({ promise: Promise.resolve(), cancel() {} }), cleanup() {} };
+        return { getViewport: ({ scale }) => ({ width: 600 * scale, height: 800 * scale }), render: () => { pageEvents.push('render'); return { promise: Promise.resolve(), cancel() {} }; }, cleanup() { pageEvents.push('cleanup'); } };
       }
       }) };
     },
@@ -43,8 +44,13 @@ function setup(fail = false) {
   class IntersectionObserver { observe() {} disconnect() {} }
   const context = { IntersectionObserver, window: { devicePixelRatio: 3 }, document, mockLibrary: lib, console: { error() {} } };
   vm.runInNewContext(source, context);
-  return { reader: context.window.BIPdfReader, container: new Element('div'), requested, sources, document, destroyed: () => destroyed };
+  return { reader: context.window.BIPdfReader, container: new Element('div'), requested, sources, pageEvents, document, destroyed: () => destroyed };
 }
+test('renders the first page before cleaning up its image resources', async () => {
+  const { reader, container, pageEvents } = setup();
+  await reader.open(container, '/minutes.pdf', 'Minutes');
+  assert.deepEqual(pageEvents, ['render', 'cleanup']);
+});
 test('annual minutes render the requested page with on-demand byte ranges', async () => {
   const { reader, container, requested, sources } = setup();
   await reader.open(container, 'https://documents.beaumontintelligence.com/official-documents/2015/2015-council-minutes.pdf', '2015 minutes', { startPage: 187 });
