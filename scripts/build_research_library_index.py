@@ -101,7 +101,7 @@ for agenda_path in sorted((ROOT / 'data/council').glob('*-agenda.json')):
                         'topic': topic_for(doc['title']), 'type': 'Official City document',
                         'body': doc['title']})
 
-for date in ['2025-03-18', '2024-04-02', '2024-06-04', '2017-09-19']:
+for date in ['2025-03-18', '2024-04-02', '2024-06-04', '2018-04-17', '2017-09-19']:
     source = ROOT / f'data/council/{date}-interactive-agenda.json'
     if not source.exists():
         continue

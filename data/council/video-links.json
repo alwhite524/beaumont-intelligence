@@ -353,6 +353,13 @@
       "url": "https://www.youtube.com/watch?v=G9AkPFIz8BA",
       "title": "City Council Meeting | July 16, 24",
       "verificationStatus": "verified-youtube-metadata"
+    },
+    {
+      "date": "2018-04-17",
+      "url": "https://www.youtube.com/watch?v=gl-Um00kNP0",
+      "title": "City of Beaumont - City Council April 17, 2018",
+      "verificationStatus": "verified-youtube-title-and-official-minutes-date",
+      "transcriptStatus": "Captions not retrieved; transcript not available"
     }
   ]
 }

@@ -1,0 +1,154 @@
+{
+  "date": "2018-04-17",
+  "label": "April 17, 2018",
+  "videoUrl": "https://www.youtube.com/watch?v=gl-Um00kNP0",
+  "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2018-04-17/2018-04-17-city-council-agenda-package.pdf",
+  "packetPages": 241,
+  "minutesUrl": "https://documents.beaumontintelligence.com/official-documents/2018/2018-council-minutes.pdf",
+  "minutesFirstPage": 59,
+  "showMinutesLinks": false,
+  "transcriptStatus": "YouTube captions could not be retrieved; the video has not been transcribed. No video offsets are claimed.",
+  "sourceCoverage": "The packet lists agenda-item page ranges. It has no bookmarks; individual attachment boundaries have not been verified. The 2018 minutes compilation pages 59–63 and visible vote marks were reviewed.",
+  "items": [
+    {
+      "item": "1",
+      "section": "Opening",
+      "title": "Staff introductions and recognition",
+      "packet_page_start": null,
+      "packet_page_end": null,
+      "outcome": "The agenda listed staff introductions and an officer recognition.",
+      "limit": "The minutes list the recognitions without a separate vote.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "2",
+      "section": "Opening",
+      "title": "Mental Health Month proclamation",
+      "packet_page_start": null,
+      "packet_page_end": null,
+      "outcome": "A Mental Health Month proclamation was listed.",
+      "limit": "The minutes list the proclamation without a separate vote.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "3",
+      "section": "Action",
+      "title": "Senate Bill 54 position",
+      "packet_page_start": 5,
+      "packet_page_end": 17,
+      "outcome": "Council voted 3–2 to take a position opposing SB 54. Lara, White and Santos voted yes; Martinez and Carroll voted no.",
+      "limit": "This records a City position, not a change to state law.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "4",
+      "section": "Consent",
+      "title": "March 29 warrant ratification",
+      "packet_page_start": 19,
+      "packet_page_end": 29,
+      "outcome": "Included in the 5–0 consent-calendar motion.",
+      "limit": "The minutes record approval; payment and underlying expenditures require separate records.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "5",
+      "section": "Consent",
+      "title": "April 5 warrant ratification",
+      "packet_page_start": 31,
+      "packet_page_end": 57,
+      "outcome": "Item 5 was pulled for public comment.",
+      "limit": "The minutes do not separately identify an outcome for the pulled item.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "6",
+      "section": "Consent",
+      "title": "April 12 warrant ratification",
+      "packet_page_start": 59,
+      "packet_page_end": 70,
+      "outcome": "Included in the 5–0 consent-calendar motion.",
+      "limit": "The minutes record approval; payment and underlying expenditures require separate records.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "7",
+      "section": "Consent",
+      "title": "April 3 meeting minutes",
+      "packet_page_start": 71,
+      "packet_page_end": 77,
+      "outcome": "Included in the 5–0 consent-calendar motion.",
+      "limit": "Minutes are accessible through the Council Minutes archive.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "8",
+      "section": "Consent",
+      "title": "RTA and Beaumont Pass Transit agreement",
+      "packet_page_start": 79,
+      "packet_page_end": 96,
+      "outcome": "The interagency agreement was included in the 5–0 consent-calendar motion.",
+      "limit": "Execution and implementation require separate records.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "9",
+      "section": "Action",
+      "title": "City Hall office addition bids",
+      "packet_page_start": 97,
+      "packet_page_end": 98,
+      "outcome": "Council voted 5–0 to reject all bids, revise the plans and specifications to reduce costs, and begin another bid process.",
+      "limit": "Rejection and rebidding direction do not establish a later award.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "10",
+      "section": "Action",
+      "title": "Quarterly street maintenance update",
+      "packet_page_start": 99,
+      "packet_page_end": 126,
+      "outcome": "Council voted 5–0 to receive and file the public works street-maintenance update.",
+      "limit": "Receipt is not a construction award.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "11",
+      "section": "Action",
+      "title": "Wastewater and brine pipeline update",
+      "packet_page_start": 127,
+      "packet_page_end": 146,
+      "outcome": "Council voted 5–0 to receive the project update and direct staff to negotiate a purchase of IEBL capacity.",
+      "limit": "Negotiation direction is not an executed purchase or proof of capacity delivery.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "12",
+      "section": "Action",
+      "title": "Sewer rate study and Proposition 218",
+      "packet_page_start": 147,
+      "packet_page_end": 219,
+      "outcome": "Council voted 5–0 to accept the sewer rate study and initiate the Proposition 218 process.",
+      "limit": "Initiating notice is not a final rate adoption or proof that notices were delivered.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "13",
+      "section": "Action",
+      "title": "March 2018 City Attorney invoices",
+      "packet_page_start": 221,
+      "packet_page_end": 241,
+      "outcome": "Council voted 5–0 to approve $66,672.14 in invoices; the City Attorney recused himself.",
+      "limit": "Approval does not by itself establish payment.",
+      "timestampSeconds": null
+    },
+    {
+      "item": "14",
+      "section": "Reports",
+      "title": "Legislative updates and discussion",
+      "packet_page_start": null,
+      "packet_page_end": null,
+      "outcome": "The agenda listed legislative updates and discussion.",
+      "limit": "The minutes do not record a separate motion for this heading.",
+      "timestampSeconds": null
+    }
+  ]
+}
