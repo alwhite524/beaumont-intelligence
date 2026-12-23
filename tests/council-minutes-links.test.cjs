@@ -5,6 +5,22 @@ const context = vm.createContext({window:{}});
 vm.runInContext(fs.readFileSync('docs/council-meeting-sources.js','utf8'),context);
 const records=context.window.BI_COUNCIL_MEETING_SOURCES;
 const get=date=>records.find(r=>r.date===date);
+const annualMinutesPages = {
+  '2016-05-03': 95, '2016-05-17': 106, '2016-06-21': 127, '2016-08-02': 148,
+  '2017-03-07': 40, '2017-04-04': 52, '2017-05-16': 75, '2017-06-20': 93,
+  '2017-07-18': 101, '2017-12-19': 182,
+};
+const minutesRegister = JSON.parse(fs.readFileSync('data/council/minutes-register.json', 'utf8'));
+for (const [date, page] of Object.entries(annualMinutesPages)) {
+  const year = date.slice(0, 4);
+  const source = get(date).minutes;
+  assert.ok(source.endsWith(`/${year}-council-minutes.pdf#page=${page}`), `${date} minutes link`);
+  const compilation = minutesRegister.documents.find(doc => doc.archivePath === `official-documents/${year}/${year}-council-minutes.pdf`);
+  const dateLabel = new Date(`${date}T12:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
+  assert.ok(compilation.textPages[page - 1].includes(dateLabel), `${date} starts on page ${page}`);
+  assert.match(compilation.textPages[page - 1], /MINUTES/i);
+}
+assert.match(get('2026-11-17').minutes, /2026-12-01-city-council-agenda-package-889c59880751\.pdf#page=4$/);
 assert.match(get('2025-10-21').minutes,/2025-10-21\/council-minutes/);
 assert.match(get('2025-09-02').minutes,/2025-09-02\/council-minutes/);
 assert.match(get('2020-03-17').minutes,/council-minutes/);
