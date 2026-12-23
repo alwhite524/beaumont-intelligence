@@ -34,6 +34,19 @@ assert.deepEqual(dates, [...dates].sort().reverse(), 'Newest first');
 assert.ok(dates.includes('2026-01-06') && dates.includes('2026-01-13') && dates.includes('2026-01-20'));
 assert.ok(dates.some(date => date.startsWith('2015-')), 'Historical records remain available');
 assert.ok(dates.includes('2026-12-15') && dates.includes('2026-12-01'));
+for (const [date, html] of cards.map(card => [card[1], card[2]])) {
+  const record = records.find(row => row.date === date);
+  const expected = [...(record.minutes ? [record.minutes] : []), ...(record.documents || []).filter(doc => /\bminutes\b/i.test(doc.title + ' ' + doc.url)).map(doc => doc.url)];
+  const buttons = [...html.matchAll(/href="([^"]+)">(Meeting minutes|Special meeting minutes|Workshop minutes) →<\/a>/g)];
+  assert.equal(buttons.length, new Set(expected).size, `${date} minutes buttons`);
+  for (const [, href] of buttons) {
+    const url = new URL(href, 'https://example.com/');
+    const source = url.searchParams.get('url');
+    assert.ok(expected.some(value => source === value || source === `../${value}`), `${date} minutes source`);
+    assert.equal(url.searchParams.get('returnUrl'), `../council-intelligence.html#meeting-${date}`);
+  }
+  if (!expected.length) assert.match(html, /Minutes not collected/, date);
+}
 assert.equal(openedId, 'meeting-2026-12-01', 'Legacy meeting anchor resolves to canonical record');
 assert.ok(linked.open && linked.scrolled);
 const years = [...new Set(dates.map(date => date.slice(0,4)))];
