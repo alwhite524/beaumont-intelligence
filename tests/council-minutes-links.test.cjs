@@ -31,7 +31,11 @@ assert.match(get('2025-09-02').minutes,/2025-09-02\/council-minutes/);
 assert.match(get('2020-03-17').minutes,/council-minutes/);
 assert.ok(get('2020-03-17').documents.some(d=>d.url.includes('special-meeting-minutes')));
 assert.equal(new Set(records.map(r=>r.date)).size,records.length);
-assert.equal(context.window.BI_COUNCIL_MINUTES_COMPILATIONS.length,31);
+assert.equal(context.window.BI_COUNCIL_MINUTES_COMPILATIONS.length,44);
+for (let year = 1996; year <= 2008; year++) {
+  assert.ok(context.window.BI_COUNCIL_MINUTES_COMPILATIONS.some(record => record.year === String(year) && record.url.endsWith(`/minutes/${year}-council-minutes.pdf`)));
+  assert.ok(minutesRegister.documents.some(record => record.archivePath === `minutes/${year}-council-minutes.pdf` && record.textPages.length));
+}
 assert.ok(get('1981-05-11').minutes.endsWith('/minutes/1981-05-11-council-minutes.pdf'));
 assert.ok(context.window.BI_COUNCIL_MINUTES_COMPILATIONS.some(record => record.url.endsWith('/minutes/1993-alternate-council-minutes.pdf') && record.label === '1993 (alternate scan)'));
 assert.ok(minutesRegister.documents.some(record => record.archivePath === 'minutes/1993-alternate-council-minutes.pdf' && record.textPages.length === 305));
@@ -87,5 +91,5 @@ const wordSource = new URL(wordLink.href, context.document.baseURI).searchParams
 const wordIndex = JSON.parse(fs.readFileSync('docs/documents/word-minutes.json', 'utf8'));
 assert.ok(wordIndex.some(item => new URL(item.url, 'https://beaumontintelligence.com/documents/viewer.html').href === wordSource && item.text.trim()));
 assert.ok(archiveLinks.some(link => new URL(link.href, context.document.baseURI).searchParams.get('url').endsWith('#page=187')));
-assert.equal(compilationList.children.length, 31);
+assert.equal(compilationList.children.length, 44);
 console.log('Meeting dates, regular/special minutes and annual links passed.');

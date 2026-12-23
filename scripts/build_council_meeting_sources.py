@@ -150,7 +150,7 @@ def main() -> None:
         encoding="utf-8",
         newline="\n",
     )
-    compilations = [d for d in json.loads((ROOT / 'data/document-storage-manifest.json').read_text())['documents'] if re.fullmatch(r'official-documents/20\d{2}/20\d{2}-council-minutes\.pdf|minutes/19\d{2}(?:-19\d{2}|-alternate)?-council-minutes\.pdf', d['path'])]
+    compilations = [d for d in json.loads((ROOT / 'data/document-storage-manifest.json').read_text())['documents'] if re.fullmatch(r'official-documents/20\d{2}/20\d{2}-council-minutes\.pdf|minutes/(?:19|20)\d{2}(?:-19\d{2}|-alternate)?-council-minutes\.pdf', d['path'])]
     with output.open('a', encoding='utf-8', newline='\n') as stream:
         labels = {'1951-1956': 'January 1951–March 1956', '1956-1960': 'March 1956–September 1960', '1960-1965': 'September 1960–June 1965', '1965-1969': 'July 1965–February 1969', '1969-1970': 'March 1969–June 1970', '1970-1972': 'June 1970–February 1972', '1972-1973': 'February 1972–June 1973'}
         entries = []

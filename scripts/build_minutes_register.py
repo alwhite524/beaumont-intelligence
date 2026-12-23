@@ -97,7 +97,7 @@ def main():
         if local.suffix.lower() == '.docx':
             title += ' (Word original)'
         title = old.get('title') or title
-        page_dates = annual_page_dates(pages, annual[1]) if annual and annual[1].startswith('20') else []
+        page_dates = old.get('pageDates', annual_page_dates(pages, annual[1]) if annual and annual[1].startswith('20') else [])
         records.append(dict(archivePath=archive, localPath=local.relative_to(DOCS).as_posix(), url=doc['url'],
                             date=date, year=annual[1] if annual else historical[1] if historical else date[:4], kind=kind, title=title,
                             sha256=checksum, textPages=pages, pageDates=page_dates))

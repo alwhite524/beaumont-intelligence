@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3857,
-  "total_bytes": 47917678200,
+  "document_count": 3870,
+  "total_bytes": 47964347931,
   "documents": [
     {
       "path": "minutes/1945-1950-council-minutes.pdf",
@@ -153,6 +153,84 @@
       "url": "https://documents.beaumontintelligence.com/minutes/1995-council-minutes.pdf",
       "bytes": 4336093,
       "sha256": "3f4829f3cce929805c2d71c7c48991d54dc3dcb36357d7027ae62c49fa3b0c61"
+    },
+    {
+      "path": "minutes/1996-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1996-council-minutes.pdf",
+      "bytes": 4789774,
+      "sha256": "b722440dbd09b3af69b7534e4ad87ef208dce295d4a2f55e1f6c52edac24d99a"
+    },
+    {
+      "path": "minutes/1997-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1997-council-minutes.pdf",
+      "bytes": 3558513,
+      "sha256": "8d15df48202ecbd4c18324e8209c92899fe10e9836c59608bde669ecb4b8d83d"
+    },
+    {
+      "path": "minutes/1998-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1998-council-minutes.pdf",
+      "bytes": 1781623,
+      "sha256": "6cc54b946e39770f39f47150b91c52669922f5827698c887551ae945782f37f6"
+    },
+    {
+      "path": "minutes/1999-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1999-council-minutes.pdf",
+      "bytes": 2271323,
+      "sha256": "3f47f6d1dd1094ff572142089420e52fdd02450ebbe074a227803c2ae714d2e7"
+    },
+    {
+      "path": "minutes/2000-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/2000-council-minutes.pdf",
+      "bytes": 1711294,
+      "sha256": "0cbeb5a183506bcecd649b04916e39c423508c2d093b506da2cd77fc0cb22eb3"
+    },
+    {
+      "path": "minutes/2001-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/2001-council-minutes.pdf",
+      "bytes": 2464001,
+      "sha256": "905c02b5d70fee4e2dc886b6a7f8d20e5c076c2f04e139b375fda1ac734b458a"
+    },
+    {
+      "path": "minutes/2002-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/2002-council-minutes.pdf",
+      "bytes": 3816781,
+      "sha256": "2509015e107e8882c658e1bdded79e47da63a495c6e64050920236b9e71bfc15"
+    },
+    {
+      "path": "minutes/2003-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/2003-council-minutes.pdf",
+      "bytes": 2816906,
+      "sha256": "4465b13b68bd2f8d2d220e9510bb02cd267a4b9992c3d806eda8f140f67a399e"
+    },
+    {
+      "path": "minutes/2004-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/2004-council-minutes.pdf",
+      "bytes": 3182091,
+      "sha256": "0785e86b496977a809e0877a511309410a6bc471b60894e74b3a5b0b01c5350d"
+    },
+    {
+      "path": "minutes/2005-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/2005-council-minutes.pdf",
+      "bytes": 3617586,
+      "sha256": "ac1ec569b04ba11574323dec019f01df4db5e8710b434c7635ab591296ba3260"
+    },
+    {
+      "path": "minutes/2006-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/2006-council-minutes.pdf",
+      "bytes": 6193186,
+      "sha256": "0ef1810f0e352e0a9fd767d815351308c62d218dd7ea26dad2df06c9ea5f76e9"
+    },
+    {
+      "path": "minutes/2007-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/2007-council-minutes.pdf",
+      "bytes": 5879015,
+      "sha256": "f95fd55d8f13c6adbe7e921605611e33cb46fb143a32660804ae986f1bc3815e"
+    },
+    {
+      "path": "minutes/2008-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/2008-council-minutes.pdf",
+      "bytes": 4587638,
+      "sha256": "0d44dc6845a130fe85673ec1c981d95fe74d663c97bf8b915a7d0cb05cddbf44"
     },
     {
       "path": "official-documents/2008-01-15/council-minutes.pdf",
