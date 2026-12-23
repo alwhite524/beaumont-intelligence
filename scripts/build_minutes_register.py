@@ -96,6 +96,7 @@ def main():
         title = f'{annual[1]} Council minutes compilation' if annual else f'{historical[1]}–{historical[2]} Council minutes compilation' if historical else f'{date or "Undated"} {kind.title()} Council minutes'
         if local.suffix.lower() == '.docx':
             title += ' (Word original)'
+        title = old.get('title') or title
         page_dates = annual_page_dates(pages, annual[1]) if annual else []
         records.append(dict(archivePath=archive, localPath=local.relative_to(DOCS).as_posix(), url=doc['url'],
                             date=date, year=annual[1] if annual else historical[1] if historical else date[:4], kind=kind, title=title,

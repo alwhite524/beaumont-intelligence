@@ -36,7 +36,7 @@
       <div id="meeting-minutes"></div>
     </div></section>
   </main>
-  <script src="council-meeting-sources.js?v=ce16a409c673"></script>
+  <script src="council-meeting-sources.js?v=5608cabc47a1"></script>
   <script>
     const compilations = [...(window.BI_COUNCIL_MINUTES_COMPILATIONS || [])]
       .sort((a, b) => b.year.localeCompare(a.year));
@@ -52,8 +52,8 @@
       return item;
     }
     const list = document.querySelector('#minutes-compilations');
-    for (const { year, url } of compilations) {
-      list.append(minutesLink(url, `${year} Council minutes compilation`));
+    for (const { year, label, url } of compilations) {
+      list.append(minutesLink(url, `${label || year} Council minutes compilation`));
     }
     const archive = document.querySelector('#meeting-minutes');
     const years = new Map();

@@ -1,14 +1,38 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3833,
-  "total_bytes": 47531354456,
+  "document_count": 3837,
+  "total_bytes": 47659843600,
   "documents": [
     {
       "path": "minutes/1945-1950-council-minutes.pdf",
       "url": "https://documents.beaumontintelligence.com/minutes/1945-1950-council-minutes.pdf",
       "bytes": 27200674,
       "sha256": "4f755abdb17a5474806b7e80df5c2ec714881b8ed5ae9d05e335018f29361a93"
+    },
+    {
+      "path": "minutes/1951-1956-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1951-1956-council-minutes.pdf",
+      "bytes": 27470535,
+      "sha256": "3e2de7679f3bd9226d631a3d3524f7431bbb47fc8e303cbf6d6b53100904c25c"
+    },
+    {
+      "path": "minutes/1956-1960-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1956-1960-council-minutes.pdf",
+      "bytes": 27353185,
+      "sha256": "07006998714d0c6d762892150d5494b7d20070f9915fa63380ad212f94af5d36"
+    },
+    {
+      "path": "minutes/1960-1965-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1960-1965-council-minutes.pdf",
+      "bytes": 35348862,
+      "sha256": "07a516ccdd740c7d9acc7d9cb3f33721f244770c97c0cef592ba930ab71d48a5"
+    },
+    {
+      "path": "minutes/1965-1969-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1965-1969-council-minutes.pdf",
+      "bytes": 38316562,
+      "sha256": "ff09cc8af56790aa5ab8efc8c954921ff1d7c02028dc0791d6433ede1b905aad"
     },
     {
       "path": "official-documents/2008-01-15/council-minutes.pdf",
