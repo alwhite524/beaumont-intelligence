@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3870,
-  "total_bytes": 47964347931,
+  "document_count": 3874,
+  "total_bytes": 48044067101,
   "documents": [
     {
       "path": "minutes/1945-1950-council-minutes.pdf",
@@ -231,6 +231,30 @@
       "url": "https://documents.beaumontintelligence.com/minutes/2008-council-minutes.pdf",
       "bytes": 4587638,
       "sha256": "0d44dc6845a130fe85673ec1c981d95fe74d663c97bf8b915a7d0cb05cddbf44"
+    },
+    {
+      "path": "minutes/2011-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/2011-council-minutes.pdf",
+      "bytes": 3985222,
+      "sha256": "f44322e6b3ba4109de98f362392e7f7cbdd09f53451ecf858af0e747373ba6e6"
+    },
+    {
+      "path": "minutes/2012-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/2012-council-minutes.pdf",
+      "bytes": 4145706,
+      "sha256": "eac960935814d1903903d561159299bd5b516ea69ae35cb86f89e6fe645b133a"
+    },
+    {
+      "path": "minutes/2013-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/2013-council-minutes.pdf",
+      "bytes": 7096413,
+      "sha256": "5d07d7bb85e06eda1218394fc7d4260dae5959a31f242598763285eb1255471d"
+    },
+    {
+      "path": "minutes/2014-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/2014-council-minutes.pdf",
+      "bytes": 64491829,
+      "sha256": "5427f7bdefdbbdb363178b5135d0dacd12a2b242d9783ddfeb34e9d6d48fe3ac"
     },
     {
       "path": "official-documents/2008-01-15/council-minutes.pdf",
