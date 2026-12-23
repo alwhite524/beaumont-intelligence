@@ -48,7 +48,7 @@ def main():
         if 'minutes' not in Path(archive).stem.lower() or doc.get('publication_status') == 'pending-upload':
             continue
         old = previous.get(archive, {})
-        filename = archive.replace('/', '--')
+        filename = Path(archive).name if archive.startswith('minutes/') else archive.replace('/', '--')
         local = folder / filename
         original = DOCS / archive
         if original.exists() and original != local:
@@ -62,6 +62,7 @@ def main():
             raise RuntimeError(f'Checksum mismatch: {archive}')
         name = Path(archive).stem
         annual = re.fullmatch(r'(20\d{2})-council-minutes', name)
+        historical = re.fullmatch(r'(19\d{2})-(19\d{2})-council-minutes', name)
         date = ''
         match = re.search(r'cc-minutes-(\d{2})-(\d{2})-(\d{4})', name)
         named = re.search(r'minutes-of-([a-z]+-\d{1,2}-\d{4})', name)
@@ -80,7 +81,7 @@ def main():
         date = old.get('date') or date
         if date:
             datetime.strptime(date, '%Y-%m-%d')
-        kind = 'annual' if annual else 'special' if 'special' in name or 'sp-mtg' in name else 'workshop' if 'workshop' in name else 'regular'
+        kind = 'annual' if annual or historical else 'special' if 'special' in name or 'sp-mtg' in name else 'workshop' if 'workshop' in name else 'regular'
         kind = old.get('kind') or kind
         pages = old.get('textPages') if old.get('sha256') == checksum else None
         if pages is None:
@@ -92,12 +93,12 @@ def main():
                                    for paragraph in tree.findall('.//w:p', ns))]
             else:
                 pages = [page.extract_text() or '' for page in PdfReader(local).pages]
-        title = f'{annual[1]} Council minutes compilation' if annual else f'{date or "Undated"} {kind.title()} Council minutes'
+        title = f'{annual[1]} Council minutes compilation' if annual else f'{historical[1]}–{historical[2]} Council minutes compilation' if historical else f'{date or "Undated"} {kind.title()} Council minutes'
         if local.suffix.lower() == '.docx':
             title += ' (Word original)'
         page_dates = annual_page_dates(pages, annual[1]) if annual else []
         records.append(dict(archivePath=archive, localPath=local.relative_to(DOCS).as_posix(), url=doc['url'],
-                            date=date, year=annual[1] if annual else date[:4], kind=kind, title=title,
+                            date=date, year=annual[1] if annual else historical[1] if historical else date[:4], kind=kind, title=title,
                             sha256=checksum, textPages=pages, pageDates=page_dates))
     REGISTER.write_text(json.dumps({'description': 'Minutes catalog using existing document-storage-manifest archive identities. Extracted text is a search aid, not verified transcription.', 'documents': records}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f'Minutes catalog: {len(records)} files in docs/minutes')

@@ -1,9 +1,15 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3832,
-  "total_bytes": 47504153782,
+  "document_count": 3833,
+  "total_bytes": 47531354456,
   "documents": [
+    {
+      "path": "minutes/1945-1950-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1945-1950-council-minutes.pdf",
+      "bytes": 27200674,
+      "sha256": "4f755abdb17a5474806b7e80df5c2ec714881b8ed5ae9d05e335018f29361a93"
+    },
     {
       "path": "official-documents/2008-01-15/council-minutes.pdf",
       "url": "https://documents.beaumontintelligence.com/official-documents/2008-01-15/council-minutes.pdf",

@@ -150,9 +150,9 @@ def main() -> None:
         encoding="utf-8",
         newline="\n",
     )
-    compilations = [d for d in json.loads((ROOT / 'data/document-storage-manifest.json').read_text())['documents'] if re.fullmatch(r'official-documents/20\d{2}/20\d{2}-council-minutes\.pdf', d['path'])]
+    compilations = [d for d in json.loads((ROOT / 'data/document-storage-manifest.json').read_text())['documents'] if re.fullmatch(r'official-documents/20\d{2}/20\d{2}-council-minutes\.pdf|minutes/19\d{2}-19\d{2}-council-minutes\.pdf', d['path'])]
     with output.open('a', encoding='utf-8', newline='\n') as stream:
-        stream.write('window.BI_COUNCIL_MINUTES_COMPILATIONS=' + json.dumps([{'year': d['path'].split('/')[1], 'url': d['url']} for d in compilations]) + ';\n')
+        stream.write('window.BI_COUNCIL_MINUTES_COMPILATIONS=' + json.dumps([{'year': Path(d['path']).name.removesuffix('-council-minutes.pdf'), 'url': d['url']} for d in compilations]) + ';\n')
     # Change the asset URL with the catalog so returning visitors fetch updates.
     version = hashlib.sha256(output.read_bytes()).hexdigest()[:12]
     for page in ('council-intelligence.html', 'council-minutes.html'):
