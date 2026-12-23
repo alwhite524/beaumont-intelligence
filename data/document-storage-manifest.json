@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3837,
-  "total_bytes": 47659843600,
+  "document_count": 3844,
+  "total_bytes": 47749427084,
   "documents": [
     {
       "path": "minutes/1945-1950-council-minutes.pdf",
@@ -33,6 +33,48 @@
       "url": "https://documents.beaumontintelligence.com/minutes/1965-1969-council-minutes.pdf",
       "bytes": 38316562,
       "sha256": "ff09cc8af56790aa5ab8efc8c954921ff1d7c02028dc0791d6433ede1b905aad"
+    },
+    {
+      "path": "minutes/1969-1970-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1969-1970-council-minutes.pdf",
+      "bytes": 13295100,
+      "sha256": "c9406bfc49f6d0d06936cf7e308f374c1d00c989b7f6386f93ff3d8da158c439"
+    },
+    {
+      "path": "minutes/1970-1972-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1970-1972-council-minutes.pdf",
+      "bytes": 11424665,
+      "sha256": "640657aece580eedc81d8ea6214a73d5111891207bc972e478963fcf3a957108"
+    },
+    {
+      "path": "minutes/1972-1973-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1972-1973-council-minutes.pdf",
+      "bytes": 11237176,
+      "sha256": "54dd8946389b61ad8aacf267ef49ef2dc540a61feacafa6cd4f3781285fac8fe"
+    },
+    {
+      "path": "minutes/1980-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1980-council-minutes.pdf",
+      "bytes": 9881239,
+      "sha256": "b8ff7066fd81b40dced093b38143172d73cccf0bef6379636d34db83b8b2b065"
+    },
+    {
+      "path": "minutes/1983-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1983-council-minutes.pdf",
+      "bytes": 14247274,
+      "sha256": "e08adc4c850ab87342b4b2297c75845dcf7b492e7a0e735171d6225a56c8ec14"
+    },
+    {
+      "path": "minutes/1984-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1984-council-minutes.pdf",
+      "bytes": 18136265,
+      "sha256": "03a1da1520586992b8cd57d37d5f85395ad69f758ffe3a8cbc79d6057d3db1f7"
+    },
+    {
+      "path": "minutes/1985-council-minutes.pdf",
+      "url": "https://documents.beaumontintelligence.com/minutes/1985-council-minutes.pdf",
+      "bytes": 11361765,
+      "sha256": "d43dbb233bd72e553ca56ecfed1e22db75eb928399ed63a3129dae07bc2871f8"
     },
     {
       "path": "official-documents/2008-01-15/council-minutes.pdf",
