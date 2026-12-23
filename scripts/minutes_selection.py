@@ -33,6 +33,6 @@ def preferred_minutes(records: list[dict]) -> list[dict]:
     """Return one preferred PDF, or one Word file when no PDF exists, per meeting/type."""
     groups: dict[tuple[str, str], list[dict]] = defaultdict(list)
     for record in records:
-        identity = record.get('date') or record.get('year') or record['archivePath']
+        identity = record['archivePath'] if record.get('kind') == 'annual' else record.get('date') or record.get('year') or record['archivePath']
         groups[(identity, record.get('kind', 'regular'))].append(record)
     return [min(group, key=_preference) for group in groups.values()]

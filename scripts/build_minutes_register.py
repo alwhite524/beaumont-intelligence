@@ -61,7 +61,7 @@ def main():
         if checksum != doc['sha256']:
             raise RuntimeError(f'Checksum mismatch: {archive}')
         name = Path(archive).stem
-        annual = re.fullmatch(r'((?:19|20)\d{2})-council-minutes', name)
+        annual = re.fullmatch(r'((?:19|20)\d{2})(?:-alternate)?-council-minutes', name)
         historical = re.fullmatch(r'(19\d{2})-(19\d{2})-council-minutes', name)
         date = ''
         match = re.search(r'cc-minutes-(\d{2})-(\d{2})-(\d{4})', name)
@@ -93,7 +93,7 @@ def main():
                                    for paragraph in tree.findall('.//w:p', ns))]
             else:
                 pages = [page.extract_text() or '' for page in PdfReader(local).pages]
-        title = f'{annual[1]} Council minutes compilation' if annual else f'{historical[1]}–{historical[2]} Council minutes compilation' if historical else f'{date or "Undated"} {kind.title()} Council minutes'
+        title = f'{annual[1]} Council minutes compilation' + (' (alternate scan)' if '-alternate-' in name else '') if annual else f'{historical[1]}–{historical[2]} Council minutes compilation' if historical else f'{date or "Undated"} {kind.title()} Council minutes'
         if local.suffix.lower() == '.docx':
             title += ' (Word original)'
         title = old.get('title') or title
