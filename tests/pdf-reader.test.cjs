@@ -56,6 +56,7 @@ test('annual minutes render the requested page with on-demand byte ranges', asyn
   await reader.open(container, 'https://documents.beaumontintelligence.com/official-documents/2015/2015-council-minutes.pdf', '2015 minutes', { startPage: 187 });
   assert.equal(sources[0].disableStream, true);
   assert.equal(sources[0].disableAutoFetch, true);
+  assert.equal(sources[0].wasmUrl, 'https://cdn.jsdelivr.net/npm/pdfjs-dist@6.2.108/wasm/');
   assert.deepEqual(requested, [187]);
 });
 test('creates continuous page slots within the requested policy range', async () => {

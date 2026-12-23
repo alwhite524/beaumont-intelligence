@@ -64,7 +64,12 @@
       const lib = await library;
       if (session.closed) return;
       const useRanges = archived && /\/records\/agenda-packets\/|\/official-documents\/\d{4}\/\d{4}-council-minutes\.pdf(?:[?#]|$)/i.test(url);
-      session.task = lib.getDocument({ url, disableStream: useRanges, disableAutoFetch: useRanges });
+      session.task = lib.getDocument({
+        url,
+        wasmUrl: 'https://cdn.jsdelivr.net/npm/pdfjs-dist@6.2.108/wasm/',
+        disableStream: useRanges,
+        disableAutoFetch: useRanges,
+      });
       const pdf = await session.task.promise;
       if (session.closed) return;
       const first = Math.max(1, Math.min(options.startPage || 1, pdf.numPages));
