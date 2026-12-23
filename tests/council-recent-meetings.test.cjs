@@ -4,20 +4,18 @@ const vm = require('node:vm');
 const read = path => fs.readFileSync(path, 'utf8');
 const page = read('docs/council-intelligence.html');
 const catalog = read('docs/council-meeting-sources.js');
-const elements = Object.fromEntries(['#meeting-source-list', '#meeting-source-count', '#meeting-year-picker'].map(id => [id, {}]));
-elements['#meeting-year-picker'].options = [];
-elements['#meeting-year-picker'].add = option => elements['#meeting-year-picker'].options.push(option);
-elements['#meeting-year-picker'].addEventListener = (event, callback) => { elements['#meeting-year-picker'][event] = callback; };
+const elements = Object.fromEntries(['#meeting-source-list', '#meeting-source-count'].map(id => [id, {}]));
 let openedId;
 let hashChange;
 const yearTarget = {open:false, scrollIntoView(){this.scrolled=true;}};
+const linkedYear = {open: false};
 const linked = {open: false, scrollIntoView() {this.scrolled = true;}};
 elements['#meeting-source-list'].contains = node => node === linked || node === yearTarget;
 const context = vm.createContext({
   window: {addEventListener(event, callback) {if (event === 'hashchange') hashChange = callback;}},
   document: {
     querySelector: id => elements[id],
-    getElementById: id => {openedId = id; return id === 'meeting-2026-12-01' ? linked : id === 'meeting-2024-12-17' ? yearTarget : null;}
+    getElementById: id => {openedId = id; return id === 'meeting-2026-12-01' ? linked : id === 'year-2024' ? yearTarget : id === 'year-2026' ? linkedYear : null;}
   },
   location: {hash: '#december-1-meeting'},
   requestAnimationFrame: cb => cb(),
@@ -30,7 +28,10 @@ const rendered = elements['#meeting-source-list'].innerHTML;
 const cards = [...rendered.matchAll(/<details class="briefing-card council-meeting-card" id="meeting-([^"]+)">([\s\S]*?)<\/details>/g)];
 const dates = cards.map(card => card[1]);
 assert.equal(dates.length, new Set(records.filter(record => record.date !== '2008-01-15').map(record => record.date)).size, 'All displayed catalog dates appear exactly once');
-assert.deepEqual(dates, [...dates].sort().reverse(), 'Newest first');
+for (const year of new Set(dates.map(date => date.slice(0, 4)))) {
+  const withinYear = dates.filter(date => date.startsWith(year));
+  assert.deepEqual(withinYear, [...withinYear].sort(), `${year} meetings are oldest first`);
+}
 assert.ok(dates.includes('2026-01-06') && dates.includes('2026-01-13') && dates.includes('2026-01-20'));
 assert.ok(dates.some(date => date.startsWith('2015-')), 'Historical records remain available');
 assert.ok(dates.includes('2026-12-15') && dates.includes('2026-12-01'));
@@ -47,20 +48,19 @@ for (const [date, html] of cards.map(card => [card[1], card[2]])) {
   }
   if (!expected.length) assert.match(html, /Minutes not collected/, date);
 }
-assert.equal(openedId, 'meeting-2026-12-01', 'Legacy meeting anchor resolves to canonical record');
+assert.equal(openedId, 'year-2026', 'Legacy meeting opens its containing year');
+assert.ok(linkedYear.open);
 assert.ok(linked.open && linked.scrolled);
 const years = [...new Set(dates.map(date => date.slice(0,4)))];
-assert.deepEqual(Array.from(elements['#meeting-year-picker'].options, option => option.value), years, 'One picker option per available year, newest first');
+assert.deepEqual(years, [...years].sort().reverse(), 'Year cards are newest first');
 for (const year of years) {
-  const latest = dates.find(date => date.startsWith(year + '-'));
-  assert.match(rendered, new RegExp('id="meeting-' + latest + '"><summary id="year-' + year + '">'), 'Year anchor is on newest available meeting: ' + year);
+  assert.ok(rendered.includes(`<details class="meeting-year" name="meeting-years" id="year-${year}">`), `Exclusive year card for ${year}`);
 }
+assert.doesNotMatch(page, /meeting-year-picker|Jump to year/);
 context.location.hash = '#year-2024';
 hashChange();
-assert.equal(openedId, 'meeting-2024-12-17');
-assert.ok(yearTarget.scrolled && !yearTarget.open, 'Year jump scrolls without expanding target or filtering cards');
-assert.ok(linked.open, 'Year jump preserves other meeting card states');
-assert.equal(elements['#meeting-source-list'].innerHTML, rendered, 'Year jump does not re-render or filter meeting list');
+assert.equal(openedId, 'year-2024');
+assert.ok(yearTarget.scrolled && yearTarget.open, 'Year anchor opens its year card');
 assert.doesNotMatch(rendered, /<details[^>]*\bopen\b/);
 assert.doesNotMatch(page, /Last 12 months|Latest Meeting Record|Editorial standards|council-briefings-2026\.html|council-meeting-sources\.html/);
 assert.match(page, /href="council-minutes\.html"/);
