@@ -27,7 +27,8 @@ for (const script of page.matchAll(/<script>([\s\S]*?)<\/script>/g)) vm.runInCon
 const rendered = elements['#meeting-source-list'].innerHTML;
 const cards = [...rendered.matchAll(/<details class="briefing-card council-meeting-card" id="meeting-([^"]+)">([\s\S]*?)<\/details>/g)];
 const dates = cards.map(card => card[1]);
-assert.equal(dates.length, new Set(records.filter(record => record.date !== '2008-01-15').map(record => record.date)).size, 'All displayed catalog dates appear exactly once');
+assert.equal(dates.length, new Set(records.filter(record => record.date !== '2008-01-15' && !record.date.startsWith('1981-')).map(record => record.date)).size, 'All displayed catalog dates appear exactly once');
+assert.ok(!dates.some(date => date.startsWith('1981-')), '1981 meetings are not shown');
 for (const year of new Set(dates.map(date => date.slice(0, 4)))) {
   const withinYear = dates.filter(date => date.startsWith(year));
   assert.deepEqual(withinYear, [...withinYear].sort(), `${year} meetings are oldest first`);
@@ -54,14 +55,14 @@ assert.ok(linked.open && linked.scrolled);
 const years = [...new Set(dates.map(date => date.slice(0,4)))];
 assert.deepEqual(years, [...years].sort().reverse(), 'Year cards are newest first');
 for (const year of years) {
-  assert.ok(rendered.includes(`<details class="meeting-year" name="meeting-years" id="year-${year}">`), `Exclusive year card for ${year}`);
+  assert.ok(rendered.includes(`<details class="meeting-year" name="meeting-years" id="year-${year}"${year === years[0] ? ' open' : ''}>`), `Exclusive year card for ${year}`);
 }
 assert.doesNotMatch(page, /meeting-year-picker|Jump to year/);
 context.location.hash = '#year-2024';
 hashChange();
 assert.equal(openedId, 'year-2024');
 assert.ok(yearTarget.scrolled && yearTarget.open, 'Year anchor opens its year card');
-assert.doesNotMatch(rendered, /<details[^>]*\bopen\b/);
+assert.equal((rendered.match(/<details[^>]*\bopen\b/g) || []).length, 1, 'Only the latest year is open by default');
 assert.doesNotMatch(page, /Last 12 months|Latest Meeting Record|Editorial standards|council-briefings-2026\.html|council-meeting-sources\.html/);
 assert.match(page, /href="council-minutes\.html"/);
 for (const path of ['docs/council-meeting-sources.html','docs/council-briefings-2026.html']) {
