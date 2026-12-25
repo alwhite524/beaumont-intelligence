@@ -75,7 +75,6 @@ def build(day):
         for item in items:
             if section(item['sectionHeading'])!=sec:continue
             key=item['item'];rec=item.get('minutes');body=f'<p>{e(minutes_note(item))}</p>'
-            if rec:body+=f'<p><button class="btn small secondary" data-minutes-page="{rec["page"]}" data-title="{e(lab+" minutes · "+key)}">View minutes · page {rec["page"]}</button></p>'
             if item.get('timestampSeconds') is not None:
                 t=item['timestampSeconds'];stamp=f'{t//3600}:{t%3600//60:02}:{t%60:02}'
                 body+=f'<p><a href="{e(data["video"])}&amp;t={t}s" target="_blank" rel="noopener">Watch at {stamp} ↗</a></p>'
@@ -92,7 +91,7 @@ def build(day):
         if entries:groups.append(f'<section class="agenda-section"><h2>{e(sec)}</h2>{"".join(entries)}</section>')
     if day == '2023-12-05':
         special='https://documents.beaumontintelligence.com/official-documents/2023-12-05/special-meeting-minutes.pdf'
-        groups.insert(0,f'<section class="agenda-section"><h2>Special meeting</h2><details class="agenda-record" id="item-special-reorganization" data-section="Presentation"><summary><span class="agenda-number">Special</span><strong class="agenda-title">Council reorganization</strong></summary><div class="agenda-body"><p>The special meeting included the annual selection of the Mayor and Mayor Pro Tem. A separate special-meeting agenda packet has not been collected.</p><p><a href="{e(data["video"])}&amp;t=2159s" target="_blank" rel="noopener">Watch at 0:35:59 ↗</a></p><div class="packet-documents"><article class="packet-document"><div><strong>Special meeting minutes</strong></div><button class="btn small" data-document-url="{e(special)}" data-title="Special meeting minutes">View document</button></article></div></div></details></section>')
+        groups.insert(0,f'<section class="agenda-section"><h2>Special meeting</h2><details class="agenda-record" id="item-special-reorganization" data-section="Presentation"><summary><span class="agenda-number">Special</span><strong class="agenda-title">Council reorganization</strong></summary><div class="agenda-body"><p>The special meeting included the annual selection of the Mayor and Mayor Pro Tem. A separate special-meeting agenda packet has not been collected.</p><p><a href="{e(data["video"])}&amp;t=2159s" target="_blank" rel="noopener">Watch at 0:35:59 ↗</a></p></div></details></section>')
     header=header[:start]+'<div id="agenda-results">'+''.join(groups)+'</div>'+header[end:]
     header=header.replace('December 9, 2024',lab).replace('2024-12-09',day)
     header=re.sub(r'<p class="lead-copy">.*?</p>',f'<p class="lead-copy">Browse {len(items)} agenda entries and their packet documents.</p>',header,count=1)

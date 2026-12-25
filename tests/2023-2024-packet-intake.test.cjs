@@ -130,6 +130,10 @@ test('new recordings connect meeting cards and item-specific video links', () =>
     }
   }
   const special = fs.readFileSync('docs/briefings/2023-12-05-sources.html', 'utf8');
-  assert.ok(special.includes('special-meeting-minutes.pdf'));
+  assert.ok(!special.includes('special-meeting-minutes.pdf'));
+  for (const day of [...days, '2023-12-07']) {
+    const agenda = fs.readFileSync(`docs/briefings/${day}-sources.html`, 'utf8');
+    assert.doesNotMatch(agenda, /data-minutes-page=/, `${day} current-meeting minutes are absent`);
+  }
   assert.ok(special.includes('-YLkMmozf08&amp;t=2159s'));
 });
