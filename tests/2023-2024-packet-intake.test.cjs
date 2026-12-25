@@ -115,6 +115,9 @@ test('the December 7 workshop transcript is kept separate from December 5', () =
 
 test('new recordings connect meeting cards and item-specific video links', () => {
   for (const [day, id, item, seconds] of [
+    ['2023-08-01', 'ONx8CWoHvGU', 'j-1', 2267],
+    ['2023-08-15', 'PxQ9jkMtNhU', 'j-1', 8165],
+    ['2023-11-07', 'sHi_wX1fiXc', 'j-4', 16486],
     ['2023-09-19', '6Ffcj_mbxlM', 'j-2', 6928],
     ['2023-10-03', 'B8OgtBNnDOk', 'i-3', 3254],
     ['2023-10-17', '4kmb_5kV4SU', 'i-4', 6114],

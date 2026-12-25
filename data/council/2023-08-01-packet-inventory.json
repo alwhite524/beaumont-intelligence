@@ -2,7 +2,7 @@
   "date": "2023-08-01",
   "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-08-01/2023-08-01-city-council-agenda-packet.pdf",
   "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-08-01/council-minutes.pdf",
-  "video": null,
+  "video": "https://www.youtube.com/watch?v=ONx8CWoHvGU",
   "packetPages": 611,
   "agendaPages": 5,
   "audit": "Packet-defined document ranges follow adjacent top-level PDF bookmarks and were checked against packet text; scanned boundary pages were visually reviewed. The City online attachment list has not been independently audited. See document notes for source limitations.",
@@ -264,7 +264,8 @@
       "minutes": {
         "page": 2,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 2193
     },
     {
       "item": "G.2",
@@ -281,7 +282,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 2193
     },
     {
       "item": "G.3",
@@ -316,7 +318,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 2193
     },
     {
       "item": "G.4",
@@ -339,7 +342,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 2193
     },
     {
       "item": "G.5",
@@ -368,7 +372,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 2193
     },
     {
       "item": "G.6",
@@ -397,7 +402,8 @@
       "minutes": {
         "page": 3,
         "motion": "The fourth-quarter financial status report was on the consent calendar; consult the minutes for the calendar action."
-      }
+      },
+      "timestampSeconds": 2193
     },
     {
       "item": "G.7",
@@ -462,7 +468,8 @@
       "minutes": {
         "page": 4,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 2193
     },
     {
       "item": "J.1",
@@ -503,7 +510,8 @@
       "minutes": {
         "page": 4,
         "motion": "Council approved a climate action plan professional services agreement with Raimi + Associates for up to $272,601."
-      }
+      },
+      "timestampSeconds": 2267
     },
     {
       "item": "J.2",
@@ -520,7 +528,8 @@
       "minutes": {
         "page": 4,
         "motion": "Council received and filed the parks master plan quarterly update."
-      }
+      },
+      "timestampSeconds": 2490
     },
     {
       "item": "J.3",
@@ -537,7 +546,8 @@
       "minutes": {
         "page": 5,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 2600
     },
     {
       "item": "P.1",

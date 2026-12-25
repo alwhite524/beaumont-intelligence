@@ -2,7 +2,7 @@
   "date": "2023-08-15",
   "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-08-15/2023-08-15-city-council-agenda-packet.pdf",
   "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-08-15/council-minutes.pdf",
-  "video": null,
+  "video": "https://www.youtube.com/watch?v=PxQ9jkMtNhU",
   "packetPages": 379,
   "agendaPages": 6,
   "audit": "Packet-defined document ranges follow adjacent top-level PDF bookmarks and were checked against packet text; scanned boundary pages were visually reviewed. The City online attachment list has not been independently audited. See document notes for source limitations.",
@@ -315,7 +315,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 5495
     },
     {
       "item": "G.2",
@@ -332,7 +333,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 5495
     },
     {
       "item": "G.3",
@@ -349,7 +351,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 5495
     },
     {
       "item": "I.1",
@@ -390,7 +393,8 @@
       "minutes": {
         "page": 3,
         "motion": "Council unanimously adopted wastewater service rates effective September 1, 2023, and rescinded prior established wastewater rates."
-      }
+      },
+      "timestampSeconds": 5549
     },
     {
       "item": "I.2",
@@ -419,7 +423,8 @@
       "minutes": {
         "page": 4,
         "motion": "Motion by Mayor Pro Tem Fenn Second by Council Member Voigt Waive the full first reading of “ An Ordinance of the City of Beaumont, California Amending Section 060 Beaumont Municipal Code Section 3.39 To Include a Process Whereby the Western Riverside Council of Governments ( WRCOG) Shall Calculate and Collect Fees Under the Western Riverside County Transportation Uniform Mitigation Fee TUMF) Program Directly” Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 7677
     },
     {
       "item": "J.1",
@@ -460,7 +465,8 @@
       "minutes": {
         "page": 5,
         "motion": "Motion by Council Member Lara Second by Mayor Martinez To authorize the Mayor to execute a Professional Services Agreement with Tom Dodson & Associates for an Adaptive Management and Mitigation Plan in an amount not to exceed 997,160. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 8165
     },
     {
       "item": "J.2",
@@ -501,7 +507,8 @@
       "minutes": {
         "page": 5,
         "motion": "Council unanimously approved a development impact fee study agreement with Willdan Financial Services for up to $79,080."
-      }
+      },
+      "timestampSeconds": 8374
     },
     {
       "item": "J.3",
@@ -549,7 +556,8 @@
       "minutes": {
         "page": 5,
         "motion": "Motion by Council Member White Second by Council Member Voigt Approve a second amendment to the Professional Services Agreement with EXP U.S. Services, Inc. to extend the term for one- year and a new not-to-exceed amount of $524,064.96. 6 Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 8693
     },
     {
       "item": "J.4",
@@ -572,7 +580,8 @@
       "minutes": {
         "page": 6,
         "motion": "Motion by Council Member Voigt Second by Council Member Lara To approve Cooperative Agreement between the County of Riverside and City of Beaumont for Brookside Avenue Slurry Seal Improvements and authorize the City Manager to sign the agreement in the amount not to exceed $ 74,876.60. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 9127
     },
     {
       "item": "J.5",
@@ -601,7 +610,8 @@
       "minutes": {
         "page": 6,
         "motion": "Motion by Council Member Lara Second by Council Member Voigt To approve a Purchase Order in an amount not to exceed $ 479,358.56 to Santa Margarita Ford for the Purchase of eight (8) 2022 Ford F- 250s for the Community Services Department and one (1) 2023 Ford F-250 for the Transit Department. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 9465
     },
     {
       "item": "J.6",
@@ -618,7 +628,8 @@
       "minutes": {
         "page": 6,
         "motion": "Motion by Council Member Voigt Second by Council Member Lara Approve invoices in the amount of $94,373.23 Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 9733
     },
     {
       "item": "P.1",

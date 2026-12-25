@@ -2,7 +2,7 @@
   "date": "2023-11-07",
   "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-11-07/2023-11-07-city-council-agenda-packet.pdf",
   "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-11-07/council-minutes.pdf",
-  "video": null,
+  "video": "https://www.youtube.com/watch?v=sHi_wX1fiXc",
   "packetPages": 662,
   "agendaPages": 7,
   "audit": "Packet-defined document ranges follow adjacent top-level PDF bookmarks and were checked against packet text; scanned boundary pages were visually reviewed. The City online attachment list has not been independently audited. See document notes for source limitations.",
@@ -666,7 +666,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4652
     },
     {
       "item": "G.2",
@@ -683,7 +684,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4652
     },
     {
       "item": "G.3",
@@ -706,7 +708,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4652
     },
     {
       "item": "G.4",
@@ -765,7 +768,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4652
     },
     {
       "item": "G.5",
@@ -830,7 +834,8 @@
       "minutes": {
         "page": 4,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4652
     },
     {
       "item": "G.6",
@@ -853,7 +858,8 @@
       "minutes": {
         "page": 4,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4652
     },
     {
       "item": "G.7",
@@ -876,7 +882,8 @@
       "minutes": {
         "page": 4,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4652
     },
     {
       "item": "G.8",
@@ -912,7 +919,8 @@
       "minutes": {
         "page": 4,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4652
     },
     {
       "item": "G.9",
@@ -935,7 +943,8 @@
       "minutes": {
         "page": 5,
         "motion": "Council unanimously adopted Parks and Recreation Committee policies with amendments addressing alternates and the student member’s tenure."
-      }
+      },
+      "timestampSeconds": 4674
     },
     {
       "item": "G.10",
@@ -952,7 +961,8 @@
       "minutes": {
         "page": 5,
         "motion": "Motion by Mayor Pro Tem Fenn Second by Council Member Voigt Receive and file, with the amendment to correct the error of Fenn being in attendance and replace with Council Member Voigt. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 5002
     },
     {
       "item": "G.11",
@@ -975,7 +985,8 @@
       "minutes": {
         "page": 4,
         "motion": "The notice of completion for the Beaumont Avenue and Sixth Street signal upgrade was listed on consent."
-      }
+      },
+      "timestampSeconds": 4652
     },
     {
       "item": "I.1",
@@ -1052,7 +1063,8 @@
       "minutes": {
         "page": 5,
         "motion": "Motion by Mayor Pro Tem Fenn Second by Council Member Voigt Hold a public hearing and, Adopt a Mitigated Negative Declaration for ENV2022- 0021, Approve Plot Plan PP2022- 0427 and approve Tentative Parcel Map No. 38233 PM2022- 0010) for a two-year period, subject to the attached conditions of approval. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 5090
     },
     {
       "item": "I.2",
@@ -1099,7 +1111,8 @@
       "minutes": {
         "page": 6,
         "motion": "Motion by Mayor Martinez Second by Council Member White Waive the full first reading and approve by title only, “ An Ordinance of the City Council of the City of Beaumont, California, Amending Title 2, Chapter 2.08, Section 2.08.100 – ‘ City Council— Salaries’ and Section 2.08.150 – ‘ City Treasurer and City Clerk—Salaries’ of the Beaumont Municipal Code”. with the amendment to the City Treasurer and City Clerk Salaries to be proportionate at $560. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 6575
     },
     {
       "item": "J.1",
@@ -1176,7 +1189,8 @@
       "minutes": {
         "page": 6,
         "motion": "Motion by Council Member White Second by Mayor Pro Tem Fenn To appoint Phillip Southard to the partial term through December 2024. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 7058
     },
     {
       "item": "J.2",
@@ -1199,7 +1213,8 @@
       "minutes": {
         "page": 7,
         "motion": "Council directed staff to work on minor rent stabilization amendments and consult the public commenter and surrounding cities."
-      }
+      },
+      "timestampSeconds": 13290
     },
     {
       "item": "J.3",
@@ -1245,7 +1260,8 @@
       "minutes": {
         "page": 8,
         "motion": "Council unanimously received and filed the first-quarter financial status report."
-      }
+      },
+      "timestampSeconds": 16486
     },
     {
       "item": "J.5",
@@ -1268,7 +1284,8 @@
       "minutes": {
         "page": 8,
         "motion": "Council unanimously approved recommended first-quarter budget amendments except the ESRI contract item, then considered that line separately."
-      }
+      },
+      "timestampSeconds": 16808
     },
     {
       "item": "J.6",
@@ -1291,7 +1308,8 @@
       "minutes": {
         "page": 9,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 17070
     },
     {
       "item": "J.7",
