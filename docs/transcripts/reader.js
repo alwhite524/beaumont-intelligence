@@ -32,6 +32,9 @@
       document.querySelector('#agenda-link').textContent = 'Back to interactive agenda';
     }
     note.textContent = text.split(/\n(?=\(\d+:)/)[0];
+    if (/\[Transcript truncated\]/i.test(text)) {
+      note.append('\n\nThis transcript is incomplete: captions end before the recording finishes. Use the full video for the remaining meeting.');
+    }
     const rows = [];
     for (const line of text.split('\n')) {
       const match = line.match(/^\(((?:(\d+):)?(\d+):(\d{2}))\)\s*(.*)$/);

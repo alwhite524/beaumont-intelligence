@@ -39,6 +39,8 @@ def build(day):
     template=template.replace('April 29, 2025',lab).replace('2025-04-29',day).replace('Council special meeting','Council meeting')
     a=template.index('<section class="card briefing-summary"'); b=template.index('</div></section></main>',a)
     video_note=('A meeting recording and transcript are available. Automatically generated captions may contain errors; verify names, numbers, and votes against the recording.' if data['video'] else 'No video or transcript has been collected for this meeting.')
+    if day == '2023-11-07':
+        video_note += ' The transcript is incomplete and ends at 4:56:03; use the video for the remainder.'
     parts=[f'<section class="card briefing-summary" id="meeting-summary"><h2>Meeting summary</h2><p>{e(data["summary"])}</p><p class="source-note">{e(video_note)} Packet ranges follow the supplied PDF bookmarks; source limitations are identified with the affected documents. The City’s online attachment list has not been independently audited.</p><p><a href="{day}-sources.html">Interactive agenda →</a> · <a href="../council-intelligence.html#meeting-{day}">Back to meeting card →</a></p></section>']
     if day == '2023-12-05':
         special='https://documents.beaumontintelligence.com/official-documents/2023-12-05/special-meeting-minutes.pdf'
