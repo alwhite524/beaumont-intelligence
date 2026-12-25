@@ -1,0 +1,236 @@
+{
+  "date": "2025-01-21",
+  "status": "partial-review",
+  "packet": {
+    "filename": "CC Agenda Packet 01.21.2025.pdf",
+    "bytes": 893277525,
+    "sha256": "1408976c0365bd3e562fcb79181249b2630baa0c1717e2319e4639e1ebb21ccd",
+    "pages": 924,
+    "bookmarks": 0,
+    "publication": "uploaded and verified by archive checksum",
+    "note": "Staff report starts matched by title and meeting date in packet text. End boundaries and individual attachments require independent verification.",
+    "archiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2025-01-21/2025-01-21-city-council-agenda-package.pdf"
+  },
+  "video": "https://www.youtube.com/watch?v=8iaPgxEWX04",
+  "transcript": "docs/transcripts/2025-01-21-city-council-transcript.txt",
+  "minutes": "https://documents.beaumontintelligence.com/official-documents/2025-01-21/council-minutes.pdf",
+  "reviewNotes": [
+    "The minutes identify a unanimous vote on consent items G.1-G.10 and a separate vote on G.11.",
+    "Minutes record J.3 scheduled a zoning study session; added to the Land Policy center.",
+    "Automatic caption timestamps are preliminary and require playback verification.",
+    "User explicitly authorized publication of the supplied full packet.",
+    "The City Council agenda and briefing link confirmed item-start pages in the full packet. Individual attachment ends and the full document inventory remain unverified.",
+    "The Caltrans electrical facilities agreement update was added to the Potrero Interchange center using approved minutes and the staff report."
+  ],
+  "itemStartEvidence": {
+    "G.1": "Warrant reports begin on page 9; page 9 is a cover sheet.",
+    "G.2": "December 17 minutes begin on page 86.",
+    "J.4": "City attorney billing begins on page 790; staff report not identified.",
+    "M.1": "Treasurer reports begin on page 922."
+  },
+  "captionNavigationCandidates": {
+    "consent": 6696,
+    "I.1": 6959,
+    "J.1": 7155,
+    "J.2": 7237,
+    "J.3": 7340,
+    "J.4": 7384,
+    "J.5": 7584,
+    "J.6": 8513,
+    "J.7": 8669,
+    "J.8": 9213,
+    "G.11": 9660,
+    "P1": 11372
+  },
+  "captionNavigationStatus": "Unverified candidates from automatic captions; check video playback before publishing.",
+  "packetItemStartPages": {
+    "G.3": 102,
+    "G.4": 133,
+    "G.5": 224,
+    "G.6": 235,
+    "G.7": 647,
+    "G.8": 656,
+    "G.9": 680,
+    "G.10": 746,
+    "G.11": 757,
+    "I.1": 762,
+    "J.1": 763,
+    "J.2": 786,
+    "J.3": 789,
+    "J.5": 808,
+    "J.6": 809,
+    "J.7": 817,
+    "J.8": 912,
+    "G.1": 9,
+    "G.2": 86,
+    "J.4": 790,
+    "M.1": 922
+  },
+  "additionalDocumentStartPages": [
+    {
+      "item": "G.3",
+      "page": 121,
+      "title": "Resolution on development fees"
+    },
+    {
+      "item": "G.4",
+      "page": 134,
+      "title": "Disclosure report · improvement area 16"
+    },
+    {
+      "item": "G.4",
+      "page": 156,
+      "title": "Disclosure report · improvement area 18"
+    },
+    {
+      "item": "G.4",
+      "page": 178,
+      "title": "Disclosure report · improvement area 19A"
+    },
+    {
+      "item": "G.4",
+      "page": 201,
+      "title": "Disclosure report · improvement area 7A1"
+    },
+    {
+      "item": "G.5",
+      "page": 226,
+      "title": "Measure A agreed-upon procedures report"
+    },
+    {
+      "item": "G.6",
+      "page": 238,
+      "title": "TUMF ordinance"
+    },
+    {
+      "item": "G.6",
+      "page": 248,
+      "title": "Ordinance exhibit · regional system map"
+    },
+    {
+      "item": "G.6",
+      "page": 251,
+      "title": "Draft TUMF schedule resolution"
+    },
+    {
+      "item": "G.6",
+      "page": 255,
+      "title": "2024 TUMF nexus study"
+    },
+    {
+      "item": "G.7",
+      "page": 649,
+      "title": "Existing state highway electrical facilities agreement"
+    },
+    {
+      "item": "G.7",
+      "page": 655,
+      "title": "Updated Exhibit A"
+    },
+    {
+      "item": "G.8",
+      "page": 658,
+      "title": "Maintenance bond package"
+    },
+    {
+      "item": "G.8",
+      "page": 678,
+      "title": "Certificate of acceptance"
+    },
+    {
+      "item": "G.9",
+      "page": 682,
+      "title": "Monumentation bond package"
+    },
+    {
+      "item": "G.9",
+      "page": 711,
+      "title": "Sewer bond package"
+    },
+    {
+      "item": "G.10",
+      "page": 748,
+      "title": "Quarterly grants report"
+    },
+    {
+      "item": "G.10",
+      "page": 751,
+      "title": "Active grants detail"
+    },
+    {
+      "item": "G.10",
+      "page": 756,
+      "title": "Pending grants detail"
+    },
+    {
+      "item": "G.11",
+      "page": 758,
+      "title": "Purchase order summary · services"
+    },
+    {
+      "item": "G.11",
+      "page": 761,
+      "title": "Purchase order summary · goods"
+    },
+    {
+      "item": "J.1",
+      "page": 765,
+      "title": "Office of Traffic Safety grant agreement"
+    },
+    {
+      "item": "J.1",
+      "page": 785,
+      "title": "Budget adjustment"
+    },
+    {
+      "item": "J.2",
+      "page": 788,
+      "title": "Purchase order change request"
+    },
+    {
+      "item": "J.6",
+      "page": 811,
+      "title": "Cherry Avenue cooperative agreement"
+    },
+    {
+      "item": "J.7",
+      "page": 819,
+      "title": "NV5 professional services agreement"
+    },
+    {
+      "item": "J.7",
+      "page": 867,
+      "title": "NV5 proposal · cover letter"
+    },
+    {
+      "item": "J.7",
+      "page": 911,
+      "title": "NV5 Levine Act statement"
+    },
+    {
+      "item": "J.8",
+      "page": 914,
+      "title": "Uniform compensation plan"
+    },
+    {
+      "item": "J.8",
+      "page": 920,
+      "title": "Planning organizational chart"
+    },
+    {
+      "item": "J.8",
+      "page": 921,
+      "title": "Public Works organizational chart"
+    },
+    {
+      "item": "G.1",
+      "page": 38,
+      "title": "December 20, 2024 warrant reports"
+    },
+    {
+      "item": "G.1",
+      "page": 58,
+      "title": "January 10, 2025 warrant reports"
+    }
+  ]
+}
