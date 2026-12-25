@@ -38,8 +38,11 @@ def build(day):
     template=(ROOT/'docs/briefings/2025-04-29.html').read_text(encoding='utf-8')
     template=template.replace('April 29, 2025',lab).replace('2025-04-29',day).replace('Council special meeting','Council meeting')
     a=template.index('<section class="card briefing-summary"'); b=template.index('</div></section></main>',a)
-    video_note=('A meeting recording and transcript are available.' if data['video'] else 'No video or transcript has been collected for this meeting.')
+    video_note=('A meeting recording and transcript are available. Automatically generated captions may contain errors; verify names, numbers, and votes against the recording.' if data['video'] else 'No video or transcript has been collected for this meeting.')
     parts=[f'<section class="card briefing-summary" id="meeting-summary"><h2>Meeting summary</h2><p>{e(data["summary"])}</p><p class="source-note">{e(video_note)} Packet ranges follow the supplied PDF bookmarks; source limitations are identified with the affected documents. The City’s online attachment list has not been independently audited.</p><p><a href="{day}-sources.html">Interactive agenda →</a> · <a href="../council-intelligence.html#meeting-{day}">Back to meeting card →</a></p></section>']
+    if day == '2023-12-05':
+        special='https://documents.beaumontintelligence.com/official-documents/2023-12-05/special-meeting-minutes.pdf'
+        parts.append(f'<section class="briefing-section"><h2>Special meeting</h2><article class="card briefing-item" id="item-special-reorganization"><h3>Council reorganization</h3><p>The special meeting included the annual selection of the Mayor and Mayor Pro Tem. A separate special-meeting agenda packet has not been collected.</p><p class="briefing-source"><a href="{viewer(special,"Special meeting minutes",day,"special-reorganization")}">Special meeting minutes</a> · <a class="briefing-video-link" href="{e(data["video"])}&amp;t=2159s" target="_blank" rel="noopener">Watch at 0:35:59 ↗</a></p></article></section>')
     for sec in ORDER:
         selected=[i for i in items if section(i['sectionHeading'])==sec]
         if not selected:continue
@@ -90,10 +93,17 @@ def build(day):
                 body+='</div>'
             entries.append(f'<details class="agenda-record" id="{anchor(key)}" data-section="{e(sec)}"><summary><span class="agenda-number">{e(key)}</span><strong class="agenda-title">{e(item["title"])}</strong></summary><div class="agenda-body">{body}</div></details>')
         if entries:groups.append(f'<section class="agenda-section"><h2>{e(sec)}</h2>{"".join(entries)}</section>')
+    if day == '2023-12-05':
+        special='https://documents.beaumontintelligence.com/official-documents/2023-12-05/special-meeting-minutes.pdf'
+        groups.insert(0,f'<section class="agenda-section"><h2>Special meeting</h2><details class="agenda-record" id="item-special-reorganization" data-section="Presentation"><summary><span class="agenda-number">Special</span><strong class="agenda-title">Council reorganization</strong></summary><div class="agenda-body"><p>The special meeting included the annual selection of the Mayor and Mayor Pro Tem. A separate special-meeting agenda packet has not been collected.</p><p><a href="{e(data["video"])}&amp;t=2159s" target="_blank" rel="noopener">Watch at 0:35:59 ↗</a></p><div class="packet-documents"><article class="packet-document"><div><strong>Special meeting minutes</strong></div><button class="btn small" data-document-url="{e(special)}" data-title="Special meeting minutes">View document</button></article></div></div></details></section>')
     header=header[:start]+'<div id="agenda-results">'+''.join(groups)+'</div>'+header[end:]
     header=header.replace('December 9, 2024',lab).replace('2024-12-09',day)
     header=re.sub(r'<p class="lead-copy">.*?</p>',f'<p class="lead-copy">Browse {len(items)} agenda entries and their packet documents.</p>',header,count=1)
-    header=re.sub(r'<div class="status-actions">.*?</div>',f'<div class="status-actions"><a class="btn" href="{e(packet)}" target="_blank" rel="noopener">Open full packet ↗</a></div>',header,count=1)
+    actions=f'<div class="status-actions"><a class="btn" href="{e(packet)}" target="_blank" rel="noopener">Open full packet ↗</a>'
+    if data['video']:
+        actions+=f'<a class="btn" href="{e(data["video"])}" target="_blank" rel="noopener">Watch full meeting ↗</a><a class="btn" href="../transcripts/reader.html?date={day}">Read transcript →</a>'
+    actions+='</div>'
+    header=re.sub(r'<div class="status-actions">.*?</div>',lambda _:actions,header,count=1)
     header=re.sub(r'<p class="source-note"><strong>Source coverage:</strong>.*?</p>',f'<p class="source-note"><strong>Source coverage:</strong> {len(data["documents"])} bookmarked packet documents. Packet ranges follow the supplied PDF bookmarks; source limitations are noted with affected documents. The City’s online attachment list has not been independently audited. {e(video_note)}</p>',header,count=1)
     header=re.sub(r'<details class="meeting-recording">.*?</details>','',header,count=1)
     header=header.replace('<option>Meeting</option><option>Recognitions</option><option>Action</option>',''.join(f'<option>{e(x)}</option>' for x in ORDER))

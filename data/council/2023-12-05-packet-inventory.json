@@ -2,7 +2,7 @@
   "date": "2023-12-05",
   "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-05/2023-12-05-city-council-agenda-packet.pdf",
   "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-12-05/council-minutes.pdf",
-  "video": null,
+  "video": "https://www.youtube.com/watch?v=-YLkMmozf08",
   "packetPages": 539,
   "agendaPages": 5,
   "audit": "Packet-defined document ranges follow adjacent top-level PDF bookmarks and were checked against packet text; scanned boundary pages were visually reviewed. The City online attachment list has not been independently audited. See document notes for source limitations.",
@@ -268,7 +268,8 @@
       "minutes": {
         "page": 2,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 3654
     },
     {
       "item": "D.2",
@@ -285,7 +286,8 @@
       "minutes": {
         "page": 2,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 3654
     },
     {
       "item": "D.3",
@@ -308,7 +310,8 @@
       "minutes": {
         "page": 2,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 3654
     },
     {
       "item": "D.4",
@@ -343,7 +346,8 @@
       "minutes": {
         "page": 2,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 3654
     },
     {
       "item": "D.5",
@@ -372,7 +376,8 @@
       "minutes": {
         "page": 2,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 3654
     },
     {
       "item": "D.6",
@@ -401,7 +406,8 @@
       "minutes": {
         "page": 2,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 3654
     },
     {
       "item": "F.1",
@@ -448,7 +454,8 @@
       "minutes": {
         "page": 3,
         "motion": "Motion by Council Member Voigt Second by Mayor Pro Tem Lara Approve and authorize staff to submit a CDBG application for the City of Beaumont Pedestrian Safety Project and give authority to the City Manager to reduce or increase the amount funded to the projects based on the final amount of funding available to the City of Beaumont; and Approve and authorize staff to submit a CDBG application for Voices for Children in the amount of $10,000 and the remaining amount to the Boys & Girls Club of the San Gorgonio Pass subject to the conditions of the CDBG program as provided by Riverside County EDA. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 3695
     },
     {
       "item": "G.1",
@@ -477,7 +484,8 @@
       "minutes": {
         "page": 3,
         "motion": "Motion by Council Member Martinez Second by Mayor Pro Tem Lara Approve the Funding Agreement with Riverside County. 4 Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 4753
     },
     {
       "item": "G.2",
@@ -518,7 +526,8 @@
       "minutes": {
         "page": 4,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 5264
     },
     {
       "item": "G.3",
@@ -541,7 +550,8 @@
       "minutes": {
         "page": 4,
         "motion": "Council unanimously received and filed the budget timeline with the specified Finance and Audit Committee meeting removed."
-      }
+      },
+      "timestampSeconds": 7338
     },
     {
       "item": "G.4",
@@ -570,7 +580,8 @@
       "minutes": {
         "page": 4,
         "motion": "Council unanimously approved the fourth Moffatt & Nichol amendment for the Pennsylvania Avenue Grade Separation, reducing the contract to $450,845.32 and extending it one year."
-      }
+      },
+      "timestampSeconds": 7573
     }
   ],
   "summary": "Council approved a fourth amendment to the Pennsylvania Avenue Grade Separation design agreement and received the proposed budget timeline with a schedule change."

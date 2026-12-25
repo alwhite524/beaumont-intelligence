@@ -2,7 +2,7 @@
   "date": "2023-10-17",
   "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-10-17/2023-10-17-city-council-agenda-packet.pdf",
   "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-10-17/council-minutes.pdf",
-  "video": null,
+  "video": "https://www.youtube.com/watch?v=4kmb_5kV4SU",
   "packetPages": 1492,
   "agendaPages": 8,
   "audit": "Packet-defined document ranges follow adjacent top-level PDF bookmarks and were checked against packet text; scanned boundary pages were visually reviewed. The City online attachment list has not been independently audited. See document notes for source limitations.",
@@ -638,7 +638,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4432
     },
     {
       "item": "G.2",
@@ -655,7 +656,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4432
     },
     {
       "item": "G.3",
@@ -678,7 +680,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4432
     },
     {
       "item": "G.4",
@@ -701,7 +704,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4432
     },
     {
       "item": "G.5",
@@ -724,7 +728,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4432
     },
     {
       "item": "G.6",
@@ -765,7 +770,8 @@
       "minutes": {
         "page": 4,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4432
     },
     {
       "item": "G.7",
@@ -806,7 +812,8 @@
       "minutes": {
         "page": 4,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4432
     },
     {
       "item": "G.8",
@@ -829,7 +836,8 @@
       "minutes": {
         "page": 4,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4432
     },
     {
       "item": "G.9",
@@ -877,7 +885,8 @@
       "minutes": {
         "page": 4,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4432
     },
     {
       "item": "I.1",
@@ -900,7 +909,8 @@
       "minutes": {
         "page": 5,
         "motion": "Motion by Council Member Voigt Second by Council Member Lara To waive the full first reading and approve by title only, “An Ordinance of the City Councill of the City of Beaumont, California, Adding Section 9.42 – Unlawful Possession of Catalytic Converters 6 of the Beaumont Municipal Code Establishing Regulation Prohibiting the Unlawful Possession of Catalytic Converters in the City. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 4997
     },
     {
       "item": "I.2",
@@ -953,7 +963,8 @@
       "minutes": {
         "page": 6,
         "motion": "Motion by Mayor Pro Tem Fenn Second by Mayor Martinez To waive the first full reading and approve by title only, “ An Ordinance of the City Council of the City of Beaumont, California, amending Figure 3.5 Land Use Map in the 2040 General Plan with the exception of Assessor’ s Parcel Numbers 413-790-047 and 414-100- 039 and direct staff to initiate two (2) Specific Plan Amendments to the Oak Valley SCPGA and Heartland Specific Plans”. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 5109
     },
     {
       "item": "I.3",
@@ -1012,7 +1023,8 @@
       "minutes": {
         "page": 6,
         "motion": "Motion by Council Member Lara Second by Mayor Pro Tem Fenn To waive the first full reading and adopt by title only an ordinance of the City Council of the City of Beaumont California Amending Chapter 17.07 Signs of the Beaumont Municipal Code; and 7 Waive the first full reading and adopt by title only an ordinance of the City Council of the City of Beaumont California Amending Chapter 8.50 Outdoor Lighting of the Beaumont Municipal Code. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 5930
     },
     {
       "item": "I.4",
@@ -1065,7 +1077,8 @@
       "minutes": {
         "page": 7,
         "motion": "Council unanimously adopted the second five-year CIP amendment and related budget amendments, adding the recommended $500,000 to the sidewalk and lighting project."
-      }
+      },
+      "timestampSeconds": 6114
     },
     {
       "item": "J.1",
@@ -1088,7 +1101,8 @@
       "minutes": {
         "page": 5,
         "motion": "Motion by Council Member White Second by Council Member Lara Approve a Funding Agreement with the County of Riverside for the Beaumont City Hall Improvements Project. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 4678
     },
     {
       "item": "J.2",
@@ -1111,7 +1125,8 @@
       "minutes": {
         "page": 7,
         "motion": "Council unanimously approved the RCTC Measure A funding agreement for the Second Street Extension construction project."
-      }
+      },
+      "timestampSeconds": 8179
     },
     {
       "item": "J.3",
@@ -1146,7 +1161,8 @@
       "minutes": {
         "page": 8,
         "motion": "Council unanimously awarded Weka the Mesa Force Main construction agreement up to $3,269,552 and authorized up to $327,000 in change orders."
-      }
+      },
+      "timestampSeconds": 8370
     },
     {
       "item": "J.4",
@@ -1175,7 +1191,8 @@
       "minutes": {
         "page": 8,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 8549
     },
     {
       "item": "J.5",
@@ -1198,7 +1215,8 @@
       "minutes": {
         "page": 8,
         "motion": "Motion by Council Member White Second by Council Member Lara To approve the proposed Facility Use Policy. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 9030
     },
     {
       "item": "J.6",
@@ -1221,7 +1239,8 @@
       "minutes": {
         "page": 8,
         "motion": "Council unanimously approved ten police vehicles from Brennan Motors for $489,500."
-      }
+      },
+      "timestampSeconds": 9606
     },
     {
       "item": "J.7",
@@ -1238,7 +1257,8 @@
       "minutes": {
         "page": 9,
         "motion": "Motion by Council Member White Second by Council Member Lara To approve invoices in the amount of $108,803. 34 Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 9970
     },
     {
       "item": "N.1",

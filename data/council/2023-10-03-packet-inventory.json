@@ -2,7 +2,7 @@
   "date": "2023-10-03",
   "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-10-03/2023-10-03-city-council-agenda-packet.pdf",
   "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-10-03/council-minutes.pdf",
-  "video": null,
+  "video": "https://www.youtube.com/watch?v=B8OgtBNnDOk",
   "packetPages": 652,
   "agendaPages": 6,
   "audit": "Packet-defined document ranges follow adjacent top-level PDF bookmarks and were checked against packet text; scanned boundary pages were visually reviewed. The City online attachment list has not been independently audited. See document notes for source limitations.",
@@ -426,7 +426,8 @@
       "minutes": {
         "page": 2,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 2493
     },
     {
       "item": "G.2",
@@ -443,7 +444,8 @@
       "minutes": {
         "page": 2,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 2493
     },
     {
       "item": "G.3",
@@ -472,7 +474,8 @@
       "minutes": {
         "page": 2,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 2493
     },
     {
       "item": "G.4",
@@ -501,7 +504,8 @@
       "minutes": {
         "page": 2,
         "motion": "Motion by Mayor Pro Tem Fenn Second by Mayor Martinez Waive the full reading and adopt by title only, “ A Resolution of the City of Beaumont Authorizing Destruction of Certain Records in Accordance with the Records Retention Schedule Adopted by City Council.” Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 2493
     },
     {
       "item": "G.5",
@@ -524,7 +528,8 @@
       "minutes": {
         "page": 2,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 2493
     },
     {
       "item": "G.6",
@@ -553,7 +558,8 @@
       "minutes": {
         "page": 2,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 2493
     },
     {
       "item": "I.1",
@@ -612,7 +618,8 @@
       "minutes": {
         "page": 3,
         "motion": "Motion by Mayor Pro Tem Fenn Second by Mayor Martinez Continue the public hearing and request to amend Beaumont Municipal Code Chapter 17.07 Signs and Chapter 8.50 Outdoor Lighting to October 17, 2023. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 2741
     },
     {
       "item": "I.2",
@@ -665,7 +672,8 @@
       "minutes": {
         "page": 3,
         "motion": "Motion by Council Member White Second by Council Member Voigt Hold a Public Hearing, and Waive the full reading and adopt by title only, “ A Resolution of the City Council of the City of Beaumont, California, Amending the Beaumont Comprehensive General Plan Land Use Element and Land Use Map ( Champions Realignment) and Sphere of Influence,” and Waive the full reading and adopt by title only, “ A Resolution of Application by the City of Beaumont Requesting the Riverside Local Agency Formation Commission to Take Proceedings for the Realignment of Champions Drive.” Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 2827
     },
     {
       "item": "I.3",
@@ -694,7 +702,8 @@
       "minutes": {
         "page": 4,
         "motion": "Council unanimously continued the proposed General Plan land use map amendment to October 17."
-      }
+      },
+      "timestampSeconds": 3254
     },
     {
       "item": "J.1",
@@ -735,7 +744,8 @@
       "minutes": {
         "page": 4,
         "motion": "Motion by Council Member Lara Second by Council Member Voigt 5 Award a professional services agreement to Interwest for on-call plan checking and inspection services; and to NV5 for on-call plan checking, inspection, and surveying services. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 3431
     },
     {
       "item": "J.2",
@@ -770,7 +780,8 @@
       "minutes": {
         "page": 5,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 3751
     },
     {
       "item": "J.3",
@@ -805,7 +816,8 @@
       "minutes": {
         "page": 5,
         "motion": "Council unanimously authorized staff to purchase playground equipment for DeForge, Star Carlton, Mt. View and Sunny Hills parks."
-      }
+      },
+      "timestampSeconds": 4874
     },
     {
       "item": "J.4",
@@ -840,7 +852,8 @@
       "minutes": {
         "page": 5,
         "motion": "Motion by Council Member White Second by Council Member Voigt Waive the full reading and adopt by title only “ A Resolution of the City Council of the City of Beaumont California Authorizing the 6 Waiver of the Major Special Event Permit Application Deposit for the Fairway Canyon HOA Fall Festival.” Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 5111
     },
     {
       "item": "J.5",
@@ -875,7 +888,8 @@
       "minutes": {
         "page": 6,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 5831
     },
     {
       "item": "J.6",
@@ -898,7 +912,8 @@
       "minutes": {
         "page": 6,
         "motion": "Motion by Council Member Voigt Second by Council Member White Waive the full reading and adopt by title only “ A Resolution of the City Council of the City of Beaumont California Authorizing the Waiver of the Minor Special Event Permit Application deposit for the HCN Trunk- or-Treat event.” Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 5870
     },
     {
       "item": "J.7",
@@ -915,7 +930,8 @@
       "minutes": {
         "page": 6,
         "motion": "Council discussed the scope of downtown market night and events spending; consult the minutes for the direction recorded."
-      }
+      },
+      "timestampSeconds": 5929
     },
     {
       "item": "O",

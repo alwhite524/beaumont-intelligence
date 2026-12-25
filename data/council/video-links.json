@@ -360,6 +360,30 @@
       "title": "City of Beaumont - City Council April 17, 2018",
       "verificationStatus": "verified-youtube-title-and-official-minutes-date",
       "transcriptStatus": "Captions not retrieved; transcript not available"
+    },
+    {
+      "date": "2023-09-19",
+      "url": "https://www.youtube.com/watch?v=6Ffcj_mbxlM",
+      "title": "City Council Meeting | 2023-09-19",
+      "verificationStatus": "verified-youtube-metadata"
+    },
+    {
+      "date": "2023-10-03",
+      "url": "https://www.youtube.com/watch?v=B8OgtBNnDOk",
+      "title": "City Council Meeting | 2023-10-03",
+      "verificationStatus": "verified-youtube-metadata"
+    },
+    {
+      "date": "2023-10-17",
+      "url": "https://www.youtube.com/watch?v=4kmb_5kV4SU",
+      "title": "City Council Meeting | 2023-10-17",
+      "verificationStatus": "verified-youtube-metadata"
+    },
+    {
+      "date": "2023-12-05",
+      "url": "https://www.youtube.com/watch?v=-YLkMmozf08",
+      "title": "City Council Meeting | 2023-12-05",
+      "verificationStatus": "verified-youtube-metadata"
     }
   ]
 }

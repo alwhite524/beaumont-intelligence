@@ -2,7 +2,7 @@
   "date": "2023-09-19",
   "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-19/2023-09-19-city-council-agenda-packet.pdf",
   "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-09-19/council-minutes.pdf",
-  "video": null,
+  "video": "https://www.youtube.com/watch?v=6Ffcj_mbxlM",
   "packetPages": 339,
   "agendaPages": 6,
   "audit": "Packet-defined document ranges follow adjacent top-level PDF bookmarks and were checked against packet text; scanned boundary pages were visually reviewed. The City online attachment list has not been independently audited. See document notes for source limitations.",
@@ -389,7 +389,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 5219
     },
     {
       "item": "G.2",
@@ -406,7 +407,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 5219
     },
     {
       "item": "G.3",
@@ -429,7 +431,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 5219
     },
     {
       "item": "G.4",
@@ -465,7 +468,8 @@
       "minutes": {
         "page": 3,
         "motion": "The second reading of the temporary downtown parking suspension was listed on the consent calendar."
-      }
+      },
+      "timestampSeconds": 5219
     },
     {
       "item": "G.5",
@@ -500,7 +504,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 5219
     },
     {
       "item": "G.6",
@@ -535,7 +540,8 @@
       "minutes": {
         "page": 4,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 5219
     },
     {
       "item": "I.1",
@@ -576,7 +582,8 @@
       "minutes": {
         "page": 4,
         "motion": "Motion by Mayor Martinez Second by Council Member Lara To waive the first full readings and approve by title only “ An Ordinance of the City Council of the City of Beaumont, California to Amend Chapter 17.03.060 ‘Residential, Single-Family Zone’, Chapter 17.06.065 ‘ Residential, Traditional Neighborhood’, Chapter 17.09.040 Downtown Mixed-Use Zone’, Chapter 17.19.060 ‘ Sixth Street Mixed- Use Zone’, and Chapter 17.19.070 ‘ Sixth Street Mixed- Use Residential Zone’ to establish Objective Design Standards in the Beaumont Municipal Code.” with the minor modifications requested. Approved by a 4-0 vote"
-      }
+      },
+      "timestampSeconds": 5304
     },
     {
       "item": "J.1",
@@ -605,7 +612,8 @@
       "minutes": {
         "page": 5,
         "motion": "Motion by Council Member White Second by Council Member Lara Staff recommends City Council consider waiving the special event permit application fees ONLY, and Waive the full reading and adopt by title only, “ A Resolution of the City of Beaumont Authorizing the Waiver of a One-Time Special Event Permit Application Fee for the 33rd Annual Oktoberfest Event at Noble Creek Regional Park.” Approved by a 4-0 vote"
-      }
+      },
+      "timestampSeconds": 6352
     },
     {
       "item": "J.2",
@@ -634,7 +642,8 @@
       "minutes": {
         "page": 5,
         "motion": "Council approved the five-year Sun Ridge Systems CAD/RMS agreement for $968,596, 4–0; Fenn was absent."
-      }
+      },
+      "timestampSeconds": 6928
     },
     {
       "item": "J.3",
@@ -657,7 +666,8 @@
       "minutes": {
         "page": 5,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 7352
     },
     {
       "item": "J.4",
@@ -680,7 +690,8 @@
       "minutes": {
         "page": 6,
         "motion": "Council provided feedback on proposed Sixth Street median monument sign designs."
-      }
+      },
+      "timestampSeconds": 8038
     },
     {
       "item": "J.5",
@@ -721,7 +732,8 @@
       "minutes": {
         "page": 6,
         "motion": "Council approved the listed re-appropriations and a budget adjustment, 4–0; Fenn was absent."
-      }
+      },
+      "timestampSeconds": 8655
     },
     {
       "item": "J.6",
@@ -738,7 +750,8 @@
       "minutes": {
         "page": 6,
         "motion": "Motion by Council Member White Second by Council Member Lara Approve invoices in the amount of $107,710.39. Approved by a 4-0 vote"
-      }
+      },
+      "timestampSeconds": 8927
     },
     {
       "item": "P.1",

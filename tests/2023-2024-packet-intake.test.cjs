@@ -85,7 +85,8 @@ test('identified source gaps and duplicate pages are disclosed on the affected i
 test('the December 7 workshop transcript is kept separate from December 5', () => {
   const regular = catalog.find(x => x.date === '2023-12-05');
   const workshop = catalog.find(x => x.date === '2023-12-07');
-  assert.ok(!regular.video && !regular.transcript);
+  assert.equal(regular.video, 'https://www.youtube.com/watch?v=-YLkMmozf08');
+  assert.equal(regular.transcript, 'transcripts/reader.html?date=2023-12-05');
   assert.equal(workshop.video, 'https://www.youtube.com/watch?v=KsCZYXTeb_A');
   assert.equal(workshop.transcript, 'transcripts/reader.html?date=2023-12-07');
   assert.equal(workshop.interactiveAgenda, 'briefings/2023-12-07-sources.html');
@@ -97,4 +98,26 @@ test('the December 7 workshop transcript is kept separate from December 5', () =
   const transcripts = library.window.BI_RESEARCH_LIBRARY.filter(x => x.type === 'Meeting transcript');
   assert.ok(transcripts.some(x => x.date === '2023-12-07'));
   assert.ok(!transcripts.some(x => x.date === '2023-12-05' && x.videoUrl?.includes('KsCZYXTeb_A')));
+});
+
+
+test('new recordings connect meeting cards and item-specific video links', () => {
+  for (const [day, id, item, seconds] of [
+    ['2023-09-19', '6Ffcj_mbxlM', 'j-2', 6928],
+    ['2023-10-03', 'B8OgtBNnDOk', 'i-3', 3254],
+    ['2023-10-17', '4kmb_5kV4SU', 'i-4', 6114],
+    ['2023-12-05', '-YLkMmozf08', 'g-4', 7573],
+  ]) {
+    const meeting = catalog.find(x => x.date === day);
+    assert.equal(meeting.video, `https://www.youtube.com/watch?v=${id}`);
+    assert.equal(meeting.transcript, `transcripts/reader.html?date=${day}`);
+    for (const suffix of ['', '-sources']) {
+      const html = fs.readFileSync(`docs/briefings/${day}${suffix}.html`, 'utf8');
+      assert.ok(html.includes(`id="item-${item}"`));
+      assert.ok(html.includes(`${id}&amp;t=${seconds}s`));
+    }
+  }
+  const special = fs.readFileSync('docs/briefings/2023-12-05-sources.html', 'utf8');
+  assert.ok(special.includes('special-meeting-minutes.pdf'));
+  assert.ok(special.includes('-YLkMmozf08&amp;t=2159s'));
 });

@@ -27,6 +27,10 @@ def meeting_records() -> list[dict[str, str | None]]:
         # workshop minutes identify the Traffic Relief Plan meeting as Dec. 7.
         if date == "2023-12-05" and "KsCZYXTeb_A" in header and "December 7th" in header:
             continue
+        # A supplied duplicate under November 7 contains the December 5
+        # recording; do not assign it to the wrong Council meeting.
+        if date == "2023-11-07" and "-YLkMmozf08" in header:
+            continue
         video = re.search(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]+", header)
         if not video:
             continue

@@ -6,6 +6,14 @@
     const response = await fetch(`${date}-city-council-transcript.txt`);
     if (!response.ok) throw new Error('Transcript unavailable');
     const text = (await response.text()).replace(/\r\n?/g, '\n');
+    if (date === '2023-11-07' && text.includes('-YLkMmozf08')) {
+      note.textContent = 'This recording is the December 5 meeting. The November 7 meeting transcript has not been collected. ';
+      const meeting = document.createElement('a');
+      meeting.href = 'reader.html?date=2023-12-05';
+      meeting.textContent = 'Open the December 5 meeting transcript';
+      note.append(meeting);
+      return;
+    }
     // The supplied recording is mislabeled December 5, but its opening and the
     // official minutes identify the December 7 Traffic Relief Plan workshop.
     if (date === '2023-12-05' && text.includes('KsCZYXTeb_A') && text.includes('December 7th')) {

@@ -81,6 +81,8 @@ for transcript in sorted((DOCS / "transcripts").glob("*-city-council*transcript.
     # minutes identify the Traffic Relief Plan session as Dec. 7.
     if date == "2023-12-05" and "KsCZYXTeb_A" in body[:1500] and "December 7th" in body[:1500]:
         continue
+    if date == "2023-11-07" and "-YLkMmozf08" in body[:1500]:
+        continue
     if date == "2021-06-21" and "June 1, 2021" in body[:1500]:
         date = "2021-06-01"
     video_match = re.search(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]+", body[:1000])

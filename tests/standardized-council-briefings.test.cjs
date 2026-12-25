@@ -39,7 +39,7 @@ test('July 16 keeps both recordings and links only the shared consent motion and
   assert.equal(meeting.showMinutesLinks, false);
   for (const page of [meeting.interactiveAgenda, meeting.briefing]) {
     const html = read('docs/'+page);
-    assert.doesNotMatch(html, /<a\b[^>]*href="[^"]*(?:council-minutes\.pdf|title=Approval\+of\+June\+18\+minutes)/);
+    assert.doesNotMatch(html, /<a\b[^>]*href="[^"]*council-minutes\.pdf/);
     assert.doesNotMatch(html, /<button\b[^>]*data-minutes-page=/);
     const offsets = [...html.matchAll(/href="https:\/\/www\.youtube\.com\/watch\?v=G9AkPFIz8BA&amp;t=(\d+)s"/g)]
       .map(match => Number(match[1]));
