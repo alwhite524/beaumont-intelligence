@@ -1,0 +1,77 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const test = require('node:test');
+
+const days = ['2023-08-01','2023-08-15','2023-09-19','2023-10-03','2023-10-17','2023-11-07','2023-11-21','2023-12-05'];
+const context = {window:{}};
+vm.runInNewContext(fs.readFileSync('docs/council-meeting-sources.js','utf8'), context);
+const catalog = context.window.BI_COUNCIL_MEETING_SOURCES;
+const htmlEscape = value => value.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll("'",'&#x27;');
+
+test('the eight 2023 packets retain their complete bookmarked document inventory', () => {
+  for (const day of days) {
+    const source = JSON.parse(fs.readFileSync(`data/council/${day}-packet-inventory.json`,'utf8'));
+    const card = catalog.find(x => x.date === day);
+    const agenda = fs.readFileSync(`docs/briefings/${day}-sources.html`,'utf8');
+    const briefing = fs.readFileSync(`docs/briefings/${day}.html`,'utf8');
+    assert.equal(card.packet, source.packet, day);
+    assert.equal(card.briefing, `briefings/${day}.html`, day);
+    assert.equal(card.interactiveAgenda, `briefings/${day}-sources.html`, day);
+    assert.equal(card.minutes, source.minutes, day);
+    assert.equal(source.items.flatMap(x => x.documents).length, source.documents.length, day);
+    assert.match(agenda, /document ends and the City’s online attachment list have not been independently audited/i, day);
+    for (const item of source.items) {
+      const id = `item-${item.item.toLowerCase().replaceAll('.','-')}`;
+      assert.ok(agenda.includes(`id="${id}"`), `${day} ${id} agenda`);
+      assert.ok(briefing.includes(`id="${id}"`), `${day} ${id} briefing`);
+      for (const doc of item.documents) {
+        const url = `${source.packet}#page=${doc.page}`;
+        assert.ok(doc.page > source.agendaPages && doc.page <= source.packetPages, `${day} ${item.item} page ${doc.page}`);
+        assert.ok(agenda.includes(`data-document-url="${htmlEscape(url)}"`), `${day} ${item.item} agenda document`);
+        assert.ok(briefing.includes(encodeURIComponent(url).replaceAll('%20','+')), `${day} ${item.item} briefing document`);
+      }
+    }
+  }
+});
+
+test('the two 2024 packets appear on their meeting cards with both linked pages', () => {
+  for (const day of ['2024-01-16','2024-12-09']) {
+    const card = catalog.find(x => x.date === day);
+    assert.ok(card.packet.includes(`/agenda-packets/${day}/`));
+    assert.equal(card.briefing, `briefings/${day}.html`);
+    assert.equal(card.interactiveAgenda, `briefings/${day}-sources.html`);
+    assert.ok(card.video);
+  }
+  const january = {window:{}};
+  vm.runInNewContext(fs.readFileSync('docs/briefings/2024-01-16-sources.js','utf8'), january);
+  const docs = january.window.BI_JANUARY_16_2024_SOURCES;
+  assert.equal(docs.length, 35);
+  const briefing = fs.readFileSync('docs/briefings/2024-01-16.html','utf8');
+  for (const doc of docs) {
+    const page = Number(new URL(doc.archiveUrl).hash.replace('#page=',''));
+    assert.ok(page >= 7 && page <= 330, `${doc.item} ${doc.title}`);
+    assert.ok(briefing.includes(`page=${page}&amp;title=`), `${doc.item} page ${page}`);
+  }
+  const december = fs.readFileSync('docs/briefings/2024-12-09-sources.html','utf8');
+  for (const page of [4,6,9,39,42]) {
+    assert.ok(december.includes(`2024-12-09-council-special-meeting-agenda-packet.pdf#page=${page}`), `December page ${page}`);
+  }
+});
+
+test('the December 7 workshop transcript is kept separate from December 5', () => {
+  const regular = catalog.find(x => x.date === '2023-12-05');
+  const workshop = catalog.find(x => x.date === '2023-12-07');
+  assert.ok(!regular.video && !regular.transcript);
+  assert.equal(workshop.video, 'https://www.youtube.com/watch?v=KsCZYXTeb_A');
+  assert.equal(workshop.transcript, 'transcripts/reader.html?date=2023-12-07');
+  assert.equal(workshop.interactiveAgenda, 'briefings/2023-12-07-sources.html');
+  const transcript = fs.readFileSync('docs/transcripts/2023-12-07-city-council-transcript.txt','utf8');
+  assert.match(transcript, /December 7th/);
+  assert.match(transcript, /title says December 5/);
+  const library = {window:{}};
+  vm.runInNewContext(fs.readFileSync('docs/documents/library-index.js','utf8'), library);
+  const transcripts = library.window.BI_RESEARCH_LIBRARY.filter(x => x.type === 'Meeting transcript');
+  assert.ok(transcripts.some(x => x.date === '2023-12-07'));
+  assert.ok(!transcripts.some(x => x.date === '2023-12-05' && x.videoUrl?.includes('KsCZYXTeb_A')));
+});

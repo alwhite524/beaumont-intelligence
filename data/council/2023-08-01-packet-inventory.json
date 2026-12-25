@@ -1,0 +1,433 @@
+{
+  "date": "2023-08-01",
+  "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-08-01/2023-08-01-city-council-agenda-packet.pdf",
+  "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-08-01/council-minutes.pdf",
+  "video": null,
+  "packetPages": 611,
+  "agendaPages": 5,
+  "audit": "Packet document starts follow source bookmarks. Document ends and City HTML inventory have not been independently audited. Minutes text and extracted motions are attributed to the official minutes.",
+  "documents": [
+    {
+      "item": "G.1",
+      "title": "20230714 Warrants",
+      "page": 6
+    },
+    {
+      "item": "G.1",
+      "title": "20230720 Warrants",
+      "page": 33
+    },
+    {
+      "item": "G.2",
+      "title": "CC Minutes 07.18.23",
+      "page": 52
+    },
+    {
+      "item": "G.3",
+      "title": "Staff Report - Performance Bond Exoneration - PW2023-0997 PW2022-0934 PW2023-1025",
+      "page": 61
+    },
+    {
+      "item": "G.3",
+      "title": "Att A - PW2023-0997 - TR 31469-7 Sewer Improvement Performance Bond PB03010402910 Exoneration Packet",
+      "page": 64
+    },
+    {
+      "item": "G.3",
+      "title": "Att B -PW2022-0934 - PM 36426 Traffic Sig. Performance Bond 107366929 Exoneration Packet - For CC",
+      "page": 93
+    },
+    {
+      "item": "G.3",
+      "title": "Att C -PW2023-1025 - PM 36426 4th St Sewer Lift Station Performance Bond 107506778 Exoneration Packet - For Inspection",
+      "page": 127
+    },
+    {
+      "item": "G.4",
+      "title": "Staff Report - WQMP Covenant Agreement- Dutch Bros",
+      "page": 197
+    },
+    {
+      "item": "G.4",
+      "title": "Att A - Final WQMP Maintenance Agreement - 1675 8TH STREET",
+      "page": 199
+    },
+    {
+      "item": "G.5",
+      "title": "Staff Report - Coop Agreement for CDBG Home Investment Partnership Program and Emergency Solutions Grant for FY's24-27",
+      "page": 483
+    },
+    {
+      "item": "G.5",
+      "title": "FY24-27 Reso",
+      "page": 485
+    },
+    {
+      "item": "G.5",
+      "title": "City of Beaumont Coop Agr.2024-2026",
+      "page": 486
+    },
+    {
+      "item": "G.6",
+      "title": "Staff Report - FY2022-2023 4th Quarter Budget Update and Financial Status Report v2",
+      "page": 502
+    },
+    {
+      "item": "G.6",
+      "title": "Governmental Funds",
+      "page": 510
+    },
+    {
+      "item": "G.6",
+      "title": "Proprietary Funds",
+      "page": 511
+    },
+    {
+      "item": "G.7",
+      "title": "Staff Report - FY2022-2023 4th Quarter Cash and Investment Report v2",
+      "page": 512
+    },
+    {
+      "item": "G.7",
+      "title": "Pooled Investment Portfolio Holdings as of June 30",
+      "page": 515
+    },
+    {
+      "item": "G.7",
+      "title": "Pooled Cash Investment Report as of June 30 2023",
+      "page": 516
+    },
+    {
+      "item": "G.7",
+      "title": "Investment Report Certification",
+      "page": 519
+    },
+    {
+      "item": "G.7",
+      "title": "Wilmington Trust Holdings Summary Report",
+      "page": 520
+    },
+    {
+      "item": "G.7",
+      "title": "City of Beaumont Maturity Dates as of 6.1.23",
+      "page": 521
+    },
+    {
+      "item": "G.7",
+      "title": "Board Package - PTA-City of Beaumont - Month End (M6 Y2023)",
+      "page": 524
+    },
+    {
+      "item": "G.7",
+      "title": "PARS City of Beaumont 3.31.23 (1)",
+      "page": 544
+    },
+    {
+      "item": "G.7",
+      "title": "PARS City of Beaumont 6.30.23",
+      "page": 550
+    },
+    {
+      "item": "J.1",
+      "title": "Staff Report - Award a PSA for Preparation of a Climate Action Plan (CAP)",
+      "page": 555
+    },
+    {
+      "item": "J.1",
+      "title": "Attachment A - Climate Action Plan Prep_RFP",
+      "page": 558
+    },
+    {
+      "item": "J.1",
+      "title": "Attachment B - C23-80_Raimi + Associate Contract",
+      "page": 565
+    },
+    {
+      "item": "J.1",
+      "title": "Attachment C - Raimi + Associates Proposal - Exhibit A",
+      "page": 574
+    },
+    {
+      "item": "J.1",
+      "title": "Attachment D - C23-80_Raimi + Associates_Levine",
+      "page": 605
+    },
+    {
+      "item": "J.2",
+      "title": "Staff Report - Parks Master Plan - Quarterly Update",
+      "page": 606
+    },
+    {
+      "item": "J.3",
+      "title": "Staff Report - Set Date and Time for Sign Ord Workshop",
+      "page": 609
+    },
+    {
+      "item": "P.1",
+      "title": "Commercial Landscape Enforcement Update",
+      "page": 610
+    }
+  ],
+  "items": [
+    {
+      "item": "B.1",
+      "title": "Conference with Labor Negotiators - Pursuant to Code Section 54957.6 City Designated Representatives City Manager Elizabeth Gibbs and Administrative Services Director Kari Mendoza. Employee Organizations: Police…",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": {
+        "page": 1,
+        "motion": "Motion by Council Member Lara Second by Mayor Pro Tem Fenn To approve side letter no. 2 with the POA and the Police Managers. Approved by a 4-0 vote"
+      }
+    },
+    {
+      "item": "G.1",
+      "title": "Ratification of Warrants",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "20230714 Warrants",
+          "page": 6
+        },
+        {
+          "title": "20230720 Warrants",
+          "page": 33
+        }
+      ],
+      "minutes": {
+        "page": 2,
+        "motion": ""
+      }
+    },
+    {
+      "item": "G.2",
+      "title": "Approval of Minutes",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "CC Minutes 07.18.23",
+          "page": 52
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": ""
+      }
+    },
+    {
+      "item": "G.3",
+      "title": "Performance Bond Exoneration",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "Staff Report - Performance Bond Exoneration - PW2023-0997 PW2022-0934 PW2023-1025",
+          "page": 61
+        },
+        {
+          "title": "Att A - PW2023-0997 - TR 31469-7 Sewer Improvement Performance Bond PB03010402910 Exoneration Packet",
+          "page": 64
+        },
+        {
+          "title": "Att B -PW2022-0934 - PM 36426 Traffic Sig. Performance Bond 107366929 Exoneration Packet - For CC",
+          "page": 93
+        },
+        {
+          "title": "Att C -PW2023-1025 - PM 36426 4th St Sewer Lift Station Performance Bond 107506778 Exoneration Packet - For Inspection",
+          "page": 127
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": ""
+      }
+    },
+    {
+      "item": "G.4",
+      "title": "Storm Water Management Facilities Covenant and Agreement",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "Staff Report - WQMP Covenant Agreement- Dutch Bros",
+          "page": 197
+        },
+        {
+          "title": "Att A - Final WQMP Maintenance Agreement - 1675 8TH STREET",
+          "page": 199
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": ""
+      }
+    },
+    {
+      "item": "G.5",
+      "title": "Adoption of a Resolution Authorizing Participation in the Community Development Block Grant Home Investment Partnership Program and Emergency Solutions Grant Program for Fiscal Years 2024-25, 2025-26 and 2026-27",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "Staff Report - Coop Agreement for CDBG Home Investment Partnership Program and Emergency Solutions Grant for FY's24-27",
+          "page": 483
+        },
+        {
+          "title": "FY24-27 Reso",
+          "page": 485
+        },
+        {
+          "title": "City of Beaumont Coop Agr.2024-2026",
+          "page": 486
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": ""
+      }
+    },
+    {
+      "item": "G.6",
+      "title": "FY2022-2023 4th Quarter Budget Update and Financial Status Report",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "Staff Report - FY2022-2023 4th Quarter Budget Update and Financial Status Report v2",
+          "page": 502
+        },
+        {
+          "title": "Governmental Funds",
+          "page": 510
+        },
+        {
+          "title": "Proprietary Funds",
+          "page": 511
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": "The fourth-quarter financial status report was on the consent calendar; consult the minutes for the calendar action."
+      }
+    },
+    {
+      "item": "G.7",
+      "title": "FY2022-2023 4th Quarter Cash and Investment Report",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "Staff Report - FY2022-2023 4th Quarter Cash and Investment Report v2",
+          "page": 512
+        },
+        {
+          "title": "Pooled Investment Portfolio Holdings as of June 30",
+          "page": 515
+        },
+        {
+          "title": "Pooled Cash Investment Report as of June 30 2023",
+          "page": 516
+        },
+        {
+          "title": "Investment Report Certification",
+          "page": 519
+        },
+        {
+          "title": "Wilmington Trust Holdings Summary Report",
+          "page": 520
+        },
+        {
+          "title": "City of Beaumont Maturity Dates as of 6.1.23",
+          "page": 521
+        },
+        {
+          "title": "Board Package - PTA-City of Beaumont - Month End (M6 Y2023)",
+          "page": 524
+        },
+        {
+          "title": "PARS City of Beaumont 3.31.23 (1)",
+          "page": 544
+        },
+        {
+          "title": "PARS City of Beaumont 6.30.23",
+          "page": 550
+        }
+      ],
+      "minutes": {
+        "page": 4,
+        "motion": ""
+      }
+    },
+    {
+      "item": "J.1",
+      "title": "Award a Professional Services Agreement for Preparation of a Climate Action Plan (CAP) – Capital Improvement Project CD-05",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - Award a PSA for Preparation of a Climate Action Plan (CAP)",
+          "page": 555
+        },
+        {
+          "title": "Attachment A - Climate Action Plan Prep_RFP",
+          "page": 558
+        },
+        {
+          "title": "Attachment B - C23-80_Raimi + Associate Contract",
+          "page": 565
+        },
+        {
+          "title": "Attachment C - Raimi + Associates Proposal - Exhibit A",
+          "page": 574
+        },
+        {
+          "title": "Attachment D - C23-80_Raimi + Associates_Levine",
+          "page": 605
+        }
+      ],
+      "minutes": {
+        "page": 4,
+        "motion": "Council approved a climate action plan professional services agreement with Raimi + Associates for up to $272,601."
+      }
+    },
+    {
+      "item": "J.2",
+      "title": "Parks and Community Services Master Plan – Quarterly Update of Capital Improvement Project P-17",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - Parks Master Plan - Quarterly Update",
+          "page": 606
+        }
+      ],
+      "minutes": {
+        "page": 4,
+        "motion": "Council received and filed the parks master plan quarterly update."
+      }
+    },
+    {
+      "item": "J.3",
+      "title": "Set Time, Date and Place for a Special Workshop",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - Set Date and Time for Sign Ord Workshop",
+          "page": 609
+        }
+      ],
+      "minutes": {
+        "page": 5,
+        "motion": ""
+      }
+    },
+    {
+      "item": "P.1",
+      "title": "Update on Commercial Landscape Enforcement Activity",
+      "sectionHeading": "CITY MANAGER REPORT",
+      "documents": [
+        {
+          "title": "Commercial Landscape Enforcement Update",
+          "page": 610
+        }
+      ],
+      "minutes": {
+        "page": 5,
+        "motion": ""
+      }
+    }
+  ],
+  "summary": "Council approved a climate action plan agreement for up to $272,601 and received the parks master plan update. The consent calendar also included the fourth-quarter financial status report."
+}

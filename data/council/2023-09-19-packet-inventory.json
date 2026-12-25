@@ -1,0 +1,621 @@
+{
+  "date": "2023-09-19",
+  "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-19/2023-09-19-city-council-agenda-packet.pdf",
+  "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-09-19/council-minutes.pdf",
+  "video": null,
+  "packetPages": 339,
+  "agendaPages": 6,
+  "audit": "Packet document starts follow source bookmarks. Document ends and City HTML inventory have not been independently audited. Minutes text and extracted motions are attributed to the official minutes.",
+  "documents": [
+    {
+      "item": "E.1",
+      "title": "Breast Cancer Proclamation 2023 v2",
+      "page": 7
+    },
+    {
+      "item": "G.1",
+      "title": "09.01.23 Warrants",
+      "page": 8
+    },
+    {
+      "item": "G.1",
+      "title": "09.07.23 Warrants",
+      "page": 25
+    },
+    {
+      "item": "G.2",
+      "title": "CC Minutes 09.05.2023",
+      "page": 45
+    },
+    {
+      "item": "G.3",
+      "title": "Staff Report - Approval of Trustee Notification Requisition 074 for Use of Bond Proceeds to Reimburse ",
+      "page": 54
+    },
+    {
+      "item": "G.3",
+      "title": "Attachment A - REQ 74_Redacted",
+      "page": 56
+    },
+    {
+      "item": "G.4",
+      "title": "Staff Report - Second Reading of Temporarily Suspending Off-Street Parking Requirements in the Downtown District",
+      "page": 99
+    },
+    {
+      "item": "G.4",
+      "title": "Attachment A - Final Draft Downtown Parking Ord",
+      "page": 103
+    },
+    {
+      "item": "G.4",
+      "title": "Attachment B - Downtown Map",
+      "page": 106
+    },
+    {
+      "item": "G.4",
+      "title": "Attachment C - Legal Ad Proof 8.11.23",
+      "page": 107
+    },
+    {
+      "item": "G.5",
+      "title": "Staff Report - Nonconforming Uses 2nd Reading",
+      "page": 108
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment A - Draft Ordinance 2nd reading",
+      "page": 112
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment B - Redlined Draft ",
+      "page": 114
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment C - Proof of Publication",
+      "page": 117
+    },
+    {
+      "item": "G.6",
+      "title": "Staff Report - Amendment to PSA with SGH Architects (CIP CF-104)",
+      "page": 118
+    },
+    {
+      "item": "G.6",
+      "title": "Attachment A - PSA Amendment 1",
+      "page": 121
+    },
+    {
+      "item": "G.6",
+      "title": "Attachment B - SGH Scope and Fee",
+      "page": 124
+    },
+    {
+      "item": "G.6",
+      "title": "Attachment C - Levine Act Statement_SGH Architects_230906",
+      "page": 146
+    },
+    {
+      "item": "I.1",
+      "title": "Staff Report - Objective Design Standards Public Hearing Draft",
+      "page": 147
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment A - Draft Ordinance ",
+      "page": 151
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment B - Hearing Draft - Objective Design Standards dated August 2023",
+      "page": 154
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment C - Public Review Draft - Objective Design Standards with redlines",
+      "page": 184
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment D - Proof of Publication",
+      "page": 217
+    },
+    {
+      "item": "J.1",
+      "title": "Staff Report - BCVRPD Fee Waiver - Oktoberfest",
+      "page": 218
+    },
+    {
+      "item": "J.1",
+      "title": "Attachment A - Special Event Permit Application",
+      "page": 220
+    },
+    {
+      "item": "J.1",
+      "title": "Attachment B - Fee Waiver Request",
+      "page": 228
+    },
+    {
+      "item": "J.2",
+      "title": "Staff Report - Request to approve the purchase of a replacement CAD RMS for the Police Department",
+      "page": 229
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment A - RIMS RFP",
+      "page": 232
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment B - Sun Ridge Contract - Beaumont Lease Purchase",
+      "page": 278
+    },
+    {
+      "item": "J.3",
+      "title": "Staff Report - Discussion to Consider an Ordinance Prohibiting the Unlawful Possession of a Catalytic Converter ",
+      "page": 296
+    },
+    {
+      "item": "J.3",
+      "title": "Attachment A - DRAFT City of Beaumont Catalytic Converter Ordinance",
+      "page": 298
+    },
+    {
+      "item": "J.4",
+      "title": "Staff Report - 6th Street Median Project Update - Monuments",
+      "page": 302
+    },
+    {
+      "item": "J.4",
+      "title": "Attachment A - 23 0907 Beaumont 6th Street Gateway Median Sign Concepts",
+      "page": 304
+    },
+    {
+      "item": "J.5",
+      "title": "Staff Report - Re-Appropriation of FY23 Unexpended Expenditures, Budget Overages, and Project Funding Rollovers",
+      "page": 306
+    },
+    {
+      "item": "J.5",
+      "title": "Attachment A - budget rollover request",
+      "page": 310
+    },
+    {
+      "item": "J.5",
+      "title": "Attachment B - Budget Adjustment Overages",
+      "page": 312
+    },
+    {
+      "item": "J.5",
+      "title": "Attachment C - All department budget overage analysis",
+      "page": 313
+    },
+    {
+      "item": "J.5",
+      "title": "Attachment D - Project Funding Summary",
+      "page": 314
+    },
+    {
+      "item": "J.6",
+      "title": "SBEMP - Aug 2023",
+      "page": 318
+    },
+    {
+      "item": null,
+      "title": "M. Bank Activity August 2023.pdf",
+      "page": 335
+    },
+    {
+      "item": null,
+      "title": "M. FY24 Treasurers Reports receipts, disbursements and balances Governmental Funds.pdf",
+      "page": 336
+    },
+    {
+      "item": null,
+      "title": "M. FY24 Treasurers Reports receipts, disbursements and balances Proprietary Funds.pdf",
+      "page": 337
+    },
+    {
+      "item": null,
+      "title": "O. 2023.09.12 City of Beaumont Lit List.pdf",
+      "page": 338
+    }
+  ],
+  "items": [
+    {
+      "item": "B.1",
+      "title": "Conference with Legal Counsel Regarding Anticipated/Existing Litigation Pursuant to Government Code Section 54956.9(d)(1) and/or (2) and/or (3) Worker's Compensation Case Nos. COBM-0118 and 4A2211168DM-",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": {
+        "page": 1,
+        "motion": ""
+      }
+    },
+    {
+      "item": "B.2",
+      "title": "Conference with Legal Counsel Regarding AnticipatedLitigation Pursuant to Government Code Section 54956.9(d)(2) and/or (3): Claim by Jemel Fraise and Karah Fraise received August 30, 2023.",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": {
+        "page": 1,
+        "motion": "Motion by Council Member White Second by Council Member Voigt To return the claim as untimely. 2 Approved by a 4-0 vote"
+      }
+    },
+    {
+      "item": "E.1",
+      "title": "Breast Cancer Awareness Proclamation",
+      "sectionHeading": "ANNOUNCEMENTS / RECOGNITION / PROCLAMATIONS /",
+      "documents": [
+        {
+          "title": "Breast Cancer Proclamation 2023 v2",
+          "page": 7
+        }
+      ],
+      "minutes": {
+        "page": 2,
+        "motion": ""
+      }
+    },
+    {
+      "item": "E.2",
+      "title": "Youth Council Swearing In",
+      "sectionHeading": "ANNOUNCEMENTS / RECOGNITION / PROCLAMATIONS /",
+      "documents": [],
+      "minutes": {
+        "page": 2,
+        "motion": ""
+      }
+    },
+    {
+      "item": "E.3",
+      "title": "10U Beaumont All Stars Team Recognition",
+      "sectionHeading": "ANNOUNCEMENTS / RECOGNITION / PROCLAMATIONS /",
+      "documents": [],
+      "minutes": {
+        "page": 2,
+        "motion": ""
+      }
+    },
+    {
+      "item": "G.1",
+      "title": "Ratification of Warrants",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "09.01.23 Warrants",
+          "page": 8
+        },
+        {
+          "title": "09.07.23 Warrants",
+          "page": 25
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": ""
+      }
+    },
+    {
+      "item": "G.2",
+      "title": "Approval of Minutes",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "CC Minutes 09.05.2023",
+          "page": 45
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": ""
+      }
+    },
+    {
+      "item": "G.3",
+      "title": "Approval of Trustee Requisition 074 for Use of Bond Proceeds to Reimburse the City of Beaumont for the Fire Station No. 106 Project in the Amount of $1,309,998.59",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "Staff Report - Approval of Trustee Notification Requisition 074 for Use of Bond Proceeds to Reimburse ",
+          "page": 54
+        },
+        {
+          "title": "Attachment A - REQ 74_Redacted",
+          "page": 56
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": ""
+      }
+    },
+    {
+      "item": "G.4",
+      "title": "Second Reading of an Ordinance Temporarily Suspending Off-Street Parking Requirements for Existing Non-residential Structures in the Downtown District a as identified in the Downtown Districts Map",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "Staff Report - Second Reading of Temporarily Suspending Off-Street Parking Requirements in the Downtown District",
+          "page": 99
+        },
+        {
+          "title": "Attachment A - Final Draft Downtown Parking Ord",
+          "page": 103
+        },
+        {
+          "title": "Attachment B - Downtown Map",
+          "page": 106
+        },
+        {
+          "title": "Attachment C - Legal Ad Proof 8.11.23",
+          "page": 107
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": "The second reading of the temporary downtown parking suspension was listed on the consent calendar."
+      }
+    },
+    {
+      "item": "G.5",
+      "title": "Second Reading of an Ordinance Amending the Beaumont Municipal Chapter 17.08 “Nonconforming Uses”",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "Staff Report - Nonconforming Uses 2nd Reading",
+          "page": 108
+        },
+        {
+          "title": "Attachment A - Draft Ordinance 2nd reading",
+          "page": 112
+        },
+        {
+          "title": "Attachment B - Redlined Draft ",
+          "page": 114
+        },
+        {
+          "title": "Attachment C - Proof of Publication",
+          "page": 117
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": ""
+      }
+    },
+    {
+      "item": "G.6",
+      "title": "First Amendment to the Professional Services Agreement with SGH Architects for the City Hall Renovations Project, in an Amount Not to Exceed $48,875 – Capital Improvement Project (CIP) CF-104",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "Staff Report - Amendment to PSA with SGH Architects (CIP CF-104)",
+          "page": 118
+        },
+        {
+          "title": "Attachment A - PSA Amendment 1",
+          "page": 121
+        },
+        {
+          "title": "Attachment B - SGH Scope and Fee",
+          "page": 124
+        },
+        {
+          "title": "Attachment C - Levine Act Statement_SGH Architects_230906",
+          "page": 146
+        }
+      ],
+      "minutes": {
+        "page": 4,
+        "motion": ""
+      }
+    },
+    {
+      "item": "I.1",
+      "title": "Code Amendment to Several Sections within Chapter 17 of the Beaumont Municipal Code to Establish Objective Design Standards",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "title": "Staff Report - Objective Design Standards Public Hearing Draft",
+          "page": 147
+        },
+        {
+          "title": "Attachment A - Draft Ordinance ",
+          "page": 151
+        },
+        {
+          "title": "Attachment B - Hearing Draft - Objective Design Standards dated August 2023",
+          "page": 154
+        },
+        {
+          "title": "Attachment C - Public Review Draft - Objective Design Standards with redlines",
+          "page": 184
+        },
+        {
+          "title": "Attachment D - Proof of Publication",
+          "page": 217
+        }
+      ],
+      "minutes": {
+        "page": 4,
+        "motion": "Motion by Mayor Martinez Second by Council Member Lara To waive the first full readings and approve by title only “ An Ordinance of the City Council of the City of Beaumont, California to Amend Chapter 17.03.060 ‘Residential, Single-Family Zone’, Chapter 17.06.065 ‘ Residential, Traditional Neighborhood’, Chapter 17.09.040 Downtown Mixed-Use Zone’, Chapter 17.19.060 ‘ Sixth Street Mixed- Use Zone’, and Chapter 17.19.070 ‘ Sixth Street Mixed- Use Residential Zone’ to establish Objective Design Standards in the Beaumont Municipal Code.” with the minor modifications requested. Approved by a 4-0 vote"
+      }
+    },
+    {
+      "item": "J.1",
+      "title": "Consider Adopting a Resolution Waiving the Special Event Permit Application Fee and Police Department Charges for Service for the 33rd Annual Oktoberfest Event at Noble Creek Regional Park",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - BCVRPD Fee Waiver - Oktoberfest",
+          "page": 218
+        },
+        {
+          "title": "Attachment A - Special Event Permit Application",
+          "page": 220
+        },
+        {
+          "title": "Attachment B - Fee Waiver Request",
+          "page": 228
+        }
+      ],
+      "minutes": {
+        "page": 5,
+        "motion": "Motion by Council Member White Second by Council Member Lara Staff recommends City Council consider waiving the special event permit application fees ONLY, and Waive the full reading and adopt by title only, “ A Resolution of the City of Beaumont Authorizing the Waiver of a One-Time Special Event Permit Application Fee for the 33rd Annual Oktoberfest Event at Noble Creek Regional Park.” Approved by a 4-0 vote"
+      }
+    },
+    {
+      "item": "J.2",
+      "title": "Approve a five-year software and services agreement with Sun Ridge Systems for replacement of the Police Department CAD/RMS system for $968,596",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - Request to approve the purchase of a replacement CAD RMS for the Police Department",
+          "page": 229
+        },
+        {
+          "title": "Attachment A - RIMS RFP",
+          "page": 232
+        },
+        {
+          "title": "Attachment B - Sun Ridge Contract - Beaumont Lease Purchase",
+          "page": 278
+        }
+      ],
+      "minutes": {
+        "page": 5,
+        "motion": "Council approved the five-year Sun Ridge Systems CAD/RMS agreement for $968,596, 4–0; Fenn was absent."
+      }
+    },
+    {
+      "item": "J.3",
+      "title": "Discussion to Consider an Ordinance Prohibiting the Unlawful Possession of a Catalytic Converter",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - Discussion to Consider an Ordinance Prohibiting the Unlawful Possession of a Catalytic Converter ",
+          "page": 296
+        },
+        {
+          "title": "Attachment A - DRAFT City of Beaumont Catalytic Converter Ordinance",
+          "page": 298
+        }
+      ],
+      "minutes": {
+        "page": 5,
+        "motion": ""
+      }
+    },
+    {
+      "item": "J.4",
+      "title": "Sixth Street Median Improvement Project - Monument Signs",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - 6th Street Median Project Update - Monuments",
+          "page": 302
+        },
+        {
+          "title": "Attachment A - 23 0907 Beaumont 6th Street Gateway Median Sign Concepts",
+          "page": 304
+        }
+      ],
+      "minutes": {
+        "page": 6,
+        "motion": "Council provided feedback on proposed Sixth Street median monument sign designs."
+      }
+    },
+    {
+      "item": "J.5",
+      "title": "Re-Appropriation of FY23 Unexpended Expenditures, Budget Overages, and Project Funding Rollovers",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - Re-Appropriation of FY23 Unexpended Expenditures, Budget Overages, and Project Funding Rollovers",
+          "page": 306
+        },
+        {
+          "title": "Attachment A - budget rollover request",
+          "page": 310
+        },
+        {
+          "title": "Attachment B - Budget Adjustment Overages",
+          "page": 312
+        },
+        {
+          "title": "Attachment C - All department budget overage analysis",
+          "page": 313
+        },
+        {
+          "title": "Attachment D - Project Funding Summary",
+          "page": 314
+        }
+      ],
+      "minutes": {
+        "page": 6,
+        "motion": "Council approved the listed re-appropriations and a budget adjustment, 4–0; Fenn was absent."
+      }
+    },
+    {
+      "item": "J.6",
+      "title": "Approval of City Attorney Invoices for the Month of August 2023",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "SBEMP - Aug 2023",
+          "page": 318
+        }
+      ],
+      "minutes": {
+        "page": 6,
+        "motion": "Motion by Council Member White Second by Council Member Lara Approve invoices in the amount of $107,710.39. Approved by a 4-0 vote"
+      }
+    },
+    {
+      "item": "P.1",
+      "title": "Tri-Pointe/Sundance Development Update",
+      "sectionHeading": "CITY MANAGER REPORT",
+      "documents": [],
+      "minutes": {
+        "page": 7,
+        "motion": ""
+      }
+    },
+    {
+      "item": "M",
+      "title": "City Treasurer report",
+      "sectionHeading": "Reports",
+      "documents": [
+        {
+          "title": "Bank Activity August 2023",
+          "page": 335
+        },
+        {
+          "title": "FY24 Treasurers Reports receipts, disbursements and balances Governmental Funds",
+          "page": 336
+        },
+        {
+          "title": "FY24 Treasurers Reports receipts, disbursements and balances Proprietary Funds",
+          "page": 337
+        }
+      ],
+      "minutes": null
+    },
+    {
+      "item": "O",
+      "title": "City Attorney report",
+      "sectionHeading": "Reports",
+      "documents": [
+        {
+          "title": "2023.09.12 City of Beaumont Lit List",
+          "page": 338
+        }
+      ],
+      "minutes": null
+    }
+  ],
+  "summary": "Council approved a $968,596 police CAD/RMS agreement and FY2023 re-appropriations, and provided feedback on Sixth Street monument signs."
+}

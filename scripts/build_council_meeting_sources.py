@@ -23,6 +23,10 @@ def meeting_records() -> list[dict[str, str | None]]:
         except ValueError:
             continue
         header = transcript.read_text(encoding="utf-8", errors="replace")[:1500]
+        # The video is titled December 5, but its opening and the official
+        # workshop minutes identify the Traffic Relief Plan meeting as Dec. 7.
+        if date == "2023-12-05" and "KsCZYXTeb_A" in header and "December 7th" in header:
+            continue
         video = re.search(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]+", header)
         if not video:
             continue

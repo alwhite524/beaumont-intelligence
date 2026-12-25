@@ -77,6 +77,10 @@ if not any(record["date"] == "2026-09-01" and record["type"] == "Archived docume
 for transcript in sorted((DOCS / "transcripts").glob("*-city-council*transcript.txt"), reverse=True):
     date = transcript.name[:10]
     body = transcript.read_text(encoding="utf-8", errors="replace")
+    # The supplied video title says Dec. 5, but the transcript and workshop
+    # minutes identify the Traffic Relief Plan session as Dec. 7.
+    if date == "2023-12-05" and "KsCZYXTeb_A" in body[:1500] and "December 7th" in body[:1500]:
+        continue
     if date == "2021-06-21" and "June 1, 2021" in body[:1500]:
         date = "2021-06-01"
     video_match = re.search(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]+", body[:1000])

@@ -1,0 +1,441 @@
+{
+  "date": "2023-12-05",
+  "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-12-05/2023-12-05-city-council-agenda-packet.pdf",
+  "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-12-05/council-minutes.pdf",
+  "video": null,
+  "packetPages": 539,
+  "agendaPages": 5,
+  "audit": "Packet document starts follow source bookmarks. Document ends and City HTML inventory have not been independently audited. Minutes text and extracted motions are attributed to the official minutes.",
+  "documents": [
+    {
+      "item": "D.1",
+      "title": "11162023 Warrants",
+      "page": 6
+    },
+    {
+      "item": "D.1",
+      "title": "11222023 Warrants",
+      "page": 28
+    },
+    {
+      "item": "D.2",
+      "title": "CC Minutes 11.21.23",
+      "page": 42
+    },
+    {
+      "item": "D.3",
+      "title": "Staff Report - Consent Letter for Public Trust Advisors, LLC Ownership Structure Change",
+      "page": 52
+    },
+    {
+      "item": "D.3",
+      "title": "Attachment A - City of Beaumont ASSIGNMENT CONSENT",
+      "page": 54
+    },
+    {
+      "item": "D.4",
+      "title": "Staff Report - Annual Compliance Report for AB 1600 Development Impact Fees FY23",
+      "page": 58
+    },
+    {
+      "item": "D.4",
+      "title": "AB1600 Exhibit A - FY23",
+      "page": 60
+    },
+    {
+      "item": "D.4",
+      "title": "AB1600 Exhibit B - FY23",
+      "page": 61
+    },
+    {
+      "item": "D.4",
+      "title": "FY21-22 AB1600 Report  JU RV",
+      "page": 62
+    },
+    {
+      "item": "D.5",
+      "title": "Staff Report - Edward Byrne Memorial Justice Assistance Grant Program Fiscal Year 2023 Interlocal Agreement",
+      "page": 104
+    },
+    {
+      "item": "D.5",
+      "title": "Attachment A - JAG23 Interlocal Agreement_Cities_FE 11.7.23",
+      "page": 106
+    },
+    {
+      "item": "D.5",
+      "title": "Attachment B - JAG23 Solicitation (002)",
+      "page": 126
+    },
+    {
+      "item": "D.6",
+      "title": "Staff Report - Fiscal Year 2022-2023 Heath and Safety Code (HSC) 13146.4 Annual Inspection Report ",
+      "page": 164
+    },
+    {
+      "item": "D.6",
+      "title": "Attachment A - 2023 Beaumont SB1205 Inspection List",
+      "page": 166
+    },
+    {
+      "item": "D.6",
+      "title": "Attachment B - SB1205 text",
+      "page": 168
+    },
+    {
+      "item": "F.1",
+      "title": "Staff Report - Award of FY24-25 Community Development Block Grant Funding",
+      "page": 170
+    },
+    {
+      "item": "F.1",
+      "title": "Attachment A - BGCSGP CDBG Application  FY25",
+      "page": 173
+    },
+    {
+      "item": "F.1",
+      "title": "Attachment B - Faith in Action CDBG App",
+      "page": 214
+    },
+    {
+      "item": "F.1",
+      "title": "Attachment C - Voices for Children CDBG App",
+      "page": 231
+    },
+    {
+      "item": "F.1",
+      "title": "Attachment D - City of Beaumont Application FY24-25 w. map",
+      "page": 337
+    },
+    {
+      "item": "F.1",
+      "title": "Attachment E - Proof of Publication",
+      "page": 351
+    },
+    {
+      "item": "G.1",
+      "title": "Staff Report - Funding Agreement for the property located at 516 California Avenue",
+      "page": 352
+    },
+    {
+      "item": "G.1",
+      "title": "Attachment A - Pass Area Resource Center Funding Agreement FINAL 12.01.2023",
+      "page": 355
+    },
+    {
+      "item": "G.1",
+      "title": "Attachment B - Beaumont Business Resource Center Committment Letters",
+      "page": 379
+    },
+    {
+      "item": "G.2",
+      "title": "Staff Report - Strategic Plan 2024 - Draft",
+      "page": 384
+    },
+    {
+      "item": "G.2",
+      "title": "Attachment A - Strategic Plan 2023",
+      "page": 387
+    },
+    {
+      "item": "G.2",
+      "title": "Attachment B - 2023-2024 Strategic Plan visual",
+      "page": 426
+    },
+    {
+      "item": "G.2",
+      "title": "Attachment C - Draft 2024-25 Strategic Plan",
+      "page": 427
+    },
+    {
+      "item": "G.2",
+      "title": "Attachment D - Draft 2024-25 Strategic Plan Visual",
+      "page": 435
+    },
+    {
+      "item": "G.3",
+      "title": "Staff Report - FY 2024-2025 Budget Timelines",
+      "page": 436
+    },
+    {
+      "item": "G.3",
+      "title": "Attachment A - FY24-25 Budget Calendar to Council",
+      "page": 438
+    },
+    {
+      "item": "G.4",
+      "title": "Staff Report - Fourth Amendment to PSA for Moffat Nichol",
+      "page": 439
+    },
+    {
+      "item": "G.4",
+      "title": "Attachment A - PSA Amendment 4",
+      "page": 443
+    },
+    {
+      "item": "G.4",
+      "title": "Attachmet B - Original Agreement and Previous Amendments",
+      "page": 452
+    }
+  ],
+  "items": [
+    {
+      "item": "D.1",
+      "title": "Ratification of Warrants",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "11162023 Warrants",
+          "page": 6
+        },
+        {
+          "title": "11222023 Warrants",
+          "page": 28
+        }
+      ],
+      "minutes": {
+        "page": 2,
+        "motion": ""
+      }
+    },
+    {
+      "item": "D.2",
+      "title": "Approval of Minutes",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "CC Minutes 11.21.23",
+          "page": 42
+        }
+      ],
+      "minutes": {
+        "page": 2,
+        "motion": ""
+      }
+    },
+    {
+      "item": "D.3",
+      "title": "Authorize City Manager to Sign Assignment Consent Letter for Public Trust Advisors, LLC Ownership Structure Change",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "Staff Report - Consent Letter for Public Trust Advisors, LLC Ownership Structure Change",
+          "page": 52
+        },
+        {
+          "title": "Attachment A - City of Beaumont ASSIGNMENT CONSENT",
+          "page": 54
+        }
+      ],
+      "minutes": {
+        "page": 2,
+        "motion": ""
+      }
+    },
+    {
+      "item": "D.4",
+      "title": "Annual Compliance Report for AB 1600 Development Impact Fees",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "Staff Report - Annual Compliance Report for AB 1600 Development Impact Fees FY23",
+          "page": 58
+        },
+        {
+          "title": "AB1600 Exhibit A - FY23",
+          "page": 60
+        },
+        {
+          "title": "AB1600 Exhibit B - FY23",
+          "page": 61
+        },
+        {
+          "title": "FY21-22 AB1600 Report  JU RV",
+          "page": 62
+        }
+      ],
+      "minutes": {
+        "page": 2,
+        "motion": ""
+      }
+    },
+    {
+      "item": "D.5",
+      "title": "Edward Byrne Memorial Justice Assistance Grant Program Fiscal Year 2023 Interlocal Agreement",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "Staff Report - Edward Byrne Memorial Justice Assistance Grant Program Fiscal Year 2023 Interlocal Agreement",
+          "page": 104
+        },
+        {
+          "title": "Attachment A - JAG23 Interlocal Agreement_Cities_FE 11.7.23",
+          "page": 106
+        },
+        {
+          "title": "Attachment B - JAG23 Solicitation (002)",
+          "page": 126
+        }
+      ],
+      "minutes": {
+        "page": 2,
+        "motion": ""
+      }
+    },
+    {
+      "item": "D.6",
+      "title": "Fiscal Year 2022-2023 Health and Safety Code (HSC) 13146.4 Annual Inspection Report",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "Staff Report - Fiscal Year 2022-2023 Heath and Safety Code (HSC) 13146.4 Annual Inspection Report ",
+          "page": 164
+        },
+        {
+          "title": "Attachment A - 2023 Beaumont SB1205 Inspection List",
+          "page": 166
+        },
+        {
+          "title": "Attachment B - SB1205 text",
+          "page": 168
+        }
+      ],
+      "minutes": {
+        "page": 2,
+        "motion": ""
+      }
+    },
+    {
+      "item": "F.1",
+      "title": "Public Hearing to Award of Fiscal Year 2024-25 Community Development Block Grant (CDBG) Funds",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "title": "Staff Report - Award of FY24-25 Community Development Block Grant Funding",
+          "page": 170
+        },
+        {
+          "title": "Attachment A - BGCSGP CDBG Application  FY25",
+          "page": 173
+        },
+        {
+          "title": "Attachment B - Faith in Action CDBG App",
+          "page": 214
+        },
+        {
+          "title": "Attachment C - Voices for Children CDBG App",
+          "page": 231
+        },
+        {
+          "title": "Attachment D - City of Beaumont Application FY24-25 w. map",
+          "page": 337
+        },
+        {
+          "title": "Attachment E - Proof of Publication",
+          "page": 351
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": "Motion by Council Member Voigt Second by Mayor Pro Tem Lara Approve and authorize staff to submit a CDBG application for the City of Beaumont Pedestrian Safety Project and give authority to the City Manager to reduce or increase the amount funded to the projects based on the final amount of funding available to the City of Beaumont; and Approve and authorize staff to submit a CDBG application for Voices for Children in the amount of $10,000 and the remaining amount to the Boys & Girls Club of the San Gorgonio Pass subject to the conditions of the CDBG program as provided by Riverside County EDA. Approved by a unanimous vote"
+      }
+    },
+    {
+      "item": "G.1",
+      "title": "Funding Agreement for the property located at 516 California Avenue",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - Funding Agreement for the property located at 516 California Avenue",
+          "page": 352
+        },
+        {
+          "title": "Attachment A - Pass Area Resource Center Funding Agreement FINAL 12.01.2023",
+          "page": 355
+        },
+        {
+          "title": "Attachment B - Beaumont Business Resource Center Committment Letters",
+          "page": 379
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": "Motion by Council Member Martinez Second by Mayor Pro Tem Lara Approve the Funding Agreement with Riverside County. 4 Approved by a unanimous vote"
+      }
+    },
+    {
+      "item": "G.2",
+      "title": "Discussion and Direction on the Fiscal Year 2024-2025 Strategic Plan",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - Strategic Plan 2024 - Draft",
+          "page": 384
+        },
+        {
+          "title": "Attachment A - Strategic Plan 2023",
+          "page": 387
+        },
+        {
+          "title": "Attachment B - 2023-2024 Strategic Plan visual",
+          "page": 426
+        },
+        {
+          "title": "Attachment C - Draft 2024-25 Strategic Plan",
+          "page": 427
+        },
+        {
+          "title": "Attachment D - Draft 2024-25 Strategic Plan Visual",
+          "page": 435
+        }
+      ],
+      "minutes": {
+        "page": 4,
+        "motion": ""
+      }
+    },
+    {
+      "item": "G.3",
+      "title": "FY 2024-2025 Budget Timeline",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - FY 2024-2025 Budget Timelines",
+          "page": 436
+        },
+        {
+          "title": "Attachment A - FY24-25 Budget Calendar to Council",
+          "page": 438
+        }
+      ],
+      "minutes": {
+        "page": 4,
+        "motion": "Council unanimously received and filed the budget timeline with the specified Finance and Audit Committee meeting removed."
+      }
+    },
+    {
+      "item": "G.4",
+      "title": "Fourth Amendment to the Professional Services Agreement with Moffatt & Nichols for the Pennsylvania Avenue Grade Separation Project (CIP 2017-012)",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - Fourth Amendment to PSA for Moffat Nichol",
+          "page": 439
+        },
+        {
+          "title": "Attachment A - PSA Amendment 4",
+          "page": 443
+        },
+        {
+          "title": "Attachmet B - Original Agreement and Previous Amendments",
+          "page": 452
+        }
+      ],
+      "minutes": {
+        "page": 4,
+        "motion": "Council unanimously approved the fourth Moffatt & Nichol amendment for the Pennsylvania Avenue Grade Separation, reducing the contract to $450,845.32 and extending it one year."
+      }
+    }
+  ],
+  "summary": "Council approved a fourth amendment to the Pennsylvania Avenue Grade Separation design agreement and received the proposed budget timeline with a schedule change."
+}

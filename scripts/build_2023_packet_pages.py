@@ -1,0 +1,101 @@
+"""Build the eight 2023 packet-backed meeting pages from reviewed source inventories."""
+import json
+import re
+from datetime import date
+from html import escape
+from pathlib import Path
+from urllib.parse import urlencode
+
+ROOT = Path(__file__).resolve().parents[1]
+DATES = ['2023-08-01','2023-08-15','2023-09-19','2023-10-03','2023-10-17','2023-11-07','2023-11-21','2023-12-05']
+ORDER = ['Public Hearing', 'Action', 'Consent', 'Presentation', 'Reports', 'Closed Session']
+
+def e(value): return escape(str(value), quote=True)
+def label(day):
+    d=date.fromisoformat(day)
+    return f'{d:%B} {d.day}, {d.year}'
+def anchor(key): return 'item-'+key.lower().replace('.', '-')
+def viewer(url,title,day,key):
+    args={'url':url,'title':title,'agendaDate':day,'returnUrl':f'../briefings/{day}.html#{anchor(key)}','returnLabel':'Return to briefing item'}
+    return '../documents/viewer.html?'+e(urlencode(args))
+def section(heading):
+    h=heading.upper()
+    if 'CLOSED SESSION' in h:return 'Closed Session'
+    if 'CONSENT CALENDAR' in h:return 'Consent'
+    if 'PUBLIC HEARING' in h:return 'Public Hearing'
+    if 'ACTION ITEMS' in h:return 'Action'
+    if 'ANNOUNCEMENT' in h:return 'Presentation'
+    return 'Reports'
+def minutes_note(item):
+    record=item.get('minutes')
+    if not record:return 'See the official minutes for the meeting record.'
+    text=record.get('motion','')
+    return 'Minutes record: '+text if text else 'See the official minutes for the meeting record.'
+
+def build(day):
+    data=json.loads((ROOT/f'data/council/{day}-packet-inventory.json').read_text(encoding='utf-8'))
+    items=data['items']; packet=data['packet']; minutes=data['minutes']; lab=label(day)
+    template=(ROOT/'docs/briefings/2025-04-29.html').read_text(encoding='utf-8')
+    template=template.replace('April 29, 2025',lab).replace('2025-04-29',day).replace('Council special meeting','Council meeting')
+    a=template.index('<section class="card briefing-summary"'); b=template.index('</div></section></main>',a)
+    video_note=('A meeting recording and transcript are available.' if data['video'] else 'No video or transcript has been collected for this meeting.')
+    parts=[f'<section class="card briefing-summary" id="meeting-summary"><h2>Meeting summary</h2><p>{e(data["summary"])}</p><p class="source-note">{e(video_note)} The City’s online attachment list and the ends of the bookmarked packet sections have not been independently audited.</p><p><a href="{day}-sources.html">Interactive agenda →</a> · <a href="../council-intelligence.html#meeting-{day}">Back to meeting card →</a></p></section>']
+    for sec in ORDER:
+        selected=[i for i in items if section(i['sectionHeading'])==sec]
+        if not selected:continue
+        is_consent=sec=='Consent'
+        parts.append('<details class="card consent-card"><summary><span class="consent-heading">Consent calendar</span></summary><div class="consent-body">' if is_consent else f'<section class="briefing-section"><h2>{e(sec)}</h2>')
+        for item in selected:
+            key=item['item']; aid=anchor(key); docs=item['documents']; minutes_record=item.get('minutes')
+            tag='div' if is_consent else 'article'; cls='consent-item' if is_consent else 'card briefing-item'
+            parts.append(f'<{tag} class="{cls}" id="{aid}"><h3>{e(key)} · {e(item["title"])}</h3><p>{e(minutes_note(item))}</p><p class="briefing-source">')
+            links=[]
+            for doc in docs:
+                title=doc['title'];url=packet+'#page='+str(doc['page'])
+                links.append(f'<a href="{viewer(url,title,day,key)}">{e(title)} · packet page {doc["page"]}</a>')
+            minute_url=minutes+('#page='+str(minutes_record['page']) if minutes_record else '')
+            links.append(f'<a href="{viewer(minute_url,"Official meeting minutes",day,key)}">Official minutes{(" · page "+str(minutes_record["page"])) if minutes_record else ""}</a>')
+            if item.get('timestampSeconds') is not None:
+                t=item['timestampSeconds'];stamp=f'{t//3600}:{t%3600//60:02}:{t%60:02}'
+                links.append(f'<a class="briefing-video-link" href="{e(data["video"])}&amp;t={t}s" target="_blank" rel="noopener">Watch at {stamp} ↗</a>')
+            parts.append(' · '.join(links)+f'</p></{tag}>')
+        parts.append('</div></details>' if is_consent else '</section>')
+    template=template[:a]+''.join(parts)+template[b:]
+    template=template.replace('</body>', '<script>const item=document.getElementById(location.hash.slice(1));const group=item?.closest(".consent-card");if(group){group.open=true;requestAnimationFrame(()=>item.scrollIntoView());}</script></body>', 1)
+    (ROOT/f'docs/briefings/{day}.html').write_text(template,encoding='utf-8')
+
+    header=(ROOT/'docs/briefings/2024-12-09-sources.html').read_text(encoding='utf-8')
+    start=header.index('<div id="agenda-results">');end=header.index('<p><a href="../council-intelligence.html">',start)
+    groups=[]
+    for sec in ORDER:
+        entries=[]
+        for item in items:
+            if section(item['sectionHeading'])!=sec:continue
+            key=item['item'];rec=item.get('minutes');body=f'<p>{e(minutes_note(item))}</p>'
+            if rec:body+=f'<p><button class="btn small secondary" data-minutes-page="{rec["page"]}" data-title="{e(lab+" minutes · "+key)}">View minutes · page {rec["page"]}</button></p>'
+            if item.get('timestampSeconds') is not None:
+                t=item['timestampSeconds'];stamp=f'{t//3600}:{t%3600//60:02}:{t%60:02}'
+                body+=f'<p><a href="{e(data["video"])}&amp;t={t}s" target="_blank" rel="noopener">Watch at {stamp} ↗</a></p>'
+            if item['documents']:
+                body+='<div class="packet-documents">'
+                for doc in item['documents']:
+                    url=packet+'#page='+str(doc['page'])
+                    body+=f'<article class="packet-document"><div><strong>{e(doc["title"])}</strong><p class="source-note">Packet page {doc["page"]}</p></div><button class="btn small" data-document-url="{e(url)}" data-title="{e(doc["title"])}">View document</button></article>'
+                body+='</div>'
+            entries.append(f'<details class="agenda-record" id="{anchor(key)}" data-section="{e(sec)}"><summary><span class="agenda-number">{e(key)}</span><strong class="agenda-title">{e(item["title"])}</strong></summary><div class="agenda-body">{body}</div></details>')
+        if entries:groups.append(f'<section class="agenda-section"><h2>{e(sec)}</h2>{"".join(entries)}</section>')
+    header=header[:start]+'<div id="agenda-results">'+''.join(groups)+'</div>'+header[end:]
+    header=header.replace('December 9, 2024',lab).replace('2024-12-09',day)
+    header=re.sub(r'<p class="lead-copy">.*?</p>',f'<p class="lead-copy">Browse {len(items)} agenda entries and their packet documents.</p>',header,count=1)
+    header=re.sub(r'<div class="status-actions">.*?</div>',f'<div class="status-actions"><a class="btn" href="{e(packet)}" target="_blank" rel="noopener">Open full packet ↗</a></div>',header,count=1)
+    header=re.sub(r'<p class="source-note"><strong>Source coverage:</strong>.*?</p>',f'<p class="source-note"><strong>Source coverage:</strong> {len(data["documents"])} bookmarked packet documents. Document starts are taken from the supplied packet bookmarks; document ends and the City’s online attachment list have not been independently audited. {e(video_note)}</p>',header,count=1)
+    header=re.sub(r'<details class="meeting-recording">.*?</details>','',header,count=1)
+    header=header.replace('<option>Meeting</option><option>Recognitions</option><option>Action</option>',''.join(f'<option>{e(x)}</option>' for x in ORDER))
+    header=re.sub(r'<script type="application/json" id="agenda-config">.*?</script>',f'<script type="application/json" id="agenda-config">{json.dumps({"date":day,"label":lab,"minutesUrl":minutes})}</script>',header,count=1)
+    header=header.replace('</head>','<style>@media(max-width:650px){.agenda-record summary{grid-template-columns:3.25rem minmax(0,1fr) auto;gap:10px}.agenda-record summary strong{grid-column:2;grid-row:1}.agenda-record summary::after{grid-column:3;grid-row:1}}</style></head>')
+    (ROOT/f'docs/briefings/{day}-sources.html').write_text(header,encoding='utf-8')
+
+if __name__=='__main__':
+    for day in DATES:
+        build(day)
+        print(day,'built')

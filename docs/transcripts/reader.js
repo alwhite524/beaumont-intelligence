@@ -6,6 +6,16 @@
     const response = await fetch(`${date}-city-council-transcript.txt`);
     if (!response.ok) throw new Error('Transcript unavailable');
     const text = (await response.text()).replace(/\r\n?/g, '\n');
+    // The supplied recording is mislabeled December 5, but its opening and the
+    // official minutes identify the December 7 Traffic Relief Plan workshop.
+    if (date === '2023-12-05' && text.includes('KsCZYXTeb_A') && text.includes('December 7th')) {
+      note.textContent = 'This recording is the December 7 workshop. The December 5 meeting transcript has not been collected. ';
+      const workshop = document.createElement('a');
+      workshop.href = 'reader.html?date=2023-12-07';
+      workshop.textContent = 'Open the December 7 workshop transcript';
+      note.append(workshop);
+      return;
+    }
     const video = text.match(/https:\/\/www\.youtube\.com\/watch\?v=[\w-]+/)?.[0];
     document.querySelector('#transcript-title').textContent = `${date} Council transcript`;
     const meeting = window.BI_COUNCIL_MEETING_SOURCES?.find(record => record.date === date);

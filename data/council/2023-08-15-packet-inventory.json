@@ -1,0 +1,501 @@
+{
+  "date": "2023-08-15",
+  "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-08-15/2023-08-15-city-council-agenda-packet.pdf",
+  "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-08-15/council-minutes.pdf",
+  "video": null,
+  "packetPages": 379,
+  "agendaPages": 6,
+  "audit": "Packet document starts follow source bookmarks. Document ends and City HTML inventory have not been independently audited. Minutes text and extracted motions are attributed to the official minutes.",
+  "documents": [
+    {
+      "item": "G.1",
+      "title": "Warrant 07.27.23",
+      "page": 7
+    },
+    {
+      "item": "G.1",
+      "title": "Warrant 08.04.23",
+      "page": 27
+    },
+    {
+      "item": "G.2",
+      "title": "CC Minutes 08.01.2023",
+      "page": 43
+    },
+    {
+      "item": "G.3",
+      "title": "Tesla Transfer of Developer",
+      "page": 49
+    },
+    {
+      "item": "I.1",
+      "title": "Staff Report - Public Hearing to Consider a Resolution Approving Rates for Wastewater Service Effective September, 1, 2023",
+      "page": 51
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment A - Sewer Rate Resolution ",
+      "page": 56
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment B - Beaumont Prop 218 Notice",
+      "page": 62
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment C - Beaumont Report Study",
+      "page": 72
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment D - Prop 218 Hearing Presentation",
+      "page": 122
+    },
+    {
+      "item": "I.2",
+      "title": "Staff Report - TUMF Ordinance Revision",
+      "page": 142
+    },
+    {
+      "item": "I.2",
+      "title": "Attachment A - Proposed Ordinance",
+      "page": 144
+    },
+    {
+      "item": "I.2",
+      "title": "Attachment C - Public Notice - TUMF Ord",
+      "page": 155
+    },
+    {
+      "item": "J.1",
+      "title": "Staff Report - Adaptive Management and Mitigation Plan",
+      "page": 157
+    },
+    {
+      "item": "J.1",
+      "title": "Attachment A - RFP_AMMP",
+      "page": 160
+    },
+    {
+      "item": "J.1",
+      "title": "Attachment B - Tom Dodson Associates PSA",
+      "page": 167
+    },
+    {
+      "item": "J.1",
+      "title": "Attachment C - Tom Dodson Assoc Proposal",
+      "page": 178
+    },
+    {
+      "item": "J.1",
+      "title": "Attachment D - Levine Act Statement SignedTDA",
+      "page": 243
+    },
+    {
+      "item": "J.2",
+      "title": "Staff Report - Award Professional Services Agreement for Development Impact Fee Study",
+      "page": 244
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment A - RFP_Development Impact Fee Study",
+      "page": 247
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment B - Willdan Financial Services Proposal",
+      "page": 254
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment C - DIF_RFP Receipt  Scoring",
+      "page": 288
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment D- Wildan Beaumont Levine Act Statement_Executed_Aug 2023",
+      "page": 289
+    },
+    {
+      "item": "J.3",
+      "title": "2nd Amendment - EXP",
+      "page": 290
+    },
+    {
+      "item": "J.3",
+      "title": "Staff Report Cover Page form (fillable)",
+      "page": 293
+    },
+    {
+      "item": "J.3",
+      "title": "Attachment A - PSA Amendment 2",
+      "page": 294
+    },
+    {
+      "item": "J.3",
+      "title": "Attachment B - Original Agreement",
+      "page": 316
+    },
+    {
+      "item": "J.3",
+      "title": "Attachment C - PSA Amendment 1 R1",
+      "page": 335
+    },
+    {
+      "item": "J.3",
+      "title": "Attachment D Levine Act Statement_EXP US Services 081123",
+      "page": 338
+    },
+    {
+      "item": "J.4",
+      "title": "Staff Report - Brookside Avenue Slurry Seal Improvements- Service Agreement",
+      "page": 339
+    },
+    {
+      "item": "J.4",
+      "title": "Att A - City of Beaumont Agreement 07262023",
+      "page": 342
+    },
+    {
+      "item": "J.5",
+      "title": "Staff Report - Purchase of 8 ISF Replacement Vehicles",
+      "page": 352
+    },
+    {
+      "item": "J.5",
+      "title": "Attachment A - Eight F-250's for Community Services",
+      "page": 355
+    },
+    {
+      "item": "J.5",
+      "title": "Attachment B - Shop Truck Quote",
+      "page": 363
+    },
+    {
+      "item": "J.6",
+      "title": "SBEMP Invoices - July 2023",
+      "page": 364
+    },
+    {
+      "item": "P.1",
+      "title": "PROJECT FACT SHEET (26)",
+      "page": 378
+    }
+  ],
+  "items": [
+    {
+      "item": "B.1",
+      "title": "Conference with Legal Counsel Regarding Anticipated Litigation Pursuant to Government Code Section 54956.9(d)(2) and/or (3): Four Claims: (i) Braiden Goedhart; (ii)James Albert Pietronico; (iii)Shannon Luellen…",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": {
+        "page": 1,
+        "motion": "Motion by Council Member White Second by Council Member Voigt To deny the late claims by Blackwell and Luellen Approved by a unanimous vote"
+      }
+    },
+    {
+      "item": "B.2",
+      "title": "Conference with Real Property Negotiators Pursuant to Government Code Section 54956.8. Property: City’s interchange property at 4th Street and Potrero Agency negotiator: City Manager Negotiating parties: The City of…",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": {
+        "page": 2,
+        "motion": ""
+      }
+    },
+    {
+      "item": "B.3",
+      "title": "Conference with Legal Counsel - Anticipated Litigation Initiation of litigation pursuant to government code Section 54956.9(d)(4): (One case)",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": {
+        "page": 2,
+        "motion": ""
+      }
+    },
+    {
+      "item": "E.1",
+      "title": "Introduction of Oakley",
+      "sectionHeading": "ANNOUNCEMENTS / RECOGNITION / PROCLAMATIONS /",
+      "documents": [],
+      "minutes": {
+        "page": 2,
+        "motion": ""
+      }
+    },
+    {
+      "item": "G.1",
+      "title": "Ratification of Warrants",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "Warrant 07.27.23",
+          "page": 7
+        },
+        {
+          "title": "Warrant 08.04.23",
+          "page": 27
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": ""
+      }
+    },
+    {
+      "item": "G.2",
+      "title": "Approval of Minutes",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "CC Minutes 08.01.2023",
+          "page": 43
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": ""
+      }
+    },
+    {
+      "item": "G.3",
+      "title": "Approve the Transfer of the Developer of Record from Tesla to Swell Energy for the Grant Funded Energy Resiliency Projects at Upper Oak Valley and Beaumont Mesa Lift Stations",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "title": "Tesla Transfer of Developer",
+          "page": 49
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": ""
+      }
+    },
+    {
+      "item": "I.1",
+      "title": "Hold a Public Hearing to Consider a Resolution Approving Rates for Wastewater Service Effective September 1, 2023, and Rescinding all Prior Established Wastewater Rates",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "title": "Staff Report - Public Hearing to Consider a Resolution Approving Rates for Wastewater Service Effective September, 1, 2023",
+          "page": 51
+        },
+        {
+          "title": "Attachment A - Sewer Rate Resolution ",
+          "page": 56
+        },
+        {
+          "title": "Attachment B - Beaumont Prop 218 Notice",
+          "page": 62
+        },
+        {
+          "title": "Attachment C - Beaumont Report Study",
+          "page": 72
+        },
+        {
+          "title": "Attachment D - Prop 218 Hearing Presentation",
+          "page": 122
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": "Council unanimously adopted wastewater service rates effective September 1, 2023, and rescinded prior established wastewater rates."
+      }
+    },
+    {
+      "item": "I.2",
+      "title": "First Reading of an Ordinance Rescinding Ordinance No. 1091 and Amending Chapter 3.39 of the Beaumont Municipal Code – Western Riverside County Transportation Uniform Mitigation Fee Program",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "title": "Staff Report - TUMF Ordinance Revision",
+          "page": 142
+        },
+        {
+          "title": "Attachment A - Proposed Ordinance",
+          "page": 144
+        },
+        {
+          "title": "Attachment C - Public Notice - TUMF Ord",
+          "page": 155
+        }
+      ],
+      "minutes": {
+        "page": 4,
+        "motion": "Motion by Mayor Pro Tem Fenn Second by Council Member Voigt Waive the full first reading of “ An Ordinance of the City of Beaumont, California Amending Section 060 Beaumont Municipal Code Section 3.39 To Include a Process Whereby the Western Riverside Council of Governments ( WRCOG) Shall Calculate and Collect Fees Under the Western Riverside County Transportation Uniform Mitigation Fee TUMF) Program Directly” Approved by a unanimous vote"
+      }
+    },
+    {
+      "item": "J.1",
+      "title": "Award a Professional Services Agreement in an Amount Not-to-Exceed $997,160 to Tom Dodson & Associates for the Preparation of an Adaptive Management and Mitigation Plan",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - Adaptive Management and Mitigation Plan",
+          "page": 157
+        },
+        {
+          "title": "Attachment A - RFP_AMMP",
+          "page": 160
+        },
+        {
+          "title": "Attachment B - Tom Dodson Associates PSA",
+          "page": 167
+        },
+        {
+          "title": "Attachment C - Tom Dodson Assoc Proposal",
+          "page": 178
+        },
+        {
+          "title": "Attachment D - Levine Act Statement SignedTDA",
+          "page": 243
+        }
+      ],
+      "minutes": {
+        "page": 5,
+        "motion": "Motion by Council Member Lara Second by Mayor Martinez To authorize the Mayor to execute a Professional Services Agreement with Tom Dodson & Associates for an Adaptive Management and Mitigation Plan in an amount not to exceed 997,160. Approved by a unanimous vote"
+      }
+    },
+    {
+      "item": "J.2",
+      "title": "Award a Professional Services Agreement to Willdan Financial Services for a Variety of Development Impact Fee Studies in a Not-to-Exceed Amount of $79,080",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - Award Professional Services Agreement for Development Impact Fee Study",
+          "page": 244
+        },
+        {
+          "title": "Attachment A - RFP_Development Impact Fee Study",
+          "page": 247
+        },
+        {
+          "title": "Attachment B - Willdan Financial Services Proposal",
+          "page": 254
+        },
+        {
+          "title": "Attachment C - DIF_RFP Receipt  Scoring",
+          "page": 288
+        },
+        {
+          "title": "Attachment D- Wildan Beaumont Levine Act Statement_Executed_Aug 2023",
+          "page": 289
+        }
+      ],
+      "minutes": {
+        "page": 5,
+        "motion": "Council unanimously approved a development impact fee study agreement with Willdan Financial Services for up to $79,080."
+      }
+    },
+    {
+      "item": "J.3",
+      "title": "Second Amendment to the Professional Service Agreement with EXP U.S. Services, Inc.",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "2nd Amendment - EXP",
+          "page": 290
+        },
+        {
+          "title": "Staff Report Cover Page form (fillable)",
+          "page": 293
+        },
+        {
+          "title": "Attachment A - PSA Amendment 2",
+          "page": 294
+        },
+        {
+          "title": "Attachment B - Original Agreement",
+          "page": 316
+        },
+        {
+          "title": "Attachment C - PSA Amendment 1 R1",
+          "page": 335
+        },
+        {
+          "title": "Attachment D Levine Act Statement_EXP US Services 081123",
+          "page": 338
+        }
+      ],
+      "minutes": {
+        "page": 5,
+        "motion": "Motion by Council Member White Second by Council Member Voigt Approve a second amendment to the Professional Services Agreement with EXP U.S. Services, Inc. to extend the term for one- year and a new not-to-exceed amount of $524,064.96. 6 Approved by a unanimous vote"
+      }
+    },
+    {
+      "item": "J.4",
+      "title": "Service Agreement between the County of Riverside and the City of Beaumont for Brookside Avenue Slurry Seal Improvements",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - Brookside Avenue Slurry Seal Improvements- Service Agreement",
+          "page": 339
+        },
+        {
+          "title": "Att A - City of Beaumont Agreement 07262023",
+          "page": 342
+        }
+      ],
+      "minutes": {
+        "page": 6,
+        "motion": "Motion by Council Member Voigt Second by Council Member Lara To approve Cooperative Agreement between the County of Riverside and City of Beaumont for Brookside Avenue Slurry Seal Improvements and authorize the City Manager to sign the agreement in the amount not to exceed $ 74,876.60. Approved by a unanimous vote"
+      }
+    },
+    {
+      "item": "J.5",
+      "title": "ISF Replacement Vehicles",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "Staff Report - Purchase of 8 ISF Replacement Vehicles",
+          "page": 352
+        },
+        {
+          "title": "Attachment A - Eight F-250's for Community Services",
+          "page": 355
+        },
+        {
+          "title": "Attachment B - Shop Truck Quote",
+          "page": 363
+        }
+      ],
+      "minutes": {
+        "page": 6,
+        "motion": "Motion by Council Member Lara Second by Council Member Voigt To approve a Purchase Order in an amount not to exceed $ 479,358.56 to Santa Margarita Ford for the Purchase of eight (8) 2022 Ford F- 250s for the Community Services Department and one (1) 2023 Ford F-250 for the Transit Department. Approved by a unanimous vote"
+      }
+    },
+    {
+      "item": "J.6",
+      "title": "Approval of City Attorney Invoices for the Month of July 2023",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "title": "SBEMP Invoices - July 2023",
+          "page": 364
+        }
+      ],
+      "minutes": {
+        "page": 6,
+        "motion": "Motion by Council Member Voigt Second by Council Member Lara Approve invoices in the amount of $94,373.23 Approved by a unanimous vote"
+      }
+    },
+    {
+      "item": "P.1",
+      "title": "Transportation Update",
+      "sectionHeading": "CITY MANAGER REPORT",
+      "documents": [
+        {
+          "title": "PROJECT FACT SHEET (26)",
+          "page": 378
+        }
+      ],
+      "minutes": {
+        "page": 7,
+        "motion": ""
+      }
+    }
+  ],
+  "summary": "Council adopted wastewater service rates effective September 1 and approved a development impact fee study agreement for up to $79,080."
+}
