@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3875,
-  "total_bytes": 48937344626,
+  "document_count": 3877,
+  "total_bytes": 49149559274,
   "documents": [
     {
       "path": "minutes/1945-1950-council-minutes.pdf",
@@ -23009,6 +23009,12 @@
       "sha256": "1408976c0365bd3e562fcb79181249b2630baa0c1717e2319e4639e1ebb21ccd"
     },
     {
+      "path": "records/agenda-packets/2025-01-29/2025-01-29-council-workshop-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2025-01-29/2025-01-29-council-workshop-agenda-packet.pdf",
+      "bytes": 1599022,
+      "sha256": "520ee20368c2d179b132ad14cb25e9a581a56fc8852d70e76657cd25faa476cf"
+    },
+    {
       "path": "records/agenda-packets/2025-02-04/2025-02-04-city-council-agenda-package.pdf",
       "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2025-02-04/2025-02-04-city-council-agenda-package.pdf",
       "bytes": 80060337,
@@ -23025,6 +23031,12 @@
       "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2025-03-04/2025-03-04-city-council-agenda-package.pdf",
       "bytes": 224737947,
       "sha256": "9f0c3cfb97c9c2377aff5d2750b0a11f7f0fdfafe0f2e01dea6f03fab250ba36"
+    },
+    {
+      "path": "records/agenda-packets/2025-03-13/2025-03-13-council-workshop-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2025-03-13/2025-03-13-council-workshop-agenda-packet.pdf",
+      "bytes": 210615626,
+      "sha256": "7d370ea25dcb51e1459d011cace2028940dd74e22b09f9f78e87692dc855de32"
     },
     {
       "path": "records/agenda-packets/2025-03-18/2025-03-18-city-council-agenda-package.pdf",

@@ -47,6 +47,11 @@ def meeting_records() -> list[dict[str, str | None]]:
         if '/stewart-park/' in (record.get('packet') or ''):
             record['agenda'], record['packet'] = record['packet'], None
 
+    # The supplied January 29 workshop PDF contains the agenda only.
+    if '2025-01-29' in meetings and meetings['2025-01-29'].get('packet'):
+        record = meetings['2025-01-29']
+        record['agenda'], record['packet'] = record['packet'], None
+
     # Include standalone agendas without calling them full packets. Minutes are
     # selected from the minutes register below so alternate formats do not create
     # duplicate links.
