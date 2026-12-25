@@ -5,222 +5,309 @@
   "video": null,
   "packetPages": 339,
   "agendaPages": 6,
-  "audit": "Packet document starts follow source bookmarks. Document ends and City HTML inventory have not been independently audited. Minutes text and extracted motions are attributed to the official minutes.",
+  "audit": "Packet-defined document ranges follow adjacent top-level PDF bookmarks and were checked against packet text; scanned boundary pages were visually reviewed. The City online attachment list has not been independently audited. See document notes for source limitations.",
   "documents": [
     {
       "item": "E.1",
       "title": "Breast Cancer Proclamation 2023 v2",
-      "page": 7
+      "page": 7,
+      "end": 7,
+      "bookmarkTitle": "E.1. Breast Cancer Proclamation 2023 v2.pdf"
     },
     {
       "item": "G.1",
       "title": "09.01.23 Warrants",
-      "page": 8
+      "page": 8,
+      "end": 24,
+      "bookmarkTitle": "G.1. 09.01.23 Warrants.pdf"
     },
     {
       "item": "G.1",
       "title": "09.07.23 Warrants",
-      "page": 25
+      "page": 25,
+      "end": 44,
+      "bookmarkTitle": "G.1. 09.07.23 Warrants.pdf"
     },
     {
       "item": "G.2",
       "title": "CC Minutes 09.05.2023",
-      "page": 45
+      "page": 45,
+      "end": 53,
+      "bookmarkTitle": "G.2. CC Minutes 09.05.2023.pdf"
     },
     {
       "item": "G.3",
       "title": "Staff Report - Approval of Trustee Notification Requisition 074 for Use of Bond Proceeds to Reimburse ",
-      "page": 54
+      "page": 54,
+      "end": 55,
+      "bookmarkTitle": "G.3. Staff Report - Approval of Trustee Notification Requisition 074 for Use of Bond Proceeds to Reimburse .pdf"
     },
     {
       "item": "G.3",
       "title": "Attachment A - REQ 74_Redacted",
-      "page": 56
+      "page": 56,
+      "end": 98,
+      "bookmarkTitle": "G.3. Attachment A - REQ 74_Redacted.pdf"
     },
     {
       "item": "G.4",
       "title": "Staff Report - Second Reading of Temporarily Suspending Off-Street Parking Requirements in the Downtown District",
-      "page": 99
+      "page": 99,
+      "end": 102,
+      "bookmarkTitle": "G.4. Staff Report - Second Reading of Temporarily Suspending Off-Street Parking Requirements in the Downtown District.pdf"
     },
     {
       "item": "G.4",
       "title": "Attachment A - Final Draft Downtown Parking Ord",
-      "page": 103
+      "page": 103,
+      "end": 105,
+      "bookmarkTitle": "G.4. Attachment A - Final Draft Downtown Parking Ord.pdf"
     },
     {
       "item": "G.4",
       "title": "Attachment B - Downtown Map",
-      "page": 106
+      "page": 106,
+      "end": 106,
+      "bookmarkTitle": "G.4. Attachment B - Downtown Map.pdf"
     },
     {
       "item": "G.4",
       "title": "Attachment C - Legal Ad Proof 8.11.23",
-      "page": 107
+      "page": 107,
+      "end": 107,
+      "bookmarkTitle": "G.4. Attachment C - Legal Ad Proof 8.11.23.pdf",
+      "boundaryNote": "The supplied proof is marked page 2 of 2; page 1 is not present in this bookmarked section."
     },
     {
       "item": "G.5",
       "title": "Staff Report - Nonconforming Uses 2nd Reading",
-      "page": 108
+      "page": 108,
+      "end": 111,
+      "bookmarkTitle": "G.5. Staff Report - Nonconforming Uses 2nd Reading.pdf"
     },
     {
       "item": "G.5",
       "title": "Attachment A - Draft Ordinance 2nd reading",
-      "page": 112
+      "page": 112,
+      "end": 113,
+      "bookmarkTitle": "G.5. Attachment A - Draft Ordinance 2nd reading.pdf"
     },
     {
       "item": "G.5",
       "title": "Attachment B - Redlined Draft ",
-      "page": 114
+      "page": 114,
+      "end": 116,
+      "bookmarkTitle": "G.5. Attachment B - Redlined Draft .pdf"
     },
     {
       "item": "G.5",
       "title": "Attachment C - Proof of Publication",
-      "page": 117
+      "page": 117,
+      "end": 117,
+      "bookmarkTitle": "G.5. Attachment C - Proof of Publication.pdf"
     },
     {
       "item": "G.6",
       "title": "Staff Report - Amendment to PSA with SGH Architects (CIP CF-104)",
-      "page": 118
+      "page": 118,
+      "end": 120,
+      "bookmarkTitle": "G.6. Staff Report - Amendment to PSA with SGH Architects (CIP CF-104).pdf"
     },
     {
       "item": "G.6",
       "title": "Attachment A - PSA Amendment 1",
-      "page": 121
+      "page": 121,
+      "end": 123,
+      "bookmarkTitle": "G.6. Attachment A - PSA Amendment 1.pdf"
     },
     {
       "item": "G.6",
       "title": "Attachment B - SGH Scope and Fee",
-      "page": 124
+      "page": 124,
+      "end": 145,
+      "bookmarkTitle": "G.6. Attachment B - SGH Scope and Fee.pdf"
     },
     {
       "item": "G.6",
       "title": "Attachment C - Levine Act Statement_SGH Architects_230906",
-      "page": 146
+      "page": 146,
+      "end": 146,
+      "bookmarkTitle": "G.6. Attachment C - Levine Act Statement_SGH Architects_230906.pdf"
     },
     {
       "item": "I.1",
       "title": "Staff Report - Objective Design Standards Public Hearing Draft",
-      "page": 147
+      "page": 147,
+      "end": 150,
+      "bookmarkTitle": "I.1. Staff Report - Objective Design Standards Public Hearing Draft.pdf"
     },
     {
       "item": "I.1",
       "title": "Attachment A - Draft Ordinance ",
-      "page": 151
+      "page": 151,
+      "end": 153,
+      "bookmarkTitle": "I.1. Attachment A - Draft Ordinance .pdf"
     },
     {
       "item": "I.1",
       "title": "Attachment B - Hearing Draft - Objective Design Standards dated August 2023",
-      "page": 154
+      "page": 154,
+      "end": 183,
+      "bookmarkTitle": "I.1. Attachment B - Hearing Draft - Objective Design Standards dated August 2023.pdf"
     },
     {
       "item": "I.1",
       "title": "Attachment C - Public Review Draft - Objective Design Standards with redlines",
-      "page": 184
+      "page": 184,
+      "end": 216,
+      "bookmarkTitle": "I.1. Attachment C - Public Review Draft - Objective Design Standards with redlines.pdf"
     },
     {
       "item": "I.1",
       "title": "Attachment D - Proof of Publication",
-      "page": 217
+      "page": 217,
+      "end": 217,
+      "bookmarkTitle": "I.1. Attachment D - Proof of Publication.pdf"
     },
     {
       "item": "J.1",
       "title": "Staff Report - BCVRPD Fee Waiver - Oktoberfest",
-      "page": 218
+      "page": 218,
+      "end": 219,
+      "bookmarkTitle": "J.1. Staff Report - BCVRPD Fee Waiver - Oktoberfest.pdf"
     },
     {
       "item": "J.1",
       "title": "Attachment A - Special Event Permit Application",
-      "page": 220
+      "page": 220,
+      "end": 227,
+      "bookmarkTitle": "J.1. Attachment A - Special Event Permit Application.pdf"
     },
     {
       "item": "J.1",
       "title": "Attachment B - Fee Waiver Request",
-      "page": 228
+      "page": 228,
+      "end": 228,
+      "bookmarkTitle": "J.1. Attachment B - Fee Waiver Request.pdf"
     },
     {
       "item": "J.2",
       "title": "Staff Report - Request to approve the purchase of a replacement CAD RMS for the Police Department",
-      "page": 229
+      "page": 229,
+      "end": 231,
+      "bookmarkTitle": "J.2. Staff Report - Request to approve the purchase of a replacement CAD RMS for the Police Department.pdf"
     },
     {
       "item": "J.2",
       "title": "Attachment A - RIMS RFP",
-      "page": 232
+      "page": 232,
+      "end": 277,
+      "bookmarkTitle": "J.2. Attachment A - RIMS RFP.pdf"
     },
     {
       "item": "J.2",
       "title": "Attachment B - Sun Ridge Contract - Beaumont Lease Purchase",
-      "page": 278
+      "page": 278,
+      "end": 295,
+      "bookmarkTitle": "J.2. Attachment B - Sun Ridge Contract - Beaumont Lease Purchase.pdf"
     },
     {
       "item": "J.3",
       "title": "Staff Report - Discussion to Consider an Ordinance Prohibiting the Unlawful Possession of a Catalytic Converter ",
-      "page": 296
+      "page": 296,
+      "end": 297,
+      "bookmarkTitle": "J.3. Staff Report - Discussion to Consider an Ordinance Prohibiting the Unlawful Possession of a Catalytic Converter .pdf"
     },
     {
       "item": "J.3",
       "title": "Attachment A - DRAFT City of Beaumont Catalytic Converter Ordinance",
-      "page": 298
+      "page": 298,
+      "end": 301,
+      "bookmarkTitle": "J.3. Attachment A - DRAFT City of Beaumont Catalytic Converter Ordinance.pdf"
     },
     {
       "item": "J.4",
       "title": "Staff Report - 6th Street Median Project Update - Monuments",
-      "page": 302
+      "page": 302,
+      "end": 303,
+      "bookmarkTitle": "J.4. Staff Report - 6th Street Median Project Update - Monuments.pdf"
     },
     {
       "item": "J.4",
       "title": "Attachment A - 23 0907 Beaumont 6th Street Gateway Median Sign Concepts",
-      "page": 304
+      "page": 304,
+      "end": 305,
+      "bookmarkTitle": "J.4. Attachment A - 23 0907 Beaumont 6th Street Gateway Median Sign Concepts.pdf"
     },
     {
       "item": "J.5",
       "title": "Staff Report - Re-Appropriation of FY23 Unexpended Expenditures, Budget Overages, and Project Funding Rollovers",
-      "page": 306
+      "page": 306,
+      "end": 309,
+      "bookmarkTitle": "J.5. Staff Report - Re-Appropriation of FY23 Unexpended Expenditures, Budget Overages, and Project Funding Rollovers.pdf"
     },
     {
       "item": "J.5",
       "title": "Attachment A - budget rollover request",
-      "page": 310
+      "page": 310,
+      "end": 311,
+      "bookmarkTitle": "J.5. Attachment A - budget rollover request.pdf"
     },
     {
       "item": "J.5",
       "title": "Attachment B - Budget Adjustment Overages",
-      "page": 312
+      "page": 312,
+      "end": 312,
+      "bookmarkTitle": "J.5. Attachment B - Budget Adjustment Overages.pdf"
     },
     {
       "item": "J.5",
       "title": "Attachment C - All department budget overage analysis",
-      "page": 313
+      "page": 313,
+      "end": 313,
+      "bookmarkTitle": "J.5. Attachment C - All department budget overage analysis.pdf"
     },
     {
       "item": "J.5",
       "title": "Attachment D - Project Funding Summary",
-      "page": 314
+      "page": 314,
+      "end": 317,
+      "bookmarkTitle": "J.5. Attachment D - Project Funding Summary.pdf"
     },
     {
       "item": "J.6",
       "title": "SBEMP - Aug 2023",
-      "page": 318
+      "page": 318,
+      "end": 334,
+      "bookmarkTitle": "J.6. SBEMP - Aug 2023.pdf"
     },
     {
       "item": null,
       "title": "M. Bank Activity August 2023.pdf",
-      "page": 335
+      "page": 335,
+      "end": 335,
+      "bookmarkTitle": "M. Bank Activity August 2023.pdf"
     },
     {
       "item": null,
       "title": "M. FY24 Treasurers Reports receipts, disbursements and balances Governmental Funds.pdf",
-      "page": 336
+      "page": 336,
+      "end": 336,
+      "bookmarkTitle": "M. FY24 Treasurers Reports receipts, disbursements and balances Governmental Funds.pdf"
     },
     {
       "item": null,
       "title": "M. FY24 Treasurers Reports receipts, disbursements and balances Proprietary Funds.pdf",
-      "page": 337
+      "page": 337,
+      "end": 337,
+      "bookmarkTitle": "M. FY24 Treasurers Reports receipts, disbursements and balances Proprietary Funds.pdf"
     },
     {
       "item": null,
       "title": "O. 2023.09.12 City of Beaumont Lit List.pdf",
-      "page": 338
+      "page": 338,
+      "end": 339,
+      "bookmarkTitle": "O. 2023.09.12 City of Beaumont Lit List.pdf"
     }
   ],
   "items": [
@@ -251,7 +338,9 @@
       "documents": [
         {
           "title": "Breast Cancer Proclamation 2023 v2",
-          "page": 7
+          "page": 7,
+          "end": 7,
+          "bookmarkTitle": "E.1. Breast Cancer Proclamation 2023 v2.pdf"
         }
       ],
       "minutes": {
@@ -286,11 +375,15 @@
       "documents": [
         {
           "title": "09.01.23 Warrants",
-          "page": 8
+          "page": 8,
+          "end": 24,
+          "bookmarkTitle": "G.1. 09.01.23 Warrants.pdf"
         },
         {
           "title": "09.07.23 Warrants",
-          "page": 25
+          "page": 25,
+          "end": 44,
+          "bookmarkTitle": "G.1. 09.07.23 Warrants.pdf"
         }
       ],
       "minutes": {
@@ -305,7 +398,9 @@
       "documents": [
         {
           "title": "CC Minutes 09.05.2023",
-          "page": 45
+          "page": 45,
+          "end": 53,
+          "bookmarkTitle": "G.2. CC Minutes 09.05.2023.pdf"
         }
       ],
       "minutes": {
@@ -320,11 +415,15 @@
       "documents": [
         {
           "title": "Staff Report - Approval of Trustee Notification Requisition 074 for Use of Bond Proceeds to Reimburse ",
-          "page": 54
+          "page": 54,
+          "end": 55,
+          "bookmarkTitle": "G.3. Staff Report - Approval of Trustee Notification Requisition 074 for Use of Bond Proceeds to Reimburse .pdf"
         },
         {
           "title": "Attachment A - REQ 74_Redacted",
-          "page": 56
+          "page": 56,
+          "end": 98,
+          "bookmarkTitle": "G.3. Attachment A - REQ 74_Redacted.pdf"
         }
       ],
       "minutes": {
@@ -339,19 +438,28 @@
       "documents": [
         {
           "title": "Staff Report - Second Reading of Temporarily Suspending Off-Street Parking Requirements in the Downtown District",
-          "page": 99
+          "page": 99,
+          "end": 102,
+          "bookmarkTitle": "G.4. Staff Report - Second Reading of Temporarily Suspending Off-Street Parking Requirements in the Downtown District.pdf"
         },
         {
           "title": "Attachment A - Final Draft Downtown Parking Ord",
-          "page": 103
+          "page": 103,
+          "end": 105,
+          "bookmarkTitle": "G.4. Attachment A - Final Draft Downtown Parking Ord.pdf"
         },
         {
           "title": "Attachment B - Downtown Map",
-          "page": 106
+          "page": 106,
+          "end": 106,
+          "bookmarkTitle": "G.4. Attachment B - Downtown Map.pdf"
         },
         {
           "title": "Attachment C - Legal Ad Proof 8.11.23",
-          "page": 107
+          "page": 107,
+          "end": 107,
+          "bookmarkTitle": "G.4. Attachment C - Legal Ad Proof 8.11.23.pdf",
+          "boundaryNote": "The supplied proof is marked page 2 of 2; page 1 is not present in this bookmarked section."
         }
       ],
       "minutes": {
@@ -366,19 +474,27 @@
       "documents": [
         {
           "title": "Staff Report - Nonconforming Uses 2nd Reading",
-          "page": 108
+          "page": 108,
+          "end": 111,
+          "bookmarkTitle": "G.5. Staff Report - Nonconforming Uses 2nd Reading.pdf"
         },
         {
           "title": "Attachment A - Draft Ordinance 2nd reading",
-          "page": 112
+          "page": 112,
+          "end": 113,
+          "bookmarkTitle": "G.5. Attachment A - Draft Ordinance 2nd reading.pdf"
         },
         {
           "title": "Attachment B - Redlined Draft ",
-          "page": 114
+          "page": 114,
+          "end": 116,
+          "bookmarkTitle": "G.5. Attachment B - Redlined Draft .pdf"
         },
         {
           "title": "Attachment C - Proof of Publication",
-          "page": 117
+          "page": 117,
+          "end": 117,
+          "bookmarkTitle": "G.5. Attachment C - Proof of Publication.pdf"
         }
       ],
       "minutes": {
@@ -393,19 +509,27 @@
       "documents": [
         {
           "title": "Staff Report - Amendment to PSA with SGH Architects (CIP CF-104)",
-          "page": 118
+          "page": 118,
+          "end": 120,
+          "bookmarkTitle": "G.6. Staff Report - Amendment to PSA with SGH Architects (CIP CF-104).pdf"
         },
         {
           "title": "Attachment A - PSA Amendment 1",
-          "page": 121
+          "page": 121,
+          "end": 123,
+          "bookmarkTitle": "G.6. Attachment A - PSA Amendment 1.pdf"
         },
         {
           "title": "Attachment B - SGH Scope and Fee",
-          "page": 124
+          "page": 124,
+          "end": 145,
+          "bookmarkTitle": "G.6. Attachment B - SGH Scope and Fee.pdf"
         },
         {
           "title": "Attachment C - Levine Act Statement_SGH Architects_230906",
-          "page": 146
+          "page": 146,
+          "end": 146,
+          "bookmarkTitle": "G.6. Attachment C - Levine Act Statement_SGH Architects_230906.pdf"
         }
       ],
       "minutes": {
@@ -420,23 +544,33 @@
       "documents": [
         {
           "title": "Staff Report - Objective Design Standards Public Hearing Draft",
-          "page": 147
+          "page": 147,
+          "end": 150,
+          "bookmarkTitle": "I.1. Staff Report - Objective Design Standards Public Hearing Draft.pdf"
         },
         {
           "title": "Attachment A - Draft Ordinance ",
-          "page": 151
+          "page": 151,
+          "end": 153,
+          "bookmarkTitle": "I.1. Attachment A - Draft Ordinance .pdf"
         },
         {
           "title": "Attachment B - Hearing Draft - Objective Design Standards dated August 2023",
-          "page": 154
+          "page": 154,
+          "end": 183,
+          "bookmarkTitle": "I.1. Attachment B - Hearing Draft - Objective Design Standards dated August 2023.pdf"
         },
         {
           "title": "Attachment C - Public Review Draft - Objective Design Standards with redlines",
-          "page": 184
+          "page": 184,
+          "end": 216,
+          "bookmarkTitle": "I.1. Attachment C - Public Review Draft - Objective Design Standards with redlines.pdf"
         },
         {
           "title": "Attachment D - Proof of Publication",
-          "page": 217
+          "page": 217,
+          "end": 217,
+          "bookmarkTitle": "I.1. Attachment D - Proof of Publication.pdf"
         }
       ],
       "minutes": {
@@ -451,15 +585,21 @@
       "documents": [
         {
           "title": "Staff Report - BCVRPD Fee Waiver - Oktoberfest",
-          "page": 218
+          "page": 218,
+          "end": 219,
+          "bookmarkTitle": "J.1. Staff Report - BCVRPD Fee Waiver - Oktoberfest.pdf"
         },
         {
           "title": "Attachment A - Special Event Permit Application",
-          "page": 220
+          "page": 220,
+          "end": 227,
+          "bookmarkTitle": "J.1. Attachment A - Special Event Permit Application.pdf"
         },
         {
           "title": "Attachment B - Fee Waiver Request",
-          "page": 228
+          "page": 228,
+          "end": 228,
+          "bookmarkTitle": "J.1. Attachment B - Fee Waiver Request.pdf"
         }
       ],
       "minutes": {
@@ -474,15 +614,21 @@
       "documents": [
         {
           "title": "Staff Report - Request to approve the purchase of a replacement CAD RMS for the Police Department",
-          "page": 229
+          "page": 229,
+          "end": 231,
+          "bookmarkTitle": "J.2. Staff Report - Request to approve the purchase of a replacement CAD RMS for the Police Department.pdf"
         },
         {
           "title": "Attachment A - RIMS RFP",
-          "page": 232
+          "page": 232,
+          "end": 277,
+          "bookmarkTitle": "J.2. Attachment A - RIMS RFP.pdf"
         },
         {
           "title": "Attachment B - Sun Ridge Contract - Beaumont Lease Purchase",
-          "page": 278
+          "page": 278,
+          "end": 295,
+          "bookmarkTitle": "J.2. Attachment B - Sun Ridge Contract - Beaumont Lease Purchase.pdf"
         }
       ],
       "minutes": {
@@ -497,11 +643,15 @@
       "documents": [
         {
           "title": "Staff Report - Discussion to Consider an Ordinance Prohibiting the Unlawful Possession of a Catalytic Converter ",
-          "page": 296
+          "page": 296,
+          "end": 297,
+          "bookmarkTitle": "J.3. Staff Report - Discussion to Consider an Ordinance Prohibiting the Unlawful Possession of a Catalytic Converter .pdf"
         },
         {
           "title": "Attachment A - DRAFT City of Beaumont Catalytic Converter Ordinance",
-          "page": 298
+          "page": 298,
+          "end": 301,
+          "bookmarkTitle": "J.3. Attachment A - DRAFT City of Beaumont Catalytic Converter Ordinance.pdf"
         }
       ],
       "minutes": {
@@ -516,11 +666,15 @@
       "documents": [
         {
           "title": "Staff Report - 6th Street Median Project Update - Monuments",
-          "page": 302
+          "page": 302,
+          "end": 303,
+          "bookmarkTitle": "J.4. Staff Report - 6th Street Median Project Update - Monuments.pdf"
         },
         {
           "title": "Attachment A - 23 0907 Beaumont 6th Street Gateway Median Sign Concepts",
-          "page": 304
+          "page": 304,
+          "end": 305,
+          "bookmarkTitle": "J.4. Attachment A - 23 0907 Beaumont 6th Street Gateway Median Sign Concepts.pdf"
         }
       ],
       "minutes": {
@@ -535,23 +689,33 @@
       "documents": [
         {
           "title": "Staff Report - Re-Appropriation of FY23 Unexpended Expenditures, Budget Overages, and Project Funding Rollovers",
-          "page": 306
+          "page": 306,
+          "end": 309,
+          "bookmarkTitle": "J.5. Staff Report - Re-Appropriation of FY23 Unexpended Expenditures, Budget Overages, and Project Funding Rollovers.pdf"
         },
         {
           "title": "Attachment A - budget rollover request",
-          "page": 310
+          "page": 310,
+          "end": 311,
+          "bookmarkTitle": "J.5. Attachment A - budget rollover request.pdf"
         },
         {
           "title": "Attachment B - Budget Adjustment Overages",
-          "page": 312
+          "page": 312,
+          "end": 312,
+          "bookmarkTitle": "J.5. Attachment B - Budget Adjustment Overages.pdf"
         },
         {
           "title": "Attachment C - All department budget overage analysis",
-          "page": 313
+          "page": 313,
+          "end": 313,
+          "bookmarkTitle": "J.5. Attachment C - All department budget overage analysis.pdf"
         },
         {
           "title": "Attachment D - Project Funding Summary",
-          "page": 314
+          "page": 314,
+          "end": 317,
+          "bookmarkTitle": "J.5. Attachment D - Project Funding Summary.pdf"
         }
       ],
       "minutes": {
@@ -566,7 +730,9 @@
       "documents": [
         {
           "title": "SBEMP - Aug 2023",
-          "page": 318
+          "page": 318,
+          "end": 334,
+          "bookmarkTitle": "J.6. SBEMP - Aug 2023.pdf"
         }
       ],
       "minutes": {
@@ -591,15 +757,21 @@
       "documents": [
         {
           "title": "Bank Activity August 2023",
-          "page": 335
+          "page": 335,
+          "end": 335,
+          "bookmarkTitle": "M. Bank Activity August 2023.pdf"
         },
         {
           "title": "FY24 Treasurers Reports receipts, disbursements and balances Governmental Funds",
-          "page": 336
+          "page": 336,
+          "end": 336,
+          "bookmarkTitle": "M. FY24 Treasurers Reports receipts, disbursements and balances Governmental Funds.pdf"
         },
         {
           "title": "FY24 Treasurers Reports receipts, disbursements and balances Proprietary Funds",
-          "page": 337
+          "page": 337,
+          "end": 337,
+          "bookmarkTitle": "M. FY24 Treasurers Reports receipts, disbursements and balances Proprietary Funds.pdf"
         }
       ],
       "minutes": null
@@ -611,7 +783,9 @@
       "documents": [
         {
           "title": "2023.09.12 City of Beaumont Lit List",
-          "page": 338
+          "page": 338,
+          "end": 339,
+          "bookmarkTitle": "O. 2023.09.12 City of Beaumont Lit List.pdf"
         }
       ],
       "minutes": null

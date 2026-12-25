@@ -5,167 +5,231 @@
   "video": null,
   "packetPages": 611,
   "agendaPages": 5,
-  "audit": "Packet document starts follow source bookmarks. Document ends and City HTML inventory have not been independently audited. Minutes text and extracted motions are attributed to the official minutes.",
+  "audit": "Packet-defined document ranges follow adjacent top-level PDF bookmarks and were checked against packet text; scanned boundary pages were visually reviewed. The City online attachment list has not been independently audited. See document notes for source limitations.",
   "documents": [
     {
       "item": "G.1",
       "title": "20230714 Warrants",
-      "page": 6
+      "page": 6,
+      "end": 32,
+      "bookmarkTitle": "G.1. 20230714 Warrants.pdf"
     },
     {
       "item": "G.1",
       "title": "20230720 Warrants",
-      "page": 33
+      "page": 33,
+      "end": 51,
+      "bookmarkTitle": "G.1. 20230720 Warrants.pdf"
     },
     {
       "item": "G.2",
       "title": "CC Minutes 07.18.23",
-      "page": 52
+      "page": 52,
+      "end": 60,
+      "bookmarkTitle": "G.2. CC Minutes 07.18.23.pdf"
     },
     {
       "item": "G.3",
       "title": "Staff Report - Performance Bond Exoneration - PW2023-0997 PW2022-0934 PW2023-1025",
-      "page": 61
+      "page": 61,
+      "end": 63,
+      "bookmarkTitle": "G.3. Staff Report - Performance Bond Exoneration - PW2023-0997 PW2022-0934 PW2023-1025.pdf"
     },
     {
       "item": "G.3",
       "title": "Att A - PW2023-0997 - TR 31469-7 Sewer Improvement Performance Bond PB03010402910 Exoneration Packet",
-      "page": 64
+      "page": 64,
+      "end": 92,
+      "bookmarkTitle": "G.3. Att A - PW2023-0997 - TR 31469-7 Sewer Improvement Performance Bond PB03010402910 Exoneration Packet.pdf"
     },
     {
       "item": "G.3",
       "title": "Att B -PW2022-0934 - PM 36426 Traffic Sig. Performance Bond 107366929 Exoneration Packet - For CC",
-      "page": 93
+      "page": 93,
+      "end": 126,
+      "bookmarkTitle": "G.3. Att B -PW2022-0934 - PM 36426 Traffic Sig. Performance Bond 107366929 Exoneration Packet - For CC.pdf"
     },
     {
       "item": "G.3",
       "title": "Att C -PW2023-1025 - PM 36426 4th St Sewer Lift Station Performance Bond 107506778 Exoneration Packet - For Inspection",
-      "page": 127
+      "page": 127,
+      "end": 196,
+      "bookmarkTitle": "G.3. Att C -PW2023-1025 - PM 36426 4th St Sewer Lift Station Performance Bond 107506778 Exoneration Packet - For Inspection.pdf"
     },
     {
       "item": "G.4",
       "title": "Staff Report - WQMP Covenant Agreement- Dutch Bros",
-      "page": 197
+      "page": 197,
+      "end": 198,
+      "bookmarkTitle": "G.4. Staff Report - WQMP Covenant Agreement- Dutch Bros.pdf"
     },
     {
       "item": "G.4",
       "title": "Att A - Final WQMP Maintenance Agreement - 1675 8TH STREET",
-      "page": 199
+      "page": 199,
+      "end": 482,
+      "bookmarkTitle": "G.4. Att A - Final WQMP Maintenance Agreement - 1675 8TH STREET.pdf"
     },
     {
       "item": "G.5",
       "title": "Staff Report - Coop Agreement for CDBG Home Investment Partnership Program and Emergency Solutions Grant for FY's24-27",
-      "page": 483
+      "page": 483,
+      "end": 484,
+      "bookmarkTitle": "G.5. Staff Report - Coop Agreement for CDBG Home Investment Partnership Program and Emergency Solutions Grant for FY's24-27.pdf"
     },
     {
       "item": "G.5",
       "title": "FY24-27 Reso",
-      "page": 485
+      "page": 485,
+      "end": 485,
+      "bookmarkTitle": "G.5. FY24-27 Reso.pdf"
     },
     {
       "item": "G.5",
       "title": "City of Beaumont Coop Agr.2024-2026",
-      "page": 486
+      "page": 486,
+      "end": 501,
+      "bookmarkTitle": "G.5. City of Beaumont Coop Agr.2024-2026.pdf"
     },
     {
       "item": "G.6",
       "title": "Staff Report - FY2022-2023 4th Quarter Budget Update and Financial Status Report v2",
-      "page": 502
+      "page": 502,
+      "end": 509,
+      "bookmarkTitle": "G.6. Staff Report - FY2022-2023 4th Quarter Budget Update and Financial Status Report v2.pdf"
     },
     {
       "item": "G.6",
       "title": "Governmental Funds",
-      "page": 510
+      "page": 510,
+      "end": 510,
+      "bookmarkTitle": "G.6. Governmental Funds.pdf"
     },
     {
       "item": "G.6",
       "title": "Proprietary Funds",
-      "page": 511
+      "page": 511,
+      "end": 511,
+      "bookmarkTitle": "G.6. Proprietary Funds.pdf"
     },
     {
       "item": "G.7",
       "title": "Staff Report - FY2022-2023 4th Quarter Cash and Investment Report v2",
-      "page": 512
+      "page": 512,
+      "end": 514,
+      "bookmarkTitle": "G.7. Staff Report - FY2022-2023 4th Quarter Cash and Investment Report v2.pdf"
     },
     {
       "item": "G.7",
       "title": "Pooled Investment Portfolio Holdings as of June 30",
-      "page": 515
+      "page": 515,
+      "end": 515,
+      "bookmarkTitle": "G.7. Pooled Investment Portfolio Holdings as of June 30.pdf"
     },
     {
       "item": "G.7",
       "title": "Pooled Cash Investment Report as of June 30 2023",
-      "page": 516
+      "page": 516,
+      "end": 518,
+      "bookmarkTitle": "G.7. Pooled Cash Investment Report as of June 30 2023.pdf"
     },
     {
       "item": "G.7",
       "title": "Investment Report Certification",
-      "page": 519
+      "page": 519,
+      "end": 519,
+      "bookmarkTitle": "G.7. Investment Report Certification.pdf"
     },
     {
       "item": "G.7",
       "title": "Wilmington Trust Holdings Summary Report",
-      "page": 520
+      "page": 520,
+      "end": 520,
+      "bookmarkTitle": "G.7. Wilmington Trust Holdings Summary Report.pdf"
     },
     {
       "item": "G.7",
       "title": "City of Beaumont Maturity Dates as of 6.1.23",
-      "page": 521
+      "page": 521,
+      "end": 523,
+      "bookmarkTitle": "G.7. City of Beaumont Maturity Dates as of 6.1.23.pdf"
     },
     {
       "item": "G.7",
       "title": "Board Package - PTA-City of Beaumont - Month End (M6 Y2023)",
-      "page": 524
+      "page": 524,
+      "end": 543,
+      "bookmarkTitle": "G.7. Board Package - PTA-City of Beaumont - Month End (M6 Y2023).pdf"
     },
     {
       "item": "G.7",
       "title": "PARS City of Beaumont 3.31.23 (1)",
-      "page": 544
+      "page": 544,
+      "end": 549,
+      "bookmarkTitle": "G.7. PARS City of Beaumont 3.31.23 (1).pdf"
     },
     {
       "item": "G.7",
       "title": "PARS City of Beaumont 6.30.23",
-      "page": 550
+      "page": 550,
+      "end": 554,
+      "bookmarkTitle": "G.7. PARS City of Beaumont 6.30.23.pdf"
     },
     {
       "item": "J.1",
       "title": "Staff Report - Award a PSA for Preparation of a Climate Action Plan (CAP)",
-      "page": 555
+      "page": 555,
+      "end": 557,
+      "bookmarkTitle": "J.1. Staff Report - Award a PSA for Preparation of a Climate Action Plan (CAP).pdf"
     },
     {
       "item": "J.1",
       "title": "Attachment A - Climate Action Plan Prep_RFP",
-      "page": 558
+      "page": 558,
+      "end": 564,
+      "bookmarkTitle": "J.1. Attachment A - Climate Action Plan Prep_RFP.pdf"
     },
     {
       "item": "J.1",
       "title": "Attachment B - C23-80_Raimi + Associate Contract",
-      "page": 565
+      "page": 565,
+      "end": 573,
+      "bookmarkTitle": "J.1. Attachment B - C23-80_Raimi + Associate Contract.pdf"
     },
     {
       "item": "J.1",
       "title": "Attachment C - Raimi + Associates Proposal - Exhibit A",
-      "page": 574
+      "page": 574,
+      "end": 604,
+      "bookmarkTitle": "J.1. Attachment C - Raimi + Associates Proposal - Exhibit A.pdf"
     },
     {
       "item": "J.1",
       "title": "Attachment D - C23-80_Raimi + Associates_Levine",
-      "page": 605
+      "page": 605,
+      "end": 605,
+      "bookmarkTitle": "J.1. Attachment D - C23-80_Raimi + Associates_Levine.pdf"
     },
     {
       "item": "J.2",
       "title": "Staff Report - Parks Master Plan - Quarterly Update",
-      "page": 606
+      "page": 606,
+      "end": 608,
+      "bookmarkTitle": "J.2. Staff Report - Parks Master Plan - Quarterly Update.pdf"
     },
     {
       "item": "J.3",
       "title": "Staff Report - Set Date and Time for Sign Ord Workshop",
-      "page": 609
+      "page": 609,
+      "end": 609,
+      "bookmarkTitle": "J.3. Staff Report - Set Date and Time for Sign Ord Workshop.pdf"
     },
     {
       "item": "P.1",
       "title": "Commercial Landscape Enforcement Update",
-      "page": 610
+      "page": 610,
+      "end": 611,
+      "bookmarkTitle": "P.1. Commercial Landscape Enforcement Update.pdf"
     }
   ],
   "items": [
@@ -186,11 +250,15 @@
       "documents": [
         {
           "title": "20230714 Warrants",
-          "page": 6
+          "page": 6,
+          "end": 32,
+          "bookmarkTitle": "G.1. 20230714 Warrants.pdf"
         },
         {
           "title": "20230720 Warrants",
-          "page": 33
+          "page": 33,
+          "end": 51,
+          "bookmarkTitle": "G.1. 20230720 Warrants.pdf"
         }
       ],
       "minutes": {
@@ -205,7 +273,9 @@
       "documents": [
         {
           "title": "CC Minutes 07.18.23",
-          "page": 52
+          "page": 52,
+          "end": 60,
+          "bookmarkTitle": "G.2. CC Minutes 07.18.23.pdf"
         }
       ],
       "minutes": {
@@ -220,19 +290,27 @@
       "documents": [
         {
           "title": "Staff Report - Performance Bond Exoneration - PW2023-0997 PW2022-0934 PW2023-1025",
-          "page": 61
+          "page": 61,
+          "end": 63,
+          "bookmarkTitle": "G.3. Staff Report - Performance Bond Exoneration - PW2023-0997 PW2022-0934 PW2023-1025.pdf"
         },
         {
           "title": "Att A - PW2023-0997 - TR 31469-7 Sewer Improvement Performance Bond PB03010402910 Exoneration Packet",
-          "page": 64
+          "page": 64,
+          "end": 92,
+          "bookmarkTitle": "G.3. Att A - PW2023-0997 - TR 31469-7 Sewer Improvement Performance Bond PB03010402910 Exoneration Packet.pdf"
         },
         {
           "title": "Att B -PW2022-0934 - PM 36426 Traffic Sig. Performance Bond 107366929 Exoneration Packet - For CC",
-          "page": 93
+          "page": 93,
+          "end": 126,
+          "bookmarkTitle": "G.3. Att B -PW2022-0934 - PM 36426 Traffic Sig. Performance Bond 107366929 Exoneration Packet - For CC.pdf"
         },
         {
           "title": "Att C -PW2023-1025 - PM 36426 4th St Sewer Lift Station Performance Bond 107506778 Exoneration Packet - For Inspection",
-          "page": 127
+          "page": 127,
+          "end": 196,
+          "bookmarkTitle": "G.3. Att C -PW2023-1025 - PM 36426 4th St Sewer Lift Station Performance Bond 107506778 Exoneration Packet - For Inspection.pdf"
         }
       ],
       "minutes": {
@@ -247,11 +325,15 @@
       "documents": [
         {
           "title": "Staff Report - WQMP Covenant Agreement- Dutch Bros",
-          "page": 197
+          "page": 197,
+          "end": 198,
+          "bookmarkTitle": "G.4. Staff Report - WQMP Covenant Agreement- Dutch Bros.pdf"
         },
         {
           "title": "Att A - Final WQMP Maintenance Agreement - 1675 8TH STREET",
-          "page": 199
+          "page": 199,
+          "end": 482,
+          "bookmarkTitle": "G.4. Att A - Final WQMP Maintenance Agreement - 1675 8TH STREET.pdf"
         }
       ],
       "minutes": {
@@ -266,15 +348,21 @@
       "documents": [
         {
           "title": "Staff Report - Coop Agreement for CDBG Home Investment Partnership Program and Emergency Solutions Grant for FY's24-27",
-          "page": 483
+          "page": 483,
+          "end": 484,
+          "bookmarkTitle": "G.5. Staff Report - Coop Agreement for CDBG Home Investment Partnership Program and Emergency Solutions Grant for FY's24-27.pdf"
         },
         {
           "title": "FY24-27 Reso",
-          "page": 485
+          "page": 485,
+          "end": 485,
+          "bookmarkTitle": "G.5. FY24-27 Reso.pdf"
         },
         {
           "title": "City of Beaumont Coop Agr.2024-2026",
-          "page": 486
+          "page": 486,
+          "end": 501,
+          "bookmarkTitle": "G.5. City of Beaumont Coop Agr.2024-2026.pdf"
         }
       ],
       "minutes": {
@@ -289,15 +377,21 @@
       "documents": [
         {
           "title": "Staff Report - FY2022-2023 4th Quarter Budget Update and Financial Status Report v2",
-          "page": 502
+          "page": 502,
+          "end": 509,
+          "bookmarkTitle": "G.6. Staff Report - FY2022-2023 4th Quarter Budget Update and Financial Status Report v2.pdf"
         },
         {
           "title": "Governmental Funds",
-          "page": 510
+          "page": 510,
+          "end": 510,
+          "bookmarkTitle": "G.6. Governmental Funds.pdf"
         },
         {
           "title": "Proprietary Funds",
-          "page": 511
+          "page": 511,
+          "end": 511,
+          "bookmarkTitle": "G.6. Proprietary Funds.pdf"
         }
       ],
       "minutes": {
@@ -312,39 +406,57 @@
       "documents": [
         {
           "title": "Staff Report - FY2022-2023 4th Quarter Cash and Investment Report v2",
-          "page": 512
+          "page": 512,
+          "end": 514,
+          "bookmarkTitle": "G.7. Staff Report - FY2022-2023 4th Quarter Cash and Investment Report v2.pdf"
         },
         {
           "title": "Pooled Investment Portfolio Holdings as of June 30",
-          "page": 515
+          "page": 515,
+          "end": 515,
+          "bookmarkTitle": "G.7. Pooled Investment Portfolio Holdings as of June 30.pdf"
         },
         {
           "title": "Pooled Cash Investment Report as of June 30 2023",
-          "page": 516
+          "page": 516,
+          "end": 518,
+          "bookmarkTitle": "G.7. Pooled Cash Investment Report as of June 30 2023.pdf"
         },
         {
           "title": "Investment Report Certification",
-          "page": 519
+          "page": 519,
+          "end": 519,
+          "bookmarkTitle": "G.7. Investment Report Certification.pdf"
         },
         {
           "title": "Wilmington Trust Holdings Summary Report",
-          "page": 520
+          "page": 520,
+          "end": 520,
+          "bookmarkTitle": "G.7. Wilmington Trust Holdings Summary Report.pdf"
         },
         {
           "title": "City of Beaumont Maturity Dates as of 6.1.23",
-          "page": 521
+          "page": 521,
+          "end": 523,
+          "bookmarkTitle": "G.7. City of Beaumont Maturity Dates as of 6.1.23.pdf"
         },
         {
           "title": "Board Package - PTA-City of Beaumont - Month End (M6 Y2023)",
-          "page": 524
+          "page": 524,
+          "end": 543,
+          "bookmarkTitle": "G.7. Board Package - PTA-City of Beaumont - Month End (M6 Y2023).pdf"
         },
         {
           "title": "PARS City of Beaumont 3.31.23 (1)",
-          "page": 544
+          "page": 544,
+          "end": 549,
+          "bookmarkTitle": "G.7. PARS City of Beaumont 3.31.23 (1).pdf"
         },
         {
           "title": "PARS City of Beaumont 6.30.23",
-          "page": 550
+          "page": 550,
+          "end": 554,
+          "bookmarkTitle": "G.7. PARS City of Beaumont 6.30.23.pdf"
         }
       ],
       "minutes": {
@@ -359,23 +471,33 @@
       "documents": [
         {
           "title": "Staff Report - Award a PSA for Preparation of a Climate Action Plan (CAP)",
-          "page": 555
+          "page": 555,
+          "end": 557,
+          "bookmarkTitle": "J.1. Staff Report - Award a PSA for Preparation of a Climate Action Plan (CAP).pdf"
         },
         {
           "title": "Attachment A - Climate Action Plan Prep_RFP",
-          "page": 558
+          "page": 558,
+          "end": 564,
+          "bookmarkTitle": "J.1. Attachment A - Climate Action Plan Prep_RFP.pdf"
         },
         {
           "title": "Attachment B - C23-80_Raimi + Associate Contract",
-          "page": 565
+          "page": 565,
+          "end": 573,
+          "bookmarkTitle": "J.1. Attachment B - C23-80_Raimi + Associate Contract.pdf"
         },
         {
           "title": "Attachment C - Raimi + Associates Proposal - Exhibit A",
-          "page": 574
+          "page": 574,
+          "end": 604,
+          "bookmarkTitle": "J.1. Attachment C - Raimi + Associates Proposal - Exhibit A.pdf"
         },
         {
           "title": "Attachment D - C23-80_Raimi + Associates_Levine",
-          "page": 605
+          "page": 605,
+          "end": 605,
+          "bookmarkTitle": "J.1. Attachment D - C23-80_Raimi + Associates_Levine.pdf"
         }
       ],
       "minutes": {
@@ -390,7 +512,9 @@
       "documents": [
         {
           "title": "Staff Report - Parks Master Plan - Quarterly Update",
-          "page": 606
+          "page": 606,
+          "end": 608,
+          "bookmarkTitle": "J.2. Staff Report - Parks Master Plan - Quarterly Update.pdf"
         }
       ],
       "minutes": {
@@ -405,7 +529,9 @@
       "documents": [
         {
           "title": "Staff Report - Set Date and Time for Sign Ord Workshop",
-          "page": 609
+          "page": 609,
+          "end": 609,
+          "bookmarkTitle": "J.3. Staff Report - Set Date and Time for Sign Ord Workshop.pdf"
         }
       ],
       "minutes": {
@@ -420,7 +546,9 @@
       "documents": [
         {
           "title": "Commercial Landscape Enforcement Update",
-          "page": 610
+          "page": 610,
+          "end": 611,
+          "bookmarkTitle": "P.1. Commercial Landscape Enforcement Update.pdf"
         }
       ],
       "minutes": {

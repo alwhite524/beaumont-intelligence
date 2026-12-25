@@ -5,182 +5,252 @@
   "video": null,
   "packetPages": 379,
   "agendaPages": 6,
-  "audit": "Packet document starts follow source bookmarks. Document ends and City HTML inventory have not been independently audited. Minutes text and extracted motions are attributed to the official minutes.",
+  "audit": "Packet-defined document ranges follow adjacent top-level PDF bookmarks and were checked against packet text; scanned boundary pages were visually reviewed. The City online attachment list has not been independently audited. See document notes for source limitations.",
   "documents": [
     {
       "item": "G.1",
       "title": "Warrant 07.27.23",
-      "page": 7
+      "page": 7,
+      "end": 26,
+      "bookmarkTitle": "G.1. Warrant 07.27.23.pdf"
     },
     {
       "item": "G.1",
       "title": "Warrant 08.04.23",
-      "page": 27
+      "page": 27,
+      "end": 42,
+      "bookmarkTitle": "G.1. Warrant 08.04.23.pdf"
     },
     {
       "item": "G.2",
       "title": "CC Minutes 08.01.2023",
-      "page": 43
+      "page": 43,
+      "end": 48,
+      "bookmarkTitle": "G.2. CC Minutes 08.01.2023.pdf"
     },
     {
       "item": "G.3",
       "title": "Tesla Transfer of Developer",
-      "page": 49
+      "page": 49,
+      "end": 50,
+      "bookmarkTitle": "G.3. Tesla Transfer of Developer.pdf"
     },
     {
       "item": "I.1",
       "title": "Staff Report - Public Hearing to Consider a Resolution Approving Rates for Wastewater Service Effective September, 1, 2023",
-      "page": 51
+      "page": 51,
+      "end": 55,
+      "bookmarkTitle": "I.1. Staff Report - Public Hearing to Consider a Resolution Approving Rates for Wastewater Service Effective September, 1, 2023.pdf"
     },
     {
       "item": "I.1",
       "title": "Attachment A - Sewer Rate Resolution ",
-      "page": 56
+      "page": 56,
+      "end": 61,
+      "bookmarkTitle": "I.1. Attachment A - Sewer Rate Resolution .pdf"
     },
     {
       "item": "I.1",
       "title": "Attachment B - Beaumont Prop 218 Notice",
-      "page": 62
+      "page": 62,
+      "end": 71,
+      "bookmarkTitle": "I.1. Attachment B - Beaumont Prop 218 Notice.pdf"
     },
     {
       "item": "I.1",
       "title": "Attachment C - Beaumont Report Study",
-      "page": 72
+      "page": 72,
+      "end": 121,
+      "bookmarkTitle": "I.1. Attachment C - Beaumont Report Study.pdf"
     },
     {
       "item": "I.1",
       "title": "Attachment D - Prop 218 Hearing Presentation",
-      "page": 122
+      "page": 122,
+      "end": 141,
+      "bookmarkTitle": "I.1. Attachment D - Prop 218 Hearing Presentation.pdf"
     },
     {
       "item": "I.2",
       "title": "Staff Report - TUMF Ordinance Revision",
-      "page": 142
+      "page": 142,
+      "end": 143,
+      "bookmarkTitle": "I.2. Staff Report - TUMF Ordinance Revision.pdf"
     },
     {
       "item": "I.2",
       "title": "Attachment A - Proposed Ordinance",
-      "page": 144
+      "page": 144,
+      "end": 154,
+      "bookmarkTitle": "I.2. Attachment A - Proposed Ordinance.pdf"
     },
     {
       "item": "I.2",
       "title": "Attachment C - Public Notice - TUMF Ord",
-      "page": 155
+      "page": 155,
+      "end": 156,
+      "bookmarkTitle": "I.2. Attachment C - Public Notice - TUMF Ord.pdf"
     },
     {
       "item": "J.1",
       "title": "Staff Report - Adaptive Management and Mitigation Plan",
-      "page": 157
+      "page": 157,
+      "end": 159,
+      "bookmarkTitle": "J.1. Staff Report - Adaptive Management and Mitigation Plan.pdf"
     },
     {
       "item": "J.1",
       "title": "Attachment A - RFP_AMMP",
-      "page": 160
+      "page": 160,
+      "end": 166,
+      "bookmarkTitle": "J.1. Attachment A - RFP_AMMP.pdf"
     },
     {
       "item": "J.1",
       "title": "Attachment B - Tom Dodson Associates PSA",
-      "page": 167
+      "page": 167,
+      "end": 177,
+      "bookmarkTitle": "J.1. Attachment B - Tom Dodson Associates PSA.pdf"
     },
     {
       "item": "J.1",
       "title": "Attachment C - Tom Dodson Assoc Proposal",
-      "page": 178
+      "page": 178,
+      "end": 242,
+      "bookmarkTitle": "J.1. Attachment C - Tom Dodson Assoc Proposal.pdf"
     },
     {
       "item": "J.1",
       "title": "Attachment D - Levine Act Statement SignedTDA",
-      "page": 243
+      "page": 243,
+      "end": 243,
+      "bookmarkTitle": "J.1. Attachment D - Levine Act Statement SignedTDA.pdf"
     },
     {
       "item": "J.2",
       "title": "Staff Report - Award Professional Services Agreement for Development Impact Fee Study",
-      "page": 244
+      "page": 244,
+      "end": 246,
+      "bookmarkTitle": "J.2. Staff Report - Award Professional Services Agreement for Development Impact Fee Study.pdf"
     },
     {
       "item": "J.2",
       "title": "Attachment A - RFP_Development Impact Fee Study",
-      "page": 247
+      "page": 247,
+      "end": 253,
+      "bookmarkTitle": "J.2. Attachment A - RFP_Development Impact Fee Study.pdf"
     },
     {
       "item": "J.2",
       "title": "Attachment B - Willdan Financial Services Proposal",
-      "page": 254
+      "page": 254,
+      "end": 287,
+      "bookmarkTitle": "J.2. Attachment B - Willdan Financial Services Proposal.pdf"
     },
     {
       "item": "J.2",
       "title": "Attachment C - DIF_RFP Receipt  Scoring",
-      "page": 288
+      "page": 288,
+      "end": 288,
+      "bookmarkTitle": "J.2. Attachment C - DIF_RFP Receipt  Scoring.pdf"
     },
     {
       "item": "J.2",
       "title": "Attachment D- Wildan Beaumont Levine Act Statement_Executed_Aug 2023",
-      "page": 289
+      "page": 289,
+      "end": 289,
+      "bookmarkTitle": "J.2. Attachment D- Wildan Beaumont Levine Act Statement_Executed_Aug 2023.pdf"
     },
     {
       "item": "J.3",
       "title": "2nd Amendment - EXP",
-      "page": 290
+      "page": 290,
+      "end": 292,
+      "bookmarkTitle": "J.3. 2nd Amendment - EXP.pdf"
     },
     {
       "item": "J.3",
       "title": "Staff Report Cover Page form (fillable)",
-      "page": 293
+      "page": 293,
+      "end": 293,
+      "bookmarkTitle": "J.3. Staff Report Cover Page form (fillable).pdf"
     },
     {
       "item": "J.3",
       "title": "Attachment A - PSA Amendment 2",
-      "page": 294
+      "page": 294,
+      "end": 315,
+      "bookmarkTitle": "J.3. Attachment A - PSA Amendment 2.pdf"
     },
     {
       "item": "J.3",
       "title": "Attachment B - Original Agreement",
-      "page": 316
+      "page": 316,
+      "end": 334,
+      "bookmarkTitle": "J.3. Attachment B - Original Agreement.pdf"
     },
     {
       "item": "J.3",
       "title": "Attachment C - PSA Amendment 1 R1",
-      "page": 335
+      "page": 335,
+      "end": 337,
+      "bookmarkTitle": "J.3. Attachment C - PSA Amendment 1 R1.pdf"
     },
     {
       "item": "J.3",
       "title": "Attachment D Levine Act Statement_EXP US Services 081123",
-      "page": 338
+      "page": 338,
+      "end": 338,
+      "bookmarkTitle": "J.3. Attachment D Levine Act Statement_EXP US Services 081123.pdf"
     },
     {
       "item": "J.4",
       "title": "Staff Report - Brookside Avenue Slurry Seal Improvements- Service Agreement",
-      "page": 339
+      "page": 339,
+      "end": 341,
+      "bookmarkTitle": "J.4. Staff Report - Brookside Avenue Slurry Seal Improvements- Service Agreement.pdf"
     },
     {
       "item": "J.4",
       "title": "Att A - City of Beaumont Agreement 07262023",
-      "page": 342
+      "page": 342,
+      "end": 351,
+      "bookmarkTitle": "J.4. Att A - City of Beaumont Agreement 07262023.pdf"
     },
     {
       "item": "J.5",
       "title": "Staff Report - Purchase of 8 ISF Replacement Vehicles",
-      "page": 352
+      "page": 352,
+      "end": 354,
+      "bookmarkTitle": "J.5. Staff Report - Purchase of 8 ISF Replacement Vehicles.pdf"
     },
     {
       "item": "J.5",
       "title": "Attachment A - Eight F-250's for Community Services",
-      "page": 355
+      "page": 355,
+      "end": 362,
+      "bookmarkTitle": "J.5. Attachment A - Eight F-250's for Community Services.pdf"
     },
     {
       "item": "J.5",
       "title": "Attachment B - Shop Truck Quote",
-      "page": 363
+      "page": 363,
+      "end": 363,
+      "bookmarkTitle": "J.5. Attachment B - Shop Truck Quote.pdf"
     },
     {
       "item": "J.6",
       "title": "SBEMP Invoices - July 2023",
-      "page": 364
+      "page": 364,
+      "end": 377,
+      "bookmarkTitle": "J.6. SBEMP Invoices - July 2023.pdf"
     },
     {
       "item": "P.1",
       "title": "PROJECT FACT SHEET (26)",
-      "page": 378
+      "page": 378,
+      "end": 379,
+      "bookmarkTitle": "P.1. PROJECT FACT SHEET (26).pdf"
     }
   ],
   "items": [
@@ -231,11 +301,15 @@
       "documents": [
         {
           "title": "Warrant 07.27.23",
-          "page": 7
+          "page": 7,
+          "end": 26,
+          "bookmarkTitle": "G.1. Warrant 07.27.23.pdf"
         },
         {
           "title": "Warrant 08.04.23",
-          "page": 27
+          "page": 27,
+          "end": 42,
+          "bookmarkTitle": "G.1. Warrant 08.04.23.pdf"
         }
       ],
       "minutes": {
@@ -250,7 +324,9 @@
       "documents": [
         {
           "title": "CC Minutes 08.01.2023",
-          "page": 43
+          "page": 43,
+          "end": 48,
+          "bookmarkTitle": "G.2. CC Minutes 08.01.2023.pdf"
         }
       ],
       "minutes": {
@@ -265,7 +341,9 @@
       "documents": [
         {
           "title": "Tesla Transfer of Developer",
-          "page": 49
+          "page": 49,
+          "end": 50,
+          "bookmarkTitle": "G.3. Tesla Transfer of Developer.pdf"
         }
       ],
       "minutes": {
@@ -280,23 +358,33 @@
       "documents": [
         {
           "title": "Staff Report - Public Hearing to Consider a Resolution Approving Rates for Wastewater Service Effective September, 1, 2023",
-          "page": 51
+          "page": 51,
+          "end": 55,
+          "bookmarkTitle": "I.1. Staff Report - Public Hearing to Consider a Resolution Approving Rates for Wastewater Service Effective September, 1, 2023.pdf"
         },
         {
           "title": "Attachment A - Sewer Rate Resolution ",
-          "page": 56
+          "page": 56,
+          "end": 61,
+          "bookmarkTitle": "I.1. Attachment A - Sewer Rate Resolution .pdf"
         },
         {
           "title": "Attachment B - Beaumont Prop 218 Notice",
-          "page": 62
+          "page": 62,
+          "end": 71,
+          "bookmarkTitle": "I.1. Attachment B - Beaumont Prop 218 Notice.pdf"
         },
         {
           "title": "Attachment C - Beaumont Report Study",
-          "page": 72
+          "page": 72,
+          "end": 121,
+          "bookmarkTitle": "I.1. Attachment C - Beaumont Report Study.pdf"
         },
         {
           "title": "Attachment D - Prop 218 Hearing Presentation",
-          "page": 122
+          "page": 122,
+          "end": 141,
+          "bookmarkTitle": "I.1. Attachment D - Prop 218 Hearing Presentation.pdf"
         }
       ],
       "minutes": {
@@ -311,15 +399,21 @@
       "documents": [
         {
           "title": "Staff Report - TUMF Ordinance Revision",
-          "page": 142
+          "page": 142,
+          "end": 143,
+          "bookmarkTitle": "I.2. Staff Report - TUMF Ordinance Revision.pdf"
         },
         {
           "title": "Attachment A - Proposed Ordinance",
-          "page": 144
+          "page": 144,
+          "end": 154,
+          "bookmarkTitle": "I.2. Attachment A - Proposed Ordinance.pdf"
         },
         {
           "title": "Attachment C - Public Notice - TUMF Ord",
-          "page": 155
+          "page": 155,
+          "end": 156,
+          "bookmarkTitle": "I.2. Attachment C - Public Notice - TUMF Ord.pdf"
         }
       ],
       "minutes": {
@@ -334,23 +428,33 @@
       "documents": [
         {
           "title": "Staff Report - Adaptive Management and Mitigation Plan",
-          "page": 157
+          "page": 157,
+          "end": 159,
+          "bookmarkTitle": "J.1. Staff Report - Adaptive Management and Mitigation Plan.pdf"
         },
         {
           "title": "Attachment A - RFP_AMMP",
-          "page": 160
+          "page": 160,
+          "end": 166,
+          "bookmarkTitle": "J.1. Attachment A - RFP_AMMP.pdf"
         },
         {
           "title": "Attachment B - Tom Dodson Associates PSA",
-          "page": 167
+          "page": 167,
+          "end": 177,
+          "bookmarkTitle": "J.1. Attachment B - Tom Dodson Associates PSA.pdf"
         },
         {
           "title": "Attachment C - Tom Dodson Assoc Proposal",
-          "page": 178
+          "page": 178,
+          "end": 242,
+          "bookmarkTitle": "J.1. Attachment C - Tom Dodson Assoc Proposal.pdf"
         },
         {
           "title": "Attachment D - Levine Act Statement SignedTDA",
-          "page": 243
+          "page": 243,
+          "end": 243,
+          "bookmarkTitle": "J.1. Attachment D - Levine Act Statement SignedTDA.pdf"
         }
       ],
       "minutes": {
@@ -365,23 +469,33 @@
       "documents": [
         {
           "title": "Staff Report - Award Professional Services Agreement for Development Impact Fee Study",
-          "page": 244
+          "page": 244,
+          "end": 246,
+          "bookmarkTitle": "J.2. Staff Report - Award Professional Services Agreement for Development Impact Fee Study.pdf"
         },
         {
           "title": "Attachment A - RFP_Development Impact Fee Study",
-          "page": 247
+          "page": 247,
+          "end": 253,
+          "bookmarkTitle": "J.2. Attachment A - RFP_Development Impact Fee Study.pdf"
         },
         {
           "title": "Attachment B - Willdan Financial Services Proposal",
-          "page": 254
+          "page": 254,
+          "end": 287,
+          "bookmarkTitle": "J.2. Attachment B - Willdan Financial Services Proposal.pdf"
         },
         {
           "title": "Attachment C - DIF_RFP Receipt  Scoring",
-          "page": 288
+          "page": 288,
+          "end": 288,
+          "bookmarkTitle": "J.2. Attachment C - DIF_RFP Receipt  Scoring.pdf"
         },
         {
           "title": "Attachment D- Wildan Beaumont Levine Act Statement_Executed_Aug 2023",
-          "page": 289
+          "page": 289,
+          "end": 289,
+          "bookmarkTitle": "J.2. Attachment D- Wildan Beaumont Levine Act Statement_Executed_Aug 2023.pdf"
         }
       ],
       "minutes": {
@@ -395,28 +509,41 @@
       "sectionHeading": "ACTION ITEMS",
       "documents": [
         {
-          "title": "2nd Amendment - EXP",
-          "page": 290
+          "title": "Staff report – EXP second amendment",
+          "page": 290,
+          "end": 292,
+          "bookmarkTitle": "J.3. 2nd Amendment - EXP.pdf",
+          "boundaryNote": "The PDF bookmark calls this “2nd Amendment - EXP”; its pages contain the staff report. The agreement begins at page 294."
         },
         {
           "title": "Staff Report Cover Page form (fillable)",
-          "page": 293
+          "page": 293,
+          "end": 293,
+          "bookmarkTitle": "J.3. Staff Report Cover Page form (fillable).pdf"
         },
         {
           "title": "Attachment A - PSA Amendment 2",
-          "page": 294
+          "page": 294,
+          "end": 315,
+          "bookmarkTitle": "J.3. Attachment A - PSA Amendment 2.pdf"
         },
         {
           "title": "Attachment B - Original Agreement",
-          "page": 316
+          "page": 316,
+          "end": 334,
+          "bookmarkTitle": "J.3. Attachment B - Original Agreement.pdf"
         },
         {
           "title": "Attachment C - PSA Amendment 1 R1",
-          "page": 335
+          "page": 335,
+          "end": 337,
+          "bookmarkTitle": "J.3. Attachment C - PSA Amendment 1 R1.pdf"
         },
         {
           "title": "Attachment D Levine Act Statement_EXP US Services 081123",
-          "page": 338
+          "page": 338,
+          "end": 338,
+          "bookmarkTitle": "J.3. Attachment D Levine Act Statement_EXP US Services 081123.pdf"
         }
       ],
       "minutes": {
@@ -431,11 +558,15 @@
       "documents": [
         {
           "title": "Staff Report - Brookside Avenue Slurry Seal Improvements- Service Agreement",
-          "page": 339
+          "page": 339,
+          "end": 341,
+          "bookmarkTitle": "J.4. Staff Report - Brookside Avenue Slurry Seal Improvements- Service Agreement.pdf"
         },
         {
           "title": "Att A - City of Beaumont Agreement 07262023",
-          "page": 342
+          "page": 342,
+          "end": 351,
+          "bookmarkTitle": "J.4. Att A - City of Beaumont Agreement 07262023.pdf"
         }
       ],
       "minutes": {
@@ -450,15 +581,21 @@
       "documents": [
         {
           "title": "Staff Report - Purchase of 8 ISF Replacement Vehicles",
-          "page": 352
+          "page": 352,
+          "end": 354,
+          "bookmarkTitle": "J.5. Staff Report - Purchase of 8 ISF Replacement Vehicles.pdf"
         },
         {
           "title": "Attachment A - Eight F-250's for Community Services",
-          "page": 355
+          "page": 355,
+          "end": 362,
+          "bookmarkTitle": "J.5. Attachment A - Eight F-250's for Community Services.pdf"
         },
         {
           "title": "Attachment B - Shop Truck Quote",
-          "page": 363
+          "page": 363,
+          "end": 363,
+          "bookmarkTitle": "J.5. Attachment B - Shop Truck Quote.pdf"
         }
       ],
       "minutes": {
@@ -473,7 +610,9 @@
       "documents": [
         {
           "title": "SBEMP Invoices - July 2023",
-          "page": 364
+          "page": 364,
+          "end": 377,
+          "bookmarkTitle": "J.6. SBEMP Invoices - July 2023.pdf"
         }
       ],
       "minutes": {
@@ -488,7 +627,9 @@
       "documents": [
         {
           "title": "PROJECT FACT SHEET (26)",
-          "page": 378
+          "page": 378,
+          "end": 379,
+          "bookmarkTitle": "P.1. PROJECT FACT SHEET (26).pdf"
         }
       ],
       "minutes": {

@@ -145,6 +145,13 @@ def standardize(path):
             content = ',\n'.join('  ' + json.dumps(document, ensure_ascii=False) for document in documents)
             path.with_suffix('.js').write_text(f'window.BI_ARCHIVED_AGENDA_SOURCES = [\n{content}\n];\n', encoding='utf-8')
 
+    if '<body data-item-document-links>' in page and 'id="viewer-dialog"' not in page:
+        dialog = ('<dialog class="viewer-dialog" id="viewer-dialog" aria-label="Agenda document viewer">'
+                  '<header><strong id="viewer-title">Agenda document</strong>'
+                  '<button class="btn small" id="viewer-close" type="button">Close document</button></header>'
+                  '<p class="viewer-fallback"><a id="viewer-original" target="_blank" rel="noopener">Open viewer in a new tab ↗</a></p>'
+                  '<iframe id="viewer-frame" title="Agenda document viewer"></iframe></dialog>')
+        page = page.replace('</main>', '</main>' + dialog, 1)
     if '<dialog id="viewer-dialog">' in page:
         page = page.replace('<dialog id="viewer-dialog">', '<dialog id="viewer-dialog" class="viewer-dialog" aria-label="Agenda document viewer">')
         page = re.sub(

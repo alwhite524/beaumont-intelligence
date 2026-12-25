@@ -5,432 +5,603 @@
   "video": null,
   "packetPages": 662,
   "agendaPages": 7,
-  "audit": "Packet document starts follow source bookmarks. Document ends and City HTML inventory have not been independently audited. Minutes text and extracted motions are attributed to the official minutes.",
+  "audit": "Packet-defined document ranges follow adjacent top-level PDF bookmarks and were checked against packet text; scanned boundary pages were visually reviewed. The City online attachment list has not been independently audited. See document notes for source limitations.",
   "documents": [
     {
       "item": "G.1",
       "title": "10.05.23 warrant",
-      "page": 8
+      "page": 8,
+      "end": 25,
+      "bookmarkTitle": "G.1. 10.05.23 warrant.pdf"
     },
     {
       "item": "G.1",
       "title": "20231012 Warrant",
-      "page": 26
+      "page": 26,
+      "end": 45,
+      "bookmarkTitle": "G.1. 20231012 Warrant.pdf"
     },
     {
       "item": "G.2",
       "title": "CC Minutes 10.17.2023",
-      "page": 46
+      "page": 46,
+      "end": 56,
+      "bookmarkTitle": "G.2. CC Minutes 10.17.2023.pdf"
     },
     {
       "item": "G.3",
       "title": "Staff Report - 2nd Reading of a Proposed Ordinance Prohibiting the Unlawful Possession of a Catalytic Converter",
-      "page": 57
+      "page": 57,
+      "end": 58,
+      "bookmarkTitle": "G.3. Staff Report - 2nd Reading of a Proposed Ordinance Prohibiting the Unlawful Possession of a Catalytic Converter.pdf"
     },
     {
       "item": "G.3",
       "title": "Attachment A - Catalytic Converter Ordinance",
-      "page": 59
+      "page": 59,
+      "end": 62,
+      "bookmarkTitle": "G.3. Attachment A - Catalytic Converter Ordinance.pdf"
     },
     {
       "item": "G.4",
       "title": "Staff Report - Second Reading of Proposed Amendments to Code Chapter 17.07 Signs and Chapter 8.50 Outdoor Lighting",
-      "page": 63
+      "page": 63,
+      "end": 65,
+      "bookmarkTitle": "G.4. Staff Report - Second Reading of Proposed Amendments to Code Chapter 17.07 Signs and Chapter 8.50 Outdoor Lighting.pdf"
     },
     {
       "item": "G.4",
       "title": "Attachment A - Sign Code Ordinance",
-      "page": 66
+      "page": 66,
+      "end": 67,
+      "bookmarkTitle": "G.4. Attachment A - Sign Code Ordinance.pdf"
     },
     {
       "item": "G.4",
       "title": "Attachment B - Outdoor Lighting Ordinance",
-      "page": 68
+      "page": 68,
+      "end": 69,
+      "bookmarkTitle": "G.4. Attachment B - Outdoor Lighting Ordinance.pdf"
     },
     {
       "item": "G.4",
       "title": "Attachment C - 2023.08.22 City Sign Ordinance REDLINE",
-      "page": 70
+      "page": 70,
+      "end": 112,
+      "bookmarkTitle": "G.4. Attachment C - 2023.08.22 City Sign Ordinance REDLINE.pdf"
     },
     {
       "item": "G.4",
       "title": "Attachment D - 2023.08.11 Ch. 8.50 Outdoor Lighting Redline",
-      "page": 113
+      "page": 113,
+      "end": 127,
+      "bookmarkTitle": "G.4. Attachment D - 2023.08.11 Ch. 8.50 Outdoor Lighting Redline.pdf"
     },
     {
       "item": "G.4",
       "title": "Attachment E - 2023.08.11 City Sign Code Clean",
-      "page": 128
+      "page": 128,
+      "end": 153,
+      "bookmarkTitle": "G.4. Attachment E - 2023.08.11 City Sign Code Clean.pdf"
     },
     {
       "item": "G.4",
       "title": "Attachment F - Non-Commercial Signs Map",
-      "page": 154
+      "page": 154,
+      "end": 154,
+      "bookmarkTitle": "G.4. Attachment F - Non-Commercial Signs Map.pdf"
     },
     {
       "item": "G.4",
       "title": "Attachment G - Sign Code Notice",
-      "page": 155
+      "page": 155,
+      "end": 155,
+      "bookmarkTitle": "G.4. Attachment G - Sign Code Notice.pdf"
     },
     {
       "item": "G.5",
       "title": "Staff Report - FY2023-2024 1st Quarter Cash and Investment Report cc",
-      "page": 156
+      "page": 156,
+      "end": 158,
+      "bookmarkTitle": "G.5. Staff Report - FY2023-2024 1st Quarter Cash and Investment Report cc.pdf"
     },
     {
       "item": "G.5",
       "title": "Attachment A - Pooled Cash Investment Report as of September 30 2023",
-      "page": 159
+      "page": 159,
+      "end": 159,
+      "bookmarkTitle": "G.5. Attachment A - Pooled Cash Investment Report as of September 30 2023.pdf"
     },
     {
       "item": "G.5",
       "title": "Attachment B - Pooled Cash  Report as of September 30 2023",
-      "page": 160
+      "page": 160,
+      "end": 162,
+      "bookmarkTitle": "G.5. Attachment B - Pooled Cash  Report as of September 30 2023.pdf"
     },
     {
       "item": "G.5",
       "title": "Attachment C - Investment Certification",
-      "page": 163
+      "page": 163,
+      "end": 163,
+      "bookmarkTitle": "G.5. Attachment C - Investment Certification.pdf"
     },
     {
       "item": "G.5",
       "title": "Attachment D - Wilmington Trust Security Listings as of September 30",
-      "page": 164
+      "page": 164,
+      "end": 165,
+      "bookmarkTitle": "G.5. Attachment D - Wilmington Trust Security Listings as of September 30.pdf"
     },
     {
       "item": "G.5",
       "title": "Attachment E - City of Beaumont Maturity Dates as of 9.30.23",
-      "page": 166
+      "page": 166,
+      "end": 168,
+      "bookmarkTitle": "G.5. Attachment E - City of Beaumont Maturity Dates as of 9.30.23.pdf"
     },
     {
       "item": "G.5",
       "title": "Attachment F - Board Package - City of Beaumont, CA - [07-01-2023]--[09-30-2023]",
-      "page": 169
+      "page": 169,
+      "end": 188,
+      "bookmarkTitle": "G.5. Attachment F - Board Package - City of Beaumont, CA - [07-01-2023]--[09-30-2023].pdf"
     },
     {
       "item": "G.5",
       "title": "Attachment G - Board Package - City of Beaumont Liq - [07-01-2023]--[09-30-2023]",
-      "page": 189
+      "page": 189,
+      "end": 208,
+      "bookmarkTitle": "G.5. Attachment G - Board Package - City of Beaumont Liq - [07-01-2023]--[09-30-2023].pdf"
     },
     {
       "item": "G.5",
       "title": "Attachment H - PARS Portfolio Performance as of September 30 2023",
-      "page": 209
+      "page": 209,
+      "end": 209,
+      "bookmarkTitle": "G.5. Attachment H - PARS Portfolio Performance as of September 30 2023.pdf"
     },
     {
       "item": "G.6",
       "title": "Staff Report - Bond Acceptance - 84 Lumber Sewer",
-      "page": 210
+      "page": 210,
+      "end": 212,
+      "bookmarkTitle": "G.6. Staff Report - Bond Acceptance - 84 Lumber Sewer.pdf"
     },
     {
       "item": "G.6",
       "title": "Att A - PW2022-0948 - 84 Lumber Sewer_Utility Improvements Bond 107921714",
-      "page": 213
+      "page": 213,
+      "end": 244,
+      "bookmarkTitle": "G.6. Att A - PW2022-0948 - 84 Lumber Sewer_Utility Improvements Bond 107921714.pdf"
     },
     {
       "item": "G.7",
       "title": "Staff Report - Bond Exoneration - PM 37938",
-      "page": 245
+      "page": 245,
+      "end": 246,
+      "bookmarkTitle": "G.7. Staff Report - Bond Exoneration - PM 37938.pdf"
     },
     {
       "item": "G.7",
       "title": "Att A - PW2023-1070 - PM 37938 Dutch Bros_7-Eleven Monument Bond LICX1209830 Exoneration Packet - For CC",
-      "page": 247
+      "page": 247,
+      "end": 290,
+      "bookmarkTitle": "G.7. Att A - PW2023-1070 - PM 37938 Dutch Bros_7-Eleven Monument Bond LICX1209830 Exoneration Packet - For CC.pdf"
     },
     {
       "item": "G.8",
       "title": "Staff Report - Resolution Waiving the Special Event Application Deposit for the Sundance Community Halloween Event",
-      "page": 291
+      "page": 291,
+      "end": 292,
+      "bookmarkTitle": "G.8. Staff Report - Resolution Waiving the Special Event Application Deposit for the Sundance Community Halloween Event.pdf"
     },
     {
       "item": "G.8",
       "title": "Attachment A - Reso 2023- Fee Waiver",
-      "page": 293
+      "page": 293,
+      "end": 294,
+      "bookmarkTitle": "G.8. Attachment A - Reso 2023- Fee Waiver.pdf"
     },
     {
       "item": "G.8",
       "title": "Attachment B - Application to City",
-      "page": 295
+      "page": 295,
+      "end": 297,
+      "bookmarkTitle": "G.8. Attachment B - Application to City.pdf",
+      "boundaryNote": "The supplied application shows pages 1–3 of a four-page form; page 4 is not present in this bookmarked section."
     },
     {
       "item": "G.8",
       "title": "Attachment C - Halloween  Narrative",
-      "page": 298
+      "page": 298,
+      "end": 298,
+      "bookmarkTitle": "G.8. Attachment C - Halloween  Narrative.pdf"
     },
     {
       "item": "G.9",
       "title": "Adoption of Parks and Recreation Committee Policies and Procedures",
-      "page": 299
+      "page": 299,
+      "end": 299,
+      "bookmarkTitle": "G.9. Adoption of Parks and Recreation Committee Policies and Procedures.pdf"
     },
     {
       "item": "G.9",
       "title": "Attachment A - Policies and Procedures",
-      "page": 300
+      "page": 300,
+      "end": 301,
+      "bookmarkTitle": "G.9. Attachment A - Policies and Procedures.pdf"
     },
     {
       "item": "G.10",
       "title": "Report Out on CalCities Annual Conference ",
-      "page": 302
+      "page": 302,
+      "end": 303,
+      "bookmarkTitle": "G.10. Report Out on CalCities Annual Conference .pdf"
     },
     {
       "item": "G.11",
       "title": "Staff Report - Notice of Completion- Belco 6th and Beaumont",
-      "page": 304
+      "page": 304,
+      "end": 306,
+      "bookmarkTitle": "G.11. Staff Report - Notice of Completion- Belco 6th and Beaumont.pdf"
     },
     {
       "item": "G.11",
       "title": "Attachement A - Notice of Completion",
-      "page": 307
+      "page": 307,
+      "end": 307,
+      "bookmarkTitle": "G.11. Attachement A - Notice of Completion.pdf"
     },
     {
       "item": "I.1",
       "title": "Xenia Apartments CC",
-      "page": 308
+      "page": 308,
+      "end": 318,
+      "bookmarkTitle": "I.1. Xenia Apartments CC.pdf"
     },
     {
       "item": "I.1",
       "title": "IS MND without Appendices",
-      "page": 319
+      "page": 319,
+      "end": 452,
+      "bookmarkTitle": "I.1. IS MND without Appendices.pdf"
     },
     {
       "item": "I.1",
       "title": "Draft Conditions of Approval",
-      "page": 453
+      "page": 453,
+      "end": 480,
+      "bookmarkTitle": "I.1. Draft Conditions of Approval.pdf"
     },
     {
       "item": "I.1",
       "title": "Development Plan",
-      "page": 481
+      "page": 481,
+      "end": 499,
+      "bookmarkTitle": "I.1. Development Plan.pdf"
     },
     {
       "item": "I.1",
       "title": "General Plan Land Use Designation Map",
-      "page": 500
+      "page": 500,
+      "end": 500,
+      "bookmarkTitle": "I.1. General Plan Land Use Designation Map.pdf"
     },
     {
       "item": "I.1",
       "title": "Zoning Map",
-      "page": 501
+      "page": 501,
+      "end": 501,
+      "bookmarkTitle": "I.1. Zoning Map.pdf"
     },
     {
       "item": "I.1",
       "title": "Aerial Photograph",
-      "page": 502
+      "page": 502,
+      "end": 502,
+      "bookmarkTitle": "I.1. Aerial Photograph.pdf"
     },
     {
       "item": "I.1",
       "title": "Neighborhood Meeting Sign In and Letter",
-      "page": 503
+      "page": 503,
+      "end": 504,
+      "bookmarkTitle": "I.1. Neighborhood Meeting Sign In and Letter.pdf"
     },
     {
       "item": "I.1",
       "title": "Proof of Publication",
-      "page": 505
+      "page": 505,
+      "end": 506,
+      "bookmarkTitle": "I.1. Proof of Publication.pdf"
     },
     {
       "item": "I.1",
       "title": "Site Inventory",
-      "page": 507
+      "page": 507,
+      "end": 507,
+      "bookmarkTitle": "I.1. Site Inventory.pdf"
     },
     {
       "item": "I.1",
       "title": "Levine Act Statement Signed by BLP 11.01.2023",
-      "page": 508
+      "page": 508,
+      "end": 508,
+      "bookmarkTitle": "I.1. Levine Act Statement Signed by BLP 11.01.2023.pdf"
     },
     {
       "item": "I.2",
       "title": "Staff Report - AMENDING THE MUNICIPAL CODE PERTAINING TO COMPENSATION OF THE CITY COUNCIL, CITY TREASURER AND CITY CLERK ",
-      "page": 509
+      "page": 509,
+      "end": 511,
+      "bookmarkTitle": "I.2. Staff Report - AMENDING THE MUNICIPAL CODE PERTAINING TO COMPENSATION OF THE CITY COUNCIL, CITY TREASURER AND CITY CLERK .pdf"
     },
     {
       "item": "I.2",
       "title": "Attachment A - 2023.09.20 Draft Ordinance",
-      "page": 512
+      "page": 512,
+      "end": 514,
+      "bookmarkTitle": "I.2. Attachment A - 2023.09.20 Draft Ordinance.pdf"
     },
     {
       "item": "I.2",
       "title": "Attachment B - October 3, 2023 Staff Report ",
-      "page": 515
+      "page": 515,
+      "end": 518,
+      "bookmarkTitle": "I.2. Attachment B - October 3, 2023 Staff Report .pdf"
     },
     {
       "item": "I.2",
       "title": "Attachment C - Senate Bill 329 Text",
-      "page": 519
+      "page": 519,
+      "end": 520,
+      "bookmarkTitle": "I.2. Attachment C - Senate Bill 329 Text.pdf"
     },
     {
       "item": "I.2",
       "title": "Attachment D - Senate Bill Floor Analysis",
-      "page": 521
+      "page": 521,
+      "end": 523,
+      "bookmarkTitle": "I.2. Attachment D - Senate Bill Floor Analysis.pdf"
     },
     {
       "item": "I.2",
       "title": "Attachment E - California Attorney General Opinion",
-      "page": 524
+      "page": 524,
+      "end": 528,
+      "bookmarkTitle": "I.2. Attachment E - California Attorney General Opinion.pdf"
     },
     {
       "item": "J.1",
       "title": "PC Appointment - Vacancy 2023",
-      "page": 529
+      "page": 529,
+      "end": 530,
+      "bookmarkTitle": "J.1. PC Appointment - Vacancy 2023.pdf"
     },
     {
       "item": "J.1",
       "title": "A. Diaz full_redacted",
-      "page": 531
+      "page": 531,
+      "end": 533,
+      "bookmarkTitle": "J.1. A. Diaz full_redacted.pdf"
     },
     {
       "item": "J.1",
       "title": "B. Kwiatkowska-Amerton_Redacted",
-      "page": 534
+      "page": 534,
+      "end": 536,
+      "bookmarkTitle": "J.1. B. Kwiatkowska-Amerton_Redacted.pdf"
     },
     {
       "item": "J.1",
       "title": "C. Bryant_Redacted",
-      "page": 537
+      "page": 537,
+      "end": 538,
+      "bookmarkTitle": "J.1. C. Bryant_Redacted.pdf"
     },
     {
       "item": "J.1",
       "title": "K. Anders_redacted",
-      "page": 539
+      "page": 539,
+      "end": 540,
+      "bookmarkTitle": "J.1. K. Anders_redacted.pdf"
     },
     {
       "item": "J.1",
       "title": "K. Tolbert full_Redacted",
-      "page": 541
+      "page": 541,
+      "end": 545,
+      "bookmarkTitle": "J.1. K. Tolbert full_Redacted.pdf"
     },
     {
       "item": "J.1",
       "title": "M. Damavandi_Redacted",
-      "page": 546
+      "page": 546,
+      "end": 547,
+      "bookmarkTitle": "J.1. M. Damavandi_Redacted.pdf"
     },
     {
       "item": "J.1",
       "title": "M. Garai full_redacted",
-      "page": 548
+      "page": 548,
+      "end": 551,
+      "bookmarkTitle": "J.1. M. Garai full_redacted.pdf"
     },
     {
       "item": "J.1",
       "title": "P. Southard full_Redacted",
-      "page": 552
+      "page": 552,
+      "end": 555,
+      "bookmarkTitle": "J.1. P. Southard full_Redacted.pdf"
     },
     {
       "item": "J.1",
       "title": "R. Roy_Redacted",
-      "page": 556
+      "page": 556,
+      "end": 558,
+      "bookmarkTitle": "J.1. R. Roy_Redacted.pdf"
     },
     {
       "item": "J.1",
       "title": "V. Abdessian_Redacted",
-      "page": 559
+      "page": 559,
+      "end": 560,
+      "bookmarkTitle": "J.1. V. Abdessian_Redacted.pdf"
     },
     {
       "item": "J.2",
       "title": "Staff Report - Discussion and Direction on Amendments to Municipal Code Chapter 13.21 Mobile Home Park Rent Stabilization ",
-      "page": 561
+      "page": 561,
+      "end": 563,
+      "bookmarkTitle": "J.2. Staff Report - Discussion and Direction on Amendments to Municipal Code Chapter 13.21 Mobile Home Park Rent Stabilization .pdf"
     },
     {
       "item": "J.2",
       "title": "Attachment A - Redline 11.7",
-      "page": 564
+      "page": 564,
+      "end": 587,
+      "bookmarkTitle": "J.2. Attachment A - Redline 11.7.pdf"
     },
     {
       "item": "J.3",
       "title": "Staff Report - Discussion on Special Event Permit Application Fee Waiver Policy ",
-      "page": 588
+      "page": 588,
+      "end": 590,
+      "bookmarkTitle": "J.3. Staff Report - Discussion on Special Event Permit Application Fee Waiver Policy .pdf"
     },
     {
       "item": "J.3",
       "title": "Attachment A - Special Event Fee Waiver Policy 10.24.23",
-      "page": 591
+      "page": 591,
+      "end": 594,
+      "bookmarkTitle": "J.3. Attachment A - Special Event Fee Waiver Policy 10.24.23.pdf"
     },
     {
       "item": "J.3",
       "title": "Levine Act Statement",
-      "page": 595
+      "page": 595,
+      "end": 595,
+      "bookmarkTitle": "J.3. Levine Act Statement.pdf"
     },
     {
       "item": "J.4",
       "title": "Staff Report - FY2023-2024 1st Quarter Budget Update and Financial Status Report cc2(1)",
-      "page": 596
+      "page": 596,
+      "end": 603,
+      "bookmarkTitle": "J.4. Staff Report - FY2023-2024 1st Quarter Budget Update and Financial Status Report cc2(1).pdf"
     },
     {
       "item": "J.5",
       "title": "Staff Report - FY2023-2024 1st Quarter Budget Amendments",
-      "page": 604
+      "page": 604,
+      "end": 605,
+      "bookmarkTitle": "J.5. Staff Report - FY2023-2024 1st Quarter Budget Amendments.pdf"
     },
     {
       "item": "J.5",
       "title": "Attachment A - Budget adjustment form - 1st Quarter Budget Amendment",
-      "page": 606
+      "page": 606,
+      "end": 606,
+      "bookmarkTitle": "J.5. Attachment A - Budget adjustment form - 1st Quarter Budget Amendment.pdf"
     },
     {
       "item": "J.6",
       "title": "Staff Report - FY2023-2024 1st Quarter Strategic Plan Update",
-      "page": 607
+      "page": 607,
+      "end": 608,
+      "bookmarkTitle": "J.6. Staff Report - FY2023-2024 1st Quarter Strategic Plan Update.pdf"
     },
     {
       "item": "J.6",
       "title": "Attachment A - Strategic Plan First Quarter Update 11.07",
-      "page": 609
+      "page": 609,
+      "end": 629,
+      "bookmarkTitle": "J.6. Attachment A - Strategic Plan First Quarter Update 11.07.pdf"
     },
     {
       "item": "J.7",
       "title": "Staff Report - PW Director Employment Contract Vestal",
-      "page": 630
+      "page": 630,
+      "end": 630,
+      "bookmarkTitle": "J.7. Staff Report - PW Director Employment Contract Vestal.pdf"
     },
     {
       "item": "J.7",
       "title": "Attachment A - Employment Agreement Vestal 110223 rv2",
-      "page": 631
+      "page": 631,
+      "end": 642,
+      "bookmarkTitle": "J.7. Attachment A - Employment Agreement Vestal 110223 rv2.pdf"
     },
     {
       "item": "J.7",
       "title": "Attachment B - Public Works Director",
-      "page": 643
+      "page": 643,
+      "end": 646,
+      "bookmarkTitle": "J.7. Attachment B - Public Works Director.pdf"
     },
     {
       "item": "J.8",
       "title": "Staff Report - Authorize Changes to Position Allocation - PW",
-      "page": 647
+      "page": 647,
+      "end": 647,
+      "bookmarkTitle": "J.8. Staff Report - Authorize Changes to Position Allocation - PW.pdf"
     },
     {
       "item": "J.8",
       "title": "Attachment A - Senior Engineer",
-      "page": 648
+      "page": 648,
+      "end": 650,
+      "bookmarkTitle": "J.8. Attachment A - Senior Engineer.pdf"
     },
     {
       "item": "J.8",
       "title": "Attachment B - Existing Organization Chart",
-      "page": 651
+      "page": 651,
+      "end": 651,
+      "bookmarkTitle": "J.8. Attachment B - Existing Organization Chart.pdf"
     },
     {
       "item": "J.8",
       "title": "Attachment C - Proposed Organizational Chart",
-      "page": 652
+      "page": 652,
+      "end": 652,
+      "bookmarkTitle": "J.8. Attachment C - Proposed Organizational Chart.pdf"
     },
     {
       "item": "J.8",
       "title": "Attachment D - City Compensation Plan ",
-      "page": 653
+      "page": 653,
+      "end": 656,
+      "bookmarkTitle": "J.8. Attachment D - City Compensation Plan .pdf"
     },
     {
       "item": "J.9",
       "title": "Staff Report - Upcoming Holidays and Meeting Schedule",
-      "page": 657
+      "page": 657,
+      "end": 657,
+      "bookmarkTitle": "J.9. Staff Report - Upcoming Holidays and Meeting Schedule.pdf"
     },
     {
       "item": "N.1",
       "title": "Staff Report - Notice of Upcoming Vacancies 2023",
-      "page": 658
+      "page": 658,
+      "end": 658,
+      "bookmarkTitle": "N.1. Staff Report - Notice of Upcoming Vacancies 2023.pdf"
     },
     {
       "item": "N.1",
       "title": "Attachment A - Maddy Act List 2023 rv3",
-      "page": 659
+      "page": 659,
+      "end": 661,
+      "bookmarkTitle": "N.1. Attachment A - Maddy Act List 2023 rv3.pdf"
     },
     {
       "item": "N.1",
       "title": "Attachment B - 2023 Notice of Vacancies for City of Beaumont Boards and Commissions",
-      "page": 662
+      "page": 662,
+      "end": 662,
+      "bookmarkTitle": "N.1. Attachment B - 2023 Notice of Vacancies for City of Beaumont Boards and Commissions.pdf"
     }
   ],
   "items": [
@@ -481,11 +652,15 @@
       "documents": [
         {
           "title": "10.05.23 warrant",
-          "page": 8
+          "page": 8,
+          "end": 25,
+          "bookmarkTitle": "G.1. 10.05.23 warrant.pdf"
         },
         {
           "title": "20231012 Warrant",
-          "page": 26
+          "page": 26,
+          "end": 45,
+          "bookmarkTitle": "G.1. 20231012 Warrant.pdf"
         }
       ],
       "minutes": {
@@ -500,7 +675,9 @@
       "documents": [
         {
           "title": "CC Minutes 10.17.2023",
-          "page": 46
+          "page": 46,
+          "end": 56,
+          "bookmarkTitle": "G.2. CC Minutes 10.17.2023.pdf"
         }
       ],
       "minutes": {
@@ -515,11 +692,15 @@
       "documents": [
         {
           "title": "Staff Report - 2nd Reading of a Proposed Ordinance Prohibiting the Unlawful Possession of a Catalytic Converter",
-          "page": 57
+          "page": 57,
+          "end": 58,
+          "bookmarkTitle": "G.3. Staff Report - 2nd Reading of a Proposed Ordinance Prohibiting the Unlawful Possession of a Catalytic Converter.pdf"
         },
         {
           "title": "Attachment A - Catalytic Converter Ordinance",
-          "page": 59
+          "page": 59,
+          "end": 62,
+          "bookmarkTitle": "G.3. Attachment A - Catalytic Converter Ordinance.pdf"
         }
       ],
       "minutes": {
@@ -534,35 +715,51 @@
       "documents": [
         {
           "title": "Staff Report - Second Reading of Proposed Amendments to Code Chapter 17.07 Signs and Chapter 8.50 Outdoor Lighting",
-          "page": 63
+          "page": 63,
+          "end": 65,
+          "bookmarkTitle": "G.4. Staff Report - Second Reading of Proposed Amendments to Code Chapter 17.07 Signs and Chapter 8.50 Outdoor Lighting.pdf"
         },
         {
           "title": "Attachment A - Sign Code Ordinance",
-          "page": 66
+          "page": 66,
+          "end": 67,
+          "bookmarkTitle": "G.4. Attachment A - Sign Code Ordinance.pdf"
         },
         {
           "title": "Attachment B - Outdoor Lighting Ordinance",
-          "page": 68
+          "page": 68,
+          "end": 69,
+          "bookmarkTitle": "G.4. Attachment B - Outdoor Lighting Ordinance.pdf"
         },
         {
           "title": "Attachment C - 2023.08.22 City Sign Ordinance REDLINE",
-          "page": 70
+          "page": 70,
+          "end": 112,
+          "bookmarkTitle": "G.4. Attachment C - 2023.08.22 City Sign Ordinance REDLINE.pdf"
         },
         {
           "title": "Attachment D - 2023.08.11 Ch. 8.50 Outdoor Lighting Redline",
-          "page": 113
+          "page": 113,
+          "end": 127,
+          "bookmarkTitle": "G.4. Attachment D - 2023.08.11 Ch. 8.50 Outdoor Lighting Redline.pdf"
         },
         {
           "title": "Attachment E - 2023.08.11 City Sign Code Clean",
-          "page": 128
+          "page": 128,
+          "end": 153,
+          "bookmarkTitle": "G.4. Attachment E - 2023.08.11 City Sign Code Clean.pdf"
         },
         {
           "title": "Attachment F - Non-Commercial Signs Map",
-          "page": 154
+          "page": 154,
+          "end": 154,
+          "bookmarkTitle": "G.4. Attachment F - Non-Commercial Signs Map.pdf"
         },
         {
           "title": "Attachment G - Sign Code Notice",
-          "page": 155
+          "page": 155,
+          "end": 155,
+          "bookmarkTitle": "G.4. Attachment G - Sign Code Notice.pdf"
         }
       ],
       "minutes": {
@@ -577,39 +774,57 @@
       "documents": [
         {
           "title": "Staff Report - FY2023-2024 1st Quarter Cash and Investment Report cc",
-          "page": 156
+          "page": 156,
+          "end": 158,
+          "bookmarkTitle": "G.5. Staff Report - FY2023-2024 1st Quarter Cash and Investment Report cc.pdf"
         },
         {
           "title": "Attachment A - Pooled Cash Investment Report as of September 30 2023",
-          "page": 159
+          "page": 159,
+          "end": 159,
+          "bookmarkTitle": "G.5. Attachment A - Pooled Cash Investment Report as of September 30 2023.pdf"
         },
         {
           "title": "Attachment B - Pooled Cash  Report as of September 30 2023",
-          "page": 160
+          "page": 160,
+          "end": 162,
+          "bookmarkTitle": "G.5. Attachment B - Pooled Cash  Report as of September 30 2023.pdf"
         },
         {
           "title": "Attachment C - Investment Certification",
-          "page": 163
+          "page": 163,
+          "end": 163,
+          "bookmarkTitle": "G.5. Attachment C - Investment Certification.pdf"
         },
         {
           "title": "Attachment D - Wilmington Trust Security Listings as of September 30",
-          "page": 164
+          "page": 164,
+          "end": 165,
+          "bookmarkTitle": "G.5. Attachment D - Wilmington Trust Security Listings as of September 30.pdf"
         },
         {
           "title": "Attachment E - City of Beaumont Maturity Dates as of 9.30.23",
-          "page": 166
+          "page": 166,
+          "end": 168,
+          "bookmarkTitle": "G.5. Attachment E - City of Beaumont Maturity Dates as of 9.30.23.pdf"
         },
         {
           "title": "Attachment F - Board Package - City of Beaumont, CA - [07-01-2023]--[09-30-2023]",
-          "page": 169
+          "page": 169,
+          "end": 188,
+          "bookmarkTitle": "G.5. Attachment F - Board Package - City of Beaumont, CA - [07-01-2023]--[09-30-2023].pdf"
         },
         {
           "title": "Attachment G - Board Package - City of Beaumont Liq - [07-01-2023]--[09-30-2023]",
-          "page": 189
+          "page": 189,
+          "end": 208,
+          "bookmarkTitle": "G.5. Attachment G - Board Package - City of Beaumont Liq - [07-01-2023]--[09-30-2023].pdf"
         },
         {
           "title": "Attachment H - PARS Portfolio Performance as of September 30 2023",
-          "page": 209
+          "page": 209,
+          "end": 209,
+          "bookmarkTitle": "G.5. Attachment H - PARS Portfolio Performance as of September 30 2023.pdf"
         }
       ],
       "minutes": {
@@ -624,11 +839,15 @@
       "documents": [
         {
           "title": "Staff Report - Bond Acceptance - 84 Lumber Sewer",
-          "page": 210
+          "page": 210,
+          "end": 212,
+          "bookmarkTitle": "G.6. Staff Report - Bond Acceptance - 84 Lumber Sewer.pdf"
         },
         {
           "title": "Att A - PW2022-0948 - 84 Lumber Sewer_Utility Improvements Bond 107921714",
-          "page": 213
+          "page": 213,
+          "end": 244,
+          "bookmarkTitle": "G.6. Att A - PW2022-0948 - 84 Lumber Sewer_Utility Improvements Bond 107921714.pdf"
         }
       ],
       "minutes": {
@@ -643,11 +862,15 @@
       "documents": [
         {
           "title": "Staff Report - Bond Exoneration - PM 37938",
-          "page": 245
+          "page": 245,
+          "end": 246,
+          "bookmarkTitle": "G.7. Staff Report - Bond Exoneration - PM 37938.pdf"
         },
         {
           "title": "Att A - PW2023-1070 - PM 37938 Dutch Bros_7-Eleven Monument Bond LICX1209830 Exoneration Packet - For CC",
-          "page": 247
+          "page": 247,
+          "end": 290,
+          "bookmarkTitle": "G.7. Att A - PW2023-1070 - PM 37938 Dutch Bros_7-Eleven Monument Bond LICX1209830 Exoneration Packet - For CC.pdf"
         }
       ],
       "minutes": {
@@ -662,19 +885,28 @@
       "documents": [
         {
           "title": "Staff Report - Resolution Waiving the Special Event Application Deposit for the Sundance Community Halloween Event",
-          "page": 291
+          "page": 291,
+          "end": 292,
+          "bookmarkTitle": "G.8. Staff Report - Resolution Waiving the Special Event Application Deposit for the Sundance Community Halloween Event.pdf"
         },
         {
           "title": "Attachment A - Reso 2023- Fee Waiver",
-          "page": 293
+          "page": 293,
+          "end": 294,
+          "bookmarkTitle": "G.8. Attachment A - Reso 2023- Fee Waiver.pdf"
         },
         {
           "title": "Attachment B - Application to City",
-          "page": 295
+          "page": 295,
+          "end": 297,
+          "bookmarkTitle": "G.8. Attachment B - Application to City.pdf",
+          "boundaryNote": "The supplied application shows pages 1–3 of a four-page form; page 4 is not present in this bookmarked section."
         },
         {
           "title": "Attachment C - Halloween  Narrative",
-          "page": 298
+          "page": 298,
+          "end": 298,
+          "bookmarkTitle": "G.8. Attachment C - Halloween  Narrative.pdf"
         }
       ],
       "minutes": {
@@ -689,11 +921,15 @@
       "documents": [
         {
           "title": "Adoption of Parks and Recreation Committee Policies and Procedures",
-          "page": 299
+          "page": 299,
+          "end": 299,
+          "bookmarkTitle": "G.9. Adoption of Parks and Recreation Committee Policies and Procedures.pdf"
         },
         {
           "title": "Attachment A - Policies and Procedures",
-          "page": 300
+          "page": 300,
+          "end": 301,
+          "bookmarkTitle": "G.9. Attachment A - Policies and Procedures.pdf"
         }
       ],
       "minutes": {
@@ -708,7 +944,9 @@
       "documents": [
         {
           "title": "Report Out on CalCities Annual Conference ",
-          "page": 302
+          "page": 302,
+          "end": 303,
+          "bookmarkTitle": "G.10. Report Out on CalCities Annual Conference .pdf"
         }
       ],
       "minutes": {
@@ -723,11 +961,15 @@
       "documents": [
         {
           "title": "Staff Report - Notice of Completion- Belco 6th and Beaumont",
-          "page": 304
+          "page": 304,
+          "end": 306,
+          "bookmarkTitle": "G.11. Staff Report - Notice of Completion- Belco 6th and Beaumont.pdf"
         },
         {
           "title": "Attachement A - Notice of Completion",
-          "page": 307
+          "page": 307,
+          "end": 307,
+          "bookmarkTitle": "G.11. Attachement A - Notice of Completion.pdf"
         }
       ],
       "minutes": {
@@ -742,47 +984,69 @@
       "documents": [
         {
           "title": "Xenia Apartments CC",
-          "page": 308
+          "page": 308,
+          "end": 318,
+          "bookmarkTitle": "I.1. Xenia Apartments CC.pdf"
         },
         {
           "title": "IS MND without Appendices",
-          "page": 319
+          "page": 319,
+          "end": 452,
+          "bookmarkTitle": "I.1. IS MND without Appendices.pdf"
         },
         {
           "title": "Draft Conditions of Approval",
-          "page": 453
+          "page": 453,
+          "end": 480,
+          "bookmarkTitle": "I.1. Draft Conditions of Approval.pdf"
         },
         {
           "title": "Development Plan",
-          "page": 481
+          "page": 481,
+          "end": 499,
+          "bookmarkTitle": "I.1. Development Plan.pdf"
         },
         {
           "title": "General Plan Land Use Designation Map",
-          "page": 500
+          "page": 500,
+          "end": 500,
+          "bookmarkTitle": "I.1. General Plan Land Use Designation Map.pdf"
         },
         {
           "title": "Zoning Map",
-          "page": 501
+          "page": 501,
+          "end": 501,
+          "bookmarkTitle": "I.1. Zoning Map.pdf"
         },
         {
           "title": "Aerial Photograph",
-          "page": 502
+          "page": 502,
+          "end": 502,
+          "bookmarkTitle": "I.1. Aerial Photograph.pdf"
         },
         {
           "title": "Neighborhood Meeting Sign In and Letter",
-          "page": 503
+          "page": 503,
+          "end": 504,
+          "bookmarkTitle": "I.1. Neighborhood Meeting Sign In and Letter.pdf"
         },
         {
           "title": "Proof of Publication",
-          "page": 505
+          "page": 505,
+          "end": 506,
+          "bookmarkTitle": "I.1. Proof of Publication.pdf"
         },
         {
           "title": "Site Inventory",
-          "page": 507
+          "page": 507,
+          "end": 507,
+          "bookmarkTitle": "I.1. Site Inventory.pdf"
         },
         {
           "title": "Levine Act Statement Signed by BLP 11.01.2023",
-          "page": 508
+          "page": 508,
+          "end": 508,
+          "bookmarkTitle": "I.1. Levine Act Statement Signed by BLP 11.01.2023.pdf"
         }
       ],
       "minutes": {
@@ -797,27 +1061,39 @@
       "documents": [
         {
           "title": "Staff Report - AMENDING THE MUNICIPAL CODE PERTAINING TO COMPENSATION OF THE CITY COUNCIL, CITY TREASURER AND CITY CLERK ",
-          "page": 509
+          "page": 509,
+          "end": 511,
+          "bookmarkTitle": "I.2. Staff Report - AMENDING THE MUNICIPAL CODE PERTAINING TO COMPENSATION OF THE CITY COUNCIL, CITY TREASURER AND CITY CLERK .pdf"
         },
         {
           "title": "Attachment A - 2023.09.20 Draft Ordinance",
-          "page": 512
+          "page": 512,
+          "end": 514,
+          "bookmarkTitle": "I.2. Attachment A - 2023.09.20 Draft Ordinance.pdf"
         },
         {
           "title": "Attachment B - October 3, 2023 Staff Report ",
-          "page": 515
+          "page": 515,
+          "end": 518,
+          "bookmarkTitle": "I.2. Attachment B - October 3, 2023 Staff Report .pdf"
         },
         {
           "title": "Attachment C - Senate Bill 329 Text",
-          "page": 519
+          "page": 519,
+          "end": 520,
+          "bookmarkTitle": "I.2. Attachment C - Senate Bill 329 Text.pdf"
         },
         {
           "title": "Attachment D - Senate Bill Floor Analysis",
-          "page": 521
+          "page": 521,
+          "end": 523,
+          "bookmarkTitle": "I.2. Attachment D - Senate Bill Floor Analysis.pdf"
         },
         {
           "title": "Attachment E - California Attorney General Opinion",
-          "page": 524
+          "page": 524,
+          "end": 528,
+          "bookmarkTitle": "I.2. Attachment E - California Attorney General Opinion.pdf"
         }
       ],
       "minutes": {
@@ -832,47 +1108,69 @@
       "documents": [
         {
           "title": "PC Appointment - Vacancy 2023",
-          "page": 529
+          "page": 529,
+          "end": 530,
+          "bookmarkTitle": "J.1. PC Appointment - Vacancy 2023.pdf"
         },
         {
           "title": "A. Diaz full_redacted",
-          "page": 531
+          "page": 531,
+          "end": 533,
+          "bookmarkTitle": "J.1. A. Diaz full_redacted.pdf"
         },
         {
           "title": "B. Kwiatkowska-Amerton_Redacted",
-          "page": 534
+          "page": 534,
+          "end": 536,
+          "bookmarkTitle": "J.1. B. Kwiatkowska-Amerton_Redacted.pdf"
         },
         {
           "title": "C. Bryant_Redacted",
-          "page": 537
+          "page": 537,
+          "end": 538,
+          "bookmarkTitle": "J.1. C. Bryant_Redacted.pdf"
         },
         {
           "title": "K. Anders_redacted",
-          "page": 539
+          "page": 539,
+          "end": 540,
+          "bookmarkTitle": "J.1. K. Anders_redacted.pdf"
         },
         {
           "title": "K. Tolbert full_Redacted",
-          "page": 541
+          "page": 541,
+          "end": 545,
+          "bookmarkTitle": "J.1. K. Tolbert full_Redacted.pdf"
         },
         {
           "title": "M. Damavandi_Redacted",
-          "page": 546
+          "page": 546,
+          "end": 547,
+          "bookmarkTitle": "J.1. M. Damavandi_Redacted.pdf"
         },
         {
           "title": "M. Garai full_redacted",
-          "page": 548
+          "page": 548,
+          "end": 551,
+          "bookmarkTitle": "J.1. M. Garai full_redacted.pdf"
         },
         {
           "title": "P. Southard full_Redacted",
-          "page": 552
+          "page": 552,
+          "end": 555,
+          "bookmarkTitle": "J.1. P. Southard full_Redacted.pdf"
         },
         {
           "title": "R. Roy_Redacted",
-          "page": 556
+          "page": 556,
+          "end": 558,
+          "bookmarkTitle": "J.1. R. Roy_Redacted.pdf"
         },
         {
           "title": "V. Abdessian_Redacted",
-          "page": 559
+          "page": 559,
+          "end": 560,
+          "bookmarkTitle": "J.1. V. Abdessian_Redacted.pdf"
         }
       ],
       "minutes": {
@@ -887,11 +1185,15 @@
       "documents": [
         {
           "title": "Staff Report - Discussion and Direction on Amendments to Municipal Code Chapter 13.21 Mobile Home Park Rent Stabilization ",
-          "page": 561
+          "page": 561,
+          "end": 563,
+          "bookmarkTitle": "J.2. Staff Report - Discussion and Direction on Amendments to Municipal Code Chapter 13.21 Mobile Home Park Rent Stabilization .pdf"
         },
         {
           "title": "Attachment A - Redline 11.7",
-          "page": 564
+          "page": 564,
+          "end": 587,
+          "bookmarkTitle": "J.2. Attachment A - Redline 11.7.pdf"
         }
       ],
       "minutes": {
@@ -906,15 +1208,21 @@
       "documents": [
         {
           "title": "Staff Report - Discussion on Special Event Permit Application Fee Waiver Policy ",
-          "page": 588
+          "page": 588,
+          "end": 590,
+          "bookmarkTitle": "J.3. Staff Report - Discussion on Special Event Permit Application Fee Waiver Policy .pdf"
         },
         {
           "title": "Attachment A - Special Event Fee Waiver Policy 10.24.23",
-          "page": 591
+          "page": 591,
+          "end": 594,
+          "bookmarkTitle": "J.3. Attachment A - Special Event Fee Waiver Policy 10.24.23.pdf"
         },
         {
           "title": "Levine Act Statement",
-          "page": 595
+          "page": 595,
+          "end": 595,
+          "bookmarkTitle": "J.3. Levine Act Statement.pdf"
         }
       ],
       "minutes": {
@@ -929,7 +1237,9 @@
       "documents": [
         {
           "title": "Staff Report - FY2023-2024 1st Quarter Budget Update and Financial Status Report cc2(1)",
-          "page": 596
+          "page": 596,
+          "end": 603,
+          "bookmarkTitle": "J.4. Staff Report - FY2023-2024 1st Quarter Budget Update and Financial Status Report cc2(1).pdf"
         }
       ],
       "minutes": {
@@ -944,11 +1254,15 @@
       "documents": [
         {
           "title": "Staff Report - FY2023-2024 1st Quarter Budget Amendments",
-          "page": 604
+          "page": 604,
+          "end": 605,
+          "bookmarkTitle": "J.5. Staff Report - FY2023-2024 1st Quarter Budget Amendments.pdf"
         },
         {
           "title": "Attachment A - Budget adjustment form - 1st Quarter Budget Amendment",
-          "page": 606
+          "page": 606,
+          "end": 606,
+          "bookmarkTitle": "J.5. Attachment A - Budget adjustment form - 1st Quarter Budget Amendment.pdf"
         }
       ],
       "minutes": {
@@ -963,11 +1277,15 @@
       "documents": [
         {
           "title": "Staff Report - FY2023-2024 1st Quarter Strategic Plan Update",
-          "page": 607
+          "page": 607,
+          "end": 608,
+          "bookmarkTitle": "J.6. Staff Report - FY2023-2024 1st Quarter Strategic Plan Update.pdf"
         },
         {
           "title": "Attachment A - Strategic Plan First Quarter Update 11.07",
-          "page": 609
+          "page": 609,
+          "end": 629,
+          "bookmarkTitle": "J.6. Attachment A - Strategic Plan First Quarter Update 11.07.pdf"
         }
       ],
       "minutes": {
@@ -982,15 +1300,21 @@
       "documents": [
         {
           "title": "Staff Report - PW Director Employment Contract Vestal",
-          "page": 630
+          "page": 630,
+          "end": 630,
+          "bookmarkTitle": "J.7. Staff Report - PW Director Employment Contract Vestal.pdf"
         },
         {
           "title": "Attachment A - Employment Agreement Vestal 110223 rv2",
-          "page": 631
+          "page": 631,
+          "end": 642,
+          "bookmarkTitle": "J.7. Attachment A - Employment Agreement Vestal 110223 rv2.pdf"
         },
         {
           "title": "Attachment B - Public Works Director",
-          "page": 643
+          "page": 643,
+          "end": 646,
+          "bookmarkTitle": "J.7. Attachment B - Public Works Director.pdf"
         }
       ],
       "minutes": {
@@ -1005,23 +1329,33 @@
       "documents": [
         {
           "title": "Staff Report - Authorize Changes to Position Allocation - PW",
-          "page": 647
+          "page": 647,
+          "end": 647,
+          "bookmarkTitle": "J.8. Staff Report - Authorize Changes to Position Allocation - PW.pdf"
         },
         {
           "title": "Attachment A - Senior Engineer",
-          "page": 648
+          "page": 648,
+          "end": 650,
+          "bookmarkTitle": "J.8. Attachment A - Senior Engineer.pdf"
         },
         {
           "title": "Attachment B - Existing Organization Chart",
-          "page": 651
+          "page": 651,
+          "end": 651,
+          "bookmarkTitle": "J.8. Attachment B - Existing Organization Chart.pdf"
         },
         {
           "title": "Attachment C - Proposed Organizational Chart",
-          "page": 652
+          "page": 652,
+          "end": 652,
+          "bookmarkTitle": "J.8. Attachment C - Proposed Organizational Chart.pdf"
         },
         {
           "title": "Attachment D - City Compensation Plan ",
-          "page": 653
+          "page": 653,
+          "end": 656,
+          "bookmarkTitle": "J.8. Attachment D - City Compensation Plan .pdf"
         }
       ],
       "minutes": {
@@ -1036,7 +1370,9 @@
       "documents": [
         {
           "title": "Staff Report - Upcoming Holidays and Meeting Schedule",
-          "page": 657
+          "page": 657,
+          "end": 657,
+          "bookmarkTitle": "J.9. Staff Report - Upcoming Holidays and Meeting Schedule.pdf"
         }
       ],
       "minutes": {
@@ -1051,15 +1387,21 @@
       "documents": [
         {
           "title": "Staff Report - Notice of Upcoming Vacancies 2023",
-          "page": 658
+          "page": 658,
+          "end": 658,
+          "bookmarkTitle": "N.1. Staff Report - Notice of Upcoming Vacancies 2023.pdf"
         },
         {
           "title": "Attachment A - Maddy Act List 2023 rv3",
-          "page": 659
+          "page": 659,
+          "end": 661,
+          "bookmarkTitle": "N.1. Attachment A - Maddy Act List 2023 rv3.pdf"
         },
         {
           "title": "Attachment B - 2023 Notice of Vacancies for City of Beaumont Boards and Commissions",
-          "page": 662
+          "page": 662,
+          "end": 662,
+          "bookmarkTitle": "N.1. Attachment B - 2023 Notice of Vacancies for City of Beaumont Boards and Commissions.pdf"
         }
       ],
       "minutes": {

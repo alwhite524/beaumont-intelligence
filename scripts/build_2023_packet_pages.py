@@ -39,7 +39,7 @@ def build(day):
     template=template.replace('April 29, 2025',lab).replace('2025-04-29',day).replace('Council special meeting','Council meeting')
     a=template.index('<section class="card briefing-summary"'); b=template.index('</div></section></main>',a)
     video_note=('A meeting recording and transcript are available.' if data['video'] else 'No video or transcript has been collected for this meeting.')
-    parts=[f'<section class="card briefing-summary" id="meeting-summary"><h2>Meeting summary</h2><p>{e(data["summary"])}</p><p class="source-note">{e(video_note)} The City’s online attachment list and the ends of the bookmarked packet sections have not been independently audited.</p><p><a href="{day}-sources.html">Interactive agenda →</a> · <a href="../council-intelligence.html#meeting-{day}">Back to meeting card →</a></p></section>']
+    parts=[f'<section class="card briefing-summary" id="meeting-summary"><h2>Meeting summary</h2><p>{e(data["summary"])}</p><p class="source-note">{e(video_note)} Packet ranges follow the supplied PDF bookmarks; source limitations are identified with the affected documents. The City’s online attachment list has not been independently audited.</p><p><a href="{day}-sources.html">Interactive agenda →</a> · <a href="../council-intelligence.html#meeting-{day}">Back to meeting card →</a></p></section>']
     for sec in ORDER:
         selected=[i for i in items if section(i['sectionHeading'])==sec]
         if not selected:continue
@@ -52,7 +52,10 @@ def build(day):
             links=[]
             for doc in docs:
                 title=doc['title'];url=packet+'#page='+str(doc['page'])
-                links.append(f'<a href="{viewer(url,title,day,key)}">{e(title)} · packet page {doc["page"]}</a>')
+                pages = str(doc['page']) if doc['page'] == doc['end'] else f'{doc["page"]}–{doc["end"]}'
+                page_label = 'page' if doc['page'] == doc['end'] else 'pages'
+                note = f' ({e(doc["boundaryNote"])})' if doc.get('boundaryNote') else ''
+                links.append(f'<a href="{viewer(url,title,day,key)}">{e(title)} · packet {page_label} {pages}</a>{note}')
             minute_url=minutes+('#page='+str(minutes_record['page']) if minutes_record else '')
             links.append(f'<a href="{viewer(minute_url,"Official meeting minutes",day,key)}">Official minutes{(" · page "+str(minutes_record["page"])) if minutes_record else ""}</a>')
             if item.get('timestampSeconds') is not None:
@@ -80,7 +83,10 @@ def build(day):
                 body+='<div class="packet-documents">'
                 for doc in item['documents']:
                     url=packet+'#page='+str(doc['page'])
-                    body+=f'<article class="packet-document"><div><strong>{e(doc["title"])}</strong><p class="source-note">Packet page {doc["page"]}</p></div><button class="btn small" data-document-url="{e(url)}" data-title="{e(doc["title"])}">View document</button></article>'
+                    pages = str(doc['page']) if doc['page'] == doc['end'] else f'{doc["page"]}–{doc["end"]}'
+                    page_label = 'page' if doc['page'] == doc['end'] else 'pages'
+                    note = f' {e(doc["boundaryNote"])}' if doc.get('boundaryNote') else ''
+                    body+=f'<article class="packet-document"><div><strong>{e(doc["title"])}</strong><p class="source-note">Packet {page_label} {pages}.{note}</p></div><button class="btn small" data-document-url="{e(url)}" data-title="{e(doc["title"])}">View document</button></article>'
                 body+='</div>'
             entries.append(f'<details class="agenda-record" id="{anchor(key)}" data-section="{e(sec)}"><summary><span class="agenda-number">{e(key)}</span><strong class="agenda-title">{e(item["title"])}</strong></summary><div class="agenda-body">{body}</div></details>')
         if entries:groups.append(f'<section class="agenda-section"><h2>{e(sec)}</h2>{"".join(entries)}</section>')
@@ -88,7 +94,7 @@ def build(day):
     header=header.replace('December 9, 2024',lab).replace('2024-12-09',day)
     header=re.sub(r'<p class="lead-copy">.*?</p>',f'<p class="lead-copy">Browse {len(items)} agenda entries and their packet documents.</p>',header,count=1)
     header=re.sub(r'<div class="status-actions">.*?</div>',f'<div class="status-actions"><a class="btn" href="{e(packet)}" target="_blank" rel="noopener">Open full packet ↗</a></div>',header,count=1)
-    header=re.sub(r'<p class="source-note"><strong>Source coverage:</strong>.*?</p>',f'<p class="source-note"><strong>Source coverage:</strong> {len(data["documents"])} bookmarked packet documents. Document starts are taken from the supplied packet bookmarks; document ends and the City’s online attachment list have not been independently audited. {e(video_note)}</p>',header,count=1)
+    header=re.sub(r'<p class="source-note"><strong>Source coverage:</strong>.*?</p>',f'<p class="source-note"><strong>Source coverage:</strong> {len(data["documents"])} bookmarked packet documents. Packet ranges follow the supplied PDF bookmarks; source limitations are noted with affected documents. The City’s online attachment list has not been independently audited. {e(video_note)}</p>',header,count=1)
     header=re.sub(r'<details class="meeting-recording">.*?</details>','',header,count=1)
     header=header.replace('<option>Meeting</option><option>Recognitions</option><option>Action</option>',''.join(f'<option>{e(x)}</option>' for x in ORDER))
     header=re.sub(r'<script type="application/json" id="agenda-config">.*?</script>',f'<script type="application/json" id="agenda-config">{json.dumps({"date":day,"label":lab,"minutesUrl":minutes})}</script>',header,count=1)

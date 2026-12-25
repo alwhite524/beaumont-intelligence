@@ -1,0 +1,44 @@
+{
+  "date": "2024-12-09",
+  "packetPages": 42,
+  "sha256": "2c3892f8c2220cf4ca227bc644cafd7115f3f1d4e5a7b80aa6c41bcc66d58d0e",
+  "method": "Manual page-text and rendered-page review; the supplied packet has no PDF bookmarks. The online City attachment list was not independently audited.",
+  "sections": [
+    {
+      "item": "Agenda",
+      "title": "Published agenda",
+      "start": 1,
+      "end": 3
+    },
+    {
+      "item": "D.1",
+      "title": "Staff report",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "item": "D.1",
+      "title": "Resolution",
+      "start": 6,
+      "end": 8
+    },
+    {
+      "item": "D.1",
+      "title": "Certified Statement of Votes",
+      "start": 9,
+      "end": 38
+    },
+    {
+      "item": "D.2",
+      "title": "Staff report",
+      "start": 39,
+      "end": 41
+    },
+    {
+      "item": "D.2",
+      "title": "Mayoral Rotation Sequence",
+      "start": 42,
+      "end": 42
+    }
+  ]
+}

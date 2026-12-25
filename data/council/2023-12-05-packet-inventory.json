@@ -5,177 +5,245 @@
   "video": null,
   "packetPages": 539,
   "agendaPages": 5,
-  "audit": "Packet document starts follow source bookmarks. Document ends and City HTML inventory have not been independently audited. Minutes text and extracted motions are attributed to the official minutes.",
+  "audit": "Packet-defined document ranges follow adjacent top-level PDF bookmarks and were checked against packet text; scanned boundary pages were visually reviewed. The City online attachment list has not been independently audited. See document notes for source limitations.",
   "documents": [
     {
       "item": "D.1",
       "title": "11162023 Warrants",
-      "page": 6
+      "page": 6,
+      "end": 27,
+      "bookmarkTitle": "D.1. 11162023 Warrants.pdf"
     },
     {
       "item": "D.1",
       "title": "11222023 Warrants",
-      "page": 28
+      "page": 28,
+      "end": 41,
+      "bookmarkTitle": "D.1. 11222023 Warrants.pdf"
     },
     {
       "item": "D.2",
       "title": "CC Minutes 11.21.23",
-      "page": 42
+      "page": 42,
+      "end": 51,
+      "bookmarkTitle": "D.2. CC Minutes 11.21.23.pdf"
     },
     {
       "item": "D.3",
       "title": "Staff Report - Consent Letter for Public Trust Advisors, LLC Ownership Structure Change",
-      "page": 52
+      "page": 52,
+      "end": 53,
+      "bookmarkTitle": "D.3. Staff Report - Consent Letter for Public Trust Advisors, LLC Ownership Structure Change.pdf"
     },
     {
       "item": "D.3",
       "title": "Attachment A - City of Beaumont ASSIGNMENT CONSENT",
-      "page": 54
+      "page": 54,
+      "end": 57,
+      "bookmarkTitle": "D.3. Attachment A - City of Beaumont ASSIGNMENT CONSENT.pdf"
     },
     {
       "item": "D.4",
       "title": "Staff Report - Annual Compliance Report for AB 1600 Development Impact Fees FY23",
-      "page": 58
+      "page": 58,
+      "end": 59,
+      "bookmarkTitle": "D.4. Staff Report - Annual Compliance Report for AB 1600 Development Impact Fees FY23.pdf"
     },
     {
       "item": "D.4",
       "title": "AB1600 Exhibit A - FY23",
-      "page": 60
+      "page": 60,
+      "end": 60,
+      "bookmarkTitle": "D.4. AB1600 Exhibit A - FY23.pdf"
     },
     {
       "item": "D.4",
       "title": "AB1600 Exhibit B - FY23",
-      "page": 61
+      "page": 61,
+      "end": 61,
+      "bookmarkTitle": "D.4. AB1600 Exhibit B - FY23.pdf"
     },
     {
       "item": "D.4",
       "title": "FY21-22 AB1600 Report  JU RV",
-      "page": 62
+      "page": 62,
+      "end": 103,
+      "bookmarkTitle": "D.4. FY21-22 AB1600 Report  JU RV.pdf"
     },
     {
       "item": "D.5",
       "title": "Staff Report - Edward Byrne Memorial Justice Assistance Grant Program Fiscal Year 2023 Interlocal Agreement",
-      "page": 104
+      "page": 104,
+      "end": 105,
+      "bookmarkTitle": "D.5. Staff Report - Edward Byrne Memorial Justice Assistance Grant Program Fiscal Year 2023 Interlocal Agreement.pdf"
     },
     {
       "item": "D.5",
       "title": "Attachment A - JAG23 Interlocal Agreement_Cities_FE 11.7.23",
-      "page": 106
+      "page": 106,
+      "end": 125,
+      "bookmarkTitle": "D.5. Attachment A - JAG23 Interlocal Agreement_Cities_FE 11.7.23.pdf"
     },
     {
       "item": "D.5",
       "title": "Attachment B - JAG23 Solicitation (002)",
-      "page": 126
+      "page": 126,
+      "end": 163,
+      "bookmarkTitle": "D.5. Attachment B - JAG23 Solicitation (002).pdf"
     },
     {
       "item": "D.6",
       "title": "Staff Report - Fiscal Year 2022-2023 Heath and Safety Code (HSC) 13146.4 Annual Inspection Report ",
-      "page": 164
+      "page": 164,
+      "end": 165,
+      "bookmarkTitle": "D.6. Staff Report - Fiscal Year 2022-2023 Heath and Safety Code (HSC) 13146.4 Annual Inspection Report .pdf"
     },
     {
       "item": "D.6",
       "title": "Attachment A - 2023 Beaumont SB1205 Inspection List",
-      "page": 166
+      "page": 166,
+      "end": 167,
+      "bookmarkTitle": "D.6. Attachment A - 2023 Beaumont SB1205 Inspection List.pdf"
     },
     {
       "item": "D.6",
       "title": "Attachment B - SB1205 text",
-      "page": 168
+      "page": 168,
+      "end": 169,
+      "bookmarkTitle": "D.6. Attachment B - SB1205 text.pdf"
     },
     {
       "item": "F.1",
       "title": "Staff Report - Award of FY24-25 Community Development Block Grant Funding",
-      "page": 170
+      "page": 170,
+      "end": 172,
+      "bookmarkTitle": "F.1. Staff Report - Award of FY24-25 Community Development Block Grant Funding.pdf"
     },
     {
       "item": "F.1",
       "title": "Attachment A - BGCSGP CDBG Application  FY25",
-      "page": 173
+      "page": 173,
+      "end": 213,
+      "bookmarkTitle": "F.1. Attachment A - BGCSGP CDBG Application  FY25.pdf"
     },
     {
       "item": "F.1",
       "title": "Attachment B - Faith in Action CDBG App",
-      "page": 214
+      "page": 214,
+      "end": 230,
+      "bookmarkTitle": "F.1. Attachment B - Faith in Action CDBG App.pdf"
     },
     {
       "item": "F.1",
       "title": "Attachment C - Voices for Children CDBG App",
-      "page": 231
+      "page": 231,
+      "end": 336,
+      "bookmarkTitle": "F.1. Attachment C - Voices for Children CDBG App.pdf"
     },
     {
       "item": "F.1",
       "title": "Attachment D - City of Beaumont Application FY24-25 w. map",
-      "page": 337
+      "page": 337,
+      "end": 350,
+      "bookmarkTitle": "F.1. Attachment D - City of Beaumont Application FY24-25 w. map.pdf"
     },
     {
       "item": "F.1",
       "title": "Attachment E - Proof of Publication",
-      "page": 351
+      "page": 351,
+      "end": 351,
+      "bookmarkTitle": "F.1. Attachment E - Proof of Publication.pdf"
     },
     {
       "item": "G.1",
       "title": "Staff Report - Funding Agreement for the property located at 516 California Avenue",
-      "page": 352
+      "page": 352,
+      "end": 354,
+      "bookmarkTitle": "G.1. Staff Report - Funding Agreement for the property located at 516 California Avenue.pdf"
     },
     {
       "item": "G.1",
       "title": "Attachment A - Pass Area Resource Center Funding Agreement FINAL 12.01.2023",
-      "page": 355
+      "page": 355,
+      "end": 378,
+      "bookmarkTitle": "G.1. Attachment A - Pass Area Resource Center Funding Agreement FINAL 12.01.2023.pdf"
     },
     {
       "item": "G.1",
       "title": "Attachment B - Beaumont Business Resource Center Committment Letters",
-      "page": 379
+      "page": 379,
+      "end": 383,
+      "bookmarkTitle": "G.1. Attachment B - Beaumont Business Resource Center Committment Letters.pdf"
     },
     {
       "item": "G.2",
       "title": "Staff Report - Strategic Plan 2024 - Draft",
-      "page": 384
+      "page": 384,
+      "end": 386,
+      "bookmarkTitle": "G.2. Staff Report - Strategic Plan 2024 - Draft.pdf"
     },
     {
       "item": "G.2",
       "title": "Attachment A - Strategic Plan 2023",
-      "page": 387
+      "page": 387,
+      "end": 425,
+      "bookmarkTitle": "G.2. Attachment A - Strategic Plan 2023.pdf"
     },
     {
       "item": "G.2",
       "title": "Attachment B - 2023-2024 Strategic Plan visual",
-      "page": 426
+      "page": 426,
+      "end": 426,
+      "bookmarkTitle": "G.2. Attachment B - 2023-2024 Strategic Plan visual.pdf"
     },
     {
       "item": "G.2",
       "title": "Attachment C - Draft 2024-25 Strategic Plan",
-      "page": 427
+      "page": 427,
+      "end": 434,
+      "bookmarkTitle": "G.2. Attachment C - Draft 2024-25 Strategic Plan.pdf"
     },
     {
       "item": "G.2",
       "title": "Attachment D - Draft 2024-25 Strategic Plan Visual",
-      "page": 435
+      "page": 435,
+      "end": 435,
+      "bookmarkTitle": "G.2. Attachment D - Draft 2024-25 Strategic Plan Visual.pdf"
     },
     {
       "item": "G.3",
       "title": "Staff Report - FY 2024-2025 Budget Timelines",
-      "page": 436
+      "page": 436,
+      "end": 437,
+      "bookmarkTitle": "G.3. Staff Report - FY 2024-2025 Budget Timelines.pdf"
     },
     {
       "item": "G.3",
       "title": "Attachment A - FY24-25 Budget Calendar to Council",
-      "page": 438
+      "page": 438,
+      "end": 438,
+      "bookmarkTitle": "G.3. Attachment A - FY24-25 Budget Calendar to Council.pdf"
     },
     {
       "item": "G.4",
       "title": "Staff Report - Fourth Amendment to PSA for Moffat Nichol",
-      "page": 439
+      "page": 439,
+      "end": 442,
+      "bookmarkTitle": "G.4. Staff Report - Fourth Amendment to PSA for Moffat Nichol.pdf"
     },
     {
       "item": "G.4",
       "title": "Attachment A - PSA Amendment 4",
-      "page": 443
+      "page": 443,
+      "end": 451,
+      "bookmarkTitle": "G.4. Attachment A - PSA Amendment 4.pdf"
     },
     {
       "item": "G.4",
       "title": "Attachmet B - Original Agreement and Previous Amendments",
-      "page": 452
+      "page": 452,
+      "end": 539,
+      "bookmarkTitle": "G.4. Attachmet B - Original Agreement and Previous Amendments.pdf"
     }
   ],
   "items": [
@@ -186,11 +254,15 @@
       "documents": [
         {
           "title": "11162023 Warrants",
-          "page": 6
+          "page": 6,
+          "end": 27,
+          "bookmarkTitle": "D.1. 11162023 Warrants.pdf"
         },
         {
           "title": "11222023 Warrants",
-          "page": 28
+          "page": 28,
+          "end": 41,
+          "bookmarkTitle": "D.1. 11222023 Warrants.pdf"
         }
       ],
       "minutes": {
@@ -205,7 +277,9 @@
       "documents": [
         {
           "title": "CC Minutes 11.21.23",
-          "page": 42
+          "page": 42,
+          "end": 51,
+          "bookmarkTitle": "D.2. CC Minutes 11.21.23.pdf"
         }
       ],
       "minutes": {
@@ -220,11 +294,15 @@
       "documents": [
         {
           "title": "Staff Report - Consent Letter for Public Trust Advisors, LLC Ownership Structure Change",
-          "page": 52
+          "page": 52,
+          "end": 53,
+          "bookmarkTitle": "D.3. Staff Report - Consent Letter for Public Trust Advisors, LLC Ownership Structure Change.pdf"
         },
         {
           "title": "Attachment A - City of Beaumont ASSIGNMENT CONSENT",
-          "page": 54
+          "page": 54,
+          "end": 57,
+          "bookmarkTitle": "D.3. Attachment A - City of Beaumont ASSIGNMENT CONSENT.pdf"
         }
       ],
       "minutes": {
@@ -239,19 +317,27 @@
       "documents": [
         {
           "title": "Staff Report - Annual Compliance Report for AB 1600 Development Impact Fees FY23",
-          "page": 58
+          "page": 58,
+          "end": 59,
+          "bookmarkTitle": "D.4. Staff Report - Annual Compliance Report for AB 1600 Development Impact Fees FY23.pdf"
         },
         {
           "title": "AB1600 Exhibit A - FY23",
-          "page": 60
+          "page": 60,
+          "end": 60,
+          "bookmarkTitle": "D.4. AB1600 Exhibit A - FY23.pdf"
         },
         {
           "title": "AB1600 Exhibit B - FY23",
-          "page": 61
+          "page": 61,
+          "end": 61,
+          "bookmarkTitle": "D.4. AB1600 Exhibit B - FY23.pdf"
         },
         {
           "title": "FY21-22 AB1600 Report  JU RV",
-          "page": 62
+          "page": 62,
+          "end": 103,
+          "bookmarkTitle": "D.4. FY21-22 AB1600 Report  JU RV.pdf"
         }
       ],
       "minutes": {
@@ -266,15 +352,21 @@
       "documents": [
         {
           "title": "Staff Report - Edward Byrne Memorial Justice Assistance Grant Program Fiscal Year 2023 Interlocal Agreement",
-          "page": 104
+          "page": 104,
+          "end": 105,
+          "bookmarkTitle": "D.5. Staff Report - Edward Byrne Memorial Justice Assistance Grant Program Fiscal Year 2023 Interlocal Agreement.pdf"
         },
         {
           "title": "Attachment A - JAG23 Interlocal Agreement_Cities_FE 11.7.23",
-          "page": 106
+          "page": 106,
+          "end": 125,
+          "bookmarkTitle": "D.5. Attachment A - JAG23 Interlocal Agreement_Cities_FE 11.7.23.pdf"
         },
         {
           "title": "Attachment B - JAG23 Solicitation (002)",
-          "page": 126
+          "page": 126,
+          "end": 163,
+          "bookmarkTitle": "D.5. Attachment B - JAG23 Solicitation (002).pdf"
         }
       ],
       "minutes": {
@@ -289,15 +381,21 @@
       "documents": [
         {
           "title": "Staff Report - Fiscal Year 2022-2023 Heath and Safety Code (HSC) 13146.4 Annual Inspection Report ",
-          "page": 164
+          "page": 164,
+          "end": 165,
+          "bookmarkTitle": "D.6. Staff Report - Fiscal Year 2022-2023 Heath and Safety Code (HSC) 13146.4 Annual Inspection Report .pdf"
         },
         {
           "title": "Attachment A - 2023 Beaumont SB1205 Inspection List",
-          "page": 166
+          "page": 166,
+          "end": 167,
+          "bookmarkTitle": "D.6. Attachment A - 2023 Beaumont SB1205 Inspection List.pdf"
         },
         {
           "title": "Attachment B - SB1205 text",
-          "page": 168
+          "page": 168,
+          "end": 169,
+          "bookmarkTitle": "D.6. Attachment B - SB1205 text.pdf"
         }
       ],
       "minutes": {
@@ -312,27 +410,39 @@
       "documents": [
         {
           "title": "Staff Report - Award of FY24-25 Community Development Block Grant Funding",
-          "page": 170
+          "page": 170,
+          "end": 172,
+          "bookmarkTitle": "F.1. Staff Report - Award of FY24-25 Community Development Block Grant Funding.pdf"
         },
         {
           "title": "Attachment A - BGCSGP CDBG Application  FY25",
-          "page": 173
+          "page": 173,
+          "end": 213,
+          "bookmarkTitle": "F.1. Attachment A - BGCSGP CDBG Application  FY25.pdf"
         },
         {
           "title": "Attachment B - Faith in Action CDBG App",
-          "page": 214
+          "page": 214,
+          "end": 230,
+          "bookmarkTitle": "F.1. Attachment B - Faith in Action CDBG App.pdf"
         },
         {
           "title": "Attachment C - Voices for Children CDBG App",
-          "page": 231
+          "page": 231,
+          "end": 336,
+          "bookmarkTitle": "F.1. Attachment C - Voices for Children CDBG App.pdf"
         },
         {
           "title": "Attachment D - City of Beaumont Application FY24-25 w. map",
-          "page": 337
+          "page": 337,
+          "end": 350,
+          "bookmarkTitle": "F.1. Attachment D - City of Beaumont Application FY24-25 w. map.pdf"
         },
         {
           "title": "Attachment E - Proof of Publication",
-          "page": 351
+          "page": 351,
+          "end": 351,
+          "bookmarkTitle": "F.1. Attachment E - Proof of Publication.pdf"
         }
       ],
       "minutes": {
@@ -347,15 +457,21 @@
       "documents": [
         {
           "title": "Staff Report - Funding Agreement for the property located at 516 California Avenue",
-          "page": 352
+          "page": 352,
+          "end": 354,
+          "bookmarkTitle": "G.1. Staff Report - Funding Agreement for the property located at 516 California Avenue.pdf"
         },
         {
           "title": "Attachment A - Pass Area Resource Center Funding Agreement FINAL 12.01.2023",
-          "page": 355
+          "page": 355,
+          "end": 378,
+          "bookmarkTitle": "G.1. Attachment A - Pass Area Resource Center Funding Agreement FINAL 12.01.2023.pdf"
         },
         {
           "title": "Attachment B - Beaumont Business Resource Center Committment Letters",
-          "page": 379
+          "page": 379,
+          "end": 383,
+          "bookmarkTitle": "G.1. Attachment B - Beaumont Business Resource Center Committment Letters.pdf"
         }
       ],
       "minutes": {
@@ -370,23 +486,33 @@
       "documents": [
         {
           "title": "Staff Report - Strategic Plan 2024 - Draft",
-          "page": 384
+          "page": 384,
+          "end": 386,
+          "bookmarkTitle": "G.2. Staff Report - Strategic Plan 2024 - Draft.pdf"
         },
         {
           "title": "Attachment A - Strategic Plan 2023",
-          "page": 387
+          "page": 387,
+          "end": 425,
+          "bookmarkTitle": "G.2. Attachment A - Strategic Plan 2023.pdf"
         },
         {
           "title": "Attachment B - 2023-2024 Strategic Plan visual",
-          "page": 426
+          "page": 426,
+          "end": 426,
+          "bookmarkTitle": "G.2. Attachment B - 2023-2024 Strategic Plan visual.pdf"
         },
         {
           "title": "Attachment C - Draft 2024-25 Strategic Plan",
-          "page": 427
+          "page": 427,
+          "end": 434,
+          "bookmarkTitle": "G.2. Attachment C - Draft 2024-25 Strategic Plan.pdf"
         },
         {
           "title": "Attachment D - Draft 2024-25 Strategic Plan Visual",
-          "page": 435
+          "page": 435,
+          "end": 435,
+          "bookmarkTitle": "G.2. Attachment D - Draft 2024-25 Strategic Plan Visual.pdf"
         }
       ],
       "minutes": {
@@ -401,11 +527,15 @@
       "documents": [
         {
           "title": "Staff Report - FY 2024-2025 Budget Timelines",
-          "page": 436
+          "page": 436,
+          "end": 437,
+          "bookmarkTitle": "G.3. Staff Report - FY 2024-2025 Budget Timelines.pdf"
         },
         {
           "title": "Attachment A - FY24-25 Budget Calendar to Council",
-          "page": 438
+          "page": 438,
+          "end": 438,
+          "bookmarkTitle": "G.3. Attachment A - FY24-25 Budget Calendar to Council.pdf"
         }
       ],
       "minutes": {
@@ -420,15 +550,21 @@
       "documents": [
         {
           "title": "Staff Report - Fourth Amendment to PSA for Moffat Nichol",
-          "page": 439
+          "page": 439,
+          "end": 442,
+          "bookmarkTitle": "G.4. Staff Report - Fourth Amendment to PSA for Moffat Nichol.pdf"
         },
         {
           "title": "Attachment A - PSA Amendment 4",
-          "page": 443
+          "page": 443,
+          "end": 451,
+          "bookmarkTitle": "G.4. Attachment A - PSA Amendment 4.pdf"
         },
         {
           "title": "Attachmet B - Original Agreement and Previous Amendments",
-          "page": 452
+          "page": 452,
+          "end": 539,
+          "bookmarkTitle": "G.4. Attachmet B - Original Agreement and Previous Amendments.pdf"
         }
       ],
       "minutes": {

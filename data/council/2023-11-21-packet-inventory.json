@@ -5,262 +5,364 @@
   "video": "https://www.youtube.com/watch?v=jw0KRbAHLLY",
   "packetPages": 457,
   "agendaPages": 7,
-  "audit": "Packet document starts follow source bookmarks. Document ends and City HTML inventory have not been independently audited. Minutes text and extracted motions are attributed to the official minutes.",
+  "audit": "Packet-defined document ranges follow adjacent top-level PDF bookmarks and were checked against packet text; scanned boundary pages were visually reviewed. The City online attachment list has not been independently audited. See document notes for source limitations.",
   "documents": [
     {
       "item": "G.1",
       "title": "10.23.2023 Warrants",
-      "page": 8
+      "page": 8,
+      "end": 23,
+      "bookmarkTitle": "G.1. 10.23.2023 Warrants.pdf"
     },
     {
       "item": "G.1",
       "title": "10.26.2023 Warrants",
-      "page": 24
+      "page": 24,
+      "end": 38,
+      "bookmarkTitle": "G.1. 10.26.2023 Warrants.pdf"
     },
     {
       "item": "G.1",
       "title": "11.02.2023 Warrants",
-      "page": 39
+      "page": 39,
+      "end": 55,
+      "bookmarkTitle": "G.1. 11.02.2023 Warrants.pdf"
     },
     {
       "item": "G.1",
       "title": "11.09.2023 Warrants",
-      "page": 56
+      "page": 56,
+      "end": 81,
+      "bookmarkTitle": "G.1. 11.09.2023 Warrants.pdf"
     },
     {
       "item": "G.2",
       "title": "CC Minutes 11.7.2023",
-      "page": 82
+      "page": 82,
+      "end": 91,
+      "bookmarkTitle": "G.2. CC Minutes 11.7.2023.pdf"
     },
     {
       "item": "G.3",
       "title": "Staff Report - Pennsylvania Ave. and First Street Traffic Signals",
-      "page": 92
+      "page": 92,
+      "end": 94,
+      "bookmarkTitle": "G.3. Staff Report - Pennsylvania Ave. and First Street Traffic Signals.pdf"
     },
     {
       "item": "G.3",
       "title": "Att A - CIP Amendment No. 3 Staff Report",
-      "page": 95
+      "page": 95,
+      "end": 98,
+      "bookmarkTitle": "G.3. Att A - CIP Amendment No. 3 Staff Report.pdf"
     },
     {
       "item": "G.4",
       "title": "Staff Report - Offer of Dedication at 1st Street and Pennsylvania Ave",
-      "page": 99
+      "page": 99,
+      "end": 101,
+      "bookmarkTitle": "G.4. Staff Report - Offer of Dedication at 1st Street and Pennsylvania Ave.pdf"
     },
     {
       "item": "G.4",
       "title": "Att A-  Offer of Dedication Resolution",
-      "page": 102
+      "page": 102,
+      "end": 103,
+      "bookmarkTitle": "G.4. Att A-  Offer of Dedication Resolution.pdf"
     },
     {
       "item": "G.4",
       "title": "Att B- Certificate of Acceptance",
-      "page": 104
+      "page": 104,
+      "end": 104,
+      "bookmarkTitle": "G.4. Att B- Certificate of Acceptance.pdf"
     },
     {
       "item": "G.4",
       "title": "Att D - Offer Letter",
-      "page": 105
+      "page": 105,
+      "end": 108,
+      "bookmarkTitle": "G.4. Att D - Offer Letter.pdf"
     },
     {
       "item": "G.4",
       "title": "Att C - Offer of Dedication",
-      "page": 109
+      "page": 109,
+      "end": 115,
+      "bookmarkTitle": "G.4. Att C - Offer of Dedication.pdf"
     },
     {
       "item": "G.5",
       "title": "Bond Exoneration - Tract 27971, 27971-7, PM 37938",
-      "page": 116
+      "page": 116,
+      "end": 117,
+      "bookmarkTitle": "G.5. Bond Exoneration - Tract 27971, 27971-7, PM 37938.pdf"
     },
     {
       "item": "G.5",
       "title": "Att A - PW2023-1015 - TR 27971 Force Main Bond-x Package",
-      "page": 118
+      "page": 118,
+      "end": 139,
+      "bookmarkTitle": "G.5. Att A - PW2023-1015 - TR 27971 Force Main Bond-x Package.pdf"
     },
     {
       "item": "G.5",
       "title": "Att B - PW2023-0968 - TR 27971-7 Sewer Bond-x Package",
-      "page": 140
+      "page": 140,
+      "end": 179,
+      "bookmarkTitle": "G.5. Att B - PW2023-0968 - TR 27971-7 Sewer Bond-x Package.pdf"
     },
     {
       "item": "G.5",
       "title": "Att C - PW2023-1068 - PM37938 Offsite Bond-x Package",
-      "page": 180
+      "page": 180,
+      "end": 233,
+      "bookmarkTitle": "G.5. Att C - PW2023-1068 - PM37938 Offsite Bond-x Package.pdf"
     },
     {
       "item": "G.6",
       "title": "Staff Report - Pre-approve  vehicle purchase",
-      "page": 234
+      "page": 234,
+      "end": 235,
+      "bookmarkTitle": "G.6. Staff Report - Pre-approve  vehicle purchase.pdf"
     },
     {
       "item": "G.7",
       "title": "Approval of Trustee Notification Requisition No. 075 for Use of Bond Proceeds",
-      "page": 236
+      "page": 236,
+      "end": 237,
+      "bookmarkTitle": "G.7. Approval of Trustee Notification Requisition No. 075 for Use of Bond Proceeds.pdf"
     },
     {
       "item": "G.7",
       "title": "REQ075_Redacted",
-      "page": 238
+      "page": 238,
+      "end": 264,
+      "bookmarkTitle": "G.7. REQ075_Redacted.pdf"
     },
     {
       "item": "G.8",
       "title": "Approval of Trustee Notification Requisition No. 076 for Use of Bond Proceeds",
-      "page": 265
+      "page": 265,
+      "end": 266,
+      "bookmarkTitle": "G.8. Approval of Trustee Notification Requisition No. 076 for Use of Bond Proceeds.pdf"
     },
     {
       "item": "G.8",
       "title": "REQ076_Redacted",
-      "page": 267
+      "page": 267,
+      "end": 295,
+      "bookmarkTitle": "G.8. REQ076_Redacted.pdf"
     },
     {
       "item": "G.9",
       "title": "Staff Report - 2nd Reading of Council, Treas and City Clerk Salaries",
-      "page": 296
+      "page": 296,
+      "end": 298,
+      "bookmarkTitle": "G.9. Staff Report - 2nd Reading of Council, Treas and City Clerk Salaries.pdf"
     },
     {
       "item": "G.9",
       "title": "Attachment A - 2023.09.20 Draft Ordinance",
-      "page": 299
+      "page": 299,
+      "end": 301,
+      "bookmarkTitle": "G.9. Attachment A - 2023.09.20 Draft Ordinance.pdf"
     },
     {
       "item": "G.9",
       "title": "Attachment B - October 3, 2023 Staff Report ",
-      "page": 302
+      "page": 302,
+      "end": 305,
+      "bookmarkTitle": "G.9. Attachment B - October 3, 2023 Staff Report .pdf"
     },
     {
       "item": "G.9",
       "title": "Attachment C - Senate Bill 329 Text",
-      "page": 306
+      "page": 306,
+      "end": 307,
+      "bookmarkTitle": "G.9. Attachment C - Senate Bill 329 Text.pdf"
     },
     {
       "item": "G.9",
       "title": "Attachment D - Senate Bill Floor Analysis",
-      "page": 308
+      "page": 308,
+      "end": 310,
+      "bookmarkTitle": "G.9. Attachment D - Senate Bill Floor Analysis.pdf"
     },
     {
       "item": "G.9",
       "title": "Attachment E - California Attorney General Opinion",
-      "page": 311
+      "page": 311,
+      "end": 315,
+      "bookmarkTitle": "G.9. Attachment E - California Attorney General Opinion.pdf"
     },
     {
       "item": "I.1",
       "title": "Staff Report - Public Hearing and Consideration of Amendments to Beaumont Municipal Code Chapter 5.66 Sidewalk Vending",
-      "page": 316
+      "page": 316,
+      "end": 318,
+      "bookmarkTitle": "I.1. Staff Report - Public Hearing and Consideration of Amendments to Beaumont Municipal Code Chapter 5.66 Sidewalk Vending.pdf"
     },
     {
       "item": "I.1",
       "title": "Attachment A - Draft Ordinance Ch 5.66 Sidewalk Vending",
-      "page": 319
+      "page": 319,
+      "end": 324,
+      "bookmarkTitle": "I.1. Attachment A - Draft Ordinance Ch 5.66 Sidewalk Vending.pdf"
     },
     {
       "item": "I.1",
       "title": "Attachment B - Chapter 5.66 Sidewalk Vending - Redline",
-      "page": 325
+      "page": 325,
+      "end": 333,
+      "bookmarkTitle": "I.1. Attachment B - Chapter 5.66 Sidewalk Vending - Redline.pdf"
     },
     {
       "item": "J.1",
       "title": "Staff Report - Stewart park Update  - Costs and Schedule",
-      "page": 334
+      "page": 334,
+      "end": 336,
+      "bookmarkTitle": "J.1. Staff Report - Stewart park Update  - Costs and Schedule.pdf"
     },
     {
       "item": "J.1",
       "title": "Attachment A - Stewart Park_60 Percent_COSTS AND PHASING_REVISED",
-      "page": 337
+      "page": 337,
+      "end": 342,
+      "bookmarkTitle": "J.1. Attachment A - Stewart Park_60 Percent_COSTS AND PHASING_REVISED.pdf"
     },
     {
       "item": "J.1",
       "title": "Attachment B - Stewart Park_Phase 1_V2",
-      "page": 343
+      "page": 343,
+      "end": 352,
+      "bookmarkTitle": "J.1. Attachment B - Stewart Park_Phase 1_V2.pdf"
     },
     {
       "item": "J.1",
       "title": "Attachment C - Stewart Park_Schedule_v5",
-      "page": 353
+      "page": 353,
+      "end": 353,
+      "bookmarkTitle": "J.1. Attachment C - Stewart Park_Schedule_v5.pdf"
     },
     {
       "item": "J.2",
       "title": "Award of a Professional Services Agreement to Lisa Wise Consulting for Update of the City's Zoning Code",
-      "page": 354
+      "page": 354,
+      "end": 356,
+      "bookmarkTitle": "J.2. Award of a Professional Services Agreement to Lisa Wise Consulting for Update of the City's Zoning Code.pdf"
     },
     {
       "item": "J.2",
       "title": "LWC_Beaumont_ZCU_Scope_revised_111423",
-      "page": 357
+      "page": 357,
+      "end": 363,
+      "bookmarkTitle": "J.2. LWC_Beaumont_ZCU_Scope_revised_111423.pdf"
     },
     {
       "item": "J.2",
       "title": "LWC_Beaumont ZCU_Budget_draft_100323_REV_111423",
-      "page": 364
+      "page": 364,
+      "end": 364,
+      "bookmarkTitle": "J.2. LWC_Beaumont ZCU_Budget_draft_100323_REV_111423.pdf"
     },
     {
       "item": "J.2",
       "title": "LWC PSA 11.15.23",
-      "page": 365
+      "page": 365,
+      "end": 376,
+      "bookmarkTitle": "J.2. LWC PSA 11.15.23.pdf"
     },
     {
       "item": "J.3",
       "title": "Consideration of Adoption of a Downtown Funding Policy",
-      "page": 377
+      "page": 377,
+      "end": 378,
+      "bookmarkTitle": "J.3. Consideration of Adoption of a Downtown Funding Policy.pdf"
     },
     {
       "item": "J.3",
       "title": "Downtown Funding Policy 11.21.23",
-      "page": 379
+      "page": 379,
+      "end": 384,
+      "bookmarkTitle": "J.3. Downtown Funding Policy 11.21.23.pdf"
     },
     {
       "item": "J.3",
       "title": "Downtown Map",
-      "page": 385
+      "page": 385,
+      "end": 385,
+      "bookmarkTitle": "J.3. Downtown Map.pdf"
     },
     {
       "item": "J.4",
       "title": "Staff Report - Purchase and Sale Agreement and Funding Agreement - 516 California Avenue",
-      "page": 386
+      "page": 386,
+      "end": 390,
+      "bookmarkTitle": "J.4. Staff Report - Purchase and Sale Agreement and Funding Agreement - 516 California Avenue.pdf"
     },
     {
       "item": "J.4",
       "title": "Attachment A - Pass Area Resource Ctr Funding Agmt 11.13.23  FINAL",
-      "page": 391
+      "page": 391,
+      "end": 414,
+      "bookmarkTitle": "J.4. Attachment A - Pass Area Resource Ctr Funding Agmt 11.13.23  FINAL.pdf"
     },
     {
       "item": "J.4",
       "title": "Attachment B - Resolution PSA 516 California",
-      "page": 415
+      "page": 415,
+      "end": 432,
+      "bookmarkTitle": "J.4. Attachment B - Resolution PSA 516 California.pdf"
     },
     {
       "item": "J.4",
       "title": "Attachment C - Beaumont Business Resource Center Committment Letters",
-      "page": 433
+      "page": 433,
+      "end": 437,
+      "bookmarkTitle": "J.4. Attachment C - Beaumont Business Resource Center Committment Letters.pdf"
     },
     {
       "item": "J.5",
       "title": "1st and Beaumont Update",
-      "page": 438
+      "page": 438,
+      "end": 439,
+      "bookmarkTitle": "J.5. 1st and Beaumont Update.pdf"
     },
     {
       "item": "J.6",
       "title": "Staff Report - RFP Sub-Committee Discussion",
-      "page": 440
+      "page": 440,
+      "end": 440,
+      "bookmarkTitle": "J.6. Staff Report - RFP Sub-Committee Discussion.pdf"
     },
     {
       "item": "J.7",
       "title": "Staff Report - Traffic Relief Plan Workshop",
-      "page": 441
+      "page": 441,
+      "end": 441,
+      "bookmarkTitle": "J.7. Staff Report - Traffic Relief Plan Workshop.pdf"
     },
     {
       "item": "J.8",
       "title": "SBEMB Month of Oct 2023",
-      "page": 442
+      "page": 442,
+      "end": 455,
+      "bookmarkTitle": "J.8. SBEMB Month of Oct 2023.pdf"
     },
     {
       "item": "M.1",
       "title": "FY24 Treasurers Reports receipts, disbursements and balances Governmental Funds(1)",
-      "page": 456
+      "page": 456,
+      "end": 456,
+      "bookmarkTitle": "M.1. FY24 Treasurers Reports receipts, disbursements and balances Governmental Funds(1).pdf"
     },
     {
       "item": "M.1",
       "title": "FY24 Treasurers Reports receipts, disbursements and balances Proprietary Funds(1)",
-      "page": 457
+      "page": 457,
+      "end": 457,
+      "bookmarkTitle": "M.1. FY24 Treasurers Reports receipts, disbursements and balances Proprietary Funds(1).pdf"
     }
   ],
   "items": [
@@ -351,19 +453,27 @@
       "documents": [
         {
           "title": "10.23.2023 Warrants",
-          "page": 8
+          "page": 8,
+          "end": 23,
+          "bookmarkTitle": "G.1. 10.23.2023 Warrants.pdf"
         },
         {
           "title": "10.26.2023 Warrants",
-          "page": 24
+          "page": 24,
+          "end": 38,
+          "bookmarkTitle": "G.1. 10.26.2023 Warrants.pdf"
         },
         {
           "title": "11.02.2023 Warrants",
-          "page": 39
+          "page": 39,
+          "end": 55,
+          "bookmarkTitle": "G.1. 11.02.2023 Warrants.pdf"
         },
         {
           "title": "11.09.2023 Warrants",
-          "page": 56
+          "page": 56,
+          "end": 81,
+          "bookmarkTitle": "G.1. 11.09.2023 Warrants.pdf"
         }
       ],
       "minutes": {
@@ -379,7 +489,9 @@
       "documents": [
         {
           "title": "CC Minutes 11.7.2023",
-          "page": 82
+          "page": 82,
+          "end": 91,
+          "bookmarkTitle": "G.2. CC Minutes 11.7.2023.pdf"
         }
       ],
       "minutes": {
@@ -395,11 +507,15 @@
       "documents": [
         {
           "title": "Staff Report - Pennsylvania Ave. and First Street Traffic Signals",
-          "page": 92
+          "page": 92,
+          "end": 94,
+          "bookmarkTitle": "G.3. Staff Report - Pennsylvania Ave. and First Street Traffic Signals.pdf"
         },
         {
           "title": "Att A - CIP Amendment No. 3 Staff Report",
-          "page": 95
+          "page": 95,
+          "end": 98,
+          "bookmarkTitle": "G.3. Att A - CIP Amendment No. 3 Staff Report.pdf"
         }
       ],
       "minutes": {
@@ -415,23 +531,33 @@
       "documents": [
         {
           "title": "Staff Report - Offer of Dedication at 1st Street and Pennsylvania Ave",
-          "page": 99
+          "page": 99,
+          "end": 101,
+          "bookmarkTitle": "G.4. Staff Report - Offer of Dedication at 1st Street and Pennsylvania Ave.pdf"
         },
         {
           "title": "Att A-  Offer of Dedication Resolution",
-          "page": 102
+          "page": 102,
+          "end": 103,
+          "bookmarkTitle": "G.4. Att A-  Offer of Dedication Resolution.pdf"
         },
         {
           "title": "Att B- Certificate of Acceptance",
-          "page": 104
+          "page": 104,
+          "end": 104,
+          "bookmarkTitle": "G.4. Att B- Certificate of Acceptance.pdf"
         },
         {
           "title": "Att D - Offer Letter",
-          "page": 105
+          "page": 105,
+          "end": 108,
+          "bookmarkTitle": "G.4. Att D - Offer Letter.pdf"
         },
         {
           "title": "Att C - Offer of Dedication",
-          "page": 109
+          "page": 109,
+          "end": 115,
+          "bookmarkTitle": "G.4. Att C - Offer of Dedication.pdf"
         }
       ],
       "minutes": {
@@ -447,19 +573,27 @@
       "documents": [
         {
           "title": "Bond Exoneration - Tract 27971, 27971-7, PM 37938",
-          "page": 116
+          "page": 116,
+          "end": 117,
+          "bookmarkTitle": "G.5. Bond Exoneration - Tract 27971, 27971-7, PM 37938.pdf"
         },
         {
           "title": "Att A - PW2023-1015 - TR 27971 Force Main Bond-x Package",
-          "page": 118
+          "page": 118,
+          "end": 139,
+          "bookmarkTitle": "G.5. Att A - PW2023-1015 - TR 27971 Force Main Bond-x Package.pdf"
         },
         {
           "title": "Att B - PW2023-0968 - TR 27971-7 Sewer Bond-x Package",
-          "page": 140
+          "page": 140,
+          "end": 179,
+          "bookmarkTitle": "G.5. Att B - PW2023-0968 - TR 27971-7 Sewer Bond-x Package.pdf"
         },
         {
           "title": "Att C - PW2023-1068 - PM37938 Offsite Bond-x Package",
-          "page": 180
+          "page": 180,
+          "end": 233,
+          "bookmarkTitle": "G.5. Att C - PW2023-1068 - PM37938 Offsite Bond-x Package.pdf"
         }
       ],
       "minutes": {
@@ -475,7 +609,9 @@
       "documents": [
         {
           "title": "Staff Report - Pre-approve  vehicle purchase",
-          "page": 234
+          "page": 234,
+          "end": 235,
+          "bookmarkTitle": "G.6. Staff Report - Pre-approve  vehicle purchase.pdf"
         }
       ],
       "minutes": {
@@ -491,11 +627,15 @@
       "documents": [
         {
           "title": "Approval of Trustee Notification Requisition No. 075 for Use of Bond Proceeds",
-          "page": 236
+          "page": 236,
+          "end": 237,
+          "bookmarkTitle": "G.7. Approval of Trustee Notification Requisition No. 075 for Use of Bond Proceeds.pdf"
         },
         {
           "title": "REQ075_Redacted",
-          "page": 238
+          "page": 238,
+          "end": 264,
+          "bookmarkTitle": "G.7. REQ075_Redacted.pdf"
         }
       ],
       "minutes": {
@@ -511,11 +651,15 @@
       "documents": [
         {
           "title": "Approval of Trustee Notification Requisition No. 076 for Use of Bond Proceeds",
-          "page": 265
+          "page": 265,
+          "end": 266,
+          "bookmarkTitle": "G.8. Approval of Trustee Notification Requisition No. 076 for Use of Bond Proceeds.pdf"
         },
         {
           "title": "REQ076_Redacted",
-          "page": 267
+          "page": 267,
+          "end": 295,
+          "bookmarkTitle": "G.8. REQ076_Redacted.pdf"
         }
       ],
       "minutes": {
@@ -531,27 +675,39 @@
       "documents": [
         {
           "title": "Staff Report - 2nd Reading of Council, Treas and City Clerk Salaries",
-          "page": 296
+          "page": 296,
+          "end": 298,
+          "bookmarkTitle": "G.9. Staff Report - 2nd Reading of Council, Treas and City Clerk Salaries.pdf"
         },
         {
           "title": "Attachment A - 2023.09.20 Draft Ordinance",
-          "page": 299
+          "page": 299,
+          "end": 301,
+          "bookmarkTitle": "G.9. Attachment A - 2023.09.20 Draft Ordinance.pdf"
         },
         {
           "title": "Attachment B - October 3, 2023 Staff Report ",
-          "page": 302
+          "page": 302,
+          "end": 305,
+          "bookmarkTitle": "G.9. Attachment B - October 3, 2023 Staff Report .pdf"
         },
         {
           "title": "Attachment C - Senate Bill 329 Text",
-          "page": 306
+          "page": 306,
+          "end": 307,
+          "bookmarkTitle": "G.9. Attachment C - Senate Bill 329 Text.pdf"
         },
         {
           "title": "Attachment D - Senate Bill Floor Analysis",
-          "page": 308
+          "page": 308,
+          "end": 310,
+          "bookmarkTitle": "G.9. Attachment D - Senate Bill Floor Analysis.pdf"
         },
         {
           "title": "Attachment E - California Attorney General Opinion",
-          "page": 311
+          "page": 311,
+          "end": 315,
+          "bookmarkTitle": "G.9. Attachment E - California Attorney General Opinion.pdf"
         }
       ],
       "minutes": {
@@ -567,15 +723,21 @@
       "documents": [
         {
           "title": "Staff Report - Public Hearing and Consideration of Amendments to Beaumont Municipal Code Chapter 5.66 Sidewalk Vending",
-          "page": 316
+          "page": 316,
+          "end": 318,
+          "bookmarkTitle": "I.1. Staff Report - Public Hearing and Consideration of Amendments to Beaumont Municipal Code Chapter 5.66 Sidewalk Vending.pdf"
         },
         {
           "title": "Attachment A - Draft Ordinance Ch 5.66 Sidewalk Vending",
-          "page": 319
+          "page": 319,
+          "end": 324,
+          "bookmarkTitle": "I.1. Attachment A - Draft Ordinance Ch 5.66 Sidewalk Vending.pdf"
         },
         {
           "title": "Attachment B - Chapter 5.66 Sidewalk Vending - Redline",
-          "page": 325
+          "page": 325,
+          "end": 333,
+          "bookmarkTitle": "I.1. Attachment B - Chapter 5.66 Sidewalk Vending - Redline.pdf"
         }
       ],
       "minutes": {
@@ -591,19 +753,27 @@
       "documents": [
         {
           "title": "Staff Report - Stewart park Update  - Costs and Schedule",
-          "page": 334
+          "page": 334,
+          "end": 336,
+          "bookmarkTitle": "J.1. Staff Report - Stewart park Update  - Costs and Schedule.pdf"
         },
         {
           "title": "Attachment A - Stewart Park_60 Percent_COSTS AND PHASING_REVISED",
-          "page": 337
+          "page": 337,
+          "end": 342,
+          "bookmarkTitle": "J.1. Attachment A - Stewart Park_60 Percent_COSTS AND PHASING_REVISED.pdf"
         },
         {
           "title": "Attachment B - Stewart Park_Phase 1_V2",
-          "page": 343
+          "page": 343,
+          "end": 352,
+          "bookmarkTitle": "J.1. Attachment B - Stewart Park_Phase 1_V2.pdf"
         },
         {
           "title": "Attachment C - Stewart Park_Schedule_v5",
-          "page": 353
+          "page": 353,
+          "end": 353,
+          "bookmarkTitle": "J.1. Attachment C - Stewart Park_Schedule_v5.pdf"
         }
       ],
       "minutes": {
@@ -619,19 +789,27 @@
       "documents": [
         {
           "title": "Award of a Professional Services Agreement to Lisa Wise Consulting for Update of the City's Zoning Code",
-          "page": 354
+          "page": 354,
+          "end": 356,
+          "bookmarkTitle": "J.2. Award of a Professional Services Agreement to Lisa Wise Consulting for Update of the City's Zoning Code.pdf"
         },
         {
           "title": "LWC_Beaumont_ZCU_Scope_revised_111423",
-          "page": 357
+          "page": 357,
+          "end": 363,
+          "bookmarkTitle": "J.2. LWC_Beaumont_ZCU_Scope_revised_111423.pdf"
         },
         {
           "title": "LWC_Beaumont ZCU_Budget_draft_100323_REV_111423",
-          "page": 364
+          "page": 364,
+          "end": 364,
+          "bookmarkTitle": "J.2. LWC_Beaumont ZCU_Budget_draft_100323_REV_111423.pdf"
         },
         {
           "title": "LWC PSA 11.15.23",
-          "page": 365
+          "page": 365,
+          "end": 376,
+          "bookmarkTitle": "J.2. LWC PSA 11.15.23.pdf"
         }
       ],
       "minutes": {
@@ -647,15 +825,21 @@
       "documents": [
         {
           "title": "Consideration of Adoption of a Downtown Funding Policy",
-          "page": 377
+          "page": 377,
+          "end": 378,
+          "bookmarkTitle": "J.3. Consideration of Adoption of a Downtown Funding Policy.pdf"
         },
         {
           "title": "Downtown Funding Policy 11.21.23",
-          "page": 379
+          "page": 379,
+          "end": 384,
+          "bookmarkTitle": "J.3. Downtown Funding Policy 11.21.23.pdf"
         },
         {
           "title": "Downtown Map",
-          "page": 385
+          "page": 385,
+          "end": 385,
+          "bookmarkTitle": "J.3. Downtown Map.pdf"
         }
       ],
       "minutes": {
@@ -671,19 +855,27 @@
       "documents": [
         {
           "title": "Staff Report - Purchase and Sale Agreement and Funding Agreement - 516 California Avenue",
-          "page": 386
+          "page": 386,
+          "end": 390,
+          "bookmarkTitle": "J.4. Staff Report - Purchase and Sale Agreement and Funding Agreement - 516 California Avenue.pdf"
         },
         {
           "title": "Attachment A - Pass Area Resource Ctr Funding Agmt 11.13.23  FINAL",
-          "page": 391
+          "page": 391,
+          "end": 414,
+          "bookmarkTitle": "J.4. Attachment A - Pass Area Resource Ctr Funding Agmt 11.13.23  FINAL.pdf"
         },
         {
           "title": "Attachment B - Resolution PSA 516 California",
-          "page": 415
+          "page": 415,
+          "end": 432,
+          "bookmarkTitle": "J.4. Attachment B - Resolution PSA 516 California.pdf"
         },
         {
           "title": "Attachment C - Beaumont Business Resource Center Committment Letters",
-          "page": 433
+          "page": 433,
+          "end": 437,
+          "bookmarkTitle": "J.4. Attachment C - Beaumont Business Resource Center Committment Letters.pdf"
         }
       ],
       "minutes": {
@@ -699,7 +891,9 @@
       "documents": [
         {
           "title": "1st and Beaumont Update",
-          "page": 438
+          "page": 438,
+          "end": 439,
+          "bookmarkTitle": "J.5. 1st and Beaumont Update.pdf"
         }
       ],
       "minutes": {
@@ -715,7 +909,9 @@
       "documents": [
         {
           "title": "Staff Report - RFP Sub-Committee Discussion",
-          "page": 440
+          "page": 440,
+          "end": 440,
+          "bookmarkTitle": "J.6. Staff Report - RFP Sub-Committee Discussion.pdf"
         }
       ],
       "minutes": {
@@ -731,7 +927,9 @@
       "documents": [
         {
           "title": "Staff Report - Traffic Relief Plan Workshop",
-          "page": 441
+          "page": 441,
+          "end": 441,
+          "bookmarkTitle": "J.7. Staff Report - Traffic Relief Plan Workshop.pdf"
         }
       ],
       "minutes": {
@@ -747,7 +945,9 @@
       "documents": [
         {
           "title": "SBEMB Month of Oct 2023",
-          "page": 442
+          "page": 442,
+          "end": 455,
+          "bookmarkTitle": "J.8. SBEMB Month of Oct 2023.pdf"
         }
       ],
       "minutes": {
@@ -763,11 +963,15 @@
       "documents": [
         {
           "title": "FY24 Treasurers Reports receipts, disbursements and balances Governmental Funds(1)",
-          "page": 456
+          "page": 456,
+          "end": 456,
+          "bookmarkTitle": "M.1. FY24 Treasurers Reports receipts, disbursements and balances Governmental Funds(1).pdf"
         },
         {
           "title": "FY24 Treasurers Reports receipts, disbursements and balances Proprietary Funds(1)",
-          "page": 457
+          "page": 457,
+          "end": 457,
+          "bookmarkTitle": "M.1. FY24 Treasurers Reports receipts, disbursements and balances Proprietary Funds(1).pdf"
         }
       ],
       "minutes": {

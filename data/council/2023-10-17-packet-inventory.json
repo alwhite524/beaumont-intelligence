@@ -5,412 +5,575 @@
   "video": null,
   "packetPages": 1492,
   "agendaPages": 8,
-  "audit": "Packet document starts follow source bookmarks. Document ends and City HTML inventory have not been independently audited. Minutes text and extracted motions are attributed to the official minutes.",
+  "audit": "Packet-defined document ranges follow adjacent top-level PDF bookmarks and were checked against packet text; scanned boundary pages were visually reviewed. The City online attachment list has not been independently audited. See document notes for source limitations.",
   "documents": [
     {
       "item": "G.1",
       "title": "Warrants 09.21.2023",
-      "page": 9
+      "page": 9,
+      "end": 23,
+      "bookmarkTitle": "G.1. Warrants 09.21.2023.pdf"
     },
     {
       "item": "G.1",
       "title": "Warrants 09.28.2023",
-      "page": 24
+      "page": 24,
+      "end": 42,
+      "bookmarkTitle": "G.1. Warrants 09.28.2023.pdf"
     },
     {
       "item": "G.2",
       "title": "CC Minutes 10.03.2023",
-      "page": 43
+      "page": 43,
+      "end": 50,
+      "bookmarkTitle": "G.2. CC Minutes 10.03.2023.pdf"
     },
     {
       "item": "G.3",
       "title": "Staff Report - Parcel Map No. 38232",
-      "page": 51
+      "page": 51,
+      "end": 53,
+      "bookmarkTitle": "G.3. Staff Report - Parcel Map No. 38232.pdf"
     },
     {
       "item": "G.3",
       "title": "Attachment A - PW2023-0992 - FPM 38232 Beaumont Marketplace - For CC",
-      "page": 54
+      "page": 54,
+      "end": 59,
+      "bookmarkTitle": "G.3. Attachment A - PW2023-0992 - FPM 38232 Beaumont Marketplace - For CC.pdf"
     },
     {
       "item": "G.4",
       "title": "Declaration of Surplus Property 10.17.23",
-      "page": 60
+      "page": 60,
+      "end": 60,
+      "bookmarkTitle": "G.4. Declaration of Surplus Property 10.17.23.pdf"
     },
     {
       "item": "G.4",
       "title": "Attachment A - Surplus Report",
-      "page": 61
+      "page": 61,
+      "end": 61,
+      "bookmarkTitle": "G.4. Attachment A - Surplus Report.pdf"
     },
     {
       "item": "G.5",
       "title": "Staff Report - Approve Multi-Party Agreement for Removal, Appointment, and Acceptance of Bond Trustee",
-      "page": 62
+      "page": 62,
+      "end": 63,
+      "bookmarkTitle": "G.5. Staff Report - Approve Multi-Party Agreement for Removal, Appointment, and Acceptance of Bond Trustee.pdf"
     },
     {
       "item": "G.5",
       "title": "Attachment A - Multi-Party Agreement (Beaumont Trustee Replacement 2023), 4866-6921-8176_2",
-      "page": 64
+      "page": 64,
+      "end": 77,
+      "bookmarkTitle": "G.5. Attachment A - Multi-Party Agreement (Beaumont Trustee Replacement 2023), 4866-6921-8176_2.pdf"
     },
     {
       "item": "G.6",
       "title": "Staff Report - 2023 Rotary Thanksgiving Fee Waiver Request",
-      "page": 78
+      "page": 78,
+      "end": 79,
+      "bookmarkTitle": "G.6. Staff Report - 2023 Rotary Thanksgiving Fee Waiver Request.pdf"
     },
     {
       "item": "G.6",
       "title": "Attachment A - Resolution(1)",
-      "page": 80
+      "page": 80,
+      "end": 81,
+      "bookmarkTitle": "G.6. Attachment A - Resolution(1).pdf"
     },
     {
       "item": "G.6",
       "title": "Attachment B - Facility Use Application Rotary",
-      "page": 82
+      "page": 82,
+      "end": 83,
+      "bookmarkTitle": "G.6. Attachment B - Facility Use Application Rotary.pdf"
     },
     {
       "item": "G.6",
       "title": "Attachment C - Rotary Thanksgiving Request",
-      "page": 84
+      "page": 84,
+      "end": 84,
+      "bookmarkTitle": "G.6. Attachment C - Rotary Thanksgiving Request.pdf"
     },
     {
       "item": "G.6",
       "title": "Attachment D - Rotary Levine",
-      "page": 85
+      "page": 85,
+      "end": 85,
+      "bookmarkTitle": "G.6. Attachment D - Rotary Levine.pdf"
     },
     {
       "item": "G.7",
       "title": "Staff Report - Scout Troop 322 Fee Waiver Request",
-      "page": 86
+      "page": 86,
+      "end": 87,
+      "bookmarkTitle": "G.7. Staff Report - Scout Troop 322 Fee Waiver Request.pdf"
     },
     {
       "item": "G.7",
       "title": "Attachment A - Resolution",
-      "page": 88
+      "page": 88,
+      "end": 89,
+      "bookmarkTitle": "G.7. Attachment A - Resolution.pdf"
     },
     {
       "item": "G.7",
       "title": "Attachment B - Facility Use Application Scouts",
-      "page": 90
+      "page": 90,
+      "end": 93,
+      "bookmarkTitle": "G.7. Attachment B - Facility Use Application Scouts.pdf"
     },
     {
       "item": "G.7",
       "title": "Attachment C - Troop 322 Request Letter",
-      "page": 94
+      "page": 94,
+      "end": 94,
+      "bookmarkTitle": "G.7. Attachment C - Troop 322 Request Letter.pdf"
     },
     {
       "item": "G.7",
       "title": "Attachment D - Scouts Levine",
-      "page": 95
+      "page": 95,
+      "end": 95,
+      "bookmarkTitle": "G.7. Attachment D - Scouts Levine.pdf"
     },
     {
       "item": "G.8",
       "title": "Quarterly Report of CM Purchases and Contract Awards",
-      "page": 96
+      "page": 96,
+      "end": 96,
+      "bookmarkTitle": "G.8. Quarterly Report of CM Purchases and Contract Awards.pdf"
     },
     {
       "item": "G.8",
       "title": "Attachment A - PO List",
-      "page": 97
+      "page": 97,
+      "end": 99,
+      "bookmarkTitle": "G.8. Attachment A - PO List.pdf"
     },
     {
       "item": "G.9",
       "title": "Staff Report - Automobile For Hire - Fluffy Transportation",
-      "page": 100
+      "page": 100,
+      "end": 102,
+      "bookmarkTitle": "G.9. Staff Report - Automobile For Hire - Fluffy Transportation.pdf"
     },
     {
       "item": "G.9",
       "title": "Attachment A - Auto For Hire",
-      "page": 103
+      "page": 103,
+      "end": 107,
+      "bookmarkTitle": "G.9. Attachment A - Auto For Hire.pdf",
+      "boundaryNote": "The final page repeats the description and pricing page separately bookmarked as Attachment B."
     },
     {
       "item": "G.9",
       "title": "Attachment B - Description and Pricing",
-      "page": 108
+      "page": 108,
+      "end": 108,
+      "bookmarkTitle": "G.9. Attachment B - Description and Pricing.pdf"
     },
     {
       "item": "G.9",
       "title": "Attachment C - Insurance and Coverage",
-      "page": 109
+      "page": 109,
+      "end": 113,
+      "bookmarkTitle": "G.9. Attachment C - Insurance and Coverage.pdf"
     },
     {
       "item": "G.9",
       "title": "Attachment D - Vehicle Photos",
-      "page": 114
+      "page": 114,
+      "end": 116,
+      "bookmarkTitle": "G.9. Attachment D - Vehicle Photos.pdf"
     },
     {
       "item": "G.9",
       "title": "Attachment E - Fluffy Transportation Levine Act Statement",
-      "page": 117
+      "page": 117,
+      "end": 117,
+      "bookmarkTitle": "G.9. Attachment E - Fluffy Transportation Levine Act Statement.pdf"
     },
     {
       "item": "I.1",
       "title": "Staff Report - Catalytic Converter Municipal Code",
-      "page": 118
+      "page": 118,
+      "end": 119,
+      "bookmarkTitle": "I.1. Staff Report - Catalytic Converter Municipal Code.pdf"
     },
     {
       "item": "I.1",
       "title": "Attachment A - Catalytic Converter Ordinance",
-      "page": 120
+      "page": 120,
+      "end": 123,
+      "bookmarkTitle": "I.1. Attachment A - Catalytic Converter Ordinance.pdf"
     },
     {
       "item": "I.2",
       "title": "Staff Report - General Plan Land Use Designation Map clean up ",
-      "page": 124
+      "page": 124,
+      "end": 130,
+      "bookmarkTitle": "I.2. Staff Report - General Plan Land Use Designation Map clean up .pdf"
     },
     {
       "item": "I.2",
       "title": "Attachment A - Draft Ordinance",
-      "page": 131
+      "page": 131,
+      "end": 133,
+      "bookmarkTitle": "I.2. Attachment A - Draft Ordinance.pdf"
     },
     {
       "item": "I.2",
       "title": "Attachment B - Assessors Parcel Number, Specific Plan Land Use and Existing General Plan Maps",
-      "page": 134
+      "page": 134,
+      "end": 212,
+      "bookmarkTitle": "I.2. Attachment B - Assessors Parcel Number, Specific Plan Land Use and Existing General Plan Maps.pdf"
     },
     {
       "item": "I.2",
       "title": "Attachment C - Proposed General Plan Land Use Map",
-      "page": 213
+      "page": 213,
+      "end": 217,
+      "bookmarkTitle": "I.2. Attachment C - Proposed General Plan Land Use Map.pdf"
     },
     {
       "item": "I.2",
       "title": "Attachment D - Proposed General Plan Land Use Map Option 2",
-      "page": 218
+      "page": 218,
+      "end": 219,
+      "bookmarkTitle": "I.2. Attachment D - Proposed General Plan Land Use Map Option 2.pdf"
     },
     {
       "item": "I.2",
       "title": "Attachment E - Proof of Publication",
-      "page": 220
+      "page": 220,
+      "end": 220,
+      "bookmarkTitle": "I.2. Attachment E - Proof of Publication.pdf"
     },
     {
       "item": "I.2",
       "title": "Attachment F - Mr. Ron Roy email correspondence 10.09.23 thru 10.11.23",
-      "page": 221
+      "page": 221,
+      "end": 227,
+      "bookmarkTitle": "I.2. Attachment F - Mr. Ron Roy email correspondence 10.09.23 thru 10.11.23.pdf"
     },
     {
       "item": "I.3",
       "title": "Staff Report - Amend Beaumont Municipal Code Chapter 17.07 Signs and Chapter 8.50 Outdoor Lighting",
-      "page": 228
+      "page": 228,
+      "end": 230,
+      "bookmarkTitle": "I.3. Staff Report - Amend Beaumont Municipal Code Chapter 17.07 Signs and Chapter 8.50 Outdoor Lighting.pdf"
     },
     {
       "item": "I.3",
       "title": "Attachment A - Sign Code Ordinance",
-      "page": 231
+      "page": 231,
+      "end": 232,
+      "bookmarkTitle": "I.3. Attachment A - Sign Code Ordinance.pdf"
     },
     {
       "item": "I.3",
       "title": "Attachment B - Outdoor Lighting Ordinance",
-      "page": 233
+      "page": 233,
+      "end": 234,
+      "bookmarkTitle": "I.3. Attachment B - Outdoor Lighting Ordinance.pdf"
     },
     {
       "item": "I.3",
       "title": "Attachment C - 2023.08.22 City Sign Ordinance REDLINE",
-      "page": 235
+      "page": 235,
+      "end": 277,
+      "bookmarkTitle": "I.3. Attachment C - 2023.08.22 City Sign Ordinance REDLINE.pdf"
     },
     {
       "item": "I.3",
       "title": "Attachment D - 2023.08.11 Ch. 8.50 Outdoor Lighting Redline",
-      "page": 278
+      "page": 278,
+      "end": 292,
+      "bookmarkTitle": "I.3. Attachment D - 2023.08.11 Ch. 8.50 Outdoor Lighting Redline.pdf"
     },
     {
       "item": "I.3",
       "title": "Attachment E - 2023.08.11 City Sign Code Clean",
-      "page": 293
+      "page": 293,
+      "end": 318,
+      "bookmarkTitle": "I.3. Attachment E - 2023.08.11 City Sign Code Clean.pdf"
     },
     {
       "item": "I.3",
       "title": "Attachment F - Non-Commercial Signs Map",
-      "page": 319
+      "page": 319,
+      "end": 319,
+      "bookmarkTitle": "I.3. Attachment F - Non-Commercial Signs Map.pdf"
     },
     {
       "item": "I.3",
       "title": "Attachment G - Sign Code Notice",
-      "page": 320
+      "page": 320,
+      "end": 320,
+      "bookmarkTitle": "I.3. Attachment G - Sign Code Notice.pdf"
     },
     {
       "item": "I.4",
       "title": "Staff Report - FY24-FY28 CIP Amendment No.2",
-      "page": 321
+      "page": 321,
+      "end": 328,
+      "bookmarkTitle": "I.4. Staff Report - FY24-FY28 CIP Amendment No.2.pdf"
     },
     {
       "item": "I.4",
       "title": "Att A Resolution CIP - Amendment 2",
-      "page": 329
+      "page": 329,
+      "end": 331,
+      "bookmarkTitle": "I.4. Att A Resolution CIP - Amendment 2.pdf"
     },
     {
       "item": "I.4",
       "title": "Att B - FY24 CIP Amend 2 Draft 10.12.2023.v2",
-      "page": 332
+      "page": 332,
+      "end": 335,
+      "bookmarkTitle": "I.4. Att B - FY24 CIP Amend 2 Draft 10.12.2023.v2.pdf"
     },
     {
       "item": "I.4",
       "title": "Att C - Prior Year CIP FY 16-23 Amend 2 Draft 10.5.23",
-      "page": 336
+      "page": 336,
+      "end": 337,
+      "bookmarkTitle": "I.4. Att C - Prior Year CIP FY 16-23 Amend 2 Draft 10.5.23.pdf"
     },
     {
       "item": "I.4",
       "title": "Attachment D - column_affidavit_CIP Amendment",
-      "page": 338
+      "page": 338,
+      "end": 339,
+      "bookmarkTitle": "I.4. Attachment D - column_affidavit_CIP Amendment.pdf"
     },
     {
       "item": "I.4",
       "title": "Att E Budget adjustment form - FY24 2nd CIP amendments",
-      "page": 340
+      "page": 340,
+      "end": 340,
+      "bookmarkTitle": "I.4. Att E Budget adjustment form - FY24 2nd CIP amendments.pdf"
     },
     {
       "item": "I.4",
       "title": "Att F - Downtown Sidewalk Project",
-      "page": 341
+      "page": 341,
+      "end": 341,
+      "bookmarkTitle": "I.4. Att F - Downtown Sidewalk Project.pdf"
     },
     {
       "item": "J.1",
       "title": "Staff Report - ARPA Funding Agreement",
-      "page": 342
+      "page": 342,
+      "end": 344,
+      "bookmarkTitle": "J.1. Staff Report - ARPA Funding Agreement.pdf"
     },
     {
       "item": "J.1",
       "title": "Attachment A - ARPA_CityofBeaumont_Final_10-6-23_AATF_w-Attach",
-      "page": 345
+      "page": 345,
+      "end": 658,
+      "bookmarkTitle": "J.1. Attachment A - ARPA_CityofBeaumont_Final_10-6-23_AATF_w-Attach.pdf"
     },
     {
       "item": "J.2",
       "title": "Staff Report - Second Street RCTC Funding Agreement",
-      "page": 659
+      "page": 659,
+      "end": 661,
+      "bookmarkTitle": "J.2. Staff Report - Second Street RCTC Funding Agreement.pdf"
     },
     {
       "item": "J.2",
       "title": "Attachment A - Beaumont Second St RCTC Measure A Regional Arterial 23-72-093-00",
-      "page": 662
+      "page": 662,
+      "end": 683,
+      "bookmarkTitle": "J.2. Attachment A - Beaumont Second St RCTC Measure A Regional Arterial 23-72-093-00.pdf"
     },
     {
       "item": "J.3",
       "title": "Staff Report - Award Public Works Contract to Weka Inc",
-      "page": 684
+      "page": 684,
+      "end": 686,
+      "bookmarkTitle": "J.3. Staff Report - Award Public Works Contract to Weka Inc.pdf"
     },
     {
       "item": "J.3",
       "title": "Attachment A - Mesa Lift Station WEKA PW Agreement",
-      "page": 687
+      "page": 687,
+      "end": 703,
+      "bookmarkTitle": "J.3. Attachment A - Mesa Lift Station WEKA PW Agreement.pdf"
     },
     {
       "item": "J.3",
       "title": "Att B - Project Plans",
-      "page": 704
+      "page": 704,
+      "end": 721,
+      "bookmarkTitle": "J.3. Att B - Project Plans.pdf"
     },
     {
       "item": "J.3",
       "title": "Att C - Project Specifications",
-      "page": 722
+      "page": 722,
+      "end": 1268,
+      "bookmarkTitle": "J.3. Att C - Project Specifications.pdf"
     },
     {
       "item": "J.4",
       "title": "Staff Report - Parks and Rec Committee discussion",
-      "page": 1269
+      "page": 1269,
+      "end": 1270,
+      "bookmarkTitle": "J.4. Staff Report - Parks and Rec Committee discussion.pdf"
     },
     {
       "item": "J.4",
       "title": "Attachment A - Parks Commission Chart - 9.6.23",
-      "page": 1271
+      "page": 1271,
+      "end": 1276,
+      "bookmarkTitle": "J.4. Attachment A - Parks Commission Chart - 9.6.23.pdf"
     },
     {
       "item": "J.4",
       "title": "Attachment B - Policies and Procedures",
-      "page": 1277
+      "page": 1277,
+      "end": 1278,
+      "bookmarkTitle": "J.4. Attachment B - Policies and Procedures.pdf"
     },
     {
       "item": "J.5",
       "title": "Facility Use Policy Second Discussion",
-      "page": 1279
+      "page": 1279,
+      "end": 1281,
+      "bookmarkTitle": "J.5. Facility Use Policy Second Discussion.pdf"
     },
     {
       "item": "J.5",
       "title": "Facility Use Policy - Beaumont Edit",
-      "page": 1282
+      "page": 1282,
+      "end": 1297,
+      "bookmarkTitle": "J.5. Facility Use Policy - Beaumont Edit.pdf"
     },
     {
       "item": "J.6",
       "title": "Staff Report - Approve the budgeted purchase of twelve police vehicles and approve the Updated cost to outfit the vehicles",
-      "page": 1298
+      "page": 1298,
+      "end": 1300,
+      "bookmarkTitle": "J.6. Staff Report - Approve the budgeted purchase of twelve police vehicles and approve the Updated cost to outfit the vehicles.pdf"
     },
     {
       "item": "J.6",
       "title": "Attachment A - Beaumont California quote on 10 units 10-5-2023",
-      "page": 1301
+      "page": 1301,
+      "end": 1301,
+      "bookmarkTitle": "J.6. Attachment A - Beaumont California quote on 10 units 10-5-2023.pdf"
     },
     {
       "item": "J.7",
       "title": "SBEMP Invoices - September 2023",
-      "page": 1302
+      "page": 1302,
+      "end": 1313,
+      "bookmarkTitle": "J.7. SBEMP Invoices - September 2023.pdf"
     },
     {
       "item": null,
       "title": "M. Bank Activity September 2023.pdf",
-      "page": 1314
+      "page": 1314,
+      "end": 1314,
+      "bookmarkTitle": "M. Bank Activity September 2023.pdf"
     },
     {
       "item": null,
       "title": "M. FY24 Treasurers Reports receipts, disbursements and balances Governmental Funds.pdf",
-      "page": 1315
+      "page": 1315,
+      "end": 1315,
+      "bookmarkTitle": "M. FY24 Treasurers Reports receipts, disbursements and balances Governmental Funds.pdf"
     },
     {
       "item": null,
       "title": "M. FY24 Treasurers Reports receipts, disbursements and balances Proprietary Funds.pdf",
-      "page": 1316
+      "page": 1316,
+      "end": 1316,
+      "bookmarkTitle": "M. FY24 Treasurers Reports receipts, disbursements and balances Proprietary Funds.pdf"
     },
     {
       "item": "N.1",
       "title": "Staff Report - Planning Commission Vacancy Oct 2023",
-      "page": 1317
+      "page": 1317,
+      "end": 1317,
+      "bookmarkTitle": "N.1. Staff Report - Planning Commission Vacancy Oct 2023.pdf"
     },
     {
       "item": "N.1",
       "title": "Attachment A - Notice of Planning Commission Vacancy - Oct 2023",
-      "page": 1318
+      "page": 1318,
+      "end": 1318,
+      "bookmarkTitle": "N.1. Attachment A - Notice of Planning Commission Vacancy - Oct 2023.pdf"
     },
     {
       "item": "N.2",
       "title": "Commission Committee Attendance",
-      "page": 1319
+      "page": 1319,
+      "end": 1319,
+      "bookmarkTitle": "N.2. Commission Committee Attendance.pdf"
     },
     {
       "item": "N.2",
       "title": "Attachment A - FAC Attendance",
-      "page": 1320
+      "page": 1320,
+      "end": 1320,
+      "bookmarkTitle": "N.2. Attachment A - FAC Attendance.pdf"
     },
     {
       "item": "N.2",
       "title": "Attachment B - EDC Attendance",
-      "page": 1321
+      "page": 1321,
+      "end": 1321,
+      "bookmarkTitle": "N.2. Attachment B - EDC Attendance.pdf"
     },
     {
       "item": "N.2",
       "title": "Attachment C - PC Attendance",
-      "page": 1322
+      "page": 1322,
+      "end": 1322,
+      "bookmarkTitle": "N.2. Attachment C - PC Attendance.pdf"
     },
     {
       "item": "P.1",
       "title": "Staff Report - SB946 Update ",
-      "page": 1323
+      "page": 1323,
+      "end": 1325,
+      "bookmarkTitle": "P.1. Staff Report - SB946 Update .pdf"
     },
     {
       "item": "P.1",
       "title": "Attachment A - Ch 5.66",
-      "page": 1326
+      "page": 1326,
+      "end": 1335,
+      "bookmarkTitle": "P.1. Attachment A - Ch 5.66.pdf"
     },
     {
       "item": "P.1",
       "title": "Attachment B - SB946",
-      "page": 1336
+      "page": 1336,
+      "end": 1342,
+      "bookmarkTitle": "P.1. Attachment B - SB946.pdf"
     },
     {
       "item": "P.1",
       "title": "Attachment C - SB972",
-      "page": 1343
+      "page": 1343,
+      "end": 1353,
+      "bookmarkTitle": "P.1. Attachment C - SB972.pdf"
     },
     {
       "item": "P.1",
       "title": "Attachment D - CALIFORNIA RETAIL FOOD CODE 2019",
-      "page": 1354
+      "page": 1354,
+      "end": 1492,
+      "bookmarkTitle": "P.1. Attachment D - CALIFORNIA RETAIL FOOD CODE 2019.pdf"
     }
   ],
   "items": [
@@ -461,11 +624,15 @@
       "documents": [
         {
           "title": "Warrants 09.21.2023",
-          "page": 9
+          "page": 9,
+          "end": 23,
+          "bookmarkTitle": "G.1. Warrants 09.21.2023.pdf"
         },
         {
           "title": "Warrants 09.28.2023",
-          "page": 24
+          "page": 24,
+          "end": 42,
+          "bookmarkTitle": "G.1. Warrants 09.28.2023.pdf"
         }
       ],
       "minutes": {
@@ -480,7 +647,9 @@
       "documents": [
         {
           "title": "CC Minutes 10.03.2023",
-          "page": 43
+          "page": 43,
+          "end": 50,
+          "bookmarkTitle": "G.2. CC Minutes 10.03.2023.pdf"
         }
       ],
       "minutes": {
@@ -495,11 +664,15 @@
       "documents": [
         {
           "title": "Staff Report - Parcel Map No. 38232",
-          "page": 51
+          "page": 51,
+          "end": 53,
+          "bookmarkTitle": "G.3. Staff Report - Parcel Map No. 38232.pdf"
         },
         {
           "title": "Attachment A - PW2023-0992 - FPM 38232 Beaumont Marketplace - For CC",
-          "page": 54
+          "page": 54,
+          "end": 59,
+          "bookmarkTitle": "G.3. Attachment A - PW2023-0992 - FPM 38232 Beaumont Marketplace - For CC.pdf"
         }
       ],
       "minutes": {
@@ -514,11 +687,15 @@
       "documents": [
         {
           "title": "Declaration of Surplus Property 10.17.23",
-          "page": 60
+          "page": 60,
+          "end": 60,
+          "bookmarkTitle": "G.4. Declaration of Surplus Property 10.17.23.pdf"
         },
         {
           "title": "Attachment A - Surplus Report",
-          "page": 61
+          "page": 61,
+          "end": 61,
+          "bookmarkTitle": "G.4. Attachment A - Surplus Report.pdf"
         }
       ],
       "minutes": {
@@ -533,11 +710,15 @@
       "documents": [
         {
           "title": "Staff Report - Approve Multi-Party Agreement for Removal, Appointment, and Acceptance of Bond Trustee",
-          "page": 62
+          "page": 62,
+          "end": 63,
+          "bookmarkTitle": "G.5. Staff Report - Approve Multi-Party Agreement for Removal, Appointment, and Acceptance of Bond Trustee.pdf"
         },
         {
           "title": "Attachment A - Multi-Party Agreement (Beaumont Trustee Replacement 2023), 4866-6921-8176_2",
-          "page": 64
+          "page": 64,
+          "end": 77,
+          "bookmarkTitle": "G.5. Attachment A - Multi-Party Agreement (Beaumont Trustee Replacement 2023), 4866-6921-8176_2.pdf"
         }
       ],
       "minutes": {
@@ -552,23 +733,33 @@
       "documents": [
         {
           "title": "Staff Report - 2023 Rotary Thanksgiving Fee Waiver Request",
-          "page": 78
+          "page": 78,
+          "end": 79,
+          "bookmarkTitle": "G.6. Staff Report - 2023 Rotary Thanksgiving Fee Waiver Request.pdf"
         },
         {
           "title": "Attachment A - Resolution(1)",
-          "page": 80
+          "page": 80,
+          "end": 81,
+          "bookmarkTitle": "G.6. Attachment A - Resolution(1).pdf"
         },
         {
           "title": "Attachment B - Facility Use Application Rotary",
-          "page": 82
+          "page": 82,
+          "end": 83,
+          "bookmarkTitle": "G.6. Attachment B - Facility Use Application Rotary.pdf"
         },
         {
           "title": "Attachment C - Rotary Thanksgiving Request",
-          "page": 84
+          "page": 84,
+          "end": 84,
+          "bookmarkTitle": "G.6. Attachment C - Rotary Thanksgiving Request.pdf"
         },
         {
           "title": "Attachment D - Rotary Levine",
-          "page": 85
+          "page": 85,
+          "end": 85,
+          "bookmarkTitle": "G.6. Attachment D - Rotary Levine.pdf"
         }
       ],
       "minutes": {
@@ -583,23 +774,33 @@
       "documents": [
         {
           "title": "Staff Report - Scout Troop 322 Fee Waiver Request",
-          "page": 86
+          "page": 86,
+          "end": 87,
+          "bookmarkTitle": "G.7. Staff Report - Scout Troop 322 Fee Waiver Request.pdf"
         },
         {
           "title": "Attachment A - Resolution",
-          "page": 88
+          "page": 88,
+          "end": 89,
+          "bookmarkTitle": "G.7. Attachment A - Resolution.pdf"
         },
         {
           "title": "Attachment B - Facility Use Application Scouts",
-          "page": 90
+          "page": 90,
+          "end": 93,
+          "bookmarkTitle": "G.7. Attachment B - Facility Use Application Scouts.pdf"
         },
         {
           "title": "Attachment C - Troop 322 Request Letter",
-          "page": 94
+          "page": 94,
+          "end": 94,
+          "bookmarkTitle": "G.7. Attachment C - Troop 322 Request Letter.pdf"
         },
         {
           "title": "Attachment D - Scouts Levine",
-          "page": 95
+          "page": 95,
+          "end": 95,
+          "bookmarkTitle": "G.7. Attachment D - Scouts Levine.pdf"
         }
       ],
       "minutes": {
@@ -614,11 +815,15 @@
       "documents": [
         {
           "title": "Quarterly Report of CM Purchases and Contract Awards",
-          "page": 96
+          "page": 96,
+          "end": 96,
+          "bookmarkTitle": "G.8. Quarterly Report of CM Purchases and Contract Awards.pdf"
         },
         {
           "title": "Attachment A - PO List",
-          "page": 97
+          "page": 97,
+          "end": 99,
+          "bookmarkTitle": "G.8. Attachment A - PO List.pdf"
         }
       ],
       "minutes": {
@@ -633,27 +838,40 @@
       "documents": [
         {
           "title": "Staff Report - Automobile For Hire - Fluffy Transportation",
-          "page": 100
+          "page": 100,
+          "end": 102,
+          "bookmarkTitle": "G.9. Staff Report - Automobile For Hire - Fluffy Transportation.pdf"
         },
         {
           "title": "Attachment A - Auto For Hire",
-          "page": 103
+          "page": 103,
+          "end": 107,
+          "bookmarkTitle": "G.9. Attachment A - Auto For Hire.pdf",
+          "boundaryNote": "The final page repeats the description and pricing page separately bookmarked as Attachment B."
         },
         {
           "title": "Attachment B - Description and Pricing",
-          "page": 108
+          "page": 108,
+          "end": 108,
+          "bookmarkTitle": "G.9. Attachment B - Description and Pricing.pdf"
         },
         {
           "title": "Attachment C - Insurance and Coverage",
-          "page": 109
+          "page": 109,
+          "end": 113,
+          "bookmarkTitle": "G.9. Attachment C - Insurance and Coverage.pdf"
         },
         {
           "title": "Attachment D - Vehicle Photos",
-          "page": 114
+          "page": 114,
+          "end": 116,
+          "bookmarkTitle": "G.9. Attachment D - Vehicle Photos.pdf"
         },
         {
           "title": "Attachment E - Fluffy Transportation Levine Act Statement",
-          "page": 117
+          "page": 117,
+          "end": 117,
+          "bookmarkTitle": "G.9. Attachment E - Fluffy Transportation Levine Act Statement.pdf"
         }
       ],
       "minutes": {
@@ -668,11 +886,15 @@
       "documents": [
         {
           "title": "Staff Report - Catalytic Converter Municipal Code",
-          "page": 118
+          "page": 118,
+          "end": 119,
+          "bookmarkTitle": "I.1. Staff Report - Catalytic Converter Municipal Code.pdf"
         },
         {
           "title": "Attachment A - Catalytic Converter Ordinance",
-          "page": 120
+          "page": 120,
+          "end": 123,
+          "bookmarkTitle": "I.1. Attachment A - Catalytic Converter Ordinance.pdf"
         }
       ],
       "minutes": {
@@ -687,31 +909,45 @@
       "documents": [
         {
           "title": "Staff Report - General Plan Land Use Designation Map clean up ",
-          "page": 124
+          "page": 124,
+          "end": 130,
+          "bookmarkTitle": "I.2. Staff Report - General Plan Land Use Designation Map clean up .pdf"
         },
         {
           "title": "Attachment A - Draft Ordinance",
-          "page": 131
+          "page": 131,
+          "end": 133,
+          "bookmarkTitle": "I.2. Attachment A - Draft Ordinance.pdf"
         },
         {
           "title": "Attachment B - Assessors Parcel Number, Specific Plan Land Use and Existing General Plan Maps",
-          "page": 134
+          "page": 134,
+          "end": 212,
+          "bookmarkTitle": "I.2. Attachment B - Assessors Parcel Number, Specific Plan Land Use and Existing General Plan Maps.pdf"
         },
         {
           "title": "Attachment C - Proposed General Plan Land Use Map",
-          "page": 213
+          "page": 213,
+          "end": 217,
+          "bookmarkTitle": "I.2. Attachment C - Proposed General Plan Land Use Map.pdf"
         },
         {
           "title": "Attachment D - Proposed General Plan Land Use Map Option 2",
-          "page": 218
+          "page": 218,
+          "end": 219,
+          "bookmarkTitle": "I.2. Attachment D - Proposed General Plan Land Use Map Option 2.pdf"
         },
         {
           "title": "Attachment E - Proof of Publication",
-          "page": 220
+          "page": 220,
+          "end": 220,
+          "bookmarkTitle": "I.2. Attachment E - Proof of Publication.pdf"
         },
         {
           "title": "Attachment F - Mr. Ron Roy email correspondence 10.09.23 thru 10.11.23",
-          "page": 221
+          "page": 221,
+          "end": 227,
+          "bookmarkTitle": "I.2. Attachment F - Mr. Ron Roy email correspondence 10.09.23 thru 10.11.23.pdf"
         }
       ],
       "minutes": {
@@ -726,35 +962,51 @@
       "documents": [
         {
           "title": "Staff Report - Amend Beaumont Municipal Code Chapter 17.07 Signs and Chapter 8.50 Outdoor Lighting",
-          "page": 228
+          "page": 228,
+          "end": 230,
+          "bookmarkTitle": "I.3. Staff Report - Amend Beaumont Municipal Code Chapter 17.07 Signs and Chapter 8.50 Outdoor Lighting.pdf"
         },
         {
           "title": "Attachment A - Sign Code Ordinance",
-          "page": 231
+          "page": 231,
+          "end": 232,
+          "bookmarkTitle": "I.3. Attachment A - Sign Code Ordinance.pdf"
         },
         {
           "title": "Attachment B - Outdoor Lighting Ordinance",
-          "page": 233
+          "page": 233,
+          "end": 234,
+          "bookmarkTitle": "I.3. Attachment B - Outdoor Lighting Ordinance.pdf"
         },
         {
           "title": "Attachment C - 2023.08.22 City Sign Ordinance REDLINE",
-          "page": 235
+          "page": 235,
+          "end": 277,
+          "bookmarkTitle": "I.3. Attachment C - 2023.08.22 City Sign Ordinance REDLINE.pdf"
         },
         {
           "title": "Attachment D - 2023.08.11 Ch. 8.50 Outdoor Lighting Redline",
-          "page": 278
+          "page": 278,
+          "end": 292,
+          "bookmarkTitle": "I.3. Attachment D - 2023.08.11 Ch. 8.50 Outdoor Lighting Redline.pdf"
         },
         {
           "title": "Attachment E - 2023.08.11 City Sign Code Clean",
-          "page": 293
+          "page": 293,
+          "end": 318,
+          "bookmarkTitle": "I.3. Attachment E - 2023.08.11 City Sign Code Clean.pdf"
         },
         {
           "title": "Attachment F - Non-Commercial Signs Map",
-          "page": 319
+          "page": 319,
+          "end": 319,
+          "bookmarkTitle": "I.3. Attachment F - Non-Commercial Signs Map.pdf"
         },
         {
           "title": "Attachment G - Sign Code Notice",
-          "page": 320
+          "page": 320,
+          "end": 320,
+          "bookmarkTitle": "I.3. Attachment G - Sign Code Notice.pdf"
         }
       ],
       "minutes": {
@@ -769,31 +1021,45 @@
       "documents": [
         {
           "title": "Staff Report - FY24-FY28 CIP Amendment No.2",
-          "page": 321
+          "page": 321,
+          "end": 328,
+          "bookmarkTitle": "I.4. Staff Report - FY24-FY28 CIP Amendment No.2.pdf"
         },
         {
           "title": "Att A Resolution CIP - Amendment 2",
-          "page": 329
+          "page": 329,
+          "end": 331,
+          "bookmarkTitle": "I.4. Att A Resolution CIP - Amendment 2.pdf"
         },
         {
           "title": "Att B - FY24 CIP Amend 2 Draft 10.12.2023.v2",
-          "page": 332
+          "page": 332,
+          "end": 335,
+          "bookmarkTitle": "I.4. Att B - FY24 CIP Amend 2 Draft 10.12.2023.v2.pdf"
         },
         {
           "title": "Att C - Prior Year CIP FY 16-23 Amend 2 Draft 10.5.23",
-          "page": 336
+          "page": 336,
+          "end": 337,
+          "bookmarkTitle": "I.4. Att C - Prior Year CIP FY 16-23 Amend 2 Draft 10.5.23.pdf"
         },
         {
           "title": "Attachment D - column_affidavit_CIP Amendment",
-          "page": 338
+          "page": 338,
+          "end": 339,
+          "bookmarkTitle": "I.4. Attachment D - column_affidavit_CIP Amendment.pdf"
         },
         {
           "title": "Att E Budget adjustment form - FY24 2nd CIP amendments",
-          "page": 340
+          "page": 340,
+          "end": 340,
+          "bookmarkTitle": "I.4. Att E Budget adjustment form - FY24 2nd CIP amendments.pdf"
         },
         {
           "title": "Att F - Downtown Sidewalk Project",
-          "page": 341
+          "page": 341,
+          "end": 341,
+          "bookmarkTitle": "I.4. Att F - Downtown Sidewalk Project.pdf"
         }
       ],
       "minutes": {
@@ -808,11 +1074,15 @@
       "documents": [
         {
           "title": "Staff Report - ARPA Funding Agreement",
-          "page": 342
+          "page": 342,
+          "end": 344,
+          "bookmarkTitle": "J.1. Staff Report - ARPA Funding Agreement.pdf"
         },
         {
           "title": "Attachment A - ARPA_CityofBeaumont_Final_10-6-23_AATF_w-Attach",
-          "page": 345
+          "page": 345,
+          "end": 658,
+          "bookmarkTitle": "J.1. Attachment A - ARPA_CityofBeaumont_Final_10-6-23_AATF_w-Attach.pdf"
         }
       ],
       "minutes": {
@@ -827,11 +1097,15 @@
       "documents": [
         {
           "title": "Staff Report - Second Street RCTC Funding Agreement",
-          "page": 659
+          "page": 659,
+          "end": 661,
+          "bookmarkTitle": "J.2. Staff Report - Second Street RCTC Funding Agreement.pdf"
         },
         {
           "title": "Attachment A - Beaumont Second St RCTC Measure A Regional Arterial 23-72-093-00",
-          "page": 662
+          "page": 662,
+          "end": 683,
+          "bookmarkTitle": "J.2. Attachment A - Beaumont Second St RCTC Measure A Regional Arterial 23-72-093-00.pdf"
         }
       ],
       "minutes": {
@@ -846,19 +1120,27 @@
       "documents": [
         {
           "title": "Staff Report - Award Public Works Contract to Weka Inc",
-          "page": 684
+          "page": 684,
+          "end": 686,
+          "bookmarkTitle": "J.3. Staff Report - Award Public Works Contract to Weka Inc.pdf"
         },
         {
           "title": "Attachment A - Mesa Lift Station WEKA PW Agreement",
-          "page": 687
+          "page": 687,
+          "end": 703,
+          "bookmarkTitle": "J.3. Attachment A - Mesa Lift Station WEKA PW Agreement.pdf"
         },
         {
           "title": "Att B - Project Plans",
-          "page": 704
+          "page": 704,
+          "end": 721,
+          "bookmarkTitle": "J.3. Att B - Project Plans.pdf"
         },
         {
           "title": "Att C - Project Specifications",
-          "page": 722
+          "page": 722,
+          "end": 1268,
+          "bookmarkTitle": "J.3. Att C - Project Specifications.pdf"
         }
       ],
       "minutes": {
@@ -873,15 +1155,21 @@
       "documents": [
         {
           "title": "Staff Report - Parks and Rec Committee discussion",
-          "page": 1269
+          "page": 1269,
+          "end": 1270,
+          "bookmarkTitle": "J.4. Staff Report - Parks and Rec Committee discussion.pdf"
         },
         {
           "title": "Attachment A - Parks Commission Chart - 9.6.23",
-          "page": 1271
+          "page": 1271,
+          "end": 1276,
+          "bookmarkTitle": "J.4. Attachment A - Parks Commission Chart - 9.6.23.pdf"
         },
         {
           "title": "Attachment B - Policies and Procedures",
-          "page": 1277
+          "page": 1277,
+          "end": 1278,
+          "bookmarkTitle": "J.4. Attachment B - Policies and Procedures.pdf"
         }
       ],
       "minutes": {
@@ -896,11 +1184,15 @@
       "documents": [
         {
           "title": "Facility Use Policy Second Discussion",
-          "page": 1279
+          "page": 1279,
+          "end": 1281,
+          "bookmarkTitle": "J.5. Facility Use Policy Second Discussion.pdf"
         },
         {
           "title": "Facility Use Policy - Beaumont Edit",
-          "page": 1282
+          "page": 1282,
+          "end": 1297,
+          "bookmarkTitle": "J.5. Facility Use Policy - Beaumont Edit.pdf"
         }
       ],
       "minutes": {
@@ -915,11 +1207,15 @@
       "documents": [
         {
           "title": "Staff Report - Approve the budgeted purchase of twelve police vehicles and approve the Updated cost to outfit the vehicles",
-          "page": 1298
+          "page": 1298,
+          "end": 1300,
+          "bookmarkTitle": "J.6. Staff Report - Approve the budgeted purchase of twelve police vehicles and approve the Updated cost to outfit the vehicles.pdf"
         },
         {
           "title": "Attachment A - Beaumont California quote on 10 units 10-5-2023",
-          "page": 1301
+          "page": 1301,
+          "end": 1301,
+          "bookmarkTitle": "J.6. Attachment A - Beaumont California quote on 10 units 10-5-2023.pdf"
         }
       ],
       "minutes": {
@@ -934,7 +1230,9 @@
       "documents": [
         {
           "title": "SBEMP Invoices - September 2023",
-          "page": 1302
+          "page": 1302,
+          "end": 1313,
+          "bookmarkTitle": "J.7. SBEMP Invoices - September 2023.pdf"
         }
       ],
       "minutes": {
@@ -949,11 +1247,15 @@
       "documents": [
         {
           "title": "Staff Report - Planning Commission Vacancy Oct 2023",
-          "page": 1317
+          "page": 1317,
+          "end": 1317,
+          "bookmarkTitle": "N.1. Staff Report - Planning Commission Vacancy Oct 2023.pdf"
         },
         {
           "title": "Attachment A - Notice of Planning Commission Vacancy - Oct 2023",
-          "page": 1318
+          "page": 1318,
+          "end": 1318,
+          "bookmarkTitle": "N.1. Attachment A - Notice of Planning Commission Vacancy - Oct 2023.pdf"
         }
       ],
       "minutes": {
@@ -968,19 +1270,27 @@
       "documents": [
         {
           "title": "Commission Committee Attendance",
-          "page": 1319
+          "page": 1319,
+          "end": 1319,
+          "bookmarkTitle": "N.2. Commission Committee Attendance.pdf"
         },
         {
           "title": "Attachment A - FAC Attendance",
-          "page": 1320
+          "page": 1320,
+          "end": 1320,
+          "bookmarkTitle": "N.2. Attachment A - FAC Attendance.pdf"
         },
         {
           "title": "Attachment B - EDC Attendance",
-          "page": 1321
+          "page": 1321,
+          "end": 1321,
+          "bookmarkTitle": "N.2. Attachment B - EDC Attendance.pdf"
         },
         {
           "title": "Attachment C - PC Attendance",
-          "page": 1322
+          "page": 1322,
+          "end": 1322,
+          "bookmarkTitle": "N.2. Attachment C - PC Attendance.pdf"
         }
       ],
       "minutes": {
@@ -995,23 +1305,33 @@
       "documents": [
         {
           "title": "Staff Report - SB946 Update ",
-          "page": 1323
+          "page": 1323,
+          "end": 1325,
+          "bookmarkTitle": "P.1. Staff Report - SB946 Update .pdf"
         },
         {
           "title": "Attachment A - Ch 5.66",
-          "page": 1326
+          "page": 1326,
+          "end": 1335,
+          "bookmarkTitle": "P.1. Attachment A - Ch 5.66.pdf"
         },
         {
           "title": "Attachment B - SB946",
-          "page": 1336
+          "page": 1336,
+          "end": 1342,
+          "bookmarkTitle": "P.1. Attachment B - SB946.pdf"
         },
         {
           "title": "Attachment C - SB972",
-          "page": 1343
+          "page": 1343,
+          "end": 1353,
+          "bookmarkTitle": "P.1. Attachment C - SB972.pdf"
         },
         {
           "title": "Attachment D - CALIFORNIA RETAIL FOOD CODE 2019",
-          "page": 1354
+          "page": 1354,
+          "end": 1492,
+          "bookmarkTitle": "P.1. Attachment D - CALIFORNIA RETAIL FOOD CODE 2019.pdf"
         }
       ],
       "minutes": {
@@ -1026,15 +1346,21 @@
       "documents": [
         {
           "title": "Bank Activity September 2023",
-          "page": 1314
+          "page": 1314,
+          "end": 1314,
+          "bookmarkTitle": "M. Bank Activity September 2023.pdf"
         },
         {
           "title": "FY24 Treasurers Reports receipts, disbursements and balances Governmental Funds",
-          "page": 1315
+          "page": 1315,
+          "end": 1315,
+          "bookmarkTitle": "M. FY24 Treasurers Reports receipts, disbursements and balances Governmental Funds.pdf"
         },
         {
           "title": "FY24 Treasurers Reports receipts, disbursements and balances Proprietary Funds",
-          "page": 1316
+          "page": 1316,
+          "end": 1316,
+          "bookmarkTitle": "M. FY24 Treasurers Reports receipts, disbursements and balances Proprietary Funds.pdf"
         }
       ],
       "minutes": null

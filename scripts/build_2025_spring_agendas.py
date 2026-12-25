@@ -70,8 +70,6 @@ def build_page(date, source_namespace='BI_SPRING'):
             if item['section']!=section:continue
             key=item['item'];title=item['title'];anchor=escape(item.get('id') or 'item-'+key.lower().replace('.','-'),quote=True)
             docs=[d for d in packet['documents'] if d['item']==key]
-            if not show_minutes_links:
-                docs=[d for d in docs if not re.search(r'\bminutes\b',d['title'],re.I)]
             body=''
             if item.get('description'):body+='<p><strong>Published agenda description:</strong> '+escape(item['description'])+'</p>'
             if item.get('recommendation'):body+='<p><strong>Published recommendation:</strong> '+escape(item['recommendation'])+'</p>'

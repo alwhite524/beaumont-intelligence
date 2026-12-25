@@ -20,7 +20,14 @@ test('the eight 2023 packets retain their complete bookmarked document inventory
     assert.equal(card.interactiveAgenda, `briefings/${day}-sources.html`, day);
     assert.equal(card.minutes, source.minutes, day);
     assert.equal(source.items.flatMap(x => x.documents).length, source.documents.length, day);
-    assert.match(agenda, /document ends and the City’s online attachment list have not been independently audited/i, day);
+    assert.match(agenda, /Packet ranges follow the supplied PDF bookmarks/i, day);
+    assert.match(agenda, /City’s online attachment list has not been independently audited/i, day);
+    assert.equal(source.documents[0].page, source.agendaPages + 1, day);
+    source.documents.forEach((doc, index) => {
+      const expectedEnd = index + 1 < source.documents.length ? source.documents[index + 1].page - 1 : source.packetPages;
+      assert.equal(doc.end, expectedEnd, `${day} page ${doc.page} end`);
+      assert.ok(doc.bookmarkTitle, `${day} original bookmark title`);
+    });
     for (const item of source.items) {
       const id = `item-${item.item.toLowerCase().replaceAll('.','-')}`;
       assert.ok(agenda.includes(`id="${id}"`), `${day} ${id} agenda`);
@@ -28,6 +35,7 @@ test('the eight 2023 packets retain their complete bookmarked document inventory
       for (const doc of item.documents) {
         const url = `${source.packet}#page=${doc.page}`;
         assert.ok(doc.page > source.agendaPages && doc.page <= source.packetPages, `${day} ${item.item} page ${doc.page}`);
+        assert.equal(doc.end, source.documents.find(d => d.page === doc.page).end, `${day} ${item.item} range`);
         assert.ok(agenda.includes(`data-document-url="${htmlEscape(url)}"`), `${day} ${item.item} agenda document`);
         assert.ok(briefing.includes(encodeURIComponent(url).replaceAll('%20','+')), `${day} ${item.item} briefing document`);
       }
@@ -51,11 +59,26 @@ test('the two 2024 packets appear on their meeting cards with both linked pages'
   for (const doc of docs) {
     const page = Number(new URL(doc.archiveUrl).hash.replace('#page=',''));
     assert.ok(page >= 7 && page <= 330, `${doc.item} ${doc.title}`);
+    assert.equal(page, doc.packet_page_start);
+    assert.ok(doc.packet_page_end >= page && doc.packet_page_end <= 330);
     assert.ok(briefing.includes(`page=${page}&amp;title=`), `${doc.item} page ${page}`);
   }
   const december = fs.readFileSync('docs/briefings/2024-12-09-sources.html','utf8');
   for (const page of [4,6,9,39,42]) {
     assert.ok(december.includes(`2024-12-09-council-special-meeting-agenda-packet.pdf#page=${page}`), `December page ${page}`);
+  }
+  const boundaries = JSON.parse(fs.readFileSync('data/council/2024-12-09-packet-boundaries.json','utf8'));
+  assert.deepEqual(boundaries.sections.map(x => [x.start,x.end]), [[1,3],[4,5],[6,8],[9,38],[39,41],[42,42]]);
+});
+
+test('identified source gaps and duplicate pages are disclosed on the affected items', () => {
+  for (const [day, phrase] of [
+    ['2023-09-19', 'page 2 of 2'],
+    ['2023-11-07', 'pages 1–3 of a four-page form'],
+    ['2023-10-17', 'repeats the description and pricing page'],
+  ]) {
+    assert.ok(fs.readFileSync(`docs/briefings/${day}-sources.html`, 'utf8').includes(phrase), `${day} note`);
+    assert.ok(fs.readFileSync(`docs/briefings/${day}.html`, 'utf8').includes(phrase), `${day} briefing note`);
   }
 });
 
