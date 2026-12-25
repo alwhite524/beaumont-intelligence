@@ -117,6 +117,9 @@ test('new recordings connect meeting cards and item-specific video links', () =>
   for (const [day, id, item, seconds] of [
     ['2023-08-01', 'ONx8CWoHvGU', 'j-1', 2267],
     ['2023-08-15', 'PxQ9jkMtNhU', 'j-1', 8165],
+    ['2023-11-07', 'sHi_wX1fiXc', 'j-2', 13513],
+    ['2023-11-07', 'sHi_wX1fiXc', 'j-3', 15519],
+    ['2023-11-07', 'sHi_wX1fiXc', 'j-7', 13370],
     ['2023-11-07', 'sHi_wX1fiXc', 'j-4', 16486],
     ['2023-09-19', '6Ffcj_mbxlM', 'j-2', 6928],
     ['2023-10-03', 'B8OgtBNnDOk', 'i-3', 3254],

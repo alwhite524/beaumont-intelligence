@@ -643,7 +643,8 @@
       "minutes": {
         "page": 3,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 4365
     },
     {
       "item": "G.1",
@@ -1214,7 +1215,7 @@
         "page": 7,
         "motion": "Council directed staff to work on minor rent stabilization amendments and consult the public commenter and surrounding cities."
       },
-      "timestampSeconds": 13290
+      "timestampSeconds": 13513
     },
     {
       "item": "J.3",
@@ -1243,7 +1244,8 @@
       "minutes": {
         "page": 8,
         "motion": "Motion by Council Member Voigt Second by Council Member Lara To adopt the Special Event Permit Application Fee Waiver Policy with direction to staff to bring back an annual report on staff hours spent on waivers. Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 15519
     },
     {
       "item": "J.4",
@@ -1338,7 +1340,8 @@
       "minutes": {
         "page": 7,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 13370
     },
     {
       "item": "J.8",
@@ -1379,7 +1382,8 @@
       "minutes": {
         "page": 7,
         "motion": "Motion by Council Member White Second by Mayor Martinez Approved by a unanimous vote"
-      }
+      },
+      "timestampSeconds": 13370
     },
     {
       "item": "J.9",
@@ -1396,7 +1400,8 @@
       "minutes": {
         "page": 9,
         "motion": ""
-      }
+      },
+      "timestampSeconds": 17552
     },
     {
       "item": "N.1",
