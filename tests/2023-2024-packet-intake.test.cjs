@@ -32,12 +32,24 @@ test('the eight 2023 packets retain their complete bookmarked document inventory
       const id = `item-${item.item.toLowerCase().replaceAll('.','-')}`;
       assert.ok(agenda.includes(`id="${id}"`), `${day} ${id} agenda`);
       assert.ok(briefing.includes(`id="${id}"`), `${day} ${id} briefing`);
+      const escapedId = id.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const itemHtml = briefing.match(new RegExp(`<(?:(?:article)|(?:div)) class="(?:card briefing-item|consent-item)" id="${escapedId}">([\\s\\S]*?)</(?:article|div)>`));
+      assert.ok(itemHtml, `${day} ${id} briefing item`);
+      const packetLinks = [...itemHtml[1].matchAll(/href="([^"]*documents\/viewer\.html[^"]*)"/g)];
+      assert.equal(packetLinks.length, item.documents.length ? 1 : 0, `${day} ${id} has one packet link`);
+      if (item.documents.length) {
+        const link = new URL(packetLinks[0][1].replaceAll('&amp;', '&'), 'https://example.test/briefings/');
+        const firstPage = Math.min(...item.documents.map(doc => doc.page));
+        assert.equal(link.searchParams.get('url'), `${source.packet}#page=${firstPage}`, `${day} ${id} packet starts at first item document`);
+        assert.equal(link.searchParams.get('returnUrl'), `../briefings/${day}.html#${id}`);
+      }
+      const videoLinks = [...itemHtml[1].matchAll(/class="briefing-video-link"/g)];
+      assert.equal(videoLinks.length, item.timestampSeconds == null ? 0 : 1, `${day} ${id} video timestamp`);
       for (const doc of item.documents) {
         const url = `${source.packet}#page=${doc.page}`;
         assert.ok(doc.page > source.agendaPages && doc.page <= source.packetPages, `${day} ${item.item} page ${doc.page}`);
         assert.equal(doc.end, source.documents.find(d => d.page === doc.page).end, `${day} ${item.item} range`);
         assert.ok(agenda.includes(`data-document-url="${htmlEscape(url)}"`), `${day} ${item.item} agenda document`);
-        assert.ok(briefing.includes(encodeURIComponent(url).replaceAll('%20','+')), `${day} ${item.item} briefing document`);
       }
     }
   }

@@ -42,7 +42,7 @@ def build(day):
     parts=[f'<section class="card briefing-summary" id="meeting-summary"><h2>Meeting summary</h2><p>{e(data["summary"])}</p><p class="source-note">{e(video_note)} Packet ranges follow the supplied PDF bookmarks; source limitations are identified with the affected documents. The City’s online attachment list has not been independently audited.</p><p><a href="{day}-sources.html">Interactive agenda →</a> · <a href="../council-intelligence.html#meeting-{day}">Back to meeting card →</a></p></section>']
     if day == '2023-12-05':
         special='https://documents.beaumontintelligence.com/official-documents/2023-12-05/special-meeting-minutes.pdf'
-        parts.append(f'<section class="briefing-section"><h2>Special meeting</h2><article class="card briefing-item" id="item-special-reorganization"><h3>Council reorganization</h3><p>The special meeting included the annual selection of the Mayor and Mayor Pro Tem. A separate special-meeting agenda packet has not been collected.</p><p class="briefing-source"><a href="{viewer(special,"Special meeting minutes",day,"special-reorganization")}">Special meeting minutes</a> · <a class="briefing-video-link" href="{e(data["video"])}&amp;t=2159s" target="_blank" rel="noopener">Watch at 0:35:59 ↗</a></p></article></section>')
+        parts.append(f'<section class="briefing-section"><h2>Special meeting</h2><article class="card briefing-item" id="item-special-reorganization"><h3>Council reorganization</h3><p>The special meeting included the annual selection of the Mayor and Mayor Pro Tem. A separate special-meeting agenda packet has not been collected.</p><p class="briefing-source"><a class="briefing-video-link" href="{e(data["video"])}&amp;t=2159s" target="_blank" rel="noopener">Watch at 0:35:59 ↗</a></p></article></section>')
     for sec in ORDER:
         selected=[i for i in items if section(i['sectionHeading'])==sec]
         if not selected:continue
@@ -53,18 +53,15 @@ def build(day):
             tag='div' if is_consent else 'article'; cls='consent-item' if is_consent else 'card briefing-item'
             parts.append(f'<{tag} class="{cls}" id="{aid}"><h3>{e(key)} · {e(item["title"])}</h3><p>{e(minutes_note(item))}</p><p class="briefing-source">')
             links=[]
-            for doc in docs:
-                title=doc['title'];url=packet+'#page='+str(doc['page'])
-                pages = str(doc['page']) if doc['page'] == doc['end'] else f'{doc["page"]}–{doc["end"]}'
-                page_label = 'page' if doc['page'] == doc['end'] else 'pages'
-                note = f' ({e(doc["boundaryNote"])})' if doc.get('boundaryNote') else ''
-                links.append(f'<a href="{viewer(url,title,day,key)}">{e(title)} · packet {page_label} {pages}</a>{note}')
-            minute_url=minutes+('#page='+str(minutes_record['page']) if minutes_record else '')
-            links.append(f'<a href="{viewer(minute_url,"Official meeting minutes",day,key)}">Official minutes{(" · page "+str(minutes_record["page"])) if minutes_record else ""}</a>')
+            if docs:
+                first=min(docs,key=lambda doc: doc['page'])
+                url=packet+'#page='+str(first['page'])
+                links.append(f'<a href="{viewer(url,"Agenda item packet",day,key)}">View agenda item packet · page {first["page"]}</a>')
+            notes=[doc['boundaryNote'] for doc in docs if doc.get('boundaryNote')]
             if item.get('timestampSeconds') is not None:
                 t=item['timestampSeconds'];stamp=f'{t//3600}:{t%3600//60:02}:{t%60:02}'
                 links.append(f'<a class="briefing-video-link" href="{e(data["video"])}&amp;t={t}s" target="_blank" rel="noopener">Watch at {stamp} ↗</a>')
-            parts.append(' · '.join(links)+f'</p></{tag}>')
+            parts.append(' · '.join(links)+('</p><p class="source-note">'+e(' '.join(notes))+'</p>' if notes else '</p>')+f'</{tag}>')
         parts.append('</div></details>' if is_consent else '</section>')
     template=template[:a]+''.join(parts)+template[b:]
     template=template.replace('</body>', '<script>const item=document.getElementById(location.hash.slice(1));const group=item?.closest(".consent-card");if(group){group.open=true;requestAnimationFrame(()=>item.scrollIntoView());}</script></body>', 1)
