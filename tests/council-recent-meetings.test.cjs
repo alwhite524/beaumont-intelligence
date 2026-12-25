@@ -48,9 +48,10 @@ for (const [date, html] of cards.map(card => [card[1], card[2]])) {
     assert.equal(url.searchParams.get('returnUrl'), `../council-intelligence.html#meeting-${date}`);
   }
   const verifiedUnavailable = date.startsWith('2026-') && date !== '2026-12-15';
+  const videoAndAgendaUnavailable = verifiedUnavailable || date.startsWith('2025-');
   if (!expected.length) assert.ok(html.includes(`Minutes ${verifiedUnavailable ? 'not available' : 'not collected'}`), date);
-  if (!record.video) assert.ok(html.includes(`Video ${verifiedUnavailable ? 'not available' : 'not collected'}`), date);
-  if (!record.packet && !record.agenda) assert.ok(html.includes(`Agenda packet ${verifiedUnavailable ? 'not available' : 'not collected'}`), date);
+  if (!record.video) assert.ok(html.includes(`Video ${videoAndAgendaUnavailable ? 'not available' : 'not collected'}`), date);
+  if (!record.packet && !record.agenda) assert.ok(html.includes(`Agenda packet ${videoAndAgendaUnavailable ? 'not available' : 'not collected'}`), date);
 }
 assert.equal(openedId, 'year-2026', 'Legacy meeting opens its containing year');
 assert.ok(linkedYear.open);
