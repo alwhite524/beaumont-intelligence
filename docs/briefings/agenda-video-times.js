@@ -53,6 +53,14 @@
         continue;
       }
       const existing = [...row.querySelectorAll('a[href*="&t="], a[href*="?t="]')];
+      for (const link of existing) {
+        const value = new URL(link.href).searchParams.get('t');
+        if (!/^\d+s?$/.test(value || '') || /\b\d+:\d{2}(?::\d{2})?\b/.test(link.textContent)) continue;
+        const offset = parseInt(value, 10);
+        const timestamp = [Math.floor(offset / 3600), Math.floor(offset / 60) % 60, offset % 60]
+          .map((part, index) => index ? String(part).padStart(2, '0') : part).join(':');
+        link.textContent += ` (${timestamp})`;
+      }
       const sharedConsent = meeting.consent.includes(item);
       // Collapse only links confirmed to point to the shared consent vote.
       const sharedLinks = sharedConsent ? existing.filter(link => {
