@@ -199,6 +199,46 @@
 
   const agendaDocumentUrl = item => item.archiveUrl || item.officialUrl;
 
+  // Older agendas keep their attachment lists in the item markup instead of a
+  // sources.js catalog. Read that same-origin page rather than guessing which
+  // packet pages belong together.
+  const agendaMarkupSources = async (url) => {
+    try {
+      const back = new URL(params.get("returnUrl"), window.location.href);
+      if (back.origin !== window.location.origin || !/\/briefings\/\d{4}-\d{2}-\d{2}(?:-workshop)?-sources\.html$/.test(back.pathname)) return [];
+      let page;
+      try {
+        if (window.parent !== window && window.parent.location.pathname === back.pathname) page = window.parent.document;
+      } catch { /* Fall back to the local agenda page. */ }
+      if (!page) {
+        const response = await fetch(back.pathname);
+        if (!response.ok) return [];
+        page = new DOMParser().parseFromString(await response.text(), "text/html");
+      }
+      const groups = [...page.querySelectorAll(".agenda-record")].map((row, index) => {
+        const item = row.id || `agenda-row-${index}`;
+        const docs = [...row.querySelectorAll("[data-document-url], [data-document], [data-url], a[href*='viewer.html']")].flatMap(element => {
+          let documentUrl = element.dataset.documentUrl || element.dataset.document || element.dataset.url;
+          let documentTitle = element.dataset.title || element.dataset.documentTitle;
+          if (!documentUrl && element.hasAttribute("href")) {
+            const link = new URL(element.getAttribute("href"), back.href);
+            documentUrl = link.searchParams.get("url");
+            documentTitle ||= link.searchParams.get("title");
+          }
+          if (!documentUrl) return [];
+          const container = element.closest(".packet-document, .agenda-document");
+          documentTitle ||= container?.querySelector("strong")?.textContent || element.textContent;
+          return [{ item, title: documentTitle.trim(), archiveUrl: new URL(documentUrl, back.href).href }];
+        });
+        return docs;
+      });
+      const matches = groups.filter(group => group.some(item => agendaDocumentUrl(item) === url));
+      const hashItem = decodeURIComponent(back.hash.slice(1));
+      const exact = matches.find(group => group[0]?.item === hashItem);
+      return exact || (matches.length === 1 ? matches[0] : []);
+    } catch { return []; }
+  };
+
   const agendaSources = (url) => {
     let parsed;
     try { parsed = new URL(url); } catch { return Promise.resolve([]); }
@@ -282,7 +322,12 @@
     pdfHeading.textContent = filename;
     pdfViewer.setAttribute("aria-label", filename);
     clearPdf();
-    agendaSources(url).then(items => {
+    agendaSources(url).then(async catalog => {
+      const markup = await agendaMarkupSources(url);
+      const items = markup.length ? markup.map(item => {
+        const known = catalog.find(entry => agendaDocumentUrl(entry) === agendaDocumentUrl(item));
+        return known ? { ...known, ...item } : item;
+      }) : catalog;
       if (activeStandaloneUrl !== url) return;
       const selected = items.find(item => agendaDocumentUrl(item) === url);
       const endPage = /^#page=\d+$/i.test(new URL(url).hash) ? selected?.packet_page_end : undefined;

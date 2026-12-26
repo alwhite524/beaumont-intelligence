@@ -16,7 +16,9 @@
     const button=event.target.closest('[data-minutes-page]')||event.target.closest('[data-document-url]');if(!button)return;
     title.textContent=button.dataset.title;
     const source=button.dataset.documentUrl||config.minutesUrl;
-    const query=new URLSearchParams({url:source,title:button.dataset.title,returnUrl:new URL(config.date+'-sources.html',location.href).href,returnLabel:'Back to interactive agenda'});
+    const back=new URL(config.date+'-sources.html',location.href);
+    const row=button.closest?.('.agenda-record'); if(row?.id) back.hash=row.id;
+    const query=new URLSearchParams({url:source,title:button.dataset.title,returnUrl:back.href,returnLabel:'Back to interactive agenda'});
     if(button.dataset.minutesPage)query.set('page',button.dataset.minutesPage);
     else query.set('agendaDate',config.date);
     const destination='../documents/viewer.html?'+query;

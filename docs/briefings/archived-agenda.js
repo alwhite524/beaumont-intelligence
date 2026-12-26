@@ -20,7 +20,10 @@
     const date = location.pathname.split('/').pop().match(/^(\d{4}-\d{2}-\d{2})-sources\.html$/)?.[1];
     if (date && !destination.searchParams.has('agendaDate')) destination.searchParams.set('agendaDate', date);
     if (!destination.searchParams.has('returnUrl')) {
-      destination.searchParams.set('returnUrl', location.href);
+      const back = new URL(location.href);
+      const row = link.closest('.agenda-record');
+      if (row?.id) back.hash = row.id;
+      destination.searchParams.set('returnUrl', back.href);
       destination.searchParams.set('returnLabel', 'Back to interactive agenda');
     }
     title.textContent = label;
