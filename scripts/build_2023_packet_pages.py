@@ -88,8 +88,6 @@ def build(day):
             if item['documents']:
                 body+='<div class="packet-documents">'
                 for doc in item['documents']:
-                    if re.search(r'\bminutes\b', doc['title'], re.IGNORECASE):
-                        continue
                     url=packet+'#page='+str(doc['page'])
                     pages = str(doc['page']) if data.get('boundaryStatus') == 'unverified' or doc['page'] == doc['end'] else f'{doc["page"]}–{doc["end"]}'
                     page_label = 'page' if data.get('boundaryStatus') == 'unverified' or doc['page'] == doc['end'] else 'pages'

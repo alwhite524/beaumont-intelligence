@@ -24,8 +24,7 @@ test('early 2023 packet cards and item links preserve bookmark starts and disclo
       assert.ok(agenda.includes(`class="agenda-number">${item.item}</span><strong class="agenda-title"`), `${day} ${id} separate number`);
       for (const doc of item.documents) {
         assert.ok(doc.page > inventory.agendaPages && doc.page <= inventory.packetPages, `${day} ${id} page`);
-        if (!/\bminutes\b/i.test(doc.title)) assert.ok(agenda.includes(`${inventory.packet}#page=${doc.page}`), `${day} ${id} document link`);
-        else assert.ok(!agenda.includes(`data-title="${doc.title}"`), `${day} ${id} minutes excluded from agenda`);
+        assert.ok(agenda.includes(`${inventory.packet}#page=${doc.page}`), `${day} ${id} document link`);
       }
     }
   }
