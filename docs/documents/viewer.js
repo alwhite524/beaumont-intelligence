@@ -280,7 +280,8 @@
         "www.beaumontca.gov",
       ]);
       const localDocument = parsedUrl.origin === window.location.origin && /\.(pdf|docx)$/i.test(parsedUrl.pathname);
-      if (!localDocument && (parsedUrl.protocol !== "https:" || !trustedHosts.has(parsedUrl.hostname))) {
+      const archivedCityPacket = parsedUrl.hostname === "mccmeetings.blob.core.usgovcloudapi.net" && parsedUrl.pathname.startsWith("/beaumntca-pubu/");
+      if (!localDocument && (parsedUrl.protocol !== "https:" || (!trustedHosts.has(parsedUrl.hostname) && !archivedCityPacket))) {
         throw new Error("Unsupported document host");
       }
       const pathName = decodeURIComponent(parsedUrl.pathname.split("/").pop() || "");

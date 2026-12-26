@@ -155,6 +155,15 @@ def meeting_records() -> list[dict[str, str | None]]:
             destination = 'transcripts/' + transcript.name
         record = meetings.setdefault(date, {'date': date, 'video': None, 'packet': None})
         record['transcript'] = destination
+    # Original City-hosted packets identified during the 2022 workshop review.
+    historical_reviews = ROOT / 'data/council/2022-minutes-backed-reviews.json'
+    if historical_reviews.exists():
+        for date, review in json.loads(historical_reviews.read_text(encoding='utf-8')).items():
+            record = meetings.setdefault(date, {'date': date, 'video': None, 'packet': None})
+            if review.get('packet'):
+                record['packet'] = review['packet']
+            if review.get('agenda'):
+                record['agenda'] = review['agenda']
     # Preserve separately identified workshops on dates with regular sessions.
     separate_workshops = ROOT / 'data/council/separate-workshops.json'
     if separate_workshops.exists():
