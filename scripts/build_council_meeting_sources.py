@@ -23,6 +23,9 @@ def meeting_records() -> list[dict[str, str | None]]:
         except ValueError:
             continue
         header = transcript.read_text(encoding="utf-8", errors="replace")[:1500]
+        # The supplied April 18 file identifies the April 19 recording.
+        if date == "2022-04-18" and "-37JAXNZwK8" in header:
+            continue
         # The video is titled December 5, but its opening and the official
         # workshop minutes identify the Traffic Relief Plan meeting as Dec. 7.
         if date == "2023-12-05" and "KsCZYXTeb_A" in header and "December 7th" in header:
@@ -142,6 +145,8 @@ def meeting_records() -> list[dict[str, str | None]]:
         record['briefing'] = 'briefings/' + briefing.name
     for transcript in sorted((DOCS / 'transcripts').glob('*-city-council*transcript.txt')):
         date = transcript.name[:10]
+        if date == "2022-04-18" and "-37JAXNZwK8" in transcript.read_text(encoding="utf-8")[:1500]:
+            continue
         destination = 'transcripts/reader.html?date=' + date
         if date == "2021-06-21" and "June 1, 2021" in transcript.read_text(encoding="utf-8")[:1500]:
             date = "2021-06-01"

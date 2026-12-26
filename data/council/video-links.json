@@ -409,6 +409,108 @@
       "title": "City Council - March 21, 2023",
       "scope": "part1",
       "verificationStatus": "user-supplied"
+    },
+    {
+      "date": "2022-01-04",
+      "url": "https://www.youtube.com/watch?v=4Ni_y9CBMl8",
+      "title": "City Council Meeting January 4, 2022",
+      "verificationStatus": "user-supplied"
+    },
+    {
+      "date": "2022-04-08",
+      "url": "https://www.youtube.com/watch?v=cGKpFeKp3Z0",
+      "title": "Special City Council Closed Session",
+      "verificationStatus": "user-supplied",
+      "scope": "closed-session"
+    },
+    {
+      "date": "2022-04-11",
+      "url": "https://www.youtube.com/watch?v=zfDpcqB4dbM",
+      "title": "Special Council Closed Session",
+      "verificationStatus": "user-supplied",
+      "scope": "closed-session"
+    },
+    {
+      "date": "2022-04-19",
+      "url": "https://www.youtube.com/watch?v=-37JAXNZwK8",
+      "title": "City Council Meeting - April 19, 2022",
+      "verificationStatus": "user-supplied"
+    },
+    {
+      "date": "2022-04-27",
+      "url": "https://www.youtube.com/watch?v=9cCcOCuk7Ok",
+      "title": "City Council Budget Workshop",
+      "verificationStatus": "user-supplied",
+      "scope": "workshop"
+    },
+    {
+      "date": "2022-05-03",
+      "url": "https://www.youtube.com/watch?v=sIr5clLvJDw",
+      "title": "City Council Closed & Regular Session - May 3, 2022",
+      "verificationStatus": "user-supplied"
+    },
+    {
+      "date": "2022-05-19",
+      "url": "https://www.youtube.com/watch?v=L0L8iRyzOx4",
+      "title": "City Council Budget Workshop Meeting",
+      "verificationStatus": "user-supplied",
+      "scope": "workshop"
+    },
+    {
+      "date": "2022-06-07",
+      "url": "https://www.youtube.com/watch?v=ET2UE10xLT4",
+      "title": "City Council Meeting June 7, 2022",
+      "verificationStatus": "user-supplied"
+    },
+    {
+      "date": "2022-06-21",
+      "url": "https://www.youtube.com/watch?v=f9QHt-uULVo",
+      "title": "City Council Meeting - June 21, 2022",
+      "verificationStatus": "user-supplied"
+    },
+    {
+      "date": "2022-08-25",
+      "url": "https://www.youtube.com/watch?v=rhAexmOIe9w",
+      "title": "Special City Council Meeting - August 25, 2022",
+      "verificationStatus": "user-supplied",
+      "scope": "special"
+    },
+    {
+      "date": "2022-09-06",
+      "url": "https://www.youtube.com/watch?v=kpAVXSVizCI",
+      "title": "City Council Meeting - September 6, 2022",
+      "verificationStatus": "user-supplied"
+    },
+    {
+      "date": "2022-10-18",
+      "url": "https://www.youtube.com/watch?v=0Ui4jEaSSqg",
+      "title": "City Council Meeting - October 18, 2022",
+      "verificationStatus": "user-supplied"
+    },
+    {
+      "date": "2022-10-25",
+      "url": "https://www.youtube.com/watch?v=OdZejhXxQbk",
+      "title": "City Council Workshop",
+      "verificationStatus": "user-supplied",
+      "scope": "workshop"
+    },
+    {
+      "date": "2022-11-15",
+      "url": "https://www.youtube.com/watch?v=Qxw_Zb74cwc",
+      "title": "City Council Meeting - November 15, 2022",
+      "verificationStatus": "user-supplied"
+    },
+    {
+      "date": "2022-12-06",
+      "url": "https://www.youtube.com/watch?v=fg0KFL2Nu0E",
+      "title": "City Council Special & Regular Meeting - December 6, 2022",
+      "verificationStatus": "user-supplied"
+    },
+    {
+      "date": "2022-12-20",
+      "url": "https://www.youtube.com/watch?v=iqRhK5m5rps",
+      "title": "City Council Meeting - December 20, 2022",
+      "verificationStatus": "user-supplied"
     }
   ]
 }

@@ -32,6 +32,7 @@
       document.querySelector('#agenda-link').textContent = 'Back to interactive agenda';
     }
     note.textContent = text.split(/\n(?=\(\d+:)/)[0];
+    if (date === '2022-01-04') note.prepend('Automatic-caption transcript; verify names, numbers and decisions against the recording and official records.\n\n');
     if (/\[Transcript truncated\]/i.test(text)) {
       note.append('\n\nThis transcript is incomplete: captions end before the recording finishes. Use the full video for the remaining meeting.');
     }
