@@ -2,7 +2,7 @@
   "date": "2023-04-04",
   "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-04-04/2023-04-04-city-council-agenda-packet.pdf",
   "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-04-04/council-minutes.pdf",
-  "video": null,
+  "video": "https://www.youtube.com/watch?v=OC3X1C86kGg",
   "packetPages": 706,
   "agendaPages": 8,
   "boundaryStatus": "unverified",
@@ -416,28 +416,36 @@
       "title": "Conference with Legal Counsel re Potential Initiation of Litigation Pursuant to Government Code 54956.9(d)(4) One Potential Case.",
       "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 4942,
+      "timestampLabel": "Watch public report at"
     },
     {
       "item": "B.2",
       "title": "Conference with Real Property Negotiator Pursuant to Government Code Section 54956.8. Property Description: Address: 252 W. Fourth Street. Agency Negotiator: City Manager Elizabeth Gibbs or her designee. Negotiating Parties: City of Beaumont as potential lessee and Fourth Street Industrial Park as",
       "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 4942,
+      "timestampLabel": "Watch public report at"
     },
     {
       "item": "B.3",
       "title": "Public Employee Performance Evaluation Pursuant to Government Code Section 54957 Title: City Manager",
       "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 4974,
+      "timestampLabel": "Watch public report at"
     },
     {
       "item": "B.4",
       "title": "Conference with Labor Negotiators Pursuant to Government Code Section 54957.6 Agency designated representatives: Councilmember Jessica Voigt and Mayor Pro Tem David Fenn. Unrepresented Employee: City Manager.",
       "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 4974,
+      "timestampLabel": "Watch public report at"
     },
     {
       "item": "E.1",
@@ -452,7 +460,8 @@
           "bookmarkTitle": "E.1. DMV Donate Life California Month.pdf"
         }
       ],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 5043
     },
     {
       "item": "G.1",
@@ -477,7 +486,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: March 20, 2023 March 24, 2023"
+      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: March 20, 2023 March 24, 2023",
+      "timestampSeconds": 5688,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "G.2",
@@ -493,7 +504,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Approve Minutes dated March 21, 2023."
+      "agendaDescription": "Agenda recommendation: Approve Minutes dated March 21, 2023.",
+      "timestampSeconds": 5688,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "G.3",
@@ -523,7 +536,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: The Wastewater Department seeks to replace a Wastewater Plant Operator II position with a Wastewater Plant Operator III position."
+      "agendaDescription": "Agenda description: The Wastewater Department seeks to replace a Wastewater Plant Operator II position with a Wastewater Plant Operator III position.",
+      "timestampSeconds": 5688,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "G.4",
@@ -553,7 +568,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Recommended changes to Beaumont Municipal Code Chapter 13.08.110 Maintenance of Sewer Laterals and Chapter 13.09 Fats, Oils and Grease (F.O.G.) Management in Food Service Establishments to implement the F.O.G. program and Sewer System Management Plan (SSMP)."
+      "agendaDescription": "Agenda description: Recommended changes to Beaumont Municipal Code Chapter 13.08.110 Maintenance of Sewer Laterals and Chapter 13.09 Fats, Oils and Grease (F.O.G.) Management in Food Service Establishments to implement the F.O.G. program and Sewer System Management Plan (SSMP).",
+      "timestampSeconds": 5688,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "G.5",
@@ -591,7 +608,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Maintenance Bond Exoneration for street improvements associated with Tract Map No. 37298-1 and sewer improvements associated with Parcel Map No. 36426."
+      "agendaDescription": "Agenda description: Maintenance Bond Exoneration for street improvements associated with Tract Map No. 37298-1 and sewer improvements associated with Parcel Map No. 36426.",
+      "timestampSeconds": 5688,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "G.6",
@@ -607,7 +626,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Set the time, date and place for a special workshop to discuss the wastewater sewer rate study."
+      "agendaDescription": "Agenda description: Set the time, date and place for a special workshop to discuss the wastewater sewer rate study.",
+      "timestampSeconds": 5688,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "G.7",
@@ -637,7 +658,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Resolution to authorize the City to enter into the participation and allocation agreements for the National Opioid Settlements."
+      "agendaDescription": "Agenda description: Resolution to authorize the City to enter into the participation and allocation agreements for the National Opioid Settlements.",
+      "timestampSeconds": 5688,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "I.1",
@@ -675,7 +698,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Adoption of an ordinance amending Beaumont Code Chapter 3.01."
+      "agendaDescription": "Agenda description: Adoption of an ordinance amending Beaumont Code Chapter 3.01.",
+      "timestampSeconds": 5767
     },
     {
       "item": "J.1",
@@ -719,7 +743,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Adopt by resolution the City of Beaumont’s intent to establish City of Beaumont Community Facilities District No. 2023-1 (Fairway Canyon) and improvements therein, and to declare intention to incur bond indebtedness within each improvement area."
+      "agendaDescription": "Agenda description: Adopt by resolution the City of Beaumont’s intent to establish City of Beaumont Community Facilities District No. 2023-1 (Fairway Canyon) and improvements therein, and to declare intention to incur bond indebtedness within each improvement area.",
+      "timestampSeconds": 7113
     },
     {
       "item": "J.2",
@@ -756,7 +781,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Review information for discussion and select a Fuel Source Technology to proceed with the Zero-Emission Bus Rollout and Implementation Plans."
+      "agendaDescription": "Agenda description: Review information for discussion and select a Fuel Source Technology to proceed with the Zero-Emission Bus Rollout and Implementation Plans.",
+      "timestampSeconds": 8267
     },
     {
       "item": "J.3",
@@ -779,7 +805,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Consider applicants for the vacant Business Community Member position on the Economic Development Committee."
+      "agendaDescription": "Agenda description: Consider applicants for the vacant Business Community Member position on the Economic Development Committee.",
+      "timestampSeconds": 9563
     },
     {
       "item": "J.4",
@@ -805,7 +832,8 @@
         "page": 6,
         "motion": "Council unanimously received and filed the Stewart Park project presentation and gave direction to staff."
       },
-      "agendaDescription": "Agenda description: Provide an update on the status of the Stewart Park Improvement Project. Strategic Plan Level 3, Target 5, Goal 6"
+      "agendaDescription": "Agenda description: Provide an update on the status of the Stewart Park Improvement Project. Strategic Plan Level 3, Target 5, Goal 6",
+      "timestampSeconds": 9895
     },
     {
       "item": "J.5",
@@ -845,7 +873,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Approve purchase orders and execute Professional Services Agreements with Stache Inc. dba The M&M Group and Pyro Spectaculars, Inc."
+      "agendaDescription": "Agenda description: Approve purchase orders and execute Professional Services Agreements with Stache Inc. dba The M&M Group and Pyro Spectaculars, Inc.",
+      "timestampSeconds": 11298
     },
     {
       "item": "J.6",
@@ -876,7 +905,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Approve a purchase order and professional services agreement for one summer concert to take place on Wednesday, June 28, 2023."
+      "agendaDescription": "Agenda description: Approve a purchase order and professional services agreement for one summer concert to take place on Wednesday, June 28, 2023.",
+      "timestampSeconds": 11422
     },
     {
       "item": "J.7",
@@ -907,7 +937,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Approve a purchase order and professional services agreement for a summer concert series to include two concerts taking place on Wednesday, July 12 and Wednesday, July 19, 2023."
+      "agendaDescription": "Agenda description: Approve a purchase order and professional services agreement for a summer concert series to include two concerts taking place on Wednesday, July 12 and Wednesday, July 19, 2023.",
+      "timestampSeconds": 11253
     },
     {
       "item": "J.8",
@@ -930,7 +961,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: The surplus and donation of current frisbee golf equipment at Nicklaus Park."
+      "agendaDescription": "Agenda description: The surplus and donation of current frisbee golf equipment at Nicklaus Park.",
+      "timestampSeconds": 11619
     },
     {
       "item": "J.9",
@@ -953,7 +985,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Review of Code Section 17.07 – Signs for compliance with recent case law."
+      "agendaDescription": "Agenda description: Review of Code Section 17.07 – Signs for compliance with recent case law.",
+      "timestampSeconds": 11619
     },
     {
       "item": "J.10",
@@ -996,35 +1029,40 @@
           "bookmarkTitle": "J.10. Attachment D - CA City Finance Analysis.pdf"
         }
       ],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 17703
     },
     {
       "item": "K.1",
       "title": "AB 742 Bill Text - AB",
       "sectionHeading": "LEGISLATIVE UPDATES AND DISCUSSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 18129
     },
     {
       "item": "K.2",
       "title": "AB 1708 Bill Text - AB",
       "sectionHeading": "LEGISLATIVE UPDATES AND DISCUSSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 18225
     },
     {
       "item": "K.3",
       "title": "AB 796 Bill Text - AB",
       "sectionHeading": "LEGISLATIVE UPDATES AND DISCUSSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 18324
     },
     {
       "item": "K.4",
       "title": "AB 804 Bill Text- AB",
       "sectionHeading": "LEGISLATIVE UPDATES AND DISCUSSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 18367
     },
     {
       "item": "M.1",
@@ -1040,7 +1078,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Discuss adding the City Treasurer to the Washington, D.C. delegation team."
+      "agendaDescription": "Agenda description: Discuss adding the City Treasurer to the Washington, D.C. delegation team.",
+      "timestampSeconds": 18708
     },
     {
       "item": "P.1",
@@ -1055,15 +1094,18 @@
           "bookmarkTitle": "P.1. Parks Update.pdf"
         }
       ],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 19677
     },
     {
       "item": "P.2",
       "title": "Clean Up Event Recap",
       "sectionHeading": "CITY MANAGER REPORT",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 19597
     }
   ],
-  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes."
+  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes.",
+  "transcriptAvailable": true
 }

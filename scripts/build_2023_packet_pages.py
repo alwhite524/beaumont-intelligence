@@ -41,6 +41,8 @@ def build(day):
     coverage_note = ('Packet document links open at the bookmarked starting page; document end boundaries have not been independently verified. The City’s online attachment list has not been independently audited.' if data.get('boundaryStatus') == 'unverified' else 'Packet ranges follow the supplied PDF bookmarks; source limitations are identified with the affected documents. The City’s online attachment list has not been independently audited.')
     transcript_available = data.get('transcriptAvailable', bool(data['video']))
     video_note = ('A meeting recording and transcript are available. Automated transcripts may contain errors; verify names, numbers, and votes against the recording.' if transcript_available else 'A meeting recording is available; a transcript has not been collected.' if data['video'] else 'No video or transcript has been collected for this meeting.')
+    if data.get('transcriptNote'):
+        video_note += ' ' + data['transcriptNote']
     if day == '2023-11-07':
         video_note += ' The transcript is incomplete and ends at 4:56:03; use the video for the remainder.'
     parts=[f'<section class="card briefing-summary" id="meeting-summary"><h2>Meeting summary</h2><p>{e(data["summary"])}</p><p class="source-note">{e(video_note)} {e(coverage_note)}</p><p><a href="{day}-sources.html">Interactive agenda →</a> · <a href="../council-intelligence.html#meeting-{day}">Back to meeting card →</a></p></section>']

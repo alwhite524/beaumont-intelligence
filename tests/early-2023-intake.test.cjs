@@ -82,3 +82,108 @@ test('May 16 transcript and item timestamps point to the regular recording', () 
     assert.match(page, /Watch public report at/);
   }
 });
+
+test('May 2 agenda entries link to their recorded discussion or consent vote', () => {
+  const day = '2023-05-02';
+  const source = JSON.parse(fs.readFileSync(`data/council/${day}-packet-inventory.json`, 'utf8'));
+  for (const suffix of ['', '-sources']) {
+    const html = fs.readFileSync(`docs/briefings/${day}${suffix}.html`, 'utf8');
+    for (const item of source.items) {
+      const id = `item-${item.item.toLowerCase().replaceAll('.', '-')}`;
+      const section = html.slice(html.indexOf(`id="${id}"`));
+      const untilNext = section.slice(id.length + 5).search(/id="item-[a-z0-9-]+"/);
+      const entry = untilNext < 0 ? section : section.slice(0, untilNext + id.length + 5);
+      assert.ok(entry.includes(`I22ZvW6YwsQ&amp;t=${item.timestampSeconds}s`), `${suffix} ${item.item}`);
+    }
+    assert.match(html, /Watch consent vote at/);
+  }
+  assert.equal(source.items.find(item => item.item === 'D.8').timestampSeconds, 745);
+  assert.equal(source.items.find(item => item.item === 'F.1').timestampSeconds, 815);
+  assert.equal(source.items.find(item => item.item === 'G.1').timestampSeconds, 1701);
+  assert.equal(source.items.find(item => item.item === 'H.1').timestampSeconds, 8233);
+});
+
+test('April 18 regular meeting uses the matching video and transcript for its agenda items', () => {
+  const day = '2023-04-18';
+  const source = JSON.parse(fs.readFileSync(`data/council/${day}-packet-inventory.json`, 'utf8'));
+  const card = ctx.window.BI_COUNCIL_MEETING_SOURCES.find(row => row.date === day);
+  assert.equal(card.video, 'https://www.youtube.com/watch?v=IbAGXHLKf4A');
+  assert.equal(card.transcript, 'transcripts/reader.html?date=2023-04-18');
+  assert.ok(card.documents.some(doc => /workshop minutes/i.test(doc.title)));
+  assert.match(fs.readFileSync('docs/transcripts/2023-04-18-city-council-transcript.txt', 'utf8'), /IbAGXHLKf4A/);
+  for (const suffix of ['', '-sources']) {
+    const html = fs.readFileSync(`docs/briefings/${day}${suffix}.html`, 'utf8');
+    for (const item of source.items) {
+      const id = `item-${item.item.toLowerCase().replaceAll('.', '-')}`;
+      const section = html.slice(html.indexOf(`id="${id}"`));
+      const next = section.slice(id.length + 5).search(/id="item-[a-z0-9-]+"/);
+      const entry = next < 0 ? section : section.slice(0, next + id.length + 5);
+      assert.ok(entry.includes(`IbAGXHLKf4A&amp;t=${item.timestampSeconds}s`), `${suffix} ${item.item}`);
+    }
+    assert.match(html, /Watch consent vote at/);
+  }
+});
+
+test('April 4 links the supplied recording to the correct agenda items', () => {
+  const day = '2023-04-04';
+  const source = JSON.parse(fs.readFileSync(`data/council/${day}-packet-inventory.json`, 'utf8'));
+  const card = ctx.window.BI_COUNCIL_MEETING_SOURCES.find(row => row.date === day);
+  assert.equal(card.video, 'https://www.youtube.com/watch?v=OC3X1C86kGg');
+  assert.equal(card.transcript, 'transcripts/reader.html?date=2023-04-04');
+  assert.match(fs.readFileSync('docs/transcripts/2023-04-04-city-council-transcript.txt', 'utf8'), /OC3X1C86kGg/);
+  for (const suffix of ['', '-sources']) {
+    const html = fs.readFileSync(`docs/briefings/${day}${suffix}.html`, 'utf8');
+    for (const item of source.items) {
+      const id = `item-${item.item.toLowerCase().replaceAll('.', '-')}`;
+      const section = html.slice(html.indexOf(`id="${id}"`));
+      const next = section.slice(id.length + 5).search(/id="item-[a-z0-9-]+"/);
+      const entry = next < 0 ? section : section.slice(0, next + id.length + 5);
+      assert.ok(entry.includes(`OC3X1C86kGg&amp;t=${item.timestampSeconds}s`), `${suffix} ${item.item}`);
+    }
+    assert.match(html, /Watch public report at/);
+    assert.match(html, /Watch consent vote at/);
+  }
+});
+
+test('March 7 uses the supplied recording for item timestamps and public closed-session report', () => {
+  const day='2023-03-07';
+  const source=JSON.parse(fs.readFileSync(`data/council/${day}-packet-inventory.json`,'utf8'));
+  const card=ctx.window.BI_COUNCIL_MEETING_SOURCES.find(row=>row.date===day);
+  assert.equal(card.video,'https://www.youtube.com/watch?v=0x9M1m2wjQU');
+  assert.equal(card.transcript,'transcripts/reader.html?date=2023-03-07');
+  assert.match(fs.readFileSync('docs/transcripts/2023-03-07-city-council-transcript.txt','utf8'),/0x9M1m2wjQU/);
+  for(const suffix of ['','-sources']) {
+    const html=fs.readFileSync(`docs/briefings/${day}${suffix}.html`,'utf8');
+    for(const item of source.items) {
+      const id=`item-${item.item.toLowerCase().replaceAll('.','-')}`;
+      const section=html.slice(html.indexOf(`id="${id}"`));
+      const next=section.slice(id.length+5).search(/id="item-[a-z0-9-]+"/);
+      const entry=next<0?section:section.slice(0,next+id.length+5);
+      assert.ok(entry.includes(`0x9M1m2wjQU&amp;t=${item.timestampSeconds}s`),`${suffix} ${item.item}`);
+    }
+    assert.match(html,/Watch public report at/);
+    assert.match(html,/Watch consent vote at/);
+  }
+});
+
+test('February 21 links supported agenda discussions and identifies the transcript gap', () => {
+  const day='2023-02-21';
+  const source=JSON.parse(fs.readFileSync(`data/council/${day}-packet-inventory.json`,'utf8'));
+  const card=ctx.window.BI_COUNCIL_MEETING_SOURCES.find(row=>row.date===day);
+  assert.equal(card.video,'https://www.youtube.com/watch?v=ieVexc68kas');
+  assert.equal(card.transcript,'transcripts/reader.html?date=2023-02-21');
+  const transcript=fs.readFileSync('docs/transcripts/2023-02-21-city-council-transcript.txt','utf8');
+  assert.match(transcript,/Automatic transcription could not reliably recognize this segment/);
+  for(const suffix of ['','-sources']) {
+    const html=fs.readFileSync(`docs/briefings/${day}${suffix}.html`,'utf8');
+    assert.match(html,/One brief transcript segment could not be reliably recognized/);
+    for(const item of source.items.filter(x=>x.timestampSeconds!=null)) {
+      const id=`item-${item.item.toLowerCase().replaceAll('.','-')}`;
+      const section=html.slice(html.indexOf(`id="${id}"`));
+      const next=section.slice(id.length+5).search(/id="item-[a-z0-9-]+"/);
+      const entry=next<0?section:section.slice(0,next+id.length+5);
+      assert.ok(entry.includes(`ieVexc68kas&amp;t=${item.timestampSeconds}s`),`${suffix} ${item.item}`);
+    }
+  }
+  for(const id of ['L.1','L.2','L.4']) assert.equal(source.items.find(x=>x.item===id).timestampSeconds,undefined,id);
+});

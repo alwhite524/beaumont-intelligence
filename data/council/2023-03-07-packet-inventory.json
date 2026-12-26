@@ -2,7 +2,7 @@
   "date": "2023-03-07",
   "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-03-07/2023-03-07-city-council-agenda-packet.pdf",
   "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-03-07/council-minutes.pdf",
-  "video": null,
+  "video": "https://www.youtube.com/watch?v=0x9M1m2wjQU",
   "packetPages": 1234,
   "agendaPages": 6,
   "boundaryStatus": "unverified",
@@ -292,42 +292,54 @@
       "title": "Conference with Real Property Negotiators Pursuant to Government Code Section 54956.8 Property: 826 Euclid Avenue (APN 415-333-007) , 802 Euclid Avenue (APN 415-333-009) and vacant land described as APN Numbers 415- 333 008, 010, 011 and 012) Agency negotiator: Elizabeth Gibbs",
       "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 5560,
+      "timestampLabel": "Watch public report at"
     },
     {
       "item": "B.2",
       "title": "Conference with Legal Counsel Regarding Existing Litigation Pursuant to Government Code Section 54956.9(d)(1): Megan Reeves v. City of Beaumont et. al. US Dist. C.D. Cal. Case No. 5:22-cv-01910-SB-MRW (cons. w/ 5:22-cv-02021-SB-MRW)",
       "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 5560,
+      "timestampLabel": "Watch public report at"
     },
     {
       "item": "B.3",
       "title": "Conference with Legal Counsel Regarding Existing Litigation Pursuant to",
       "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 5605,
+      "timestampLabel": "Watch public report at"
     },
     {
       "item": "B.4",
       "title": "Conference with Legal Counsel Regarding Existing Litigation Pursuant to Government Code Section 54956.9(d)(1): Omar Ochoa v. City of Beaumont et. al. Riv. Sup. Ct. Case No. CVSW2300674",
       "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 5605,
+      "timestampLabel": "Watch public report at"
     },
     {
       "item": "B.5",
       "title": "Conference with Legal Counsel Regarding Existing Litigation Pursuant to Government Code Section 54956.9(d)(1): Juan Gabriel Cazares et. al. v. City of Beaumont, Riv. Sup. Ct. Case No. CVRI2300446",
       "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 5637,
+      "timestampLabel": "Watch public report at"
     },
     {
       "item": "B.6",
       "title": "Public Employee Performance Evaluation Pursuant to Government Code Section 54957Title: City Manager",
       "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 5672,
+      "timestampLabel": "Watch public report at"
     },
     {
       "item": "E.1",
@@ -342,7 +354,8 @@
           "bookmarkTitle": "E.1. 2023 Beaumont City Council Disclosure Training.pdf"
         }
       ],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 5742
     },
     {
       "item": "G.1",
@@ -367,7 +380,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: February 16, 2023 February 23, 2023"
+      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: February 16, 2023 February 23, 2023",
+      "timestampSeconds": 6779,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "G.2",
@@ -383,7 +398,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Approve Minutes dated February 21, 2023."
+      "agendaDescription": "Agenda recommendation: Approve Minutes dated February 21, 2023.",
+      "timestampSeconds": 6779,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "G.3",
@@ -415,7 +432,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Approve Storm Water Management WQMP/BMP Facilities Covenant and Agreement for Highland Springs Remodel and G&G Pallets."
+      "agendaDescription": "Agenda description: Approve Storm Water Management WQMP/BMP Facilities Covenant and Agreement for Highland Springs Remodel and G&G Pallets.",
+      "timestampSeconds": 6779,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "G.4",
@@ -453,7 +472,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Amendment to extend the term of the contract for one (1) year and increased labor costs."
+      "agendaDescription": "Agenda description: Amendment to extend the term of the contract for one (1) year and increased labor costs.",
+      "timestampSeconds": 6779,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "G.5",
@@ -483,8 +504,13 @@
           "bookmarkTitle": "G.5. Attachment B - DXP Invoice.pdf"
         }
       ],
-      "minutes": null,
-      "agendaDescription": "Agenda recommendation: Ratify the cost of emergency repairs in the amount of $36,890.52 payable to DXP Enterprises, Inc."
+      "minutes": {
+        "page": 4,
+        "motion": "Council ratified emergency membrane bioreactor pump repair costs of $36,890.52 payable to DXP Enterprises, Inc."
+      },
+      "agendaDescription": "Agenda recommendation: Ratify the cost of emergency repairs in the amount of $36,890.52 payable to DXP Enterprises, Inc.",
+      "timestampSeconds": 6779,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "G.6",
@@ -507,7 +533,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Determination of authorized power of appointment to a voting seat on the Economic Development Committee."
+      "agendaDescription": "Agenda description: Determination of authorized power of appointment to a voting seat on the Economic Development Committee.",
+      "timestampSeconds": 6779,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "G.7",
@@ -530,7 +558,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Adoption of an ordinance amending Beaumont Municipal Code Chapter 3.02."
+      "agendaDescription": "Agenda description: Adoption of an ordinance amending Beaumont Municipal Code Chapter 3.02.",
+      "timestampSeconds": 6779,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "I.1",
@@ -582,7 +612,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Specific service fees to be updated based on comprehensive user fee study. The adoption of this Resolution is exempt from the California Environmental Quality Act (“CEQA,” Public Resources Code Sections 21000 et seq.), because it approves and sets forth a procedure for determining fees for the purpose of meeting the operating expenses of City departments, as set forth in Public Resources Code Section 21080(b)(8)(A) and Section 15273 of the California Environmental Quality Act Guidelines."
+      "agendaDescription": "Agenda description: Specific service fees to be updated based on comprehensive user fee study. The adoption of this Resolution is exempt from the California Environmental Quality Act (“CEQA,” Public Resources Code Sections 21000 et seq.), because it approves and sets forth a procedure for determining fees for the purpose of meeting the operating expenses of City departments, as set forth in Public Resources Code Section 21080(b)(8)(A) and Section 15273 of the California Environmental Quality Act Guidelines.",
+      "timestampSeconds": 7045
     },
     {
       "item": "J.1",
@@ -622,7 +653,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Approve the purchase of the modular restrooms from Mobile Modular in the amount of $89,262.53."
+      "agendaDescription": "Agenda recommendation: Approve the purchase of the modular restrooms from Mobile Modular in the amount of $89,262.53.",
+      "timestampSeconds": 8134
     },
     {
       "item": "J.2",
@@ -660,7 +692,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Purchase order for playground equipment at Shadow Creek Park CIP No. P-16."
+      "agendaDescription": "Agenda description: Purchase order for playground equipment at Shadow Creek Park CIP No. P-16.",
+      "timestampSeconds": 8332
     },
     {
       "item": "J.3",
@@ -690,7 +723,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Authorize an agreement in an amount of $80,000 for purchase of mitigation bank credits associated with CIP 2017-009 Pennsylvania Avenue Widening."
+      "agendaDescription": "Agenda description: Authorize an agreement in an amount of $80,000 for purchase of mitigation bank credits associated with CIP 2017-009 Pennsylvania Avenue Widening.",
+      "timestampSeconds": 8679
     },
     {
       "item": "J.4",
@@ -713,7 +747,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Discussion and direction to staff on potentially sending a legislative delegation to Washington D.C. and Sacramento to lobby for funding for capital improvement projects."
+      "agendaDescription": "Agenda description: Discussion and direction to staff on potentially sending a legislative delegation to Washington D.C. and Sacramento to lobby for funding for capital improvement projects.",
+      "timestampSeconds": 8855
     },
     {
       "item": "J.5",
@@ -729,8 +764,10 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Discuss and provide direction to staff on items generally appropriate for the consent calendar."
+      "agendaDescription": "Agenda description: Discuss and provide direction to staff on items generally appropriate for the consent calendar.",
+      "timestampSeconds": 9870
     }
   ],
-  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes."
+  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes.",
+  "transcriptAvailable": true
 }

@@ -334,7 +334,8 @@
       ],
       "minutes": null,
       "timestampSeconds": 705,
-      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: April 13, 2023 April 21, 2023"
+      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: April 13, 2023 April 21, 2023",
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.2",
@@ -365,7 +366,8 @@
       ],
       "minutes": null,
       "timestampSeconds": 705,
-      "agendaDescription": "Agenda recommendation: Approve Minutes dated: April 10, 2023 - Workshop April 18, 2023 - Workshop April 18, 2023"
+      "agendaDescription": "Agenda recommendation: Approve Minutes dated: April 10, 2023 - Workshop April 18, 2023 - Workshop April 18, 2023",
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.3",
@@ -396,7 +398,8 @@
       ],
       "minutes": null,
       "agendaDescription": "Agenda description: 56 Authorize an agreement in an amount of $59,500 for purchase of mitigation bank credits associated with CIP 2017-028 Fire Station No. 106 (formerly known as the Westside Fire Station).",
-      "timestampSeconds": 705
+      "timestampSeconds": 705,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.4",
@@ -421,7 +424,8 @@
       ],
       "minutes": null,
       "agendaDescription": "Agenda description: Cancellation of Emergency Management Coordination Services by the Riverside County Emergency Management Department",
-      "timestampSeconds": 705
+      "timestampSeconds": 705,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.5",
@@ -461,7 +465,8 @@
       ],
       "minutes": null,
       "agendaDescription": "Agenda description: Consideration to waive building rental and staff fees for the 2023 Cherries Jubilee hosted by the Beaumont-Cherry Valley Rotary Club.",
-      "timestampSeconds": 705
+      "timestampSeconds": 705,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.6",
@@ -478,7 +483,8 @@
       ],
       "minutes": null,
       "agendaDescription": "Agenda description: Summary of City legislative visit to Sacramento in conjunction with CalCities.",
-      "timestampSeconds": 705
+      "timestampSeconds": 705,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.7",
@@ -502,7 +508,8 @@
       ],
       "minutes": null,
       "agendaDescription": "Agenda description: Installation and maintenance of camera, radio transmission and other equipment as directed by Beaumont Police Department.",
-      "timestampSeconds": 705
+      "timestampSeconds": 705,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.8",
@@ -519,7 +526,7 @@
       ],
       "minutes": null,
       "agendaDescription": "Agenda description: Continuation of the FY 2023/24 City-Wide Annual Budget discussion.",
-      "timestampSeconds": 705
+      "timestampSeconds": 745
     },
     {
       "item": "F.1",
@@ -542,7 +549,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Public Hearing for the Fiscal Year 2023/24 – 2025/26 Short Range Transit Plan."
+      "agendaDescription": "Agenda description: Public Hearing for the Fiscal Year 2023/24 – 2025/26 Short Range Transit Plan.",
+      "timestampSeconds": 815
     },
     {
       "item": "G.1",
@@ -614,7 +622,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: 205 Approval of Acquisition Agreement for Community Facilities District No. 2016-3 (Sundance) and Authorizing the Issuance of its Special Tax Bonds, Series 2023."
+      "agendaDescription": "Agenda description: 205 Approval of Acquisition Agreement for Community Facilities District No. 2016-3 (Sundance) and Authorizing the Issuance of its Special Tax Bonds, Series 2023.",
+      "timestampSeconds": 1701
     },
     {
       "item": "G.2",
@@ -676,7 +685,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Award Public Works Agreement for Electrical Upgrade Services at Fire Station 66 – CIP No. PS-03."
+      "agendaDescription": "Agenda description: Award Public Works Agreement for Electrical Upgrade Services at Fire Station 66 – CIP No. PS-03.",
+      "timestampSeconds": 4292
     },
     {
       "item": "G.4",
@@ -699,7 +709,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Approve Purchase Order for Skip Loader."
+      "agendaDescription": "Agenda description: Approve Purchase Order for Skip Loader.",
+      "timestampSeconds": 4376
     },
     {
       "item": "G.5",
@@ -753,7 +764,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: League of California Cities has reached out to cities in San Bernardino and Riverside Counties to gather input from cities on the proposed Assembly Bills AB1000 and AB1748."
+      "agendaDescription": "Agenda description: League of California Cities has reached out to cities in San Bernardino and Riverside Counties to gather input from cities on the proposed Assembly Bills AB1000 and AB1748.",
+      "timestampSeconds": 8233
     }
   ],
   "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes."

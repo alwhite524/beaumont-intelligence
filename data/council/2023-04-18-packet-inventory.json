@@ -2,7 +2,7 @@
   "date": "2023-04-18",
   "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-04-18/2023-04-18-city-council-agenda-packet.pdf",
   "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-04-18/council-minutes.pdf",
-  "video": null,
+  "video": "https://www.youtube.com/watch?v=IbAGXHLKf4A",
   "packetPages": 350,
   "agendaPages": 6,
   "boundaryStatus": "unverified",
@@ -371,7 +371,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: March 30, 2023 April 6, 2023"
+      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: March 30, 2023 April 6, 2023",
+      "timestampSeconds": 636,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.2",
@@ -387,7 +389,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Approve Minutes dated April 4, 2023."
+      "agendaDescription": "Agenda recommendation: Approve Minutes dated April 4, 2023.",
+      "timestampSeconds": 636,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.3",
@@ -410,7 +414,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Increase H2O Innovation approved spending by $40,000."
+      "agendaDescription": "Agenda description: Increase H2O Innovation approved spending by $40,000.",
+      "timestampSeconds": 636,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.4",
@@ -433,7 +439,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Adoption of an ordinance amending Beaumont Municipal Code Chapter 3.01"
+      "agendaDescription": "Agenda description: Adoption of an ordinance amending Beaumont Municipal Code Chapter 3.01",
+      "timestampSeconds": 636,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.5",
@@ -457,7 +465,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Bond Exoneration for survey monuments associated with Tract Map No. 31462-8."
+      "agendaDescription": "Agenda description: Bond Exoneration for survey monuments associated with Tract Map No. 31462-8.",
+      "timestampSeconds": 636,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.6",
@@ -503,7 +513,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: City staff is requesting approval of the Second Amendment to extend the contract for Sludge Hauling Services with Burrtec Waste Industries."
+      "agendaDescription": "Agenda description: City staff is requesting approval of the Second Amendment to extend the contract for Sludge Hauling Services with Burrtec Waste Industries.",
+      "timestampSeconds": 636,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.7",
@@ -562,7 +574,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Receive and file FY2022-2023 3rd Quarter Cash and Investment Report."
+      "agendaDescription": "Agenda description: Receive and file FY2022-2023 3rd Quarter Cash and Investment Report.",
+      "timestampSeconds": 636,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.8",
@@ -592,7 +606,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Receive a report on the status of the City’s budget and financial status as of March 31, 2023."
+      "agendaDescription": "Agenda description: Receive a report on the status of the City’s budget and financial status as of March 31, 2023.",
+      "timestampSeconds": 636,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.9",
@@ -629,7 +645,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Low Carbon Transit Operations Program (LCTOP) for the following project: Discounted Fare Promotion, $323,000."
+      "agendaDescription": "Agenda description: Low Carbon Transit Operations Program (LCTOP) for the following project: Discounted Fare Promotion, $323,000.",
+      "timestampSeconds": 636,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.10",
@@ -660,7 +678,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Authorization of Lease Agreement between the City of Beaumont and 4th Street Industrial, LLC for the temporary relocation of Public Works and Waste Water staff."
+      "agendaDescription": "Agenda description: Authorization of Lease Agreement between the City of Beaumont and 4th Street Industrial, LLC for the temporary relocation of Public Works and Waste Water staff.",
+      "timestampSeconds": 636,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "F.1",
@@ -700,7 +720,8 @@
         "page": 4,
         "motion": "Council approved the third FY2022–27 Capital Improvement Plan amendment, 4–0, with White absent."
       },
-      "agendaDescription": "Agenda description: Amendments include City-Wide Traffic Signal Upgrade (R-13) and Pennsylvania Widening (2017-009)."
+      "agendaDescription": "Agenda description: Amendments include City-Wide Traffic Signal Upgrade (R-13) and Pennsylvania Widening (2017-009).",
+      "timestampSeconds": 806
     },
     {
       "item": "G.1",
@@ -726,7 +747,8 @@
         "page": 4,
         "motion": "Council approved capital-project budget adjustments, 4–0, with White absent."
       },
-      "agendaDescription": "Agenda description: Budget adjustments to add funding to capital improvement projects: R-13 Citywide Traffic Signal Update and 2017-009 Pennsylvania Avenue Widening Project."
+      "agendaDescription": "Agenda description: Budget adjustments to add funding to capital improvement projects: R-13 Citywide Traffic Signal Update and 2017-009 Pennsylvania Avenue Widening Project.",
+      "timestampSeconds": 1298
     },
     {
       "item": "G.2",
@@ -749,7 +771,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Award a public works agreement to Elecnor Belco Electric, Inc. for construction of the Citywide Traffic Signal Upgrade at First Street and Beaumont Avenue in an amount not to exceed $203,888; and, authorize the City Manager to sign change orders up to an additional $20,512 for a total construction amount of $224,400."
+      "agendaDescription": "Agenda recommendation: Award a public works agreement to Elecnor Belco Electric, Inc. for construction of the Citywide Traffic Signal Upgrade at First Street and Beaumont Avenue in an amount not to exceed $203,888; and, authorize the City Manager to sign change orders up to an additional $20,512 for a total construction amount of $224,400.",
+      "timestampSeconds": 1385
     },
     {
       "item": "G.3",
@@ -783,7 +806,8 @@
         "page": 5,
         "motion": "Council approved the fourth Kimley-Horn amendment for the Pennsylvania Avenue Widening project, up to $60,940, by 4–0, with White absent."
       },
-      "agendaDescription": "Agenda description: Strategic Plan Priority Level 3, Target 2, Goal 9."
+      "agendaDescription": "Agenda description: Strategic Plan Priority Level 3, Target 2, Goal 9.",
+      "timestampSeconds": 1533
     },
     {
       "item": "G.4",
@@ -799,7 +823,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Liaisons will represent the City Council at various meetings of the Beaumont Library District and Cherry Festival Association."
+      "agendaDescription": "Agenda description: Liaisons will represent the City Council at various meetings of the Beaumont Library District and Cherry Festival Association.",
+      "timestampSeconds": 1679
     },
     {
       "item": "G.5",
@@ -830,7 +855,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: The City Council and City Manager engage in labor negotiations on an annual basis as it relates to the anniversary of the appointment date of the City Manager with the City, April 11, 2023."
+      "agendaDescription": "Agenda description: The City Council and City Manager engage in labor negotiations on an annual basis as it relates to the anniversary of the appointment date of the City Manager with the City, April 11, 2023.",
+      "timestampSeconds": 2003
     },
     {
       "item": "G.6",
@@ -846,8 +872,10 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Approve invoices in the amount of $118,448.10."
+      "agendaDescription": "Agenda recommendation: Approve invoices in the amount of $118,448.10.",
+      "timestampSeconds": 2169
     }
   ],
-  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes."
+  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes.",
+  "transcriptAvailable": true
 }

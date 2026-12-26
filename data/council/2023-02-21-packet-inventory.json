@@ -2,7 +2,7 @@
   "date": "2023-02-21",
   "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-02-21/2023-02-21-city-council-agenda-packet.pdf",
   "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-02-21/council-minutes.pdf",
-  "video": null,
+  "video": "https://www.youtube.com/watch?v=ieVexc68kas",
   "packetPages": 424,
   "agendaPages": 6,
   "boundaryStatus": "unverified",
@@ -348,7 +348,8 @@
       "title": "Recognition of Officers’ Actions During a “Deputy Down” Call",
       "sectionHeading": "ANNOUNCEMENTS / RECOGNITION / PROCLAMATIONS /",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 598
     },
     {
       "item": "D.1",
@@ -381,7 +382,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: January 26, 2023 February 6, 2023 February 13, 2023"
+      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: January 26, 2023 February 6, 2023 February 13, 2023",
+      "timestampSeconds": 1068,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.2",
@@ -397,7 +400,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Approve Minutes dated February 7, 2023."
+      "agendaDescription": "Agenda recommendation: Approve Minutes dated February 7, 2023.",
+      "timestampSeconds": 1068,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.3",
@@ -420,7 +425,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Active list of contracts for professional services for review, per Municipal Code 3.02.070."
+      "agendaDescription": "Agenda description: Active list of contracts for professional services for review, per Municipal Code 3.02.070.",
+      "timestampSeconds": 1068,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.4",
@@ -436,7 +443,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Concur with staff’s determination of use for cigar lounges as presented in the staff report."
+      "agendaDescription": "Agenda recommendation: Concur with staff’s determination of use for cigar lounges as presented in the staff report.",
+      "timestampSeconds": 1068,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.5",
@@ -459,7 +468,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Determination of use for “Axe Throwing” per Beaumont Municipal Code Chapter 17.02.020."
+      "agendaDescription": "Agenda description: Determination of use for “Axe Throwing” per Beaumont Municipal Code Chapter 17.02.020.",
+      "timestampSeconds": 1068,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.6",
@@ -483,7 +494,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Approve Tract Map No. 32850 and Accept Security Agreement for Street, Sewer, and Storm Drain Improvements and Survey Monuments."
+      "agendaDescription": "Agenda description: Approve Tract Map No. 32850 and Accept Security Agreement for Street, Sewer, and Storm Drain Improvements and Survey Monuments.",
+      "timestampSeconds": 1068,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.7",
@@ -514,7 +527,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Request for approval to purchase four (4) PSEC compatible communications consolettes with required accessories."
+      "agendaDescription": "Agenda description: Request for approval to purchase four (4) PSEC compatible communications consolettes with required accessories.",
+      "timestampSeconds": 1068,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.8",
@@ -546,7 +561,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Request to approve the Interlocal Agreement with the Riverside County Sheriff’s Department to receive JAG grant funding to purchase two (2) electric patrol bicycles."
+      "agendaDescription": "Agenda description: Request to approve the Interlocal Agreement with the Riverside County Sheriff’s Department to receive JAG grant funding to purchase two (2) electric patrol bicycles.",
+      "timestampSeconds": 1068,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.9",
@@ -577,7 +594,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: The Albert A. Chatigny Sr. Community Center has requested a new copy, scan and fax machine that can meet the demands of the community"
+      "agendaDescription": "Agenda description: The Albert A. Chatigny Sr. Community Center has requested a new copy, scan and fax machine that can meet the demands of the community",
+      "timestampSeconds": 1068,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "E.1",
@@ -625,7 +644,8 @@
         "page": 3,
         "motion": "Council unanimously adopted the second amendment to the FY2022–27 Capital Improvement Plan."
       },
-      "agendaDescription": "Agenda description: Adoption of resolution to amend the five-year FY23-27 Capital Improvement Plan (CIP)."
+      "agendaDescription": "Agenda description: Adoption of resolution to amend the five-year FY23-27 Capital Improvement Plan (CIP).",
+      "timestampSeconds": 1102
     },
     {
       "item": "E.2",
@@ -656,7 +676,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Adoption of an ordinance amending Beaumont Municipal Code Chapter 3.02."
+      "agendaDescription": "Agenda description: Adoption of an ordinance amending Beaumont Municipal Code Chapter 3.02.",
+      "timestampSeconds": 1305
     },
     {
       "item": "F.1",
@@ -686,7 +707,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Professional Services Contract Award to David Turch and Associates for Federal lobbying services in an amount not to exceed $7,250 per month."
+      "agendaDescription": "Agenda description: Professional Services Contract Award to David Turch and Associates for Federal lobbying services in an amount not to exceed $7,250 per month.",
+      "timestampSeconds": 1959
     },
     {
       "item": "F.2",
@@ -712,7 +734,8 @@
         "page": 4,
         "motion": "Council unanimously approved the FY2022–23 midyear capital-project budget amendments."
       },
-      "agendaDescription": "Agenda description: Review and approve the FY2022-2023 mid-year budget amendment."
+      "agendaDescription": "Agenda description: Review and approve the FY2022-2023 mid-year budget amendment.",
+      "timestampSeconds": 3161
     },
     {
       "item": "F.3",
@@ -735,7 +758,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Approve the procurement of two CNG Type H El Dorado National EZ Rider II buses from Creative Buse Sales and Authorize City Staff to issue a Purchase Order in an amount not to exceed $1,495,343.59 allocated to CIP Project No. T-15, GL 760-0000-1625-0000."
+      "agendaDescription": "Agenda recommendation: Approve the procurement of two CNG Type H El Dorado National EZ Rider II buses from Creative Buse Sales and Authorize City Staff to issue a Purchase Order in an amount not to exceed $1,495,343.59 allocated to CIP Project No. T-15, GL 760-0000-1625-0000.",
+      "timestampSeconds": 3366
     },
     {
       "item": "F.4",
@@ -773,7 +797,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Purchase order for playground demolition and installation and authorization to execute Public Works Agreement for CIP No. P-13."
+      "agendaDescription": "Agenda description: Purchase order for playground demolition and installation and authorization to execute Public Works Agreement for CIP No. P-13.",
+      "timestampSeconds": 3528
     },
     {
       "item": "F.5",
@@ -796,7 +821,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Determination of authorized power of appointment to a voting seat on the Economic Development Committee."
+      "agendaDescription": "Agenda description: Determination of authorized power of appointment to a voting seat on the Economic Development Committee.",
+      "timestampSeconds": 3661
     },
     {
       "item": "F.6",
@@ -812,7 +838,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: 418 Cancel the Regular City Council meeting scheduled for July 4, 2023, in celebration of the nation’s Federal holiday – Independence Day"
+      "agendaDescription": "Agenda description: 418 Cancel the Regular City Council meeting scheduled for July 4, 2023, in celebration of the nation’s Federal holiday – Independence Day",
+      "timestampSeconds": 3939
     },
     {
       "item": "F.7",
@@ -820,7 +847,8 @@
       "sectionHeading": "ACTION ITEMS",
       "documents": [],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Approve invoices in the amount of $84,418.88."
+      "agendaDescription": "Agenda recommendation: Approve invoices in the amount of $84,418.88.",
+      "timestampSeconds": 3972
     },
     {
       "item": "L.1",
@@ -865,7 +893,8 @@
           "bookmarkTitle": "L.3. Project Timeline - Penn Widening.pdf"
         }
       ],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 4443
     },
     {
       "item": "L.4",
@@ -883,5 +912,7 @@
       "minutes": null
     }
   ],
-  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes."
+  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes.",
+  "transcriptAvailable": true,
+  "transcriptNote": "One brief transcript segment could not be reliably recognized; consult the recording at the marked timestamp."
 }
