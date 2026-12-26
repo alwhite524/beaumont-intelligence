@@ -2,7 +2,7 @@
   "date": "2023-05-16",
   "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-05-16/2023-05-16-city-council-agenda-packet.pdf",
   "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-05-16/council-minutes.pdf",
-  "video": null,
+  "video": "https://www.youtube.com/watch?v=2YM2XXdQ_No",
   "packetPages": 1311,
   "agendaPages": 8,
   "boundaryStatus": "unverified",
@@ -1299,5 +1299,8 @@
       "minutes": null
     }
   ],
-  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes."
+  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes.",
+  "workshopVideo": "https://www.youtube.com/watch?v=xwq_qDrj258",
+  "transcriptAvailable": false,
+  "workshopSummary": "Workshop minutes describe a discussion of a proposed Spartan 105-foot Quint aerial ladder truck for Fire Station 106. The workshop was discussion only; a public hearing was scheduled for the regular session."
 }

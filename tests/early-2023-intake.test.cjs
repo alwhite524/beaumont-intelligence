@@ -43,3 +43,20 @@ test('July 18 recording is linked without claiming an unavailable transcript', (
   }
   assert.match(fs.readFileSync(`docs/briefings/${day}-sources.html`, 'utf8'), /AhyN1uopuSI/);
 });
+
+test('May workshop videos remain distinct from the May 16 regular recording', () => {
+  const regular = ctx.window.BI_COUNCIL_MEETING_SOURCES.find(x => x.date === '2023-05-16');
+  const workshop = ctx.window.BI_COUNCIL_MEETING_SOURCES.find(x => x.date === '2023-05-30');
+  assert.equal(regular.video, 'https://www.youtube.com/watch?v=2YM2XXdQ_No');
+  assert.equal(regular.workshopVideo, 'https://www.youtube.com/watch?v=xwq_qDrj258');
+  assert.equal(workshop.video, 'https://www.youtube.com/watch?v=ZdXE2AkNY90');
+  assert.equal(workshop.videoScope, 'workshop');
+  for (const suffix of ['', '-sources']) {
+    const page = fs.readFileSync(`docs/briefings/2023-05-16${suffix}.html`, 'utf8');
+    assert.match(page, /xwq_qDrj258/);
+    assert.doesNotMatch(page, /transcripts\/reader\.html\?date=2023-05-16/);
+  }
+  const agenda = fs.readFileSync('docs/briefings/2023-05-30-sources.html', 'utf8');
+  assert.match(agenda, /agenda packet, minutes, and transcript have not been collected/);
+  assert.doesNotMatch(agenda, /class="agenda-record"/);
+});

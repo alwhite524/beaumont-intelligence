@@ -44,6 +44,8 @@ def build(day):
     if day == '2023-11-07':
         video_note += ' The transcript is incomplete and ends at 4:56:03; use the video for the remainder.'
     parts=[f'<section class="card briefing-summary" id="meeting-summary"><h2>Meeting summary</h2><p>{e(data["summary"])}</p><p class="source-note">{e(video_note)} {e(coverage_note)}</p><p><a href="{day}-sources.html">Interactive agenda →</a> · <a href="../council-intelligence.html#meeting-{day}">Back to meeting card →</a></p></section>']
+    if data.get('workshopVideo'):
+        parts.append(f'<section class="card briefing-summary" id="workshop"><h2>Separate workshop recording</h2><p>{e(data.get("workshopSummary", "The workshop was held separately from the regular meeting."))}</p><p class="source-note">The workshop agenda packet and transcript have not been collected.</p><p><a href="{e(data["workshopVideo"])}" target="_blank" rel="noopener">Watch workshop video ↗</a></p></section>')
     if day == '2023-12-05':
         special='https://documents.beaumontintelligence.com/official-documents/2023-12-05/special-meeting-minutes.pdf'
         parts.append(f'<section class="briefing-section"><h2>Special meeting</h2><article class="card briefing-item" id="item-special-reorganization"><h3>Council reorganization</h3><p>The special meeting included the annual selection of the Mayor and Mayor Pro Tem. A separate special-meeting agenda packet has not been collected.</p><p class="briefing-source"><a class="briefing-video-link" href="{e(data["video"])}&amp;t=2159s" target="_blank" rel="noopener">Watch at 0:35:59 ↗</a></p></article></section>')
@@ -105,6 +107,8 @@ def build(day):
     actions=f'<div class="status-actions"><a class="btn" href="{e(packet)}" target="_blank" rel="noopener">Open full packet ↗</a>'
     if data['video']:
         actions+=f'<a class="btn" href="{e(data["video"])}" target="_blank" rel="noopener">Watch full meeting ↗</a>'
+    if data.get('workshopVideo'):
+        actions+=f'<a class="btn" href="{e(data["workshopVideo"])}" target="_blank" rel="noopener">Watch separate workshop ↗</a>'
     if transcript_available:
         actions+=f'<a class="btn" href="../transcripts/reader.html?date={day}">Read transcript →</a>'
     actions+='</div>'
