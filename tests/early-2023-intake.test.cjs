@@ -30,3 +30,16 @@ test('early 2023 packet cards and item links preserve bookmark starts and disclo
     }
   }
 });
+
+test('July 18 recording is linked without claiming an unavailable transcript', () => {
+  const day = '2023-07-18';
+  const card = ctx.window.BI_COUNCIL_MEETING_SOURCES.find(x => x.date === day);
+  assert.equal(card.video, 'https://www.youtube.com/watch?v=AhyN1uopuSI');
+  assert.ok(!card.transcript);
+  for (const suffix of ['', '-sources']) {
+    const page = fs.readFileSync(`docs/briefings/${day}${suffix}.html`, 'utf8');
+    assert.match(page, /A meeting recording is available; a transcript has not been collected/);
+    assert.doesNotMatch(page, /transcripts\/reader\.html\?date=2023-07-18/);
+  }
+  assert.match(fs.readFileSync(`docs/briefings/${day}-sources.html`, 'utf8'), /AhyN1uopuSI/);
+});

@@ -39,7 +39,8 @@ def build(day):
     template=template.replace('April 29, 2025',lab).replace('2025-04-29',day).replace('Council special meeting','Council meeting')
     a=template.index('<section class="card briefing-summary"'); b=template.index('</div></section></main>',a)
     coverage_note = ('Packet document links open at the bookmarked starting page; document end boundaries have not been independently verified. The City’s online attachment list has not been independently audited.' if data.get('boundaryStatus') == 'unverified' else 'Packet ranges follow the supplied PDF bookmarks; source limitations are identified with the affected documents. The City’s online attachment list has not been independently audited.')
-    video_note=('A meeting recording and transcript are available. Automatically generated captions may contain errors; verify names, numbers, and votes against the recording.' if data['video'] else 'No video or transcript has been collected for this meeting.')
+    transcript_available = data.get('transcriptAvailable', bool(data['video']))
+    video_note = ('A meeting recording and transcript are available. Automatically generated captions may contain errors; verify names, numbers, and votes against the recording.' if transcript_available else 'A meeting recording is available; a transcript has not been collected.' if data['video'] else 'No video or transcript has been collected for this meeting.')
     if day == '2023-11-07':
         video_note += ' The transcript is incomplete and ends at 4:56:03; use the video for the remainder.'
     parts=[f'<section class="card briefing-summary" id="meeting-summary"><h2>Meeting summary</h2><p>{e(data["summary"])}</p><p class="source-note">{e(video_note)} {e(coverage_note)}</p><p><a href="{day}-sources.html">Interactive agenda →</a> · <a href="../council-intelligence.html#meeting-{day}">Back to meeting card →</a></p></section>']
@@ -103,7 +104,9 @@ def build(day):
     header=re.sub(r'<p class="lead-copy">.*?</p>',f'<p class="lead-copy">Browse {len(items)} agenda entries and their packet documents.</p>',header,count=1)
     actions=f'<div class="status-actions"><a class="btn" href="{e(packet)}" target="_blank" rel="noopener">Open full packet ↗</a>'
     if data['video']:
-        actions+=f'<a class="btn" href="{e(data["video"])}" target="_blank" rel="noopener">Watch full meeting ↗</a><a class="btn" href="../transcripts/reader.html?date={day}">Read transcript →</a>'
+        actions+=f'<a class="btn" href="{e(data["video"])}" target="_blank" rel="noopener">Watch full meeting ↗</a>'
+    if transcript_available:
+        actions+=f'<a class="btn" href="../transcripts/reader.html?date={day}">Read transcript →</a>'
     actions+='</div>'
     header=re.sub(r'<div class="status-actions">.*?</div>',lambda _:actions,header,count=1)
     header=re.sub(r'<p class="source-note"><strong>Source coverage:</strong>.*?</p>',f'<p class="source-note"><strong>Source coverage:</strong> {len(data["documents"])} bookmarked packet documents. {e(coverage_note)} {e(video_note)}</p>',header,count=1)

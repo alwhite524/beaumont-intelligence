@@ -2,7 +2,7 @@
   "date": "2023-07-18",
   "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-07-18/2023-07-18-city-council-agenda-packet.pdf",
   "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-07-18/council-minutes.pdf",
-  "video": null,
+  "video": "https://www.youtube.com/watch?v=AhyN1uopuSI",
   "packetPages": 401,
   "agendaPages": 7,
   "boundaryStatus": "unverified",
@@ -935,5 +935,6 @@
       "agendaDescription": "Agenda description: Update of City-wide truck routes and analysis, Capital Improvement Project R-23. Strategic Plan Target #2, Infrastructure/Projects/Traffic"
     }
   ],
-  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes."
+  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes.",
+  "transcriptAvailable": false
 }
