@@ -1,0 +1,1303 @@
+{
+  "date": "2023-05-16",
+  "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-05-16/2023-05-16-city-council-agenda-packet.pdf",
+  "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-05-16/council-minutes.pdf",
+  "video": null,
+  "packetPages": 1311,
+  "agendaPages": 8,
+  "boundaryStatus": "unverified",
+  "audit": "Bookmark start pages are taken from the provided PDF. End pages are provisional estimates and were not fully verified. The City attachment list was not independently audited.",
+  "documents": [
+    {
+      "item": "B.1",
+      "title": "National Police Week Proclamation 2023(1)",
+      "page": 9,
+      "end": 9,
+      "bookmarkTitle": "B.1. National Police Week Proclamation 2023(1).pdf"
+    },
+    {
+      "item": "D.1",
+      "title": "20230428 Warrants",
+      "page": 10,
+      "end": 30,
+      "bookmarkTitle": "D.1. 20230428 Warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.1",
+      "title": "20230504 Warrants",
+      "page": 31,
+      "end": 43,
+      "bookmarkTitle": "D.1. 20230504 Warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.2",
+      "title": "CC Minutes 05.02.2023",
+      "page": 44,
+      "end": 51,
+      "bookmarkTitle": "D.2. CC Minutes 05.02.2023.pdf"
+    },
+    {
+      "item": "D.3",
+      "title": "Staff Report - 2023 City of Beaumont Financial Policies Manual",
+      "page": 52,
+      "end": 53,
+      "bookmarkTitle": "D.3. Staff Report - 2023 City of Beaumont Financial Policies Manual.pdf"
+    },
+    {
+      "item": "D.3",
+      "title": "Attachment A - 2023 City of Beaumont Financial Policy v2",
+      "page": 54,
+      "end": 194,
+      "bookmarkTitle": "D.3. Attachment A - 2023 City of Beaumont Financial Policy v2.pdf"
+    },
+    {
+      "item": "D.4",
+      "title": "Staff Report - Declaration of Surplus Property 2",
+      "page": 195,
+      "end": 195,
+      "bookmarkTitle": "D.4. Staff Report - Declaration of Surplus Property 2.pdf"
+    },
+    {
+      "item": "D.4",
+      "title": "Attachment A - Surplus List_20230425",
+      "page": 196,
+      "end": 196,
+      "bookmarkTitle": "D.4. Attachment A - Surplus List_20230425.pdf"
+    },
+    {
+      "item": "D.5",
+      "title": "Washington D.C. Visit Summary",
+      "page": 197,
+      "end": 200,
+      "bookmarkTitle": "D.5. Washington D.C. Visit Summary.pdf"
+    },
+    {
+      "item": "D.6",
+      "title": "Staff Report - Approval of the FY 2023 24 Local Responsibility Area Wildland Protection Reimbursement Agreement",
+      "page": 201,
+      "end": 202,
+      "bookmarkTitle": "D.6. Staff Report - Approval of the FY 2023 24 Local Responsibility Area Wildland Protection Reimbursement Agreement.pdf"
+    },
+    {
+      "item": "D.6",
+      "title": "Attachment A - Beaumont_LGW_23-24",
+      "page": 203,
+      "end": 220,
+      "bookmarkTitle": "D.6. Attachment A - Beaumont_LGW_23-24.pdf"
+    },
+    {
+      "item": "D.6",
+      "title": "Attachment B - Resolution LRA 2024",
+      "page": 221,
+      "end": 222,
+      "bookmarkTitle": "D.6. Attachment B - Resolution LRA 2024.pdf"
+    },
+    {
+      "item": "D.6",
+      "title": "Attachment C - Wildland Vegetation Map",
+      "page": 223,
+      "end": 224,
+      "bookmarkTitle": "D.6. Attachment C - Wildland Vegetation Map.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.7",
+      "title": "Beaumont Police Department Specialized Equipment Inventory and Fiscal Impact Report (1)",
+      "page": 225,
+      "end": 226,
+      "bookmarkTitle": "D.7. Beaumont Police Department Specialized Equipment Inventory and Fiscal Impact Report (1).pdf"
+    },
+    {
+      "item": "D.7",
+      "title": "2023 AB 481 Specialized Equipment Report(1)",
+      "page": 227,
+      "end": 249,
+      "bookmarkTitle": "D.7. 2023 AB 481 Specialized Equipment Report(1).pdf"
+    },
+    {
+      "item": "D.8",
+      "title": "Staff Report - Approve Amended and Restated Joint Powers Agreement of Fire Risk Management Services",
+      "page": 250,
+      "end": 251,
+      "bookmarkTitle": "D.8. Staff Report - Approve Amended and Restated Joint Powers Agreement of Fire Risk Management Services.pdf"
+    },
+    {
+      "item": "D.8",
+      "title": "Attachment A - FRMS Joint Powers Agreement and Approval Memo",
+      "page": 252,
+      "end": 273,
+      "bookmarkTitle": "D.8. Attachment A - FRMS Joint Powers Agreement and Approval Memo.pdf"
+    },
+    {
+      "item": "D.8",
+      "title": "Attachment B - Resolution 2023- FRMS",
+      "page": 274,
+      "end": 275,
+      "bookmarkTitle": "D.8. Attachment B - Resolution 2023- FRMS.pdf"
+    },
+    {
+      "item": "D.9",
+      "title": "Staff Report - Sunny Cal - Exeter DA Assignment",
+      "page": 276,
+      "end": 279,
+      "bookmarkTitle": "D.9. Staff Report - Sunny Cal - Exeter DA Assignment.pdf"
+    },
+    {
+      "item": "D.9",
+      "title": "Attachment A - Proposed Amendment and Assumption of Development Agreement",
+      "page": 280,
+      "end": 288,
+      "bookmarkTitle": "D.9. Attachment A - Proposed Amendment and Assumption of Development Agreement.pdf"
+    },
+    {
+      "item": "D.9",
+      "title": "Attachment B - Original 2007 Pre-Annexation and Development Agreement",
+      "page": 289,
+      "end": 330,
+      "bookmarkTitle": "D.9. Attachment B - Original 2007 Pre-Annexation and Development Agreement.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.9",
+      "title": "Attachment C - 2012 Assignment and Assumption of Development Agreement",
+      "page": 331,
+      "end": 339,
+      "bookmarkTitle": "D.9. Attachment C - 2012 Assignment and Assumption of Development Agreement.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.9",
+      "title": "Attachment D - Sunny Cal Land Use Plan",
+      "page": 340,
+      "end": 340,
+      "bookmarkTitle": "D.9. Attachment D - Sunny Cal Land Use Plan.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.10",
+      "title": "Set a Time and Place - continued WW Rate Study Workshop",
+      "page": 341,
+      "end": 341,
+      "bookmarkTitle": "D.10. Set a Time and Place - continued WW Rate Study Workshop.pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "CIP Amendment 4",
+      "page": 342,
+      "end": 345,
+      "bookmarkTitle": "F.1. CIP Amendment 4.pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "Att A Resolution CIP - Amendment 4",
+      "page": 346,
+      "end": 348,
+      "bookmarkTitle": "F.1. Att A Resolution CIP - Amendment 4.pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "Att B Updated CIP 23.27 Draft 5.16.23",
+      "page": 349,
+      "end": 353,
+      "bookmarkTitle": "F.1. Att B Updated CIP 23.27 Draft 5.16.23.pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "Att C Prior Year CIP FY 16-22 DRAFT 5.16.23",
+      "page": 354,
+      "end": 355,
+      "bookmarkTitle": "F.1. Att C Prior Year CIP FY 16-22 DRAFT 5.16.23.pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "Att D CIP Notice",
+      "page": 356,
+      "end": 356,
+      "bookmarkTitle": "F.1. Att D CIP Notice.pdf"
+    },
+    {
+      "item": "F.2",
+      "title": "Staff Report - Formation of CFD No. 2023-1 (Fairway Canyon) Public Hearing",
+      "page": 357,
+      "end": 360,
+      "bookmarkTitle": "F.2. Staff Report - Formation of CFD No. 2023-1 (Fairway Canyon) Public Hearing.pdf"
+    },
+    {
+      "item": "F.2",
+      "title": "Attachment A - RESOLUTION OF FORMATION CFD 2023-1 (FAIRWAY CANYON) (2)",
+      "page": 361,
+      "end": 372,
+      "bookmarkTitle": "F.2. Attachment A - RESOLUTION OF FORMATION CFD 2023-1 (FAIRWAY CANYON) (2).pdf"
+    },
+    {
+      "item": "F.2",
+      "title": "Attachment B - RESOLUTION OF NECESSITY TO INCUR DEBT CITY OF BEAUMONT CFD 2023-1",
+      "page": 373,
+      "end": 379,
+      "bookmarkTitle": "F.2. Attachment B - RESOLUTION OF NECESSITY TO INCUR DEBT CITY OF BEAUMONT CFD 2023-1.pdf"
+    },
+    {
+      "item": "F.2",
+      "title": "Attachment C - RESOLUTION CERTIFYING ELECTION RESULTS CITY OF BEAUMONT CFD 2023-1",
+      "page": 380,
+      "end": 385,
+      "bookmarkTitle": "F.2. Attachment C - RESOLUTION CERTIFYING ELECTION RESULTS CITY OF BEAUMONT CFD 2023-1.pdf"
+    },
+    {
+      "item": "F.2",
+      "title": "Attachment D - ORDINANCE CITY OF BEAUMONTCFD 2023-1 (FAIRWAY CANYON) (1)",
+      "page": 386,
+      "end": 389,
+      "bookmarkTitle": "F.2. Attachment D - ORDINANCE CITY OF BEAUMONTCFD 2023-1 (FAIRWAY CANYON) (1).pdf"
+    },
+    {
+      "item": "F.2",
+      "title": "Attachment E - ACQUISITION AGREEMENT CITY OF BEAUMONT CFD 2023-1",
+      "page": 390,
+      "end": 419,
+      "bookmarkTitle": "F.2. Attachment E - ACQUISITION AGREEMENT CITY OF BEAUMONT CFD 2023-1.pdf"
+    },
+    {
+      "item": "F.2",
+      "title": "Attachment F - Certificate ROV CFD 2023-1",
+      "page": 420,
+      "end": 420,
+      "bookmarkTitle": "F.2. Attachment F - Certificate ROV CFD 2023-1.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "F.2",
+      "title": "Attachment G - CFD 2023-1 - CFD Report",
+      "page": 421,
+      "end": 533,
+      "bookmarkTitle": "F.2. Attachment G - CFD 2023-1 - CFD Report.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "F.2",
+      "title": "Attachment H - CFD 2023-1 Project Map",
+      "page": 534,
+      "end": 534,
+      "bookmarkTitle": "F.2. Attachment H - CFD 2023-1 Project Map.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Staff Report - FY2022-2023 Number 6 Budget Amendment",
+      "page": 535,
+      "end": 536,
+      "bookmarkTitle": "G.1. Staff Report - FY2022-2023 Number 6 Budget Amendment.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Attachment A - Budget Adjustment Form",
+      "page": 537,
+      "end": 538,
+      "bookmarkTitle": "G.1. Attachment A - Budget Adjustment Form.pdf"
+    },
+    {
+      "item": "G.2",
+      "title": "Staff Report - PD Fence Award",
+      "page": 539,
+      "end": 541,
+      "bookmarkTitle": "G.2. Staff Report - PD Fence Award.pdf"
+    },
+    {
+      "item": "G.2",
+      "title": "Attachment A - EverFence Corporation",
+      "page": 542,
+      "end": 563,
+      "bookmarkTitle": "G.2. Attachment A - EverFence Corporation.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.2",
+      "title": "Attachment B - C23-29_EverFence",
+      "page": 564,
+      "end": 646,
+      "bookmarkTitle": "G.2. Attachment B - C23-29_EverFence.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.3",
+      "title": "Staff Report - Drainage at Wellwood and Eleventh",
+      "page": 647,
+      "end": 650,
+      "bookmarkTitle": "G.3. Staff Report - Drainage at Wellwood and Eleventh.pdf"
+    },
+    {
+      "item": "G.3",
+      "title": "Att A - Beaumont MDP Exhibit",
+      "page": 651,
+      "end": 651,
+      "bookmarkTitle": "G.3. Att A - Beaumont MDP Exhibit.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.4",
+      "title": "Staff Report - Building and Safety Professional Service Agreement for Plan Review and Inspection",
+      "page": 652,
+      "end": 654,
+      "bookmarkTitle": "G.4. Staff Report - Building and Safety Professional Service Agreement for Plan Review and Inspection.pdf"
+    },
+    {
+      "item": "G.4",
+      "title": "Attachment A - RFP and Scope",
+      "page": 655,
+      "end": 675,
+      "bookmarkTitle": "G.4. Attachment A - RFP and Scope.pdf"
+    },
+    {
+      "item": "G.4",
+      "title": "Attachment B - 4Leaf RFP Proposal",
+      "page": 676,
+      "end": 734,
+      "bookmarkTitle": "G.4. Attachment B - 4Leaf RFP Proposal.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.4",
+      "title": "Attachment C - Bureau Veritas North America proposal",
+      "page": 735,
+      "end": 761,
+      "bookmarkTitle": "G.4. Attachment C - Bureau Veritas North America proposal.pdf"
+    },
+    {
+      "item": "G.4",
+      "title": "Attachment D - SFA Proposal",
+      "page": 762,
+      "end": 791,
+      "bookmarkTitle": "G.4. Attachment D - SFA Proposal.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.4",
+      "title": "Attachment E - Willdan Proposal",
+      "page": 792,
+      "end": 825,
+      "bookmarkTitle": "G.4. Attachment E - Willdan Proposal.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.5",
+      "title": "Staff Report - On-Call Planning Services(1)",
+      "page": 826,
+      "end": 828,
+      "bookmarkTitle": "G.5. Staff Report - On-Call Planning Services(1).pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment A - RFP OnCall Planning Services(1)",
+      "page": 829,
+      "end": 835,
+      "bookmarkTitle": "G.5. Attachment A - RFP OnCall Planning Services(1).pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment B - Kimley-Horn(1)",
+      "page": 836,
+      "end": 881,
+      "bookmarkTitle": "G.5. Attachment B - Kimley-Horn(1).pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment C - Placeworks(1)",
+      "page": 882,
+      "end": 979,
+      "bookmarkTitle": "G.5. Attachment C - Placeworks(1).pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment D - Psomas(1)",
+      "page": 980,
+      "end": 1033,
+      "bookmarkTitle": "G.5. Attachment D - Psomas(1).pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment E - MIG(1)",
+      "page": 1034,
+      "end": 1070,
+      "bookmarkTitle": "G.5. Attachment E - MIG(1).pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment F - Altum(1)",
+      "page": 1071,
+      "end": 1124,
+      "bookmarkTitle": "G.5. Attachment F - Altum(1).pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment G - Chambers Group(1)",
+      "page": 1125,
+      "end": 1174,
+      "bookmarkTitle": "G.5. Attachment G - Chambers Group(1).pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.6",
+      "title": "CIP Management",
+      "page": 1175,
+      "end": 1176,
+      "bookmarkTitle": "G.6. CIP Management.pdf"
+    },
+    {
+      "item": "G.6",
+      "title": "PM-PC_Transtech_DRAFT",
+      "page": 1177,
+      "end": 1249,
+      "bookmarkTitle": "G.6. PM-PC_Transtech_DRAFT.pdf"
+    },
+    {
+      "item": "G.7",
+      "title": "Staff Report - CC Objective Design Standards Workshop",
+      "page": 1250,
+      "end": 1251,
+      "bookmarkTitle": "G.7. Staff Report - CC Objective Design Standards Workshop.pdf"
+    },
+    {
+      "item": "G.7",
+      "title": "Attachment A - Administrative Draft - Objective Design Standards March 2023",
+      "page": 1252,
+      "end": 1277,
+      "bookmarkTitle": "G.7. Attachment A - Administrative Draft - Objective Design Standards March 2023.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.8",
+      "title": "2022 Election Services",
+      "page": 1278,
+      "end": 1278,
+      "bookmarkTitle": "G.8. 2022 Election Services.pdf"
+    },
+    {
+      "item": "G.8",
+      "title": "Invoice 3792",
+      "page": 1279,
+      "end": 1279,
+      "bookmarkTitle": "G.8. Invoice 3792.pdf"
+    },
+    {
+      "item": "G.9",
+      "title": "SBEMP - April 2023",
+      "page": 1280,
+      "end": 1296,
+      "bookmarkTitle": "G.9. SBEMP - April 2023.pdf"
+    },
+    {
+      "item": "M.1",
+      "title": "Beaumont April 2023 Fire Report",
+      "page": 1303,
+      "end": 1308,
+      "bookmarkTitle": "M.1. Beaumont April 2023 Fire Report.pdf"
+    },
+    {
+      "item": "M.2",
+      "title": "2022-4 Sales Tax Report",
+      "page": 1309,
+      "end": 1310,
+      "bookmarkTitle": "M.2. 2022-4 Sales Tax Report.pdf"
+    },
+    {
+      "item": "M.3",
+      "title": "Gov In the Park",
+      "page": 1311,
+      "end": 1311,
+      "bookmarkTitle": "M.3. Gov In the Park.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "M",
+      "title": "Beaumont April 2023 Fire Report(1)",
+      "page": 1297,
+      "end": 1302,
+      "bookmarkTitle": "M. Beaumont April 2023 Fire Report(1).pdf"
+    }
+  ],
+  "items": [
+    {
+      "item": "B.1",
+      "title": "National Police Week 2023",
+      "sectionHeading": "ANNOUNCEMENTS / RECOGNITION / PROCLAMATIONS /",
+      "documents": [
+        {
+          "item": "B.1",
+          "title": "National Police Week Proclamation 2023(1)",
+          "page": 9,
+          "end": 9,
+          "bookmarkTitle": "B.1. National Police Week Proclamation 2023(1).pdf"
+        }
+      ],
+      "minutes": null
+    },
+    {
+      "item": "D.1",
+      "title": "Ratification of Warrants",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.1",
+          "title": "20230428 Warrants",
+          "page": 10,
+          "end": 30,
+          "bookmarkTitle": "D.1. 20230428 Warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.1",
+          "title": "20230504 Warrants",
+          "page": 31,
+          "end": 43,
+          "bookmarkTitle": "D.1. 20230504 Warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: April 28, 2023 May 4, 2023"
+    },
+    {
+      "item": "D.2",
+      "title": "Approval of Minutes",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.2",
+          "title": "CC Minutes 05.02.2023",
+          "page": 44,
+          "end": 51,
+          "bookmarkTitle": "D.2. CC Minutes 05.02.2023.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Approve Minutes dated May 2, 2023."
+    },
+    {
+      "item": "D.3",
+      "title": "2023 City of Beaumont Financial Policies Manual",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.3",
+          "title": "Staff Report - 2023 City of Beaumont Financial Policies Manual",
+          "page": 52,
+          "end": 53,
+          "bookmarkTitle": "D.3. Staff Report - 2023 City of Beaumont Financial Policies Manual.pdf"
+        },
+        {
+          "item": "D.3",
+          "title": "Attachment A - 2023 City of Beaumont Financial Policy v2",
+          "page": 54,
+          "end": 194,
+          "bookmarkTitle": "D.3. Attachment A - 2023 City of Beaumont Financial Policy v2.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Proposed 2023 City of Beaumont Financial Policies with added language."
+    },
+    {
+      "item": "D.4",
+      "title": "Declaration of Surplus Property",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.4",
+          "title": "Staff Report - Declaration of Surplus Property 2",
+          "page": 195,
+          "end": 195,
+          "bookmarkTitle": "D.4. Staff Report - Declaration of Surplus Property 2.pdf"
+        },
+        {
+          "item": "D.4",
+          "title": "Attachment A - Surplus List_20230425",
+          "page": 196,
+          "end": 196,
+          "bookmarkTitle": "D.4. Attachment A - Surplus List_20230425.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Approve disposal and/ or auction of identified City surplus property."
+    },
+    {
+      "item": "D.5",
+      "title": "Washington D.C. Visit Summary",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.5",
+          "title": "Washington D.C. Visit Summary",
+          "page": 197,
+          "end": 200,
+          "bookmarkTitle": "D.5. Washington D.C. Visit Summary.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Summary of City legislative visit to Washington D.C."
+    },
+    {
+      "item": "D.6",
+      "title": "Approval of the FY 2023/24 Local Responsibility Area Wildland Protection Reimbursement Agreement",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.6",
+          "title": "Staff Report - Approval of the FY 2023 24 Local Responsibility Area Wildland Protection Reimbursement Agreement",
+          "page": 201,
+          "end": 202,
+          "bookmarkTitle": "D.6. Staff Report - Approval of the FY 2023 24 Local Responsibility Area Wildland Protection Reimbursement Agreement.pdf"
+        },
+        {
+          "item": "D.6",
+          "title": "Attachment A - Beaumont_LGW_23-24",
+          "page": 203,
+          "end": 220,
+          "bookmarkTitle": "D.6. Attachment A - Beaumont_LGW_23-24.pdf"
+        },
+        {
+          "item": "D.6",
+          "title": "Attachment B - Resolution LRA 2024",
+          "page": 221,
+          "end": 222,
+          "bookmarkTitle": "D.6. Attachment B - Resolution LRA 2024.pdf"
+        },
+        {
+          "item": "D.6",
+          "title": "Attachment C - Wildland Vegetation Map",
+          "page": 223,
+          "end": 224,
+          "bookmarkTitle": "D.6. Attachment C - Wildland Vegetation Map.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Request to approve the FY 2023/24 Local Responsibility Area Wildland Protection Reimbursement Agreement with CAL FIRE."
+    },
+    {
+      "item": "D.7",
+      "title": "Beaumont Police Department Specialized Equipment Inventory and Fiscal Impact Report",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.7",
+          "title": "Beaumont Police Department Specialized Equipment Inventory and Fiscal Impact Report (1)",
+          "page": 225,
+          "end": 226,
+          "bookmarkTitle": "D.7. Beaumont Police Department Specialized Equipment Inventory and Fiscal Impact Report (1).pdf"
+        },
+        {
+          "item": "D.7",
+          "title": "2023 AB 481 Specialized Equipment Report(1)",
+          "page": 227,
+          "end": 249,
+          "bookmarkTitle": "D.7. 2023 AB 481 Specialized Equipment Report(1).pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Requirement per Government Code 7072 to submit report annually to its governing body."
+    },
+    {
+      "item": "D.8",
+      "title": "Approve the Amended and Restated Joint Exercise of Powers Agreement of the Fire Risk Management Services Joint Power Authority",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.8",
+          "title": "Staff Report - Approve Amended and Restated Joint Powers Agreement of Fire Risk Management Services",
+          "page": 250,
+          "end": 251,
+          "bookmarkTitle": "D.8. Staff Report - Approve Amended and Restated Joint Powers Agreement of Fire Risk Management Services.pdf"
+        },
+        {
+          "item": "D.8",
+          "title": "Attachment A - FRMS Joint Powers Agreement and Approval Memo",
+          "page": 252,
+          "end": 273,
+          "bookmarkTitle": "D.8. Attachment A - FRMS Joint Powers Agreement and Approval Memo.pdf"
+        },
+        {
+          "item": "D.8",
+          "title": "Attachment B - Resolution 2023- FRMS",
+          "page": 274,
+          "end": 275,
+          "bookmarkTitle": "D.8. Attachment B - Resolution 2023- FRMS.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Authorize and Adopt a Resolution of the City of Beaumont Authorizing Participation."
+    },
+    {
+      "item": "D.9",
+      "title": "Consideration of (PLAN2023-0920) Assignment and Assumption of a Development Agreement (06-DA-01) for the Sunny Cal Specific Plan",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.9",
+          "title": "Staff Report - Sunny Cal - Exeter DA Assignment",
+          "page": 276,
+          "end": 279,
+          "bookmarkTitle": "D.9. Staff Report - Sunny Cal - Exeter DA Assignment.pdf"
+        },
+        {
+          "item": "D.9",
+          "title": "Attachment A - Proposed Amendment and Assumption of Development Agreement",
+          "page": 280,
+          "end": 288,
+          "bookmarkTitle": "D.9. Attachment A - Proposed Amendment and Assumption of Development Agreement.pdf"
+        },
+        {
+          "item": "D.9",
+          "title": "Attachment B - Original 2007 Pre-Annexation and Development Agreement",
+          "page": 289,
+          "end": 330,
+          "bookmarkTitle": "D.9. Attachment B - Original 2007 Pre-Annexation and Development Agreement.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.9",
+          "title": "Attachment C - 2012 Assignment and Assumption of Development Agreement",
+          "page": 331,
+          "end": 339,
+          "bookmarkTitle": "D.9. Attachment C - 2012 Assignment and Assumption of Development Agreement.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.9",
+          "title": "Attachment D - Sunny Cal Land Use Plan",
+          "page": 340,
+          "end": 340,
+          "bookmarkTitle": "D.9. Attachment D - Sunny Cal Land Use Plan.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Assignment and Assumption of a Development Agreement No. 06-DA-01 between the City of Beaumont and CV Communities, LLC."
+    },
+    {
+      "item": "D.10",
+      "title": "Set Time, Date and Place for a Special Workshop",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.10",
+          "title": "Set a Time and Place - continued WW Rate Study Workshop",
+          "page": 341,
+          "end": 341,
+          "bookmarkTitle": "D.10. Set a Time and Place - continued WW Rate Study Workshop.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: To continue the discussion of the wastewater rate study."
+    },
+    {
+      "item": "F.1",
+      "title": "Public Hearing and Consideration for the Fourth Amendment of the City’s FY22/23-FY26/27 Capital Improvement Plan",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "item": "F.1",
+          "title": "CIP Amendment 4",
+          "page": 342,
+          "end": 345,
+          "bookmarkTitle": "F.1. CIP Amendment 4.pdf"
+        },
+        {
+          "item": "F.1",
+          "title": "Att A Resolution CIP - Amendment 4",
+          "page": 346,
+          "end": 348,
+          "bookmarkTitle": "F.1. Att A Resolution CIP - Amendment 4.pdf"
+        },
+        {
+          "item": "F.1",
+          "title": "Att B Updated CIP 23.27 Draft 5.16.23",
+          "page": 349,
+          "end": 353,
+          "bookmarkTitle": "F.1. Att B Updated CIP 23.27 Draft 5.16.23.pdf"
+        },
+        {
+          "item": "F.1",
+          "title": "Att C Prior Year CIP FY 16-22 DRAFT 5.16.23",
+          "page": 354,
+          "end": 355,
+          "bookmarkTitle": "F.1. Att C Prior Year CIP FY 16-22 DRAFT 5.16.23.pdf"
+        },
+        {
+          "item": "F.1",
+          "title": "Att D CIP Notice",
+          "page": 356,
+          "end": 356,
+          "bookmarkTitle": "F.1. Att D CIP Notice.pdf"
+        }
+      ],
+      "minutes": {
+        "page": 6,
+        "motion": "Council approved the fourth Capital Improvement Plan amendment, 3–0; White was absent and Voigt recused."
+      },
+      "agendaDescription": "Agenda description: Approval of Resolution to amend the five-year FY23-27 Capital Improvement Plan (CIP)."
+    },
+    {
+      "item": "F.2",
+      "title": "Formation of Community Facilities District (CFD) No. 2023-1 (Fairway Canyon)",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "item": "F.2",
+          "title": "Staff Report - Formation of CFD No. 2023-1 (Fairway Canyon) Public Hearing",
+          "page": 357,
+          "end": 360,
+          "bookmarkTitle": "F.2. Staff Report - Formation of CFD No. 2023-1 (Fairway Canyon) Public Hearing.pdf"
+        },
+        {
+          "item": "F.2",
+          "title": "Attachment A - RESOLUTION OF FORMATION CFD 2023-1 (FAIRWAY CANYON) (2)",
+          "page": 361,
+          "end": 372,
+          "bookmarkTitle": "F.2. Attachment A - RESOLUTION OF FORMATION CFD 2023-1 (FAIRWAY CANYON) (2).pdf"
+        },
+        {
+          "item": "F.2",
+          "title": "Attachment B - RESOLUTION OF NECESSITY TO INCUR DEBT CITY OF BEAUMONT CFD 2023-1",
+          "page": 373,
+          "end": 379,
+          "bookmarkTitle": "F.2. Attachment B - RESOLUTION OF NECESSITY TO INCUR DEBT CITY OF BEAUMONT CFD 2023-1.pdf"
+        },
+        {
+          "item": "F.2",
+          "title": "Attachment C - RESOLUTION CERTIFYING ELECTION RESULTS CITY OF BEAUMONT CFD 2023-1",
+          "page": 380,
+          "end": 385,
+          "bookmarkTitle": "F.2. Attachment C - RESOLUTION CERTIFYING ELECTION RESULTS CITY OF BEAUMONT CFD 2023-1.pdf"
+        },
+        {
+          "item": "F.2",
+          "title": "Attachment D - ORDINANCE CITY OF BEAUMONTCFD 2023-1 (FAIRWAY CANYON) (1)",
+          "page": 386,
+          "end": 389,
+          "bookmarkTitle": "F.2. Attachment D - ORDINANCE CITY OF BEAUMONTCFD 2023-1 (FAIRWAY CANYON) (1).pdf"
+        },
+        {
+          "item": "F.2",
+          "title": "Attachment E - ACQUISITION AGREEMENT CITY OF BEAUMONT CFD 2023-1",
+          "page": 390,
+          "end": 419,
+          "bookmarkTitle": "F.2. Attachment E - ACQUISITION AGREEMENT CITY OF BEAUMONT CFD 2023-1.pdf"
+        },
+        {
+          "item": "F.2",
+          "title": "Attachment F - Certificate ROV CFD 2023-1",
+          "page": 420,
+          "end": 420,
+          "bookmarkTitle": "F.2. Attachment F - Certificate ROV CFD 2023-1.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "F.2",
+          "title": "Attachment G - CFD 2023-1 - CFD Report",
+          "page": 421,
+          "end": 533,
+          "bookmarkTitle": "F.2. Attachment G - CFD 2023-1 - CFD Report.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "F.2",
+          "title": "Attachment H - CFD 2023-1 Project Map",
+          "page": 534,
+          "end": 534,
+          "bookmarkTitle": "F.2. Attachment H - CFD 2023-1 Project Map.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Hold a public hearing and approve by resolution the establishment of CFD No. 2023-1, approve a resolution to incur bond indebtedness, adopt a resolution certifying election result, and introduce ordinance authorizing the levy of special taxes."
+    },
+    {
+      "item": "G.1",
+      "title": "FY2022-2023 No.6 Budget Amendment",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.1",
+          "title": "Staff Report - FY2022-2023 Number 6 Budget Amendment",
+          "page": 535,
+          "end": 536,
+          "bookmarkTitle": "G.1. Staff Report - FY2022-2023 Number 6 Budget Amendment.pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "Attachment A - Budget Adjustment Form",
+          "page": 537,
+          "end": 538,
+          "bookmarkTitle": "G.1. Attachment A - Budget Adjustment Form.pdf"
+        }
+      ],
+      "minutes": {
+        "page": 7,
+        "motion": "Council approved the FY2022–23 budget amendment, 3–0; White was absent and Voigt recused."
+      },
+      "agendaDescription": "Agenda description: Review items needing budget amendments in the FY2022-2023 budget."
+    },
+    {
+      "item": "G.2",
+      "title": "Award a Public Works Agreement to EverFence Corporation in an Amount Not to Exceed $204,269 for the Police Station Perimeter Fencing – Capital Improvement Project No. PS-02",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.2",
+          "title": "Staff Report - PD Fence Award",
+          "page": 539,
+          "end": 541,
+          "bookmarkTitle": "G.2. Staff Report - PD Fence Award.pdf"
+        },
+        {
+          "item": "G.2",
+          "title": "Attachment A - EverFence Corporation",
+          "page": 542,
+          "end": 563,
+          "bookmarkTitle": "G.2. Attachment A - EverFence Corporation.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "G.2",
+          "title": "Attachment B - C23-29_EverFence",
+          "page": 564,
+          "end": 646,
+          "bookmarkTitle": "G.2. Attachment B - C23-29_EverFence.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Award Public Works Agreement for Police Department Perimeter Fence."
+    },
+    {
+      "item": "G.3",
+      "title": "Drainage at Wellwood Avenue and Eleventh Street",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.3",
+          "title": "Staff Report - Drainage at Wellwood and Eleventh",
+          "page": 647,
+          "end": 650,
+          "bookmarkTitle": "G.3. Staff Report - Drainage at Wellwood and Eleventh.pdf"
+        },
+        {
+          "item": "G.3",
+          "title": "Att A - Beaumont MDP Exhibit",
+          "page": 651,
+          "end": 651,
+          "bookmarkTitle": "G.3. Att A - Beaumont MDP Exhibit.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Development of Capital Improvement Plan project for drainage at Wellwood Avenue and Eleventh Street."
+    },
+    {
+      "item": "G.4",
+      "title": "Award of Contracts for On-Call Building and Safety Plan Check Services",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.4",
+          "title": "Staff Report - Building and Safety Professional Service Agreement for Plan Review and Inspection",
+          "page": 652,
+          "end": 654,
+          "bookmarkTitle": "G.4. Staff Report - Building and Safety Professional Service Agreement for Plan Review and Inspection.pdf"
+        },
+        {
+          "item": "G.4",
+          "title": "Attachment A - RFP and Scope",
+          "page": 655,
+          "end": 675,
+          "bookmarkTitle": "G.4. Attachment A - RFP and Scope.pdf"
+        },
+        {
+          "item": "G.4",
+          "title": "Attachment B - 4Leaf RFP Proposal",
+          "page": 676,
+          "end": 734,
+          "bookmarkTitle": "G.4. Attachment B - 4Leaf RFP Proposal.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "G.4",
+          "title": "Attachment C - Bureau Veritas North America proposal",
+          "page": 735,
+          "end": 761,
+          "bookmarkTitle": "G.4. Attachment C - Bureau Veritas North America proposal.pdf"
+        },
+        {
+          "item": "G.4",
+          "title": "Attachment D - SFA Proposal",
+          "page": 762,
+          "end": 791,
+          "bookmarkTitle": "G.4. Attachment D - SFA Proposal.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "G.4",
+          "title": "Attachment E - Willdan Proposal",
+          "page": 792,
+          "end": 825,
+          "bookmarkTitle": "G.4. Attachment E - Willdan Proposal.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Selection of four (4) firms to provide on-call building and safety plan check services to meet current needs and further enhance the level of customer service."
+    },
+    {
+      "item": "G.5",
+      "title": "Award of Contracts for On-Call Planning and Environmental Services",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.5",
+          "title": "Staff Report - On-Call Planning Services(1)",
+          "page": 826,
+          "end": 828,
+          "bookmarkTitle": "G.5. Staff Report - On-Call Planning Services(1).pdf"
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment A - RFP OnCall Planning Services(1)",
+          "page": 829,
+          "end": 835,
+          "bookmarkTitle": "G.5. Attachment A - RFP OnCall Planning Services(1).pdf"
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment B - Kimley-Horn(1)",
+          "page": 836,
+          "end": 881,
+          "bookmarkTitle": "G.5. Attachment B - Kimley-Horn(1).pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment C - Placeworks(1)",
+          "page": 882,
+          "end": 979,
+          "bookmarkTitle": "G.5. Attachment C - Placeworks(1).pdf"
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment D - Psomas(1)",
+          "page": 980,
+          "end": 1033,
+          "bookmarkTitle": "G.5. Attachment D - Psomas(1).pdf"
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment E - MIG(1)",
+          "page": 1034,
+          "end": 1070,
+          "bookmarkTitle": "G.5. Attachment E - MIG(1).pdf"
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment F - Altum(1)",
+          "page": 1071,
+          "end": 1124,
+          "bookmarkTitle": "G.5. Attachment F - Altum(1).pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment G - Chambers Group(1)",
+          "page": 1125,
+          "end": 1174,
+          "bookmarkTitle": "G.5. Attachment G - Chambers Group(1).pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Selection of six (6) consulting firms to provide on-call planning and environmental services to further enhance the level of customer service."
+    },
+    {
+      "item": "G.6",
+      "title": "Award a Professional Services Agreement to Transtech Engineers, Inc. for On-Call Capital Improvement Program Project Management Services",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.6",
+          "title": "CIP Management",
+          "page": 1175,
+          "end": 1176,
+          "bookmarkTitle": "G.6. CIP Management.pdf"
+        },
+        {
+          "item": "G.6",
+          "title": "PM-PC_Transtech_DRAFT",
+          "page": 1177,
+          "end": 1249,
+          "bookmarkTitle": "G.6. PM-PC_Transtech_DRAFT.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: On-Call Capital Improvement Program Project Management Services in an amount not to exceed $500,000. Strategic Plan Objectives: Priority Level 1, Target 2, Goals 1-5; Priority Level 2, Target 2, Goals 6-8; Priority Level 3, Target 2, Goal 9; Priority Level 3, Target 5, Goal 6"
+    },
+    {
+      "item": "G.7",
+      "title": "Administrative Draft of the Objective Design Standards",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.7",
+          "title": "Staff Report - CC Objective Design Standards Workshop",
+          "page": 1250,
+          "end": 1251,
+          "bookmarkTitle": "G.7. Staff Report - CC Objective Design Standards Workshop.pdf"
+        },
+        {
+          "item": "G.7",
+          "title": "Attachment A - Administrative Draft - Objective Design Standards March 2023",
+          "page": 1252,
+          "end": 1277,
+          "bookmarkTitle": "G.7. Attachment A - Administrative Draft - Objective Design Standards March 2023.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Presentation of the Administrative Draft of the Objective Design Standards to obtain feedback and direction from the City Council for future consideration."
+    },
+    {
+      "item": "G.8",
+      "title": "Authorization for Payment of Invoice from County of Riverside Registrar of Voters",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.8",
+          "title": "2022 Election Services",
+          "page": 1278,
+          "end": 1278,
+          "bookmarkTitle": "G.8. 2022 Election Services.pdf"
+        },
+        {
+          "item": "G.8",
+          "title": "Invoice 3792",
+          "page": 1279,
+          "end": 1279,
+          "bookmarkTitle": "G.8. Invoice 3792.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Invoice 3792 in the amount of $113,094.71 for election services."
+    },
+    {
+      "item": "G.9",
+      "title": "Approval of City Attorney Invoices for the Month of April 2023",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.9",
+          "title": "SBEMP - April 2023",
+          "page": 1280,
+          "end": 1296,
+          "bookmarkTitle": "G.9. SBEMP - April 2023.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Approve invoices in the amount of $118,914.31."
+    },
+    {
+      "item": "M.1",
+      "title": "Fire and PD Status Reports (PD report to be provided at meeting)",
+      "sectionHeading": "Reports",
+      "documents": [
+        {
+          "item": "M.1",
+          "title": "Beaumont April 2023 Fire Report",
+          "page": 1303,
+          "end": 1308,
+          "bookmarkTitle": "M.1. Beaumont April 2023 Fire Report.pdf"
+        }
+      ],
+      "minutes": null
+    },
+    {
+      "item": "M.2",
+      "title": "4th Quarter 2022 Sales Tax Report",
+      "sectionHeading": "Reports",
+      "documents": [
+        {
+          "item": "M.2",
+          "title": "2022-4 Sales Tax Report",
+          "page": 1309,
+          "end": 1310,
+          "bookmarkTitle": "M.2. 2022-4 Sales Tax Report.pdf"
+        }
+      ],
+      "minutes": null
+    },
+    {
+      "item": "M.3",
+      "title": "Gov in the Park",
+      "sectionHeading": "Reports",
+      "documents": [
+        {
+          "item": "M.3",
+          "title": "Gov In the Park",
+          "page": 1311,
+          "end": 1311,
+          "bookmarkTitle": "M.3. Gov In the Park.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null
+    },
+    {
+      "item": "P.1",
+      "title": "Conference with Legal Counsel Regarding Potential Initiation of Litigation Pursuant to Government Code Section 54956.9(d)(4).",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "P.2",
+      "title": "Conference with Legal Counsel Regarding Existing Litigation Pursuant to Government Code Section 54956.9(d)(1): Paula Ann Wright v. City of Beaumont, Riv. Sup. Ct. Case No. CVRI2204721",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "P.3",
+      "title": "Conference with Legal Counsel Regarding Existing Litigation Pursuant to Government Code Section 54956.9(d)(1): Juan Cazares et. al. v. City of Beaumont, Riv. Sup. Ct. Case No.CVRI2300446",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "P.4",
+      "title": "Conference with Legal Counsel Regarding Existing Litigation Pursuant to Government Code Section 54956.9(d)(1): Carolyn DeRyke v. City of Beaumont, Riv. Sup. Ct. Case No. CVRI2300070",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "P.5",
+      "title": "Conference with Real Property Negotiators Pursuant to Government Code Section 54956.8. Property: 515-516 California Avenue (APN 418-091-012). Agency Negotiator: City Manager Elizabeth Gibbs or her designee. Negotiating Parties: City of Beaumont as potential purchaser and PRRO as potential",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "M",
+      "title": "City Manager report",
+      "sectionHeading": "Reports",
+      "documents": [
+        {
+          "item": "M",
+          "title": "Beaumont April 2023 Fire Report(1)",
+          "page": 1297,
+          "end": 1302,
+          "bookmarkTitle": "M. Beaumont April 2023 Fire Report(1).pdf"
+        }
+      ],
+      "minutes": null
+    }
+  ],
+  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes."
+}

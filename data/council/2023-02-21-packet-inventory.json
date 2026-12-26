@@ -1,0 +1,887 @@
+{
+  "date": "2023-02-21",
+  "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-02-21/2023-02-21-city-council-agenda-packet.pdf",
+  "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-02-21/council-minutes.pdf",
+  "video": null,
+  "packetPages": 424,
+  "agendaPages": 6,
+  "boundaryStatus": "unverified",
+  "audit": "Bookmark start pages are taken from the provided PDF. End pages are provisional estimates and were not fully verified. The City attachment list was not independently audited.",
+  "documents": [
+    {
+      "item": "D.1",
+      "title": "20230126 warrants",
+      "page": 7,
+      "end": 14,
+      "bookmarkTitle": "D.1. 20230126 warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.1",
+      "title": "20230206 warrants",
+      "page": 15,
+      "end": 31,
+      "bookmarkTitle": "D.1. 20230206 warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.1",
+      "title": "20230213 warrants",
+      "page": 32,
+      "end": 48,
+      "bookmarkTitle": "D.1. 20230213 warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.2",
+      "title": "CC Minutes 02.07.2023",
+      "page": 49,
+      "end": 55,
+      "bookmarkTitle": "D.2. CC Minutes 02.07.2023.pdf"
+    },
+    {
+      "item": "D.3",
+      "title": "Staff Report - Annual Professional Services Contract List 2023",
+      "page": 56,
+      "end": 56,
+      "bookmarkTitle": "D.3. Staff Report - Annual Professional Services Contract List 2023.pdf"
+    },
+    {
+      "item": "D.3",
+      "title": "Attachment A - Contract Log_2022 rv 2",
+      "page": 57,
+      "end": 59,
+      "bookmarkTitle": "D.3. Attachment A - Contract Log_2022 rv 2.pdf"
+    },
+    {
+      "item": "D.4",
+      "title": "Staff Report - Determination of Use (Cigar Lounge) Per Beaumont Municipal Code Chapter 17.02.020 ",
+      "page": 60,
+      "end": 61,
+      "bookmarkTitle": "D.4. Staff Report - Determination of Use (Cigar Lounge) Per Beaumont Municipal Code Chapter 17.02.020 .pdf"
+    },
+    {
+      "item": "D.5",
+      "title": "Staff Report - Determination of Use Per Beaumont Municipal Code Chapter 17.02.020 ",
+      "page": 62,
+      "end": 63,
+      "bookmarkTitle": "D.5. Staff Report - Determination of Use Per Beaumont Municipal Code Chapter 17.02.020 .pdf"
+    },
+    {
+      "item": "D.5",
+      "title": "Attachment A - Axe Throwing Letter",
+      "page": 64,
+      "end": 64,
+      "bookmarkTitle": "D.5. Attachment A - Axe Throwing Letter.pdf"
+    },
+    {
+      "item": "D.6",
+      "title": "Staff Report - Final Map 32850",
+      "page": 65,
+      "end": 68,
+      "bookmarkTitle": "D.6. Staff Report - Final Map 32850.pdf"
+    },
+    {
+      "item": "D.6",
+      "title": "Att A - Tract Map No. 32850 Final Map Package",
+      "page": 69,
+      "end": 240,
+      "bookmarkTitle": "D.6. Att A - Tract Map No. 32850 Final Map Package.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.7",
+      "title": "Staff Report - Request to Approve Purchase of PSEC Communications Equipment",
+      "page": 241,
+      "end": 242,
+      "bookmarkTitle": "D.7. Staff Report - Request to Approve Purchase of PSEC Communications Equipment.pdf"
+    },
+    {
+      "item": "D.7",
+      "title": "Attachment A - Motorola Quote PSEC Consollettes",
+      "page": 243,
+      "end": 244,
+      "bookmarkTitle": "D.7. Attachment A - Motorola Quote PSEC Consollettes.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.7",
+      "title": "Attachment B - Quote_Riverside_Cty_SAR-A_23.US.315415_v1_pjv",
+      "page": 245,
+      "end": 248,
+      "bookmarkTitle": "D.7. Attachment B - Quote_Riverside_Cty_SAR-A_23.US.315415_v1_pjv.pdf"
+    },
+    {
+      "item": "D.8",
+      "title": "Staff Report - Edward Byrne Memorial Justice Assistance Grant Program Fiscal Year 2022 Interlocal Agreement",
+      "page": 249,
+      "end": 251,
+      "bookmarkTitle": "D.8. Staff Report - Edward Byrne Memorial Justice Assistance Grant Program Fiscal Year 2022 Interlocal Agreement.pdf"
+    },
+    {
+      "item": "D.8",
+      "title": "Attachment A - Interlocal Agreement",
+      "page": 252,
+      "end": 265,
+      "bookmarkTitle": "D.8. Attachment A - Interlocal Agreement.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.8",
+      "title": "Attachment B - JAG Program FY2022 Solicitation",
+      "page": 266,
+      "end": 289,
+      "bookmarkTitle": "D.8. Attachment B - JAG Program FY2022 Solicitation.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.9",
+      "title": "Staff Report - Konica Renewal Contract",
+      "page": 290,
+      "end": 291,
+      "bookmarkTitle": "D.9. Staff Report - Konica Renewal Contract.pdf"
+    },
+    {
+      "item": "D.9",
+      "title": "Attachment A - Konica_Sourcewell_Award",
+      "page": 292,
+      "end": 295,
+      "bookmarkTitle": "D.9. Attachment A - Konica_Sourcewell_Award.pdf"
+    },
+    {
+      "item": "D.9",
+      "title": "Attachment B - Updated_Konica_Service_Agreement",
+      "page": 296,
+      "end": 298,
+      "bookmarkTitle": "D.9. Attachment B - Updated_Konica_Service_Agreement.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "E.1",
+      "title": "Staff Report - CIP Amendment 2",
+      "page": 299,
+      "end": 304,
+      "bookmarkTitle": "E.1. Staff Report - CIP Amendment 2.pdf"
+    },
+    {
+      "item": "E.1",
+      "title": "Attachment A - Resolution CIP - Amendment 2",
+      "page": 305,
+      "end": 307,
+      "bookmarkTitle": "E.1. Attachment A - Resolution CIP - Amendment 2.pdf"
+    },
+    {
+      "item": "E.1",
+      "title": "Attachment B - Updated CIP 23.27 Draft 2.7.23",
+      "page": 308,
+      "end": 312,
+      "bookmarkTitle": "E.1. Attachment B - Updated CIP 23.27 Draft 2.7.23.pdf"
+    },
+    {
+      "item": "E.1",
+      "title": "Attachment C - Prior Year CIP FY 16-22 DRAFT 2.7.23",
+      "page": 313,
+      "end": 315,
+      "bookmarkTitle": "E.1. Attachment C - Prior Year CIP FY 16-22 DRAFT 2.7.23.pdf"
+    },
+    {
+      "item": "E.1",
+      "title": "Attachment D - CIP Notice Affidavit 02.10.2023",
+      "page": 316,
+      "end": 317,
+      "bookmarkTitle": "E.1. Attachment D - CIP Notice Affidavit 02.10.2023.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "E.2",
+      "title": "Staff Report - Procurement of professional Services Code Amendment",
+      "page": 318,
+      "end": 319,
+      "bookmarkTitle": "E.2. Staff Report - Procurement of professional Services Code Amendment.pdf"
+    },
+    {
+      "item": "E.2",
+      "title": "Attachment A - Procurement Procedures - Exempt Legal Services (002)",
+      "page": 320,
+      "end": 324,
+      "bookmarkTitle": "E.2. Attachment A - Procurement Procedures - Exempt Legal Services (002).pdf"
+    },
+    {
+      "item": "E.2",
+      "title": "Attachment B - Prof Services Affidavit 02.10.2023",
+      "page": 325,
+      "end": 326,
+      "bookmarkTitle": "E.2. Attachment B - Prof Services Affidavit 02.10.2023.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "F.1",
+      "title": "Staff Report - Award a Professional Services Agreement for Federal Lobbying Services",
+      "page": 327,
+      "end": 329,
+      "bookmarkTitle": "F.1. Staff Report - Award a Professional Services Agreement for Federal Lobbying Services.pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "RFP Lobbyist Federal",
+      "page": 330,
+      "end": 342,
+      "bookmarkTitle": "F.1. RFP Lobbyist Federal.pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "PSA_David Turch and Assoc_",
+      "page": 343,
+      "end": 378,
+      "bookmarkTitle": "F.1. PSA_David Turch and Assoc_.pdf"
+    },
+    {
+      "item": "F.2",
+      "title": "Staff Report - FY2022-2023 Mid-Year CIP Budget Adjustment",
+      "page": 379,
+      "end": 380,
+      "bookmarkTitle": "F.2. Staff Report - FY2022-2023 Mid-Year CIP Budget Adjustment.pdf"
+    },
+    {
+      "item": "F.2",
+      "title": "Attachment A - Budget Adjustment Form MdYear CIP",
+      "page": 381,
+      "end": 382,
+      "bookmarkTitle": "F.2. Attachment A - Budget Adjustment Form MdYear CIP.pdf"
+    },
+    {
+      "item": "F.3",
+      "title": "Staff Report - EZ Rider Bus Procurement ",
+      "page": 383,
+      "end": 384,
+      "bookmarkTitle": "F.3. Staff Report - EZ Rider Bus Procurement .pdf"
+    },
+    {
+      "item": "F.3",
+      "title": "Attachment A - City of Beaumont- Qty 2 EZ Rider II (CALACT Class H Quote)",
+      "page": 385,
+      "end": 387,
+      "bookmarkTitle": "F.3. Attachment A - City of Beaumont- Qty 2 EZ Rider II (CALACT Class H Quote).pdf"
+    },
+    {
+      "item": "F.4",
+      "title": "Staff Report - Approve PO for Jaynes Brother Construction for the Demo and Install of Playground at Three Rings Ranch Park ",
+      "page": 388,
+      "end": 390,
+      "bookmarkTitle": "F.4. Staff Report - Approve PO for Jaynes Brother Construction for the Demo and Install of Playground at Three Rings Ranch Park .pdf"
+    },
+    {
+      "item": "F.4",
+      "title": "Attachment A - Concept Design",
+      "page": 391,
+      "end": 391,
+      "bookmarkTitle": "F.4. Attachment A - Concept Design.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "F.4",
+      "title": "Attachment B-  Demolition and Installation Quotes",
+      "page": 392,
+      "end": 397,
+      "bookmarkTitle": "F.4. Attachment B-  Demolition and Installation Quotes.pdf"
+    },
+    {
+      "item": "F.4",
+      "title": "Attachment C - Public Works Agreement Jaynes Bros",
+      "page": 398,
+      "end": 413,
+      "bookmarkTitle": "F.4. Attachment C - Public Works Agreement Jaynes Bros.pdf"
+    },
+    {
+      "item": "F.5",
+      "title": "Staff Report - Discussion of Appointments to EDC",
+      "page": 414,
+      "end": 415,
+      "bookmarkTitle": "F.5. Staff Report - Discussion of Appointments to EDC.pdf"
+    },
+    {
+      "item": "F.5",
+      "title": "Attachment A - EDC Policies and Procedures 2023",
+      "page": 416,
+      "end": 417,
+      "bookmarkTitle": "F.5. Attachment A - EDC Policies and Procedures 2023.pdf"
+    },
+    {
+      "item": "F.6",
+      "title": "Staff Report - Discussion to cancel July 4, 2023 meeting",
+      "page": 418,
+      "end": 418,
+      "bookmarkTitle": "F.6. Staff Report - Discussion to cancel July 4, 2023 meeting.pdf"
+    },
+    {
+      "item": "L.1",
+      "title": "Parks Update Feb 2023",
+      "page": 419,
+      "end": 420,
+      "bookmarkTitle": "L.1. Parks Update Feb 2023.pdf"
+    },
+    {
+      "item": "L.2",
+      "title": "Transportation Update Feb 2023",
+      "page": 421,
+      "end": 422,
+      "bookmarkTitle": "L.2. Transportation Update Feb 2023.pdf"
+    },
+    {
+      "item": "L.3",
+      "title": "Project Timeline - Penn Widening",
+      "page": 423,
+      "end": 423,
+      "bookmarkTitle": "L.3. Project Timeline - Penn Widening.pdf"
+    },
+    {
+      "item": "L.4",
+      "title": "Events List (4)",
+      "page": 424,
+      "end": 424,
+      "bookmarkTitle": "L.4. Events List (4).pdf"
+    }
+  ],
+  "items": [
+    {
+      "item": "B.1",
+      "title": "Recognition of Officers’ Actions During a “Deputy Down” Call",
+      "sectionHeading": "ANNOUNCEMENTS / RECOGNITION / PROCLAMATIONS /",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "D.1",
+      "title": "Ratification of Warrants",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.1",
+          "title": "20230126 warrants",
+          "page": 7,
+          "end": 14,
+          "bookmarkTitle": "D.1. 20230126 warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.1",
+          "title": "20230206 warrants",
+          "page": 15,
+          "end": 31,
+          "bookmarkTitle": "D.1. 20230206 warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.1",
+          "title": "20230213 warrants",
+          "page": 32,
+          "end": 48,
+          "bookmarkTitle": "D.1. 20230213 warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: January 26, 2023 February 6, 2023 February 13, 2023"
+    },
+    {
+      "item": "D.2",
+      "title": "Approval of Minutes",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.2",
+          "title": "CC Minutes 02.07.2023",
+          "page": 49,
+          "end": 55,
+          "bookmarkTitle": "D.2. CC Minutes 02.07.2023.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Approve Minutes dated February 7, 2023."
+    },
+    {
+      "item": "D.3",
+      "title": "City Council Annual Review of Professional Services Contract List",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.3",
+          "title": "Staff Report - Annual Professional Services Contract List 2023",
+          "page": 56,
+          "end": 56,
+          "bookmarkTitle": "D.3. Staff Report - Annual Professional Services Contract List 2023.pdf"
+        },
+        {
+          "item": "D.3",
+          "title": "Attachment A - Contract Log_2022 rv 2",
+          "page": 57,
+          "end": 59,
+          "bookmarkTitle": "D.3. Attachment A - Contract Log_2022 rv 2.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Active list of contracts for professional services for review, per Municipal Code 3.02.070."
+    },
+    {
+      "item": "D.4",
+      "title": "Determination of Use Per Beaumont Municipal Code Chapter 17.02.020",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.4",
+          "title": "Staff Report - Determination of Use (Cigar Lounge) Per Beaumont Municipal Code Chapter 17.02.020 ",
+          "page": 60,
+          "end": 61,
+          "bookmarkTitle": "D.4. Staff Report - Determination of Use (Cigar Lounge) Per Beaumont Municipal Code Chapter 17.02.020 .pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Concur with staff’s determination of use for cigar lounges as presented in the staff report."
+    },
+    {
+      "item": "D.5",
+      "title": "Determination of Use per Beaumont Municipal Code Chapter 17.02.020",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.5",
+          "title": "Staff Report - Determination of Use Per Beaumont Municipal Code Chapter 17.02.020 ",
+          "page": 62,
+          "end": 63,
+          "bookmarkTitle": "D.5. Staff Report - Determination of Use Per Beaumont Municipal Code Chapter 17.02.020 .pdf"
+        },
+        {
+          "item": "D.5",
+          "title": "Attachment A - Axe Throwing Letter",
+          "page": 64,
+          "end": 64,
+          "bookmarkTitle": "D.5. Attachment A - Axe Throwing Letter.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Determination of use for “Axe Throwing” per Beaumont Municipal Code Chapter 17.02.020."
+    },
+    {
+      "item": "D.6",
+      "title": "Final Approval of Tract Map No 32850",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.6",
+          "title": "Staff Report - Final Map 32850",
+          "page": 65,
+          "end": 68,
+          "bookmarkTitle": "D.6. Staff Report - Final Map 32850.pdf"
+        },
+        {
+          "item": "D.6",
+          "title": "Att A - Tract Map No. 32850 Final Map Package",
+          "page": 69,
+          "end": 240,
+          "bookmarkTitle": "D.6. Att A - Tract Map No. 32850 Final Map Package.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Approve Tract Map No. 32850 and Accept Security Agreement for Street, Sewer, and Storm Drain Improvements and Survey Monuments."
+    },
+    {
+      "item": "D.7",
+      "title": "Request for Approval to Purchase PSEC Communications Equipment",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.7",
+          "title": "Staff Report - Request to Approve Purchase of PSEC Communications Equipment",
+          "page": 241,
+          "end": 242,
+          "bookmarkTitle": "D.7. Staff Report - Request to Approve Purchase of PSEC Communications Equipment.pdf"
+        },
+        {
+          "item": "D.7",
+          "title": "Attachment A - Motorola Quote PSEC Consollettes",
+          "page": 243,
+          "end": 244,
+          "bookmarkTitle": "D.7. Attachment A - Motorola Quote PSEC Consollettes.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.7",
+          "title": "Attachment B - Quote_Riverside_Cty_SAR-A_23.US.315415_v1_pjv",
+          "page": 245,
+          "end": 248,
+          "bookmarkTitle": "D.7. Attachment B - Quote_Riverside_Cty_SAR-A_23.US.315415_v1_pjv.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Request for approval to purchase four (4) PSEC compatible communications consolettes with required accessories."
+    },
+    {
+      "item": "D.8",
+      "title": "Edward Byrne Memorial Justice Assistance Grant Program Fiscal Year 2022 Interlocal Agreement",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.8",
+          "title": "Staff Report - Edward Byrne Memorial Justice Assistance Grant Program Fiscal Year 2022 Interlocal Agreement",
+          "page": 249,
+          "end": 251,
+          "bookmarkTitle": "D.8. Staff Report - Edward Byrne Memorial Justice Assistance Grant Program Fiscal Year 2022 Interlocal Agreement.pdf"
+        },
+        {
+          "item": "D.8",
+          "title": "Attachment A - Interlocal Agreement",
+          "page": 252,
+          "end": 265,
+          "bookmarkTitle": "D.8. Attachment A - Interlocal Agreement.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.8",
+          "title": "Attachment B - JAG Program FY2022 Solicitation",
+          "page": 266,
+          "end": 289,
+          "bookmarkTitle": "D.8. Attachment B - JAG Program FY2022 Solicitation.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Request to approve the Interlocal Agreement with the Riverside County Sheriff’s Department to receive JAG grant funding to purchase two (2) electric patrol bicycles."
+    },
+    {
+      "item": "D.9",
+      "title": "Authorize Lease and Maintenance Contract Extension with Konica Minolta",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.9",
+          "title": "Staff Report - Konica Renewal Contract",
+          "page": 290,
+          "end": 291,
+          "bookmarkTitle": "D.9. Staff Report - Konica Renewal Contract.pdf"
+        },
+        {
+          "item": "D.9",
+          "title": "Attachment A - Konica_Sourcewell_Award",
+          "page": 292,
+          "end": 295,
+          "bookmarkTitle": "D.9. Attachment A - Konica_Sourcewell_Award.pdf"
+        },
+        {
+          "item": "D.9",
+          "title": "Attachment B - Updated_Konica_Service_Agreement",
+          "page": 296,
+          "end": 298,
+          "bookmarkTitle": "D.9. Attachment B - Updated_Konica_Service_Agreement.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: The Albert A. Chatigny Sr. Community Center has requested a new copy, scan and fax machine that can meet the demands of the community"
+    },
+    {
+      "item": "E.1",
+      "title": "Public Hearing and Consideration of Approval of a Resolution for the Second Amendment of the City’s FY22/23-FY26/27 Capital Improvement Plan",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "item": "E.1",
+          "title": "Staff Report - CIP Amendment 2",
+          "page": 299,
+          "end": 304,
+          "bookmarkTitle": "E.1. Staff Report - CIP Amendment 2.pdf"
+        },
+        {
+          "item": "E.1",
+          "title": "Attachment A - Resolution CIP - Amendment 2",
+          "page": 305,
+          "end": 307,
+          "bookmarkTitle": "E.1. Attachment A - Resolution CIP - Amendment 2.pdf"
+        },
+        {
+          "item": "E.1",
+          "title": "Attachment B - Updated CIP 23.27 Draft 2.7.23",
+          "page": 308,
+          "end": 312,
+          "bookmarkTitle": "E.1. Attachment B - Updated CIP 23.27 Draft 2.7.23.pdf"
+        },
+        {
+          "item": "E.1",
+          "title": "Attachment C - Prior Year CIP FY 16-22 DRAFT 2.7.23",
+          "page": 313,
+          "end": 315,
+          "bookmarkTitle": "E.1. Attachment C - Prior Year CIP FY 16-22 DRAFT 2.7.23.pdf"
+        },
+        {
+          "item": "E.1",
+          "title": "Attachment D - CIP Notice Affidavit 02.10.2023",
+          "page": 316,
+          "end": 317,
+          "bookmarkTitle": "E.1. Attachment D - CIP Notice Affidavit 02.10.2023.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": {
+        "page": 3,
+        "motion": "Council unanimously adopted the second amendment to the FY2022–27 Capital Improvement Plan."
+      },
+      "agendaDescription": "Agenda description: Adoption of resolution to amend the five-year FY23-27 Capital Improvement Plan (CIP)."
+    },
+    {
+      "item": "E.2",
+      "title": "Public Hearing to Consider an Ordinance Amending Chapter 3.02 of the Beaumont Municipal Code – Procurement of Professional Services",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "item": "E.2",
+          "title": "Staff Report - Procurement of professional Services Code Amendment",
+          "page": 318,
+          "end": 319,
+          "bookmarkTitle": "E.2. Staff Report - Procurement of professional Services Code Amendment.pdf"
+        },
+        {
+          "item": "E.2",
+          "title": "Attachment A - Procurement Procedures - Exempt Legal Services (002)",
+          "page": 320,
+          "end": 324,
+          "bookmarkTitle": "E.2. Attachment A - Procurement Procedures - Exempt Legal Services (002).pdf"
+        },
+        {
+          "item": "E.2",
+          "title": "Attachment B - Prof Services Affidavit 02.10.2023",
+          "page": 325,
+          "end": 326,
+          "bookmarkTitle": "E.2. Attachment B - Prof Services Affidavit 02.10.2023.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Adoption of an ordinance amending Beaumont Municipal Code Chapter 3.02."
+    },
+    {
+      "item": "F.1",
+      "title": "Award a Professional Services Agreement to David Turch and Associates for Federal Lobbying Services in an Amount Not to Exceed $87,000 Annually",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "F.1",
+          "title": "Staff Report - Award a Professional Services Agreement for Federal Lobbying Services",
+          "page": 327,
+          "end": 329,
+          "bookmarkTitle": "F.1. Staff Report - Award a Professional Services Agreement for Federal Lobbying Services.pdf"
+        },
+        {
+          "item": "F.1",
+          "title": "RFP Lobbyist Federal",
+          "page": 330,
+          "end": 342,
+          "bookmarkTitle": "F.1. RFP Lobbyist Federal.pdf"
+        },
+        {
+          "item": "F.1",
+          "title": "PSA_David Turch and Assoc_",
+          "page": 343,
+          "end": 378,
+          "bookmarkTitle": "F.1. PSA_David Turch and Assoc_.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Professional Services Contract Award to David Turch and Associates for Federal lobbying services in an amount not to exceed $7,250 per month."
+    },
+    {
+      "item": "F.2",
+      "title": "FY2022-2023 Mid-Year CIP Budget Amendment",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "F.2",
+          "title": "Staff Report - FY2022-2023 Mid-Year CIP Budget Adjustment",
+          "page": 379,
+          "end": 380,
+          "bookmarkTitle": "F.2. Staff Report - FY2022-2023 Mid-Year CIP Budget Adjustment.pdf"
+        },
+        {
+          "item": "F.2",
+          "title": "Attachment A - Budget Adjustment Form MdYear CIP",
+          "page": 381,
+          "end": 382,
+          "bookmarkTitle": "F.2. Attachment A - Budget Adjustment Form MdYear CIP.pdf"
+        }
+      ],
+      "minutes": {
+        "page": 4,
+        "motion": "Council unanimously approved the FY2022–23 midyear capital-project budget amendments."
+      },
+      "agendaDescription": "Agenda description: Review and approve the FY2022-2023 mid-year budget amendment."
+    },
+    {
+      "item": "F.3",
+      "title": "Approve a Purchase Order in an amount not to exceed $1,495,343.59 to",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "F.3",
+          "title": "Staff Report - EZ Rider Bus Procurement ",
+          "page": 383,
+          "end": 384,
+          "bookmarkTitle": "F.3. Staff Report - EZ Rider Bus Procurement .pdf"
+        },
+        {
+          "item": "F.3",
+          "title": "Attachment A - City of Beaumont- Qty 2 EZ Rider II (CALACT Class H Quote)",
+          "page": 385,
+          "end": 387,
+          "bookmarkTitle": "F.3. Attachment A - City of Beaumont- Qty 2 EZ Rider II (CALACT Class H Quote).pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Approve the procurement of two CNG Type H El Dorado National EZ Rider II buses from Creative Buse Sales and Authorize City Staff to issue a Purchase Order in an amount not to exceed $1,495,343.59 allocated to CIP Project No. T-15, GL 760-0000-1625-0000."
+    },
+    {
+      "item": "F.4",
+      "title": "Approve Public Works Agreement and a Purchase Order for Jaynes Brothers Construction for the Demolition and Installation of a New Playground at Three Rings Ranch Park – Capital Improvement Project (CIP) No. P-13 in an Amount Not to Exceed $43,746.40",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "F.4",
+          "title": "Staff Report - Approve PO for Jaynes Brother Construction for the Demo and Install of Playground at Three Rings Ranch Park ",
+          "page": 388,
+          "end": 390,
+          "bookmarkTitle": "F.4. Staff Report - Approve PO for Jaynes Brother Construction for the Demo and Install of Playground at Three Rings Ranch Park .pdf"
+        },
+        {
+          "item": "F.4",
+          "title": "Attachment A - Concept Design",
+          "page": 391,
+          "end": 391,
+          "bookmarkTitle": "F.4. Attachment A - Concept Design.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "F.4",
+          "title": "Attachment B-  Demolition and Installation Quotes",
+          "page": 392,
+          "end": 397,
+          "bookmarkTitle": "F.4. Attachment B-  Demolition and Installation Quotes.pdf"
+        },
+        {
+          "item": "F.4",
+          "title": "Attachment C - Public Works Agreement Jaynes Bros",
+          "page": 398,
+          "end": 413,
+          "bookmarkTitle": "F.4. Attachment C - Public Works Agreement Jaynes Bros.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Purchase order for playground demolition and installation and authorization to execute Public Works Agreement for CIP No. P-13."
+    },
+    {
+      "item": "F.5",
+      "title": "Discussion and Determination of Power of Appointment of an Alternate Member to a Voting Seat",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "F.5",
+          "title": "Staff Report - Discussion of Appointments to EDC",
+          "page": 414,
+          "end": 415,
+          "bookmarkTitle": "F.5. Staff Report - Discussion of Appointments to EDC.pdf"
+        },
+        {
+          "item": "F.5",
+          "title": "Attachment A - EDC Policies and Procedures 2023",
+          "page": 416,
+          "end": 417,
+          "bookmarkTitle": "F.5. Attachment A - EDC Policies and Procedures 2023.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Determination of authorized power of appointment to a voting seat on the Economic Development Committee."
+    },
+    {
+      "item": "F.6",
+      "title": "Proposed Cancellation of the Regular City Council Meeting Scheduled for July 4,",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "F.6",
+          "title": "Staff Report - Discussion to cancel July 4, 2023 meeting",
+          "page": 418,
+          "end": 418,
+          "bookmarkTitle": "F.6. Staff Report - Discussion to cancel July 4, 2023 meeting.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: 418 Cancel the Regular City Council meeting scheduled for July 4, 2023, in celebration of the nation’s Federal holiday – Independence Day"
+    },
+    {
+      "item": "F.7",
+      "title": "Approval of City Attorney Invoices for the Month of",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Approve invoices in the amount of $84,418.88."
+    },
+    {
+      "item": "L.1",
+      "title": "Parks Update February 2023",
+      "sectionHeading": "CITY MANAGER REPORT",
+      "documents": [
+        {
+          "item": "L.1",
+          "title": "Parks Update Feb 2023",
+          "page": 419,
+          "end": 420,
+          "bookmarkTitle": "L.1. Parks Update Feb 2023.pdf"
+        }
+      ],
+      "minutes": null
+    },
+    {
+      "item": "L.2",
+      "title": "Transportation Update Feb 2023",
+      "sectionHeading": "CITY MANAGER REPORT",
+      "documents": [
+        {
+          "item": "L.2",
+          "title": "Transportation Update Feb 2023",
+          "page": 421,
+          "end": 422,
+          "bookmarkTitle": "L.2. Transportation Update Feb 2023.pdf"
+        }
+      ],
+      "minutes": null
+    },
+    {
+      "item": "L.3",
+      "title": "Pennsylvania Widening Project Update",
+      "sectionHeading": "CITY MANAGER REPORT",
+      "documents": [
+        {
+          "item": "L.3",
+          "title": "Project Timeline - Penn Widening",
+          "page": 423,
+          "end": 423,
+          "bookmarkTitle": "L.3. Project Timeline - Penn Widening.pdf"
+        }
+      ],
+      "minutes": null
+    },
+    {
+      "item": "L.4",
+      "title": "City of Beaumont Community Events of 2023",
+      "sectionHeading": "CITY MANAGER REPORT",
+      "documents": [
+        {
+          "item": "L.4",
+          "title": "Events List (4)",
+          "page": 424,
+          "end": 424,
+          "bookmarkTitle": "L.4. Events List (4).pdf"
+        }
+      ],
+      "minutes": null
+    }
+  ],
+  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes."
+}

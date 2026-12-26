@@ -44,7 +44,7 @@
     </div></section>
   </main>
   <footer class="footer"><div class="wrap footer-grid"><div class="footer-brand"><a aria-label="Beaumont Intelligence home" class="footer-home" href="index.html"><img alt="" src="mbf-logo.png"><div><strong>Moving Beaumont Forward</strong><p>Beaumont Intelligence</p></div></a></div><div><strong>Connecting Today's Decisions to Tomorrow's Beaumont.</strong><p>Official records, historical context, and plain-English civic intelligence.</p></div><div><strong>Quick Links</strong><nav aria-label="Footer navigation" class="footer-nav"><a href="index.html">Home</a><a href="council-intelligence.html">Council Intelligence</a><a href="documents/index.html">Research Library</a></nav></div></div></footer>
-  <script src="council-meeting-sources.js?v=8f827e6d22fe"></script>
+  <script src="council-meeting-sources.js?v=951762d58d42"></script>
   <script>
     (() => {
       const records = [...new Map((window.BI_COUNCIL_MEETING_SOURCES || [])
@@ -61,7 +61,7 @@
         const verifiedUnavailable = record.date.startsWith('2026-') && record.date !== '2026-12-15';
         const videoAndAgendaUnavailable = verifiedUnavailable || record.date.startsWith('2025-');
         const agendaPath = record.interactiveAgenda;
-        const workshop = record.videoScope === 'workshop' || /workshop/i.test(record.transcript || '') || (record.documents || []).some(doc => /workshop/i.test(doc.title));
+        const workshop = record.videoScope === 'workshop' || /workshop/i.test(record.transcript || '') || (!record.minutes && !record.packet && (record.documents || []).some(doc => /workshop/i.test(doc.title)));
         const transcriptLink = record.transcript ? `<a class="btn small secondary" href="${record.transcript}">${(workshop || record.workshopVideo) ? 'Read workshop transcript' : 'Read transcript'} →</a>` : '';
         const interactiveAgenda = agendaPath ? `<a class="btn small secondary" href="${agendaPath}">Interactive agenda →</a>` : '';
         const minuteDocs = [...(record.minutes ? [{url: record.minutes, title: 'Meeting minutes'}] : []),

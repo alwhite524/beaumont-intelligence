@@ -1,0 +1,760 @@
+{
+  "date": "2023-05-02",
+  "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-05-02/2023-05-02-city-council-agenda-packet.pdf",
+  "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-05-02/council-minutes.pdf",
+  "video": "https://www.youtube.com/watch?v=I22ZvW6YwsQ",
+  "packetPages": 786,
+  "agendaPages": 6,
+  "boundaryStatus": "unverified",
+  "audit": "Bookmark start pages are taken from the provided PDF. End pages are provisional estimates and were not fully verified. The City attachment list was not independently audited.",
+  "documents": [
+    {
+      "item": "D.1",
+      "title": "20230413 warrants",
+      "page": 7,
+      "end": 28,
+      "bookmarkTitle": "D.1. 20230413 warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.1",
+      "title": "20230421 warrants",
+      "page": 29,
+      "end": 44,
+      "bookmarkTitle": "D.1. 20230421 warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.2",
+      "title": "CC Minutes Workshop 04.10.2023",
+      "page": 45,
+      "end": 46,
+      "bookmarkTitle": "D.2. CC Minutes Workshop 04.10.2023.pdf"
+    },
+    {
+      "item": "D.2",
+      "title": "CC Minutes Workshop 04.18.2023",
+      "page": 47,
+      "end": 48,
+      "bookmarkTitle": "D.2. CC Minutes Workshop 04.18.2023.pdf"
+    },
+    {
+      "item": "D.2",
+      "title": "CC Minutes 04.18.2023",
+      "page": 49,
+      "end": 55,
+      "bookmarkTitle": "D.2. CC Minutes 04.18.2023.pdf"
+    },
+    {
+      "item": "D.3",
+      "title": "Staff Report - Mitigation Credit Agreement- Fire Station No. 106",
+      "page": 56,
+      "end": 58,
+      "bookmarkTitle": "D.3. Staff Report - Mitigation Credit Agreement- Fire Station No. 106.pdf"
+    },
+    {
+      "item": "D.3",
+      "title": "Att A - Agreement",
+      "page": 59,
+      "end": 67,
+      "bookmarkTitle": "D.3. Att A - Agreement.pdf"
+    },
+    {
+      "item": "D.3",
+      "title": "Att B - MMRPs",
+      "page": 68,
+      "end": 84,
+      "bookmarkTitle": "D.3. Att B - MMRPs.pdf"
+    },
+    {
+      "item": "D.4",
+      "title": "Staff Report - Request to Approve Cancellation of Services Agreement with the Riverside County ",
+      "page": 85,
+      "end": 86,
+      "bookmarkTitle": "D.4. Staff Report - Request to Approve Cancellation of Services Agreement with the Riverside County .pdf"
+    },
+    {
+      "item": "D.4",
+      "title": "Attachment A - C21-54",
+      "page": 87,
+      "end": 103,
+      "bookmarkTitle": "D.4. Attachment A - C21-54.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.5",
+      "title": "Staff Report - Waiver for Cherry Jubilee",
+      "page": 104,
+      "end": 105,
+      "bookmarkTitle": "D.5. Staff Report - Waiver for Cherry Jubilee.pdf"
+    },
+    {
+      "item": "D.5",
+      "title": "Attachment A - Resolution 2023",
+      "page": 106,
+      "end": 107,
+      "bookmarkTitle": "D.5. Attachment A - Resolution 2023.pdf"
+    },
+    {
+      "item": "D.5",
+      "title": "Attachment B - Cherries Jubilee Facility Use Application",
+      "page": 108,
+      "end": 110,
+      "bookmarkTitle": "D.5. Attachment B - Cherries Jubilee Facility Use Application.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.5",
+      "title": "Attachment C - Waiver - Jubilee",
+      "page": 111,
+      "end": 111,
+      "bookmarkTitle": "D.5. Attachment C - Waiver - Jubilee.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.6",
+      "title": "Staff Report - Legislative Visit to Sacramento ",
+      "page": 112,
+      "end": 114,
+      "bookmarkTitle": "D.6. Staff Report - Legislative Visit to Sacramento .pdf"
+    },
+    {
+      "item": "D.7",
+      "title": "Staff Report - Encroachment Agreement - Flock",
+      "page": 115,
+      "end": 116,
+      "bookmarkTitle": "D.7. Staff Report - Encroachment Agreement - Flock.pdf"
+    },
+    {
+      "item": "D.7",
+      "title": "Att A - Encroachment Agreement - Flock",
+      "page": 117,
+      "end": 124,
+      "bookmarkTitle": "D.7. Att A - Encroachment Agreement - Flock.pdf"
+    },
+    {
+      "item": "D.8",
+      "title": "Set a Time and Place - continued Budget Workshop",
+      "page": 125,
+      "end": 125,
+      "bookmarkTitle": "D.8. Set a Time and Place - continued Budget Workshop.pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "Staff Report - Public Hearing - Fiscal Year 24 Short Range Transit Plan - Full Draft",
+      "page": 126,
+      "end": 128,
+      "bookmarkTitle": "F.1. Staff Report - Public Hearing - Fiscal Year 24 Short Range Transit Plan - Full Draft.pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "Attachment A - Beaumont Transit SRTP FY 24-26 DRAFT",
+      "page": 129,
+      "end": 204,
+      "bookmarkTitle": "F.1. Attachment A - Beaumont Transit SRTP FY 24-26 DRAFT.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Staff Report - 2016-3 Acquisition Agreement and Issuance of Special Tax Bonds, Series 2023",
+      "page": 205,
+      "end": 208,
+      "bookmarkTitle": "G.1. Staff Report - 2016-3 Acquisition Agreement and Issuance of Special Tax Bonds, Series 2023.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "ATTACHMENT A",
+      "page": 209,
+      "end": 210,
+      "bookmarkTitle": "G.1. ATTACHMENT A.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Attachment B - City Resolution re Acquisition Agreement for Beaumont CFD 2016-3, 4858-4483-9235_1",
+      "page": 211,
+      "end": 212,
+      "bookmarkTitle": "G.1. Attachment B - City Resolution re Acquisition Agreement for Beaumont CFD 2016-3, 4858-4483-9235_1.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Attachment C - RESOLUTION OF ISSUANCE FOR BEAUMONT CFD 2016-3, 4891-4669-0877_3",
+      "page": 213,
+      "end": 217,
+      "bookmarkTitle": "G.1. Attachment C - RESOLUTION OF ISSUANCE FOR BEAUMONT CFD 2016-3, 4891-4669-0877_3.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Attachment D - BOND INDENTURE CITY OF BEAUMONT, 4894-8942-0091_4",
+      "page": 218,
+      "end": 286,
+      "bookmarkTitle": "G.1. Attachment D - BOND INDENTURE CITY OF BEAUMONT, 4894-8942-0091_4.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Attachment E - BPA - City of Beaumont CFD 2016-3 (Sundance) 2023 Special Tax Bonds",
+      "page": 287,
+      "end": 323,
+      "bookmarkTitle": "G.1. Attachment E - BPA - City of Beaumont CFD 2016-3 (Sundance) 2023 Special Tax Bonds.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Attachment F - District Continuing Disclosure Certificate, 4890-5110-6131_1",
+      "page": 324,
+      "end": 330,
+      "bookmarkTitle": "G.1. Attachment F - District Continuing Disclosure Certificate, 4890-5110-6131_1.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Attachment G - Beaumont Community Facilities District 2016-3 Official Statement, 4877-5532-3965_8",
+      "page": 331,
+      "end": 477,
+      "bookmarkTitle": "G.1. Attachment G - Beaumont Community Facilities District 2016-3 Official Statement, 4877-5532-3965_8.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "City Council Presentation (4-24-23)_v2",
+      "page": 478,
+      "end": 492,
+      "bookmarkTitle": "G.1. City Council Presentation (4-24-23)_v2.pdf"
+    },
+    {
+      "item": "G.2",
+      "title": "Staff Report - Cherry Festival Sponsorship 2023",
+      "page": 493,
+      "end": 494,
+      "bookmarkTitle": "G.2. Staff Report - Cherry Festival Sponsorship 2023.pdf"
+    },
+    {
+      "item": "G.2",
+      "title": "Attachment A - CherryFestivalAssocRpt22draft",
+      "page": 495,
+      "end": 507,
+      "bookmarkTitle": "G.2. Attachment A - CherryFestivalAssocRpt22draft.pdf"
+    },
+    {
+      "item": "G.2",
+      "title": "Attachment B - Invoice - Stage Rental - Beaumont Cherry Festival - June 1st - 4th, 2023 (1)",
+      "page": 508,
+      "end": 508,
+      "bookmarkTitle": "G.2. Attachment B - Invoice - Stage Rental - Beaumont Cherry Festival - June 1st - 4th, 2023 (1).pdf"
+    },
+    {
+      "item": "G.3",
+      "title": "Staff Report - FS 66 Electrical",
+      "page": 509,
+      "end": 511,
+      "bookmarkTitle": "G.3. Staff Report - FS 66 Electrical.pdf"
+    },
+    {
+      "item": "G.3",
+      "title": "Attachment A - Smart City Electrical Proposal",
+      "page": 512,
+      "end": 542,
+      "bookmarkTitle": "G.3. Attachment A - Smart City Electrical Proposal.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.3",
+      "title": "Attachment B - C23-28_Smart City Electric Agreement",
+      "page": 543,
+      "end": 750,
+      "bookmarkTitle": "G.3. Attachment B - C23-28_Smart City Electric Agreement.pdf"
+    },
+    {
+      "item": "G.4",
+      "title": "Staff Report - RDO Skid Steer Equipment Purchase",
+      "page": 751,
+      "end": 752,
+      "bookmarkTitle": "G.4. Staff Report - RDO Skid Steer Equipment Purchase.pdf"
+    },
+    {
+      "item": "G.4",
+      "title": "Attachment A - CITY OF BEAUMONT Retail Purchase Order_638175935160064686",
+      "page": 753,
+      "end": 759,
+      "bookmarkTitle": "G.4. Attachment A - CITY OF BEAUMONT Retail Purchase Order_638175935160064686.pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Fire Apparatus Purchase for Station 106",
+      "page": 760,
+      "end": 762,
+      "bookmarkTitle": "G.5. Fire Apparatus Purchase for Station 106.pdf"
+    },
+    {
+      "item": "H.1",
+      "title": "Staff Report - Discussion on Proposed Assembly Bills - AB1000 (Reyes) and AB1748 (Ramos)",
+      "page": 763,
+      "end": 768,
+      "bookmarkTitle": "H.1. Staff Report - Discussion on Proposed Assembly Bills - AB1000 (Reyes) and AB1748 (Ramos).pdf"
+    },
+    {
+      "item": "H.1",
+      "title": "Attachment A - AB1000 (Reyes)",
+      "page": 769,
+      "end": 776,
+      "bookmarkTitle": "H.1. Attachment A - AB1000 (Reyes).pdf"
+    },
+    {
+      "item": "H.1",
+      "title": "Attachment B - AB1748 (Ramos)",
+      "page": 777,
+      "end": 780,
+      "bookmarkTitle": "H.1. Attachment B - AB1748 (Ramos).pdf"
+    },
+    {
+      "item": "H.1",
+      "title": "Attachment C - Final PLUS",
+      "page": 781,
+      "end": 786,
+      "bookmarkTitle": "H.1. Attachment C - Final PLUS.pdf"
+    }
+  ],
+  "items": [
+    {
+      "item": "D.1",
+      "title": "Ratification of Warrants",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.1",
+          "title": "20230413 warrants",
+          "page": 7,
+          "end": 28,
+          "bookmarkTitle": "D.1. 20230413 warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.1",
+          "title": "20230421 warrants",
+          "page": 29,
+          "end": 44,
+          "bookmarkTitle": "D.1. 20230421 warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "timestampSeconds": 705,
+      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: April 13, 2023 April 21, 2023"
+    },
+    {
+      "item": "D.2",
+      "title": "Approval of Minutes",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.2",
+          "title": "CC Minutes Workshop 04.10.2023",
+          "page": 45,
+          "end": 46,
+          "bookmarkTitle": "D.2. CC Minutes Workshop 04.10.2023.pdf"
+        },
+        {
+          "item": "D.2",
+          "title": "CC Minutes Workshop 04.18.2023",
+          "page": 47,
+          "end": 48,
+          "bookmarkTitle": "D.2. CC Minutes Workshop 04.18.2023.pdf"
+        },
+        {
+          "item": "D.2",
+          "title": "CC Minutes 04.18.2023",
+          "page": 49,
+          "end": 55,
+          "bookmarkTitle": "D.2. CC Minutes 04.18.2023.pdf"
+        }
+      ],
+      "minutes": null,
+      "timestampSeconds": 705,
+      "agendaDescription": "Agenda recommendation: Approve Minutes dated: April 10, 2023 - Workshop April 18, 2023 - Workshop April 18, 2023"
+    },
+    {
+      "item": "D.3",
+      "title": "Agreement for Purchase of Mitigation Bank Credits Associated with Capital Improvement Project 2017-028 Fire Station No.",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.3",
+          "title": "Staff Report - Mitigation Credit Agreement- Fire Station No. 106",
+          "page": 56,
+          "end": 58,
+          "bookmarkTitle": "D.3. Staff Report - Mitigation Credit Agreement- Fire Station No. 106.pdf"
+        },
+        {
+          "item": "D.3",
+          "title": "Att A - Agreement",
+          "page": 59,
+          "end": 67,
+          "bookmarkTitle": "D.3. Att A - Agreement.pdf"
+        },
+        {
+          "item": "D.3",
+          "title": "Att B - MMRPs",
+          "page": 68,
+          "end": 84,
+          "bookmarkTitle": "D.3. Att B - MMRPs.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: 56 Authorize an agreement in an amount of $59,500 for purchase of mitigation bank credits associated with CIP 2017-028 Fire Station No. 106 (formerly known as the Westside Fire Station).",
+      "timestampSeconds": 705
+    },
+    {
+      "item": "D.4",
+      "title": "Cancellation of Emergency Management Coordination Services by the Riverside County Emergency Management Department",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.4",
+          "title": "Staff Report - Request to Approve Cancellation of Services Agreement with the Riverside County ",
+          "page": 85,
+          "end": 86,
+          "bookmarkTitle": "D.4. Staff Report - Request to Approve Cancellation of Services Agreement with the Riverside County .pdf"
+        },
+        {
+          "item": "D.4",
+          "title": "Attachment A - C21-54",
+          "page": 87,
+          "end": 103,
+          "bookmarkTitle": "D.4. Attachment A - C21-54.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Cancellation of Emergency Management Coordination Services by the Riverside County Emergency Management Department",
+      "timestampSeconds": 705
+    },
+    {
+      "item": "D.5",
+      "title": "Consider Adopting a Resolution Waiving the Facility Use and Staff Fees at the Albert A. Chatigny Sr. Community Recreation Center (CRC) for Beaumont-Cherry Valley Rotary Club Cherries Jubilee Event",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.5",
+          "title": "Staff Report - Waiver for Cherry Jubilee",
+          "page": 104,
+          "end": 105,
+          "bookmarkTitle": "D.5. Staff Report - Waiver for Cherry Jubilee.pdf"
+        },
+        {
+          "item": "D.5",
+          "title": "Attachment A - Resolution 2023",
+          "page": 106,
+          "end": 107,
+          "bookmarkTitle": "D.5. Attachment A - Resolution 2023.pdf"
+        },
+        {
+          "item": "D.5",
+          "title": "Attachment B - Cherries Jubilee Facility Use Application",
+          "page": 108,
+          "end": 110,
+          "bookmarkTitle": "D.5. Attachment B - Cherries Jubilee Facility Use Application.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.5",
+          "title": "Attachment C - Waiver - Jubilee",
+          "page": 111,
+          "end": 111,
+          "bookmarkTitle": "D.5. Attachment C - Waiver - Jubilee.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Consideration to waive building rental and staff fees for the 2023 Cherries Jubilee hosted by the Beaumont-Cherry Valley Rotary Club.",
+      "timestampSeconds": 705
+    },
+    {
+      "item": "D.6",
+      "title": "Legislative Visit to Sacramento",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.6",
+          "title": "Staff Report - Legislative Visit to Sacramento ",
+          "page": 112,
+          "end": 114,
+          "bookmarkTitle": "D.6. Staff Report - Legislative Visit to Sacramento .pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Summary of City legislative visit to Sacramento in conjunction with CalCities.",
+      "timestampSeconds": 705
+    },
+    {
+      "item": "D.7",
+      "title": "Encroachment Agreement with Flock Group, Inc. for Vehicle Monitoring in the Public Right-of-Way",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.7",
+          "title": "Staff Report - Encroachment Agreement - Flock",
+          "page": 115,
+          "end": 116,
+          "bookmarkTitle": "D.7. Staff Report - Encroachment Agreement - Flock.pdf"
+        },
+        {
+          "item": "D.7",
+          "title": "Att A - Encroachment Agreement - Flock",
+          "page": 117,
+          "end": 124,
+          "bookmarkTitle": "D.7. Att A - Encroachment Agreement - Flock.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Installation and maintenance of camera, radio transmission and other equipment as directed by Beaumont Police Department.",
+      "timestampSeconds": 705
+    },
+    {
+      "item": "D.8",
+      "title": "Set Time, Date and Place for a Special Workshop to Continue the Discussion of the Fiscal Year 2023-2024 City-Wide Annual Budget",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.8",
+          "title": "Set a Time and Place - continued Budget Workshop",
+          "page": 125,
+          "end": 125,
+          "bookmarkTitle": "D.8. Set a Time and Place - continued Budget Workshop.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Continuation of the FY 2023/24 City-Wide Annual Budget discussion.",
+      "timestampSeconds": 705
+    },
+    {
+      "item": "F.1",
+      "title": "Public Hearing: Fiscal Year 2023/24 – 2025/26 Short Range Transit Plan First Full Draft",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "item": "F.1",
+          "title": "Staff Report - Public Hearing - Fiscal Year 24 Short Range Transit Plan - Full Draft",
+          "page": 126,
+          "end": 128,
+          "bookmarkTitle": "F.1. Staff Report - Public Hearing - Fiscal Year 24 Short Range Transit Plan - Full Draft.pdf"
+        },
+        {
+          "item": "F.1",
+          "title": "Attachment A - Beaumont Transit SRTP FY 24-26 DRAFT",
+          "page": 129,
+          "end": 204,
+          "bookmarkTitle": "F.1. Attachment A - Beaumont Transit SRTP FY 24-26 DRAFT.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Public Hearing for the Fiscal Year 2023/24 – 2025/26 Short Range Transit Plan."
+    },
+    {
+      "item": "G.1",
+      "title": "Approval of Acquisition Agreement for Community Facilities District No. 2016-3 (Sundance) and Authorizing the Issuance of its Special Tax Bonds, Series",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.1",
+          "title": "Staff Report - 2016-3 Acquisition Agreement and Issuance of Special Tax Bonds, Series 2023",
+          "page": 205,
+          "end": 208,
+          "bookmarkTitle": "G.1. Staff Report - 2016-3 Acquisition Agreement and Issuance of Special Tax Bonds, Series 2023.pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "ATTACHMENT A",
+          "page": 209,
+          "end": 210,
+          "bookmarkTitle": "G.1. ATTACHMENT A.pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "Attachment B - City Resolution re Acquisition Agreement for Beaumont CFD 2016-3, 4858-4483-9235_1",
+          "page": 211,
+          "end": 212,
+          "bookmarkTitle": "G.1. Attachment B - City Resolution re Acquisition Agreement for Beaumont CFD 2016-3, 4858-4483-9235_1.pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "Attachment C - RESOLUTION OF ISSUANCE FOR BEAUMONT CFD 2016-3, 4891-4669-0877_3",
+          "page": 213,
+          "end": 217,
+          "bookmarkTitle": "G.1. Attachment C - RESOLUTION OF ISSUANCE FOR BEAUMONT CFD 2016-3, 4891-4669-0877_3.pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "Attachment D - BOND INDENTURE CITY OF BEAUMONT, 4894-8942-0091_4",
+          "page": 218,
+          "end": 286,
+          "bookmarkTitle": "G.1. Attachment D - BOND INDENTURE CITY OF BEAUMONT, 4894-8942-0091_4.pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "Attachment E - BPA - City of Beaumont CFD 2016-3 (Sundance) 2023 Special Tax Bonds",
+          "page": 287,
+          "end": 323,
+          "bookmarkTitle": "G.1. Attachment E - BPA - City of Beaumont CFD 2016-3 (Sundance) 2023 Special Tax Bonds.pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "Attachment F - District Continuing Disclosure Certificate, 4890-5110-6131_1",
+          "page": 324,
+          "end": 330,
+          "bookmarkTitle": "G.1. Attachment F - District Continuing Disclosure Certificate, 4890-5110-6131_1.pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "Attachment G - Beaumont Community Facilities District 2016-3 Official Statement, 4877-5532-3965_8",
+          "page": 331,
+          "end": 477,
+          "bookmarkTitle": "G.1. Attachment G - Beaumont Community Facilities District 2016-3 Official Statement, 4877-5532-3965_8.pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "City Council Presentation (4-24-23)_v2",
+          "page": 478,
+          "end": 492,
+          "bookmarkTitle": "G.1. City Council Presentation (4-24-23)_v2.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: 205 Approval of Acquisition Agreement for Community Facilities District No. 2016-3 (Sundance) and Authorizing the Issuance of its Special Tax Bonds, Series 2023."
+    },
+    {
+      "item": "G.2",
+      "title": "Sponsorship of the 2023 Cherry Festival",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.2",
+          "title": "Staff Report - Cherry Festival Sponsorship 2023",
+          "page": 493,
+          "end": 494,
+          "bookmarkTitle": "G.2. Staff Report - Cherry Festival Sponsorship 2023.pdf"
+        },
+        {
+          "item": "G.2",
+          "title": "Attachment A - CherryFestivalAssocRpt22draft",
+          "page": 495,
+          "end": 507,
+          "bookmarkTitle": "G.2. Attachment A - CherryFestivalAssocRpt22draft.pdf"
+        },
+        {
+          "item": "G.2",
+          "title": "Attachment B - Invoice - Stage Rental - Beaumont Cherry Festival - June 1st - 4th, 2023 (1)",
+          "page": 508,
+          "end": 508,
+          "bookmarkTitle": "G.2. Attachment B - Invoice - Stage Rental - Beaumont Cherry Festival - June 1st - 4th, 2023 (1).pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Strategic Plan Level 3, Target 1, Goal 3",
+      "timestampSeconds": 3865
+    },
+    {
+      "item": "G.3",
+      "title": "Approve a Public Works Agreement with Smart City Electric Group for Fire Station 66 Electrical Upgrades in an Amount Not to Exceed $63,045.20 – Capital Improvement Project (CIP) No. PS-03",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.3",
+          "title": "Staff Report - FS 66 Electrical",
+          "page": 509,
+          "end": 511,
+          "bookmarkTitle": "G.3. Staff Report - FS 66 Electrical.pdf"
+        },
+        {
+          "item": "G.3",
+          "title": "Attachment A - Smart City Electrical Proposal",
+          "page": 512,
+          "end": 542,
+          "bookmarkTitle": "G.3. Attachment A - Smart City Electrical Proposal.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "G.3",
+          "title": "Attachment B - C23-28_Smart City Electric Agreement",
+          "page": 543,
+          "end": 750,
+          "bookmarkTitle": "G.3. Attachment B - C23-28_Smart City Electric Agreement.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Award Public Works Agreement for Electrical Upgrade Services at Fire Station 66 – CIP No. PS-03."
+    },
+    {
+      "item": "G.4",
+      "title": "Approve a Purchase Order for RDO Equipment Co. for the Purchase of a John Deere Skip Loader in the Amount of $151,657.09",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.4",
+          "title": "Staff Report - RDO Skid Steer Equipment Purchase",
+          "page": 751,
+          "end": 752,
+          "bookmarkTitle": "G.4. Staff Report - RDO Skid Steer Equipment Purchase.pdf"
+        },
+        {
+          "item": "G.4",
+          "title": "Attachment A - CITY OF BEAUMONT Retail Purchase Order_638175935160064686",
+          "page": 753,
+          "end": 759,
+          "bookmarkTitle": "G.4. Attachment A - CITY OF BEAUMONT Retail Purchase Order_638175935160064686.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Approve Purchase Order for Skip Loader."
+    },
+    {
+      "item": "G.5",
+      "title": "Discussion and Update on the Purchase of a Spartan 105’ Quint Aerial Apparatus Ladder Truck for Fire Station 106 – Capital Improvement Project No. PS-05",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.5",
+          "title": "Fire Apparatus Purchase for Station 106",
+          "page": 760,
+          "end": 762,
+          "bookmarkTitle": "G.5. Fire Apparatus Purchase for Station 106.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Discussion and update on CIP Project No. PS-05.",
+      "timestampSeconds": 4481
+    },
+    {
+      "item": "H.1",
+      "title": "Discussion on Proposed Assembly Bills – AB1000 (Reyes) and AB1748 (Ramos)",
+      "sectionHeading": "LEGISLATIVE UPDATES AND DISCUSSION",
+      "documents": [
+        {
+          "item": "H.1",
+          "title": "Staff Report - Discussion on Proposed Assembly Bills - AB1000 (Reyes) and AB1748 (Ramos)",
+          "page": 763,
+          "end": 768,
+          "bookmarkTitle": "H.1. Staff Report - Discussion on Proposed Assembly Bills - AB1000 (Reyes) and AB1748 (Ramos).pdf"
+        },
+        {
+          "item": "H.1",
+          "title": "Attachment A - AB1000 (Reyes)",
+          "page": 769,
+          "end": 776,
+          "bookmarkTitle": "H.1. Attachment A - AB1000 (Reyes).pdf"
+        },
+        {
+          "item": "H.1",
+          "title": "Attachment B - AB1748 (Ramos)",
+          "page": 777,
+          "end": 780,
+          "bookmarkTitle": "H.1. Attachment B - AB1748 (Ramos).pdf"
+        },
+        {
+          "item": "H.1",
+          "title": "Attachment C - Final PLUS",
+          "page": 781,
+          "end": 786,
+          "bookmarkTitle": "H.1. Attachment C - Final PLUS.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: League of California Cities has reached out to cities in San Bernardino and Riverside Counties to gather input from cities on the proposed Assembly Bills AB1000 and AB1748."
+    }
+  ],
+  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes."
+}

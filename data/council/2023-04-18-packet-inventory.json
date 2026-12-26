@@ -1,0 +1,853 @@
+{
+  "date": "2023-04-18",
+  "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-04-18/2023-04-18-city-council-agenda-packet.pdf",
+  "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-04-18/council-minutes.pdf",
+  "video": null,
+  "packetPages": 350,
+  "agendaPages": 6,
+  "boundaryStatus": "unverified",
+  "audit": "Bookmark start pages are taken from the provided PDF. End pages are provisional estimates and were not fully verified. The City attachment list was not independently audited.",
+  "documents": [
+    {
+      "item": "D.1",
+      "title": "20230330 Warrants",
+      "page": 7,
+      "end": 20,
+      "bookmarkTitle": "D.1. 20230330 Warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.1",
+      "title": "20230406 Warrants",
+      "page": 21,
+      "end": 43,
+      "bookmarkTitle": "D.1. 20230406 Warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.2",
+      "title": "CC Minutes 04.04.23",
+      "page": 44,
+      "end": 53,
+      "bookmarkTitle": "D.2. CC Minutes 04.04.23.pdf"
+    },
+    {
+      "item": "D.3",
+      "title": "Staff Report - H2O Innovation Requisition Increase Request",
+      "page": 54,
+      "end": 55,
+      "bookmarkTitle": "D.3. Staff Report - H2O Innovation Requisition Increase Request.pdf"
+    },
+    {
+      "item": "D.3",
+      "title": "Attachment A - PWT Genesys - Sole Source Letter - SG360",
+      "page": 56,
+      "end": 56,
+      "bookmarkTitle": "D.3. Attachment A - PWT Genesys - Sole Source Letter - SG360.pdf"
+    },
+    {
+      "item": "D.4",
+      "title": "Staff Report - Second Reading Ch 3.01",
+      "page": 57,
+      "end": 59,
+      "bookmarkTitle": "D.4. Staff Report - Second Reading Ch 3.01.pdf"
+    },
+    {
+      "item": "D.4",
+      "title": "Attachment A - Ord with redlines to Ch 3.01",
+      "page": 60,
+      "end": 73,
+      "bookmarkTitle": "D.4. Attachment A - Ord with redlines to Ch 3.01.pdf"
+    },
+    {
+      "item": "D.5",
+      "title": "Staff Report - Bond Exoneration- PW2020-0525",
+      "page": 74,
+      "end": 75,
+      "bookmarkTitle": "D.5. Staff Report - Bond Exoneration- PW2020-0525.pdf"
+    },
+    {
+      "item": "D.5",
+      "title": "Att A - PW2020-0525 - TR 31462-8 Monument Bond 0206492 Exoneration Packet",
+      "page": 76,
+      "end": 111,
+      "bookmarkTitle": "D.5. Att A - PW2020-0525 - TR 31462-8 Monument Bond 0206492 Exoneration Packet.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.6",
+      "title": "Staff Report - Burrtec 2nd Amendment",
+      "page": 112,
+      "end": 113,
+      "bookmarkTitle": "D.6. Staff Report - Burrtec 2nd Amendment.pdf"
+    },
+    {
+      "item": "D.6",
+      "title": "Attachment A - Burrtec Signed Agreement",
+      "page": 114,
+      "end": 125,
+      "bookmarkTitle": "D.6. Attachment A - Burrtec Signed Agreement.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.6",
+      "title": "Attachment B - Burrtec First Amendment",
+      "page": 126,
+      "end": 127,
+      "bookmarkTitle": "D.6. Attachment B - Burrtec First Amendment.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.6",
+      "title": "Attachment C - Extension Letter 03 29 23",
+      "page": 128,
+      "end": 128,
+      "bookmarkTitle": "D.6. Attachment C - Extension Letter 03 29 23.pdf"
+    },
+    {
+      "item": "D.6",
+      "title": "Attachment D - Burrtec Prof Services 2nd Amendment",
+      "page": 129,
+      "end": 130,
+      "bookmarkTitle": "D.6. Attachment D - Burrtec Prof Services 2nd Amendment.pdf"
+    },
+    {
+      "item": "D.7",
+      "title": "Staff Report - FY2022-2023 3rd Quarter Cash and Investment Report x",
+      "page": 131,
+      "end": 134,
+      "bookmarkTitle": "D.7. Staff Report - FY2022-2023 3rd Quarter Cash and Investment Report x.pdf"
+    },
+    {
+      "item": "D.7",
+      "title": "Attachment A - Pooled Investment Report as of March 31, 2023",
+      "page": 135,
+      "end": 135,
+      "bookmarkTitle": "D.7. Attachment A - Pooled Investment Report as of March 31, 2023.pdf"
+    },
+    {
+      "item": "D.7",
+      "title": "Attachment B - Pooled Cash Investment Report as of March 31 2023",
+      "page": 136,
+      "end": 138,
+      "bookmarkTitle": "D.7. Attachment B - Pooled Cash Investment Report as of March 31 2023.pdf"
+    },
+    {
+      "item": "D.7",
+      "title": "Attachment C - Investment Portfolio Certification",
+      "page": 139,
+      "end": 139,
+      "bookmarkTitle": "D.7. Attachment C - Investment Portfolio Certification.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.7",
+      "title": "Attachment D - Wilmington Holdings Summary Report",
+      "page": 140,
+      "end": 140,
+      "bookmarkTitle": "D.7. Attachment D - Wilmington Holdings Summary Report.pdf"
+    },
+    {
+      "item": "D.7",
+      "title": "Attachment E - City of Beaumont Maturity Dates as of 3.2.23",
+      "page": 141,
+      "end": 143,
+      "bookmarkTitle": "D.7. Attachment E - City of Beaumont Maturity Dates as of 3.2.23.pdf"
+    },
+    {
+      "item": "D.7",
+      "title": "Attachment F - Board Package - PTA-City of Beaumont - Month End (M3 Y2023)",
+      "page": 144,
+      "end": 163,
+      "bookmarkTitle": "D.7. Attachment F - Board Package - PTA-City of Beaumont - Month End (M3 Y2023).pdf"
+    },
+    {
+      "item": "D.8",
+      "title": "Staff Report - FY2022-2023 3rd Quarter Budget Update and Financial Status Report x",
+      "page": 164,
+      "end": 169,
+      "bookmarkTitle": "D.8. Staff Report - FY2022-2023 3rd Quarter Budget Update and Financial Status Report x.pdf"
+    },
+    {
+      "item": "D.8",
+      "title": "Attachment A - Government Funds Summary",
+      "page": 170,
+      "end": 170,
+      "bookmarkTitle": "D.8. Attachment A - Government Funds Summary.pdf"
+    },
+    {
+      "item": "D.8",
+      "title": "Attachment B - Proprietary Funds Summary",
+      "page": 171,
+      "end": 171,
+      "bookmarkTitle": "D.8. Attachment B - Proprietary Funds Summary.pdf"
+    },
+    {
+      "item": "D.9",
+      "title": "Staff Report - LCTOP Resolution 22.23",
+      "page": 172,
+      "end": 173,
+      "bookmarkTitle": "D.9. Staff Report - LCTOP Resolution 22.23.pdf"
+    },
+    {
+      "item": "D.9",
+      "title": "Attachment A - Resolution LCTOP 22.23",
+      "page": 174,
+      "end": 175,
+      "bookmarkTitle": "D.9. Attachment A - Resolution LCTOP 22.23.pdf"
+    },
+    {
+      "item": "D.9",
+      "title": "Attachment B - Certifications and Assurances LCTOP 22.23",
+      "page": 176,
+      "end": 179,
+      "bookmarkTitle": "D.9. Attachment B - Certifications and Assurances LCTOP 22.23.pdf"
+    },
+    {
+      "item": "D.9",
+      "title": "Attachment C - Authorized Agent Form - LCTOP 22.23",
+      "page": 180,
+      "end": 180,
+      "bookmarkTitle": "D.9. Attachment C - Authorized Agent Form - LCTOP 22.23.pdf"
+    },
+    {
+      "item": "D.10",
+      "title": "Staff Report - Lease Agreement With 4th Street Industrial Park, LLC for Public Works and Waste Water Temporary Relocation",
+      "page": 181,
+      "end": 182,
+      "bookmarkTitle": "D.10. Staff Report - Lease Agreement With 4th Street Industrial Park, LLC for Public Works and Waste Water Temporary Relocation.pdf"
+    },
+    {
+      "item": "D.10",
+      "title": "Attachment A - 252 4th Street site drawings",
+      "page": 183,
+      "end": 185,
+      "bookmarkTitle": "D.10. Attachment A - 252 4th Street site drawings.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.10",
+      "title": "Attachment B - UNIT E Lease - City of Beaumont",
+      "page": 186,
+      "end": 203,
+      "bookmarkTitle": "D.10. Attachment B - UNIT E Lease - City of Beaumont.pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "Staff Report - CIP Amendment No. 3",
+      "page": 204,
+      "end": 207,
+      "bookmarkTitle": "F.1. Staff Report - CIP Amendment No. 3.pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "Att A Resolution CIP - Amendment 3",
+      "page": 208,
+      "end": 210,
+      "bookmarkTitle": "F.1. Att A Resolution CIP - Amendment 3.pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "Att B Updated CIP 23.27 Draft 4.18.23",
+      "page": 211,
+      "end": 215,
+      "bookmarkTitle": "F.1. Att B Updated CIP 23.27 Draft 4.18.23.pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "Attachment C - Public Notice",
+      "page": 216,
+      "end": 216,
+      "bookmarkTitle": "F.1. Attachment C - Public Notice.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Staff Report - Fiscal Year 2022-2023 CIP Budget Amendment",
+      "page": 217,
+      "end": 217,
+      "bookmarkTitle": "G.1. Staff Report - Fiscal Year 2022-2023 CIP Budget Amendment.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Budget Adjustment Form PW Engineering",
+      "page": 218,
+      "end": 218,
+      "bookmarkTitle": "G.1. Budget Adjustment Form PW Engineering.pdf"
+    },
+    {
+      "item": "G.2",
+      "title": "Staff Report - PWA - Belco 1st and Beaumont TS",
+      "page": 219,
+      "end": 221,
+      "bookmarkTitle": "G.2. Staff Report - PWA - Belco 1st and Beaumont TS.pdf"
+    },
+    {
+      "item": "G.2",
+      "title": "Att A Public Works Agreement - Belco",
+      "page": 222,
+      "end": 290,
+      "bookmarkTitle": "G.2. Att A Public Works Agreement - Belco.pdf"
+    },
+    {
+      "item": "G.3",
+      "title": "Staff Report - Amendment No. 4 to Design PSA with Kimley Horn",
+      "page": 291,
+      "end": 293,
+      "bookmarkTitle": "G.3. Staff Report - Amendment No. 4 to Design PSA with Kimley Horn.pdf"
+    },
+    {
+      "item": "G.3",
+      "title": "Attachment A - PSA Amendment 4",
+      "page": 294,
+      "end": 296,
+      "bookmarkTitle": "G.3. Attachment A - PSA Amendment 4.pdf"
+    },
+    {
+      "item": "G.3",
+      "title": "Attachment B - Kimley Horn Scope and Fee",
+      "page": 297,
+      "end": 321,
+      "bookmarkTitle": "G.3. Attachment B - Kimley Horn Scope and Fee.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.4",
+      "title": "Staff Report - Selection of liaisons to the library and cherry festival ",
+      "page": 322,
+      "end": 322,
+      "bookmarkTitle": "G.4. Staff Report - Selection of liaisons to the library and cherry festival .pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Staff Report - First Amendment to City Managers Contract ",
+      "page": 323,
+      "end": 323,
+      "bookmarkTitle": "G.5. Staff Report - First Amendment to City Managers Contract .pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment A - City Manager Employee Agreement - Document Comparison (002) (002)",
+      "page": 324,
+      "end": 334,
+      "bookmarkTitle": "G.5. Attachment A - City Manager Employee Agreement - Document Comparison (002) (002).pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment B - City Manager",
+      "page": 335,
+      "end": 337,
+      "bookmarkTitle": "G.5. Attachment B - City Manager.pdf"
+    },
+    {
+      "item": "G.6",
+      "title": "SBEMP Invoices - March 2023 cover pages",
+      "page": 338,
+      "end": 350,
+      "bookmarkTitle": "G.6. SBEMP Invoices - March 2023 cover pages.pdf"
+    }
+  ],
+  "items": [
+    {
+      "item": "D.1",
+      "title": "Ratification of Warrants",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.1",
+          "title": "20230330 Warrants",
+          "page": 7,
+          "end": 20,
+          "bookmarkTitle": "D.1. 20230330 Warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.1",
+          "title": "20230406 Warrants",
+          "page": 21,
+          "end": 43,
+          "bookmarkTitle": "D.1. 20230406 Warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: March 30, 2023 April 6, 2023"
+    },
+    {
+      "item": "D.2",
+      "title": "Approval of Minutes",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.2",
+          "title": "CC Minutes 04.04.23",
+          "page": 44,
+          "end": 53,
+          "bookmarkTitle": "D.2. CC Minutes 04.04.23.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Approve Minutes dated April 4, 2023."
+    },
+    {
+      "item": "D.3",
+      "title": "Approval to Increase Purchase Order 22/231299 to H2O Innovation USA, Inc. in the amount of $40,000 for Reverse Osmosis Chemicals",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.3",
+          "title": "Staff Report - H2O Innovation Requisition Increase Request",
+          "page": 54,
+          "end": 55,
+          "bookmarkTitle": "D.3. Staff Report - H2O Innovation Requisition Increase Request.pdf"
+        },
+        {
+          "item": "D.3",
+          "title": "Attachment A - PWT Genesys - Sole Source Letter - SG360",
+          "page": 56,
+          "end": 56,
+          "bookmarkTitle": "D.3. Attachment A - PWT Genesys - Sole Source Letter - SG360.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Increase H2O Innovation approved spending by $40,000."
+    },
+    {
+      "item": "D.4",
+      "title": "Second Reading to Adopt an Ordinance Amending Chapter 3.01 of the Beaumont Municipal Code – Specific Provisions for Bidding, Contracting and Purchases",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.4",
+          "title": "Staff Report - Second Reading Ch 3.01",
+          "page": 57,
+          "end": 59,
+          "bookmarkTitle": "D.4. Staff Report - Second Reading Ch 3.01.pdf"
+        },
+        {
+          "item": "D.4",
+          "title": "Attachment A - Ord with redlines to Ch 3.01",
+          "page": 60,
+          "end": 73,
+          "bookmarkTitle": "D.4. Attachment A - Ord with redlines to Ch 3.01.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Adoption of an ordinance amending Beaumont Municipal Code Chapter 3.01"
+    },
+    {
+      "item": "D.5",
+      "title": "Bond Exoneration for Survey Monuments for Tract Map No. 31462-8",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.5",
+          "title": "Staff Report - Bond Exoneration- PW2020-0525",
+          "page": 74,
+          "end": 75,
+          "bookmarkTitle": "D.5. Staff Report - Bond Exoneration- PW2020-0525.pdf"
+        },
+        {
+          "item": "D.5",
+          "title": "Att A - PW2020-0525 - TR 31462-8 Monument Bond 0206492 Exoneration Packet",
+          "page": 76,
+          "end": 111,
+          "bookmarkTitle": "D.5. Att A - PW2020-0525 - TR 31462-8 Monument Bond 0206492 Exoneration Packet.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Bond Exoneration for survey monuments associated with Tract Map No. 31462-8."
+    },
+    {
+      "item": "D.6",
+      "title": "Second Amendment of an Agreement to Extend the Contract for Professional Services with Burrtec Waste Industries, Inc. to Provide Sludge Hauling Services for the Wastewater Treatment Plant",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.6",
+          "title": "Staff Report - Burrtec 2nd Amendment",
+          "page": 112,
+          "end": 113,
+          "bookmarkTitle": "D.6. Staff Report - Burrtec 2nd Amendment.pdf"
+        },
+        {
+          "item": "D.6",
+          "title": "Attachment A - Burrtec Signed Agreement",
+          "page": 114,
+          "end": 125,
+          "bookmarkTitle": "D.6. Attachment A - Burrtec Signed Agreement.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.6",
+          "title": "Attachment B - Burrtec First Amendment",
+          "page": 126,
+          "end": 127,
+          "bookmarkTitle": "D.6. Attachment B - Burrtec First Amendment.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.6",
+          "title": "Attachment C - Extension Letter 03 29 23",
+          "page": 128,
+          "end": 128,
+          "bookmarkTitle": "D.6. Attachment C - Extension Letter 03 29 23.pdf"
+        },
+        {
+          "item": "D.6",
+          "title": "Attachment D - Burrtec Prof Services 2nd Amendment",
+          "page": 129,
+          "end": 130,
+          "bookmarkTitle": "D.6. Attachment D - Burrtec Prof Services 2nd Amendment.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: City staff is requesting approval of the Second Amendment to extend the contract for Sludge Hauling Services with Burrtec Waste Industries."
+    },
+    {
+      "item": "D.7",
+      "title": "FY2022-2023 3rd Quarter Cash and Investment Report",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.7",
+          "title": "Staff Report - FY2022-2023 3rd Quarter Cash and Investment Report x",
+          "page": 131,
+          "end": 134,
+          "bookmarkTitle": "D.7. Staff Report - FY2022-2023 3rd Quarter Cash and Investment Report x.pdf"
+        },
+        {
+          "item": "D.7",
+          "title": "Attachment A - Pooled Investment Report as of March 31, 2023",
+          "page": 135,
+          "end": 135,
+          "bookmarkTitle": "D.7. Attachment A - Pooled Investment Report as of March 31, 2023.pdf"
+        },
+        {
+          "item": "D.7",
+          "title": "Attachment B - Pooled Cash Investment Report as of March 31 2023",
+          "page": 136,
+          "end": 138,
+          "bookmarkTitle": "D.7. Attachment B - Pooled Cash Investment Report as of March 31 2023.pdf"
+        },
+        {
+          "item": "D.7",
+          "title": "Attachment C - Investment Portfolio Certification",
+          "page": 139,
+          "end": 139,
+          "bookmarkTitle": "D.7. Attachment C - Investment Portfolio Certification.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.7",
+          "title": "Attachment D - Wilmington Holdings Summary Report",
+          "page": 140,
+          "end": 140,
+          "bookmarkTitle": "D.7. Attachment D - Wilmington Holdings Summary Report.pdf"
+        },
+        {
+          "item": "D.7",
+          "title": "Attachment E - City of Beaumont Maturity Dates as of 3.2.23",
+          "page": 141,
+          "end": 143,
+          "bookmarkTitle": "D.7. Attachment E - City of Beaumont Maturity Dates as of 3.2.23.pdf"
+        },
+        {
+          "item": "D.7",
+          "title": "Attachment F - Board Package - PTA-City of Beaumont - Month End (M3 Y2023)",
+          "page": 144,
+          "end": 163,
+          "bookmarkTitle": "D.7. Attachment F - Board Package - PTA-City of Beaumont - Month End (M3 Y2023).pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Receive and file FY2022-2023 3rd Quarter Cash and Investment Report."
+    },
+    {
+      "item": "D.8",
+      "title": "FY2022-2023 3rd Quarter Budget Update and Financial Status Report",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.8",
+          "title": "Staff Report - FY2022-2023 3rd Quarter Budget Update and Financial Status Report x",
+          "page": 164,
+          "end": 169,
+          "bookmarkTitle": "D.8. Staff Report - FY2022-2023 3rd Quarter Budget Update and Financial Status Report x.pdf"
+        },
+        {
+          "item": "D.8",
+          "title": "Attachment A - Government Funds Summary",
+          "page": 170,
+          "end": 170,
+          "bookmarkTitle": "D.8. Attachment A - Government Funds Summary.pdf"
+        },
+        {
+          "item": "D.8",
+          "title": "Attachment B - Proprietary Funds Summary",
+          "page": 171,
+          "end": 171,
+          "bookmarkTitle": "D.8. Attachment B - Proprietary Funds Summary.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Receive a report on the status of the City’s budget and financial status as of March 31, 2023."
+    },
+    {
+      "item": "D.9",
+      "title": "Adopt the Resolution for the Authorization and Execution of the Certifications and Assurances and Authorized Agent forms for the Low Carbon Transit Operations Program (LCTOP)",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.9",
+          "title": "Staff Report - LCTOP Resolution 22.23",
+          "page": 172,
+          "end": 173,
+          "bookmarkTitle": "D.9. Staff Report - LCTOP Resolution 22.23.pdf"
+        },
+        {
+          "item": "D.9",
+          "title": "Attachment A - Resolution LCTOP 22.23",
+          "page": 174,
+          "end": 175,
+          "bookmarkTitle": "D.9. Attachment A - Resolution LCTOP 22.23.pdf"
+        },
+        {
+          "item": "D.9",
+          "title": "Attachment B - Certifications and Assurances LCTOP 22.23",
+          "page": 176,
+          "end": 179,
+          "bookmarkTitle": "D.9. Attachment B - Certifications and Assurances LCTOP 22.23.pdf"
+        },
+        {
+          "item": "D.9",
+          "title": "Attachment C - Authorized Agent Form - LCTOP 22.23",
+          "page": 180,
+          "end": 180,
+          "bookmarkTitle": "D.9. Attachment C - Authorized Agent Form - LCTOP 22.23.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Low Carbon Transit Operations Program (LCTOP) for the following project: Discounted Fare Promotion, $323,000."
+    },
+    {
+      "item": "D.10",
+      "title": "Lease Agreement With 4th Street Industrial Park, LLC for Public Works and Waste Water Temporary Relocation",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.10",
+          "title": "Staff Report - Lease Agreement With 4th Street Industrial Park, LLC for Public Works and Waste Water Temporary Relocation",
+          "page": 181,
+          "end": 182,
+          "bookmarkTitle": "D.10. Staff Report - Lease Agreement With 4th Street Industrial Park, LLC for Public Works and Waste Water Temporary Relocation.pdf"
+        },
+        {
+          "item": "D.10",
+          "title": "Attachment A - 252 4th Street site drawings",
+          "page": 183,
+          "end": 185,
+          "bookmarkTitle": "D.10. Attachment A - 252 4th Street site drawings.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.10",
+          "title": "Attachment B - UNIT E Lease - City of Beaumont",
+          "page": 186,
+          "end": 203,
+          "bookmarkTitle": "D.10. Attachment B - UNIT E Lease - City of Beaumont.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Authorization of Lease Agreement between the City of Beaumont and 4th Street Industrial, LLC for the temporary relocation of Public Works and Waste Water staff."
+    },
+    {
+      "item": "F.1",
+      "title": "Public Hearing to Consider an Approval of a Third Amendment to the City’s FY22/23-FY26/27 Capital Improvement Plan",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "item": "F.1",
+          "title": "Staff Report - CIP Amendment No. 3",
+          "page": 204,
+          "end": 207,
+          "bookmarkTitle": "F.1. Staff Report - CIP Amendment No. 3.pdf"
+        },
+        {
+          "item": "F.1",
+          "title": "Att A Resolution CIP - Amendment 3",
+          "page": 208,
+          "end": 210,
+          "bookmarkTitle": "F.1. Att A Resolution CIP - Amendment 3.pdf"
+        },
+        {
+          "item": "F.1",
+          "title": "Att B Updated CIP 23.27 Draft 4.18.23",
+          "page": 211,
+          "end": 215,
+          "bookmarkTitle": "F.1. Att B Updated CIP 23.27 Draft 4.18.23.pdf"
+        },
+        {
+          "item": "F.1",
+          "title": "Attachment C - Public Notice",
+          "page": 216,
+          "end": 216,
+          "bookmarkTitle": "F.1. Attachment C - Public Notice.pdf"
+        }
+      ],
+      "minutes": {
+        "page": 4,
+        "motion": "Council approved the third FY2022–27 Capital Improvement Plan amendment, 4–0, with White absent."
+      },
+      "agendaDescription": "Agenda description: Amendments include City-Wide Traffic Signal Upgrade (R-13) and Pennsylvania Widening (2017-009)."
+    },
+    {
+      "item": "G.1",
+      "title": "FY2022-2023 Capital Improvement Project Budget Amendment",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.1",
+          "title": "Staff Report - Fiscal Year 2022-2023 CIP Budget Amendment",
+          "page": 217,
+          "end": 217,
+          "bookmarkTitle": "G.1. Staff Report - Fiscal Year 2022-2023 CIP Budget Amendment.pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "Budget Adjustment Form PW Engineering",
+          "page": 218,
+          "end": 218,
+          "bookmarkTitle": "G.1. Budget Adjustment Form PW Engineering.pdf"
+        }
+      ],
+      "minutes": {
+        "page": 4,
+        "motion": "Council approved capital-project budget adjustments, 4–0, with White absent."
+      },
+      "agendaDescription": "Agenda description: Budget adjustments to add funding to capital improvement projects: R-13 Citywide Traffic Signal Update and 2017-009 Pennsylvania Avenue Widening Project."
+    },
+    {
+      "item": "G.2",
+      "title": "Award a Public Works Agreement to Elecnor Belco Electric, Inc. in an Amount Not-to Exceed $203,888 for the Construction of the Citywide Traffic Signal Upgrade at First Street and Beaumont Avenue – Capital Improvement Project No. R-13",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.2",
+          "title": "Staff Report - PWA - Belco 1st and Beaumont TS",
+          "page": 219,
+          "end": 221,
+          "bookmarkTitle": "G.2. Staff Report - PWA - Belco 1st and Beaumont TS.pdf"
+        },
+        {
+          "item": "G.2",
+          "title": "Att A Public Works Agreement - Belco",
+          "page": 222,
+          "end": 290,
+          "bookmarkTitle": "G.2. Att A Public Works Agreement - Belco.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Award a public works agreement to Elecnor Belco Electric, Inc. for construction of the Citywide Traffic Signal Upgrade at First Street and Beaumont Avenue in an amount not to exceed $203,888; and, authorize the City Manager to sign change orders up to an additional $20,512 for a total construction amount of $224,400."
+    },
+    {
+      "item": "G.3",
+      "title": "Fourth Amendment to the Professional Services Agreement with Kimley Horn for the Pennsylvania Avenue Widening Project (CIP 2017-009), in an Amount Not to Exceed $60,940",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.3",
+          "title": "Staff Report - Amendment No. 4 to Design PSA with Kimley Horn",
+          "page": 291,
+          "end": 293,
+          "bookmarkTitle": "G.3. Staff Report - Amendment No. 4 to Design PSA with Kimley Horn.pdf"
+        },
+        {
+          "item": "G.3",
+          "title": "Attachment A - PSA Amendment 4",
+          "page": 294,
+          "end": 296,
+          "bookmarkTitle": "G.3. Attachment A - PSA Amendment 4.pdf"
+        },
+        {
+          "item": "G.3",
+          "title": "Attachment B - Kimley Horn Scope and Fee",
+          "page": 297,
+          "end": 321,
+          "bookmarkTitle": "G.3. Attachment B - Kimley Horn Scope and Fee.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": {
+        "page": 5,
+        "motion": "Council approved the fourth Kimley-Horn amendment for the Pennsylvania Avenue Widening project, up to $60,940, by 4–0, with White absent."
+      },
+      "agendaDescription": "Agenda description: Strategic Plan Priority Level 3, Target 2, Goal 9."
+    },
+    {
+      "item": "G.4",
+      "title": "Mayoral Appointment of Liaisons to the Beaumont Library District and the Cherry Festival Association",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.4",
+          "title": "Staff Report - Selection of liaisons to the library and cherry festival ",
+          "page": 322,
+          "end": 322,
+          "bookmarkTitle": "G.4. Staff Report - Selection of liaisons to the library and cherry festival .pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Liaisons will represent the City Council at various meetings of the Beaumont Library District and Cherry Festival Association."
+    },
+    {
+      "item": "G.5",
+      "title": "Consider Approval of the First Amendment and Restated City Manager Employment Agreement",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.5",
+          "title": "Staff Report - First Amendment to City Managers Contract ",
+          "page": 323,
+          "end": 323,
+          "bookmarkTitle": "G.5. Staff Report - First Amendment to City Managers Contract .pdf"
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment A - City Manager Employee Agreement - Document Comparison (002) (002)",
+          "page": 324,
+          "end": 334,
+          "bookmarkTitle": "G.5. Attachment A - City Manager Employee Agreement - Document Comparison (002) (002).pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment B - City Manager",
+          "page": 335,
+          "end": 337,
+          "bookmarkTitle": "G.5. Attachment B - City Manager.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: The City Council and City Manager engage in labor negotiations on an annual basis as it relates to the anniversary of the appointment date of the City Manager with the City, April 11, 2023."
+    },
+    {
+      "item": "G.6",
+      "title": "Approval of City Attorney Invoices for the Month of March 2023",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.6",
+          "title": "SBEMP Invoices - March 2023 cover pages",
+          "page": 338,
+          "end": 350,
+          "bookmarkTitle": "G.6. SBEMP Invoices - March 2023 cover pages.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Approve invoices in the amount of $118,448.10."
+    }
+  ],
+  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes."
+}

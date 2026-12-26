@@ -1,0 +1,830 @@
+{
+  "date": "2023-03-21",
+  "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-03-21/2023-03-21-city-council-agenda-packet.pdf",
+  "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-03-21/council-minutes.pdf",
+  "video": null,
+  "packetPages": 1116,
+  "agendaPages": 6,
+  "boundaryStatus": "unverified",
+  "audit": "Bookmark start pages are taken from the provided PDF. End pages are provisional estimates and were not fully verified. The City attachment list was not independently audited.",
+  "documents": [
+    {
+      "item": "G.1",
+      "title": "20230302 warrants",
+      "page": 7,
+      "end": 30,
+      "bookmarkTitle": "G.1. 20230302 warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.1",
+      "title": "20230310 warrants",
+      "page": 31,
+      "end": 62,
+      "bookmarkTitle": "G.1. 20230310 warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.2",
+      "title": "CC Minutes 03.07.2023",
+      "page": 63,
+      "end": 70,
+      "bookmarkTitle": "G.2. CC Minutes 03.07.2023.pdf"
+    },
+    {
+      "item": "G.3",
+      "title": "Staff Report - CC Travel Reimb Sept - Feb 22-23",
+      "page": 71,
+      "end": 71,
+      "bookmarkTitle": "G.3. Staff Report - CC Travel Reimb Sept - Feb 22-23.pdf"
+    },
+    {
+      "item": "G.3",
+      "title": "Attachment A - Travel Reimb Sept 22  Feb 23",
+      "page": 72,
+      "end": 72,
+      "bookmarkTitle": "G.3. Attachment A - Travel Reimb Sept 22  Feb 23.pdf"
+    },
+    {
+      "item": "G.4",
+      "title": "Staff Report - WW Flow Meter CIP",
+      "page": 73,
+      "end": 74,
+      "bookmarkTitle": "G.4. Staff Report - WW Flow Meter CIP.pdf"
+    },
+    {
+      "item": "G.4",
+      "title": "Attachment  A - FlowMeter_20230307",
+      "page": 75,
+      "end": 118,
+      "bookmarkTitle": "G.4. Attachment  A - FlowMeter_20230307.pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Staff Report - SSMP Adoption",
+      "page": 119,
+      "end": 120,
+      "bookmarkTitle": "G.5. Staff Report - SSMP Adoption.pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment A - SSMP Resolution",
+      "page": 121,
+      "end": 122,
+      "bookmarkTitle": "G.5. Attachment A - SSMP Resolution.pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment B - SSMP Project 2022_Board Presentation 2-28-2023_Fischer Compliance LLC",
+      "page": 123,
+      "end": 144,
+      "bookmarkTitle": "G.5. Attachment B - SSMP Project 2022_Board Presentation 2-28-2023_Fischer Compliance LLC.pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment C - BEAUMONT SSMP Dec 2022",
+      "page": 145,
+      "end": 388,
+      "bookmarkTitle": "G.5. Attachment C - BEAUMONT SSMP Dec 2022.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "Staff Report - Resolution Adopting Updated User Fee Schedule Continued",
+      "page": 389,
+      "end": 391,
+      "bookmarkTitle": "I.1. Staff Report - Resolution Adopting Updated User Fee Schedule Continued.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment A -  Resolution of the City Council of the City of Beaumont",
+      "page": 392,
+      "end": 397,
+      "bookmarkTitle": "I.1. Attachment A -  Resolution of the City Council of the City of Beaumont.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment B - Exhibit A of Reso",
+      "page": 398,
+      "end": 408,
+      "bookmarkTitle": "I.1. Attachment B - Exhibit A of Reso.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment C - Exhibit B of Reso",
+      "page": 409,
+      "end": 415,
+      "bookmarkTitle": "I.1. Attachment C - Exhibit B of Reso.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment D - Schedule of Fee Changes Final",
+      "page": 416,
+      "end": 425,
+      "bookmarkTitle": "I.1. Attachment D - Schedule of Fee Changes Final.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment E - Beaumont Cost of Services Study updated 01.24.23",
+      "page": 426,
+      "end": 858,
+      "bookmarkTitle": "I.1. Attachment E - Beaumont Cost of Services Study updated 01.24.23.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment F - Affidavit of Public Notice - Fees",
+      "page": 859,
+      "end": 859,
+      "bookmarkTitle": "I.1. Attachment F - Affidavit of Public Notice - Fees.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "I.2",
+      "title": "Staff Report - Public Hearing and of Proposed Amendments to Beaumont Municipal Code Chapters 13.08.110 and 13.09",
+      "page": 860,
+      "end": 861,
+      "bookmarkTitle": "I.2. Staff Report - Public Hearing and of Proposed Amendments to Beaumont Municipal Code Chapters 13.08.110 and 13.09.pdf"
+    },
+    {
+      "item": "I.2",
+      "title": "Attachment A - ORD 13.08.110",
+      "page": 862,
+      "end": 864,
+      "bookmarkTitle": "I.2. Attachment A - ORD 13.08.110.pdf"
+    },
+    {
+      "item": "I.2",
+      "title": "Attachment B - ORD 13.09 FOG",
+      "page": 865,
+      "end": 875,
+      "bookmarkTitle": "I.2. Attachment B - ORD 13.09 FOG.pdf"
+    },
+    {
+      "item": "I.2",
+      "title": "Attachment  C - Red Line BMC 13.08.110",
+      "page": 876,
+      "end": 876,
+      "bookmarkTitle": "I.2. Attachment  C - Red Line BMC 13.08.110.pdf"
+    },
+    {
+      "item": "I.2",
+      "title": "Attachment D - Red Line BMC 13.09 Regulating Fats, Oils, and Grease (F.O.G)",
+      "page": 877,
+      "end": 885,
+      "bookmarkTitle": "I.2. Attachment D - Red Line BMC 13.09 Regulating Fats, Oils, and Grease (F.O.G).pdf"
+    },
+    {
+      "item": "I.2",
+      "title": "Attachment E - Public Notice PE",
+      "page": 886,
+      "end": 886,
+      "bookmarkTitle": "I.2. Attachment E - Public Notice PE.pdf"
+    },
+    {
+      "item": "J.1",
+      "title": "Staff Report - Strategic Plan Adoption",
+      "page": 887,
+      "end": 889,
+      "bookmarkTitle": "J.1. Staff Report - Strategic Plan Adoption.pdf"
+    },
+    {
+      "item": "J.1",
+      "title": "Attachment A - Strategic Plan Resolution",
+      "page": 890,
+      "end": 892,
+      "bookmarkTitle": "J.1. Attachment A - Strategic Plan Resolution.pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Staff Report - Fiscal Year 23.24 Short Range Transit Plan- First Draft",
+      "page": 893,
+      "end": 895,
+      "bookmarkTitle": "J.2. Staff Report - Fiscal Year 23.24 Short Range Transit Plan- First Draft.pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment A - Table 4  FY 24",
+      "page": 896,
+      "end": 896,
+      "bookmarkTitle": "J.2. Attachment A - Table 4  FY 24.pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment B - Service Changes Report - Beaumont Transit ",
+      "page": 897,
+      "end": 900,
+      "bookmarkTitle": "J.2. Attachment B - Service Changes Report - Beaumont Transit .pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment C - Casino Express 2.1.23 (1)",
+      "page": 901,
+      "end": 902,
+      "bookmarkTitle": "J.2. Attachment C - Casino Express 2.1.23 (1).pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment D - CL 125 2.1.23",
+      "page": 903,
+      "end": 904,
+      "bookmarkTitle": "J.2. Attachment D - CL 125 2.1.23.pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment E - Route 7-2 2.1.23",
+      "page": 905,
+      "end": 906,
+      "bookmarkTitle": "J.2. Attachment E - Route 7-2 2.1.23.pdf"
+    },
+    {
+      "item": "J.3",
+      "title": "Staff Report - Tesla Addendum",
+      "page": 907,
+      "end": 908,
+      "bookmarkTitle": "J.3. Staff Report - Tesla Addendum.pdf"
+    },
+    {
+      "item": "J.3",
+      "title": "Attachment A - Tesla SGIP ER Purchase Agreement - City of Beaumont WWTP-signed",
+      "page": 909,
+      "end": 914,
+      "bookmarkTitle": "J.3. Attachment A - Tesla SGIP ER Purchase Agreement - City of Beaumont WWTP-signed.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "J.3",
+      "title": "Attachment B - Addendum to Energy Products Purchase Agreement City of Beaumont WWTP 23",
+      "page": 915,
+      "end": 918,
+      "bookmarkTitle": "J.3. Attachment B - Addendum to Energy Products Purchase Agreement City of Beaumont WWTP 23.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "J.4",
+      "title": "Staff Report - Parks and Community Services Master Plan ",
+      "page": 919,
+      "end": 921,
+      "bookmarkTitle": "J.4. Staff Report - Parks and Community Services Master Plan .pdf"
+    },
+    {
+      "item": "J.4",
+      "title": "Attachment A - RHA - Beaumont PCSMP Proposal",
+      "page": 922,
+      "end": 946,
+      "bookmarkTitle": "J.4. Attachment A - RHA - Beaumont PCSMP Proposal.pdf"
+    },
+    {
+      "item": "J.4",
+      "title": "Attachment B - RHA fee proposal - Beaumont PCSMP",
+      "page": 947,
+      "end": 949,
+      "bookmarkTitle": "J.4. Attachment B - RHA fee proposal - Beaumont PCSMP.pdf"
+    },
+    {
+      "item": "J.4",
+      "title": "Attachment C - City of Beaumont PSA Template_20230104 RHA Master Plan",
+      "page": 950,
+      "end": 960,
+      "bookmarkTitle": "J.4. Attachment C - City of Beaumont PSA Template_20230104 RHA Master Plan.pdf"
+    },
+    {
+      "item": "J.5",
+      "title": "Staff Report - Construction Award - City Hall Renovations",
+      "page": 961,
+      "end": 963,
+      "bookmarkTitle": "J.5. Staff Report - Construction Award - City Hall Renovations.pdf"
+    },
+    {
+      "item": "J.5",
+      "title": "Attachment A - Public Works Agreement - Dalke and Sons Construction",
+      "page": 964,
+      "end": 1058,
+      "bookmarkTitle": "J.5. Attachment A - Public Works Agreement - Dalke and Sons Construction.pdf"
+    },
+    {
+      "item": "J.6",
+      "title": "Staff Report - Terra Gen Deferral Agreement",
+      "page": 1059,
+      "end": 1060,
+      "bookmarkTitle": "J.6. Staff Report - Terra Gen Deferral Agreement.pdf"
+    },
+    {
+      "item": "J.6",
+      "title": "Attachment A - PP2021-0335 Final COAs 10.26.21",
+      "page": 1061,
+      "end": 1076,
+      "bookmarkTitle": "J.6. Attachment A - PP2021-0335 Final COAs 10.26.21.pdf"
+    },
+    {
+      "item": "J.6",
+      "title": "Attachment B - Deferred Improvement Agreement Beaumont BES Final",
+      "page": 1077,
+      "end": 1099,
+      "bookmarkTitle": "J.6. Attachment B - Deferred Improvement Agreement Beaumont BES Final.pdf"
+    },
+    {
+      "item": "J.7",
+      "title": "SBEMP Invoices - Feb 2023",
+      "page": 1100,
+      "end": 1116,
+      "bookmarkTitle": "J.7. SBEMP Invoices - Feb 2023.pdf"
+    }
+  ],
+  "items": [
+    {
+      "item": "B.1",
+      "title": "Conference with Legal Counsel Regarding Pending Litigation Pursuant",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "B.2",
+      "title": "Conference with Real Property Negotiator Pursuant to Government Code Section 54956.8. Property Description: APN 417-041-001 Agency Negotiator: City Manager Elizabeth Gibbs or her designee. Negotiating Parties: City of Beaumont as potential buyer and Holchack Victor J Estate as potential",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "B.3",
+      "title": "Conference with Real Property Negotiator Pursuant to Government Code Section 54956.8 Property Description: APN’s 424-010-009, 010 and 424-010-020 Agency Negotiator: City Manager Elizabeth Gibbs or her designee. Negotiating Parties: City of Beaumont as potential seller and ASM Beaumont",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "B.4",
+      "title": "Public Employee Performance Evaluation Pursuant to Government Code Section 54957 Title: City Manager",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "B.5",
+      "title": "Conference with Labor Negotiators Pursuant to Government Code Section 54957.6 Agency designated representatives: Councilmember Jessica Voigt and Mayor Pro Tem David Fenn. Unrepresented Employee: City Manager.",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "G.1",
+      "title": "Ratification of Warrants",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.1",
+          "title": "20230302 warrants",
+          "page": 7,
+          "end": 30,
+          "bookmarkTitle": "G.1. 20230302 warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "G.1",
+          "title": "20230310 warrants",
+          "page": 31,
+          "end": 62,
+          "bookmarkTitle": "G.1. 20230310 warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: March 2, 2023 March 10, 2023"
+    },
+    {
+      "item": "G.2",
+      "title": "Approval of Minutes",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.2",
+          "title": "CC Minutes 03.07.2023",
+          "page": 63,
+          "end": 70,
+          "bookmarkTitle": "G.2. CC Minutes 03.07.2023.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Approve Minutes dated March 7, 2023."
+    },
+    {
+      "item": "G.3",
+      "title": "Quarterly Status of City Council Travel and Training Reimbursements",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.3",
+          "title": "Staff Report - CC Travel Reimb Sept - Feb 22-23",
+          "page": 71,
+          "end": 71,
+          "bookmarkTitle": "G.3. Staff Report - CC Travel Reimb Sept - Feb 22-23.pdf"
+        },
+        {
+          "item": "G.3",
+          "title": "Attachment A - Travel Reimb Sept 22  Feb 23",
+          "page": 72,
+          "end": 72,
+          "bookmarkTitle": "G.3. Attachment A - Travel Reimb Sept 22  Feb 23.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Review and approval of travel expense reimbursements payable to Council Members for expenses paid out of pocket for City related travel."
+    },
+    {
+      "item": "G.4",
+      "title": "Authorize a Purchase Order to Toshiba for Flow Meters in an Amount Not to Exceed $54,000 - Capital Improvement Project (CIP) WW-02 Lift Station Flow Meter Replacement",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.4",
+          "title": "Staff Report - WW Flow Meter CIP",
+          "page": 73,
+          "end": 74,
+          "bookmarkTitle": "G.4. Staff Report - WW Flow Meter CIP.pdf"
+        },
+        {
+          "item": "G.4",
+          "title": "Attachment  A - FlowMeter_20230307",
+          "page": 75,
+          "end": 118,
+          "bookmarkTitle": "G.4. Attachment  A - FlowMeter_20230307.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Purchase Replacement Flow Meters as part of approved CIP."
+    },
+    {
+      "item": "G.5",
+      "title": "Resolution Adopting the City of Beaumont Sewer System Management Plan",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.5",
+          "title": "Staff Report - SSMP Adoption",
+          "page": 119,
+          "end": 120,
+          "bookmarkTitle": "G.5. Staff Report - SSMP Adoption.pdf"
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment A - SSMP Resolution",
+          "page": 121,
+          "end": 122,
+          "bookmarkTitle": "G.5. Attachment A - SSMP Resolution.pdf"
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment B - SSMP Project 2022_Board Presentation 2-28-2023_Fischer Compliance LLC",
+          "page": 123,
+          "end": 144,
+          "bookmarkTitle": "G.5. Attachment B - SSMP Project 2022_Board Presentation 2-28-2023_Fischer Compliance LLC.pdf"
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment C - BEAUMONT SSMP Dec 2022",
+          "page": 145,
+          "end": 388,
+          "bookmarkTitle": "G.5. Attachment C - BEAUMONT SSMP Dec 2022.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Formally Adopt the Sewer System Management Plant (SSMP)."
+    },
+    {
+      "item": "I.1",
+      "title": "Continued Public Hearing and Consideration of Resolution Adopting an Updated User Fee Schedule",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "item": "I.1",
+          "title": "Staff Report - Resolution Adopting Updated User Fee Schedule Continued",
+          "page": 389,
+          "end": 391,
+          "bookmarkTitle": "I.1. Staff Report - Resolution Adopting Updated User Fee Schedule Continued.pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "Attachment A -  Resolution of the City Council of the City of Beaumont",
+          "page": 392,
+          "end": 397,
+          "bookmarkTitle": "I.1. Attachment A -  Resolution of the City Council of the City of Beaumont.pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "Attachment B - Exhibit A of Reso",
+          "page": 398,
+          "end": 408,
+          "bookmarkTitle": "I.1. Attachment B - Exhibit A of Reso.pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "Attachment C - Exhibit B of Reso",
+          "page": 409,
+          "end": 415,
+          "bookmarkTitle": "I.1. Attachment C - Exhibit B of Reso.pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "Attachment D - Schedule of Fee Changes Final",
+          "page": 416,
+          "end": 425,
+          "bookmarkTitle": "I.1. Attachment D - Schedule of Fee Changes Final.pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "Attachment E - Beaumont Cost of Services Study updated 01.24.23",
+          "page": 426,
+          "end": 858,
+          "bookmarkTitle": "I.1. Attachment E - Beaumont Cost of Services Study updated 01.24.23.pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "Attachment F - Affidavit of Public Notice - Fees",
+          "page": 859,
+          "end": 859,
+          "bookmarkTitle": "I.1. Attachment F - Affidavit of Public Notice - Fees.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Specific service fees to be updated based on comprehensive user fee study. The adoption of this Resolution is exempt from the California Environmental Quality Act (“CEQA,” Public Resources Code Sections 21000 et seq.), because it approves and sets forth a procedure for determining fees for the purpose of meeting the operating expenses of City departments, as set forth in Public Resources Code Section 21080(b)(8)(A) and Section 15273 of the California Environmental Quality Act Guidelines."
+    },
+    {
+      "item": "I.2",
+      "title": "Public Hearing and Consideration of Proposed Amendments to Beaumont Municipal Code Chapters 13.08.110 and 13.09",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "item": "I.2",
+          "title": "Staff Report - Public Hearing and of Proposed Amendments to Beaumont Municipal Code Chapters 13.08.110 and 13.09",
+          "page": 860,
+          "end": 861,
+          "bookmarkTitle": "I.2. Staff Report - Public Hearing and of Proposed Amendments to Beaumont Municipal Code Chapters 13.08.110 and 13.09.pdf"
+        },
+        {
+          "item": "I.2",
+          "title": "Attachment A - ORD 13.08.110",
+          "page": 862,
+          "end": 864,
+          "bookmarkTitle": "I.2. Attachment A - ORD 13.08.110.pdf"
+        },
+        {
+          "item": "I.2",
+          "title": "Attachment B - ORD 13.09 FOG",
+          "page": 865,
+          "end": 875,
+          "bookmarkTitle": "I.2. Attachment B - ORD 13.09 FOG.pdf"
+        },
+        {
+          "item": "I.2",
+          "title": "Attachment  C - Red Line BMC 13.08.110",
+          "page": 876,
+          "end": 876,
+          "bookmarkTitle": "I.2. Attachment  C - Red Line BMC 13.08.110.pdf"
+        },
+        {
+          "item": "I.2",
+          "title": "Attachment D - Red Line BMC 13.09 Regulating Fats, Oils, and Grease (F.O.G)",
+          "page": 877,
+          "end": 885,
+          "bookmarkTitle": "I.2. Attachment D - Red Line BMC 13.09 Regulating Fats, Oils, and Grease (F.O.G).pdf"
+        },
+        {
+          "item": "I.2",
+          "title": "Attachment E - Public Notice PE",
+          "page": 886,
+          "end": 886,
+          "bookmarkTitle": "I.2. Attachment E - Public Notice PE.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Recommended changes to Beaumont Municipal Code Chapter 13.08.110 Maintenance of Sewer Laterals and Chapter 13.09 Fats, Oils and Grease (F.O.G.) Management in Food Service Establishments to implement the F.O.G. program and Sewer System Management Plan (SSMP)."
+    },
+    {
+      "item": "J.1",
+      "title": "Adoption of a Strategic Plan",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.1",
+          "title": "Staff Report - Strategic Plan Adoption",
+          "page": 887,
+          "end": 889,
+          "bookmarkTitle": "J.1. Staff Report - Strategic Plan Adoption.pdf"
+        },
+        {
+          "item": "J.1",
+          "title": "Attachment A - Strategic Plan Resolution",
+          "page": 890,
+          "end": 892,
+          "bookmarkTitle": "J.1. Attachment A - Strategic Plan Resolution.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Adopt a resolution approving the City of Beaumont 2023 Strategic Plan."
+    },
+    {
+      "item": "J.2",
+      "title": "Fiscal Year 2023/2024 Draft Short Range Transit Plan",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.2",
+          "title": "Staff Report - Fiscal Year 23.24 Short Range Transit Plan- First Draft",
+          "page": 893,
+          "end": 895,
+          "bookmarkTitle": "J.2. Staff Report - Fiscal Year 23.24 Short Range Transit Plan- First Draft.pdf"
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment A - Table 4  FY 24",
+          "page": 896,
+          "end": 896,
+          "bookmarkTitle": "J.2. Attachment A - Table 4  FY 24.pdf"
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment B - Service Changes Report - Beaumont Transit ",
+          "page": 897,
+          "end": 900,
+          "bookmarkTitle": "J.2. Attachment B - Service Changes Report - Beaumont Transit .pdf"
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment C - Casino Express 2.1.23 (1)",
+          "page": 901,
+          "end": 902,
+          "bookmarkTitle": "J.2. Attachment C - Casino Express 2.1.23 (1).pdf"
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment D - CL 125 2.1.23",
+          "page": 903,
+          "end": 904,
+          "bookmarkTitle": "J.2. Attachment D - CL 125 2.1.23.pdf"
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment E - Route 7-2 2.1.23",
+          "page": 905,
+          "end": 906,
+          "bookmarkTitle": "J.2. Attachment E - Route 7-2 2.1.23.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Review Draft Table 4 of the Short Range Transit Plan"
+    },
+    {
+      "item": "J.3",
+      "title": "Tesla Addendum to Energy Products Purchase Agreement",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.3",
+          "title": "Staff Report - Tesla Addendum",
+          "page": 907,
+          "end": 908,
+          "bookmarkTitle": "J.3. Staff Report - Tesla Addendum.pdf"
+        },
+        {
+          "item": "J.3",
+          "title": "Attachment A - Tesla SGIP ER Purchase Agreement - City of Beaumont WWTP-signed",
+          "page": 909,
+          "end": 914,
+          "bookmarkTitle": "J.3. Attachment A - Tesla SGIP ER Purchase Agreement - City of Beaumont WWTP-signed.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "J.3",
+          "title": "Attachment B - Addendum to Energy Products Purchase Agreement City of Beaumont WWTP 23",
+          "page": 915,
+          "end": 918,
+          "bookmarkTitle": "J.3. Attachment B - Addendum to Energy Products Purchase Agreement City of Beaumont WWTP 23.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Approve Tesla to seek additional Federal Incentives and transfer the retained portion of the funds to the City."
+    },
+    {
+      "item": "J.4",
+      "title": "Award a Professional Services Agreement to RHA Landscape Architects for a Parks and Community Services Master Plan in an Amount Not to Exceed $249,980 – Capital Improvement Project (CIP) No. P-17",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.4",
+          "title": "Staff Report - Parks and Community Services Master Plan ",
+          "page": 919,
+          "end": 921,
+          "bookmarkTitle": "J.4. Staff Report - Parks and Community Services Master Plan .pdf"
+        },
+        {
+          "item": "J.4",
+          "title": "Attachment A - RHA - Beaumont PCSMP Proposal",
+          "page": 922,
+          "end": 946,
+          "bookmarkTitle": "J.4. Attachment A - RHA - Beaumont PCSMP Proposal.pdf"
+        },
+        {
+          "item": "J.4",
+          "title": "Attachment B - RHA fee proposal - Beaumont PCSMP",
+          "page": 947,
+          "end": 949,
+          "bookmarkTitle": "J.4. Attachment B - RHA fee proposal - Beaumont PCSMP.pdf"
+        },
+        {
+          "item": "J.4",
+          "title": "Attachment C - City of Beaumont PSA Template_20230104 RHA Master Plan",
+          "page": 950,
+          "end": 960,
+          "bookmarkTitle": "J.4. Attachment C - City of Beaumont PSA Template_20230104 RHA Master Plan.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Strategic Plan (Draft) – Priority Level 2, Target 5, Goal 3"
+    },
+    {
+      "item": "J.5",
+      "title": "Award a Public Works Contract to Dalke & Sons Construction, Inc. for Construction of CIP CF-104 City Hall Renovations in an Amount Not to Exceed $2,498,483",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.5",
+          "title": "Staff Report - Construction Award - City Hall Renovations",
+          "page": 961,
+          "end": 963,
+          "bookmarkTitle": "J.5. Staff Report - Construction Award - City Hall Renovations.pdf"
+        },
+        {
+          "item": "J.5",
+          "title": "Attachment A - Public Works Agreement - Dalke and Sons Construction",
+          "page": 964,
+          "end": 1058,
+          "bookmarkTitle": "J.5. Attachment A - Public Works Agreement - Dalke and Sons Construction.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Authorize City staff to award a public works agreement to Dalke & Sons Construction, Inc. for construction of CIP CF-104 City Hall Renovations in an amount not to exceed $2,498,483."
+    },
+    {
+      "item": "J.6",
+      "title": "Improvement Deferral Agreement between Beaumont ESS, LLC, and the City of Beaumont",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.6",
+          "title": "Staff Report - Terra Gen Deferral Agreement",
+          "page": 1059,
+          "end": 1060,
+          "bookmarkTitle": "J.6. Staff Report - Terra Gen Deferral Agreement.pdf"
+        },
+        {
+          "item": "J.6",
+          "title": "Attachment A - PP2021-0335 Final COAs 10.26.21",
+          "page": 1061,
+          "end": 1076,
+          "bookmarkTitle": "J.6. Attachment A - PP2021-0335 Final COAs 10.26.21.pdf"
+        },
+        {
+          "item": "J.6",
+          "title": "Attachment B - Deferred Improvement Agreement Beaumont BES Final",
+          "page": 1077,
+          "end": 1099,
+          "bookmarkTitle": "J.6. Attachment B - Deferred Improvement Agreement Beaumont BES Final.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Improvement Deferral Agreement between Beaumont ESS, LLC, and the City of Beaumont regarding delayed offsite improvements associated with the relocation of Southern California Edison (SCE) transmission power poles for the Terra-Gen Battery Energy Storage Project (PP2021- 0335)."
+    },
+    {
+      "item": "J.7",
+      "title": "Approval of City Attorney Invoices for the Month of February 2023",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.7",
+          "title": "SBEMP Invoices - Feb 2023",
+          "page": 1100,
+          "end": 1116,
+          "bookmarkTitle": "J.7. SBEMP Invoices - Feb 2023.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Approve invoices in the amount of $59,345.80."
+    },
+    {
+      "item": "K.1",
+      "title": "SB602",
+      "sectionHeading": "LEGISLATIVE UPDATES AND DISCUSSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "P.1",
+      "title": "Wastewater Treatment Plant Update",
+      "sectionHeading": "CITY MANAGER REPORT",
+      "documents": [],
+      "minutes": null
+    }
+  ],
+  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes."
+}

@@ -1,0 +1,1382 @@
+{
+  "date": "2023-06-20",
+  "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-06-20/2023-06-20-city-council-agenda-packet.pdf",
+  "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-06-20/council-minutes.pdf",
+  "video": "https://www.youtube.com/watch?v=Bl2luja5FOU",
+  "packetPages": 1667,
+  "agendaPages": 8,
+  "boundaryStatus": "unverified",
+  "audit": "Bookmark start pages are taken from the provided PDF. End pages are provisional estimates and were not fully verified. The City attachment list was not independently audited.",
+  "documents": [
+    {
+      "item": "E.1",
+      "title": "Proclamation - Parks and Rec Month 2023",
+      "page": 9,
+      "end": 10,
+      "bookmarkTitle": "E.1. Proclamation - Parks and Rec Month 2023.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "20230525 Warrants",
+      "page": 11,
+      "end": 27,
+      "bookmarkTitle": "G.1. 20230525 Warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.1",
+      "title": "20230602 Warrants",
+      "page": 28,
+      "end": 40,
+      "bookmarkTitle": "G.1. 20230602 Warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.1",
+      "title": "20230607 Warrant",
+      "page": 41,
+      "end": 64,
+      "bookmarkTitle": "G.1. 20230607 Warrant.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.2",
+      "title": "CC Minutes 06.6.2023",
+      "page": 65,
+      "end": 72,
+      "bookmarkTitle": "G.2. CC Minutes 06.6.2023.pdf"
+    },
+    {
+      "item": "G.3",
+      "title": "Staff Report - Resolution Acknowledging the Retirement of K-9 Mila and Approving Conveyance Agreement with Ryan Brieda",
+      "page": 73,
+      "end": 74,
+      "bookmarkTitle": "G.3. Staff Report - Resolution Acknowledging the Retirement of K-9 Mila and Approving Conveyance Agreement with Ryan Brieda.pdf"
+    },
+    {
+      "item": "G.3",
+      "title": "Attachment A - K9 Resolution",
+      "page": 75,
+      "end": 77,
+      "bookmarkTitle": "G.3. Attachment A - K9 Resolution.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.3",
+      "title": "Attachment B - K9 Sales Agreement",
+      "page": 78,
+      "end": 80,
+      "bookmarkTitle": "G.3. Attachment B - K9 Sales Agreement.pdf"
+    },
+    {
+      "item": "G.4",
+      "title": "Staff Report - WQMP Covenant Agreement- Terra gen",
+      "page": 81,
+      "end": 82,
+      "bookmarkTitle": "G.4. Staff Report - WQMP Covenant Agreement- Terra gen.pdf"
+    },
+    {
+      "item": "G.4",
+      "title": "Att A WQMP Agreement Terra-gen",
+      "page": 83,
+      "end": 115,
+      "bookmarkTitle": "G.4. Att A WQMP Agreement Terra-gen.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.5",
+      "title": "Staff Report - WQMP Covenant Agreement- 84 Lumber Storage Yard",
+      "page": 116,
+      "end": 117,
+      "bookmarkTitle": "G.5. Staff Report - WQMP Covenant Agreement- 84 Lumber Storage Yard.pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Att A PW2022-0951 - WQMP Agreement 84 Lumber Storage Yard",
+      "page": 118,
+      "end": 264,
+      "bookmarkTitle": "G.5. Att A PW2022-0951 - WQMP Agreement 84 Lumber Storage Yard.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.6",
+      "title": "Staff Report - Memorandum of Understanding with Riverside County for Vector Control Services",
+      "page": 265,
+      "end": 266,
+      "bookmarkTitle": "G.6. Staff Report - Memorandum of Understanding with Riverside County for Vector Control Services.pdf"
+    },
+    {
+      "item": "G.6",
+      "title": "Attachment A - 2023 MOU RivCo",
+      "page": 267,
+      "end": 278,
+      "bookmarkTitle": "G.6. Attachment A - 2023 MOU RivCo.pdf"
+    },
+    {
+      "item": "G.7",
+      "title": "Staff Report - Approval of FY2024 Requisitions in Accordance with City of Beaumont Purchasing Ordinance (Ord. No. 1160)",
+      "page": 279,
+      "end": 280,
+      "bookmarkTitle": "G.7. Staff Report - Approval of FY2024 Requisitions in Accordance with City of Beaumont Purchasing Ordinance (Ord. No. 1160).pdf"
+    },
+    {
+      "item": "G.7",
+      "title": "Attachment A - Req Approval for CC v3",
+      "page": 281,
+      "end": 281,
+      "bookmarkTitle": "G.7. Attachment A - Req Approval for CC v3.pdf"
+    },
+    {
+      "item": "G.7",
+      "title": "Attachment B - Copy of Req CM Approval",
+      "page": 282,
+      "end": 283,
+      "bookmarkTitle": "G.7. Attachment B - Copy of Req CM Approval.pdf"
+    },
+    {
+      "item": "G.8",
+      "title": "Staff Report - Beaumont Unified School District Fingerprinting Agreement",
+      "page": 284,
+      "end": 284,
+      "bookmarkTitle": "G.8. Staff Report - Beaumont Unified School District Fingerprinting Agreement.pdf"
+    },
+    {
+      "item": "G.8",
+      "title": "Attachment A - City of Beaumont Beaumont Police Department (LiveScan) 06-06-23",
+      "page": 285,
+      "end": 287,
+      "bookmarkTitle": "G.8. Attachment A - City of Beaumont Beaumont Police Department (LiveScan) 06-06-23.pdf"
+    },
+    {
+      "item": "G.9",
+      "title": "Staff Report - Acceptance of FY 2023-24 Budget Book",
+      "page": 288,
+      "end": 289,
+      "bookmarkTitle": "G.9. Staff Report - Acceptance of FY 2023-24 Budget Book.pdf"
+    },
+    {
+      "item": "G.9",
+      "title": "Attachment A - 2024 Cleargov budget book printed version 6.16.23",
+      "page": 290,
+      "end": 843,
+      "bookmarkTitle": "G.9. Attachment A - 2024 Cleargov budget book printed version 6.16.23.pdf"
+    },
+    {
+      "item": "G.10",
+      "title": "Staff Report - School Resource Officer Agreement",
+      "page": 844,
+      "end": 846,
+      "bookmarkTitle": "G.10. Staff Report - School Resource Officer Agreement.pdf"
+    },
+    {
+      "item": "G.10",
+      "title": "Attachment A - SRO Agreement",
+      "page": 847,
+      "end": 855,
+      "bookmarkTitle": "G.10. Attachment A - SRO Agreement.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.11",
+      "title": "Staff Report - Approval of Trustee Notification Requisition No. 073 for Use of Bond Proceeds",
+      "page": 856,
+      "end": 857,
+      "bookmarkTitle": "G.11. Staff Report - Approval of Trustee Notification Requisition No. 073 for Use of Bond Proceeds.pdf"
+    },
+    {
+      "item": "G.11",
+      "title": "Attachment A - REQ 073_Redacted (2)",
+      "page": 858,
+      "end": 927,
+      "bookmarkTitle": "G.11. Attachment A - REQ 073_Redacted (2).pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.12",
+      "title": "Employment Contract - Van Belle",
+      "page": 928,
+      "end": 929,
+      "bookmarkTitle": "G.12. Employment Contract - Van Belle.pdf"
+    },
+    {
+      "item": "G.12",
+      "title": "First Amend to GM Utilities Director or Water Reclamation.km edits",
+      "page": 930,
+      "end": 931,
+      "bookmarkTitle": "G.12. First Amend to GM Utilities Director or Water Reclamation.km edits.pdf"
+    },
+    {
+      "item": "G.12",
+      "title": "Director of Water Reclamation (Chief Plant Operator)",
+      "page": 932,
+      "end": 936,
+      "bookmarkTitle": "G.12. Director of Water Reclamation (Chief Plant Operator).pdf"
+    },
+    {
+      "item": "G.13",
+      "title": "Staff Report - Chemical Supply Services PSAs",
+      "page": 937,
+      "end": 938,
+      "bookmarkTitle": "G.13. Staff Report - Chemical Supply Services PSAs.pdf"
+    },
+    {
+      "item": "G.13",
+      "title": "Attachment A - WWTP Chemical Supply RFP",
+      "page": 939,
+      "end": 949,
+      "bookmarkTitle": "G.13. Attachment A - WWTP Chemical Supply RFP.pdf"
+    },
+    {
+      "item": "G.13",
+      "title": "Attachment B - HASA_FY24_PSA",
+      "page": 950,
+      "end": 982,
+      "bookmarkTitle": "G.13. Attachment B - HASA_FY24_PSA.pdf"
+    },
+    {
+      "item": "G.13",
+      "title": "Attachment C - Nalco_FY24_PSA",
+      "page": 983,
+      "end": 1024,
+      "bookmarkTitle": "G.13. Attachment C - Nalco_FY24_PSA.pdf"
+    },
+    {
+      "item": "G.13",
+      "title": "Attachment D - Univar_FY24_PSA",
+      "page": 1025,
+      "end": 1157,
+      "bookmarkTitle": "G.13. Attachment D - Univar_FY24_PSA.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "Staff Report - Formation of CFD No. 2023.1 Fairway Canyon ",
+      "page": 1158,
+      "end": 1162,
+      "bookmarkTitle": "I.1. Staff Report - Formation of CFD No. 2023.1 Fairway Canyon .pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "RESOLUTION OF FORMATION CFD 2023-1 (FAIRWAY CANYON)",
+      "page": 1163,
+      "end": 1174,
+      "bookmarkTitle": "I.1. RESOLUTION OF FORMATION CFD 2023-1 (FAIRWAY CANYON).pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "RESOLUTION OF NECESSITY TO INCUR DEBT CITY OF BEAUMONT CFD 2023-1",
+      "page": 1175,
+      "end": 1181,
+      "bookmarkTitle": "I.1. RESOLUTION OF NECESSITY TO INCUR DEBT CITY OF BEAUMONT CFD 2023-1.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "RESOLUTION CERTIFYING ELECTION RESULTS CITY OF BEAUMONT CFD 2023-1",
+      "page": 1182,
+      "end": 1187,
+      "bookmarkTitle": "I.1. RESOLUTION CERTIFYING ELECTION RESULTS CITY OF BEAUMONT CFD 2023-1.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "ORDINANCE CITY OF BEAUMONTCFD 2023-1 (FAIRWAY CANYON)",
+      "page": 1188,
+      "end": 1191,
+      "bookmarkTitle": "I.1. ORDINANCE CITY OF BEAUMONTCFD 2023-1 (FAIRWAY CANYON).pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "ACQUISITION AGREEMENT CITY OF BEAUMONT CFD 2023-1",
+      "page": 1192,
+      "end": 1221,
+      "bookmarkTitle": "I.1. ACQUISITION AGREEMENT CITY OF BEAUMONT CFD 2023-1.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "Certificate ROV CFD 2023-1",
+      "page": 1222,
+      "end": 1222,
+      "bookmarkTitle": "I.1. Certificate ROV CFD 2023-1.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "I.1",
+      "title": "CFD 2023-1 - CFD Report",
+      "page": 1223,
+      "end": 1335,
+      "bookmarkTitle": "I.1. CFD 2023-1 - CFD Report.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "I.1",
+      "title": "CFD 2023-1 Project Map",
+      "page": 1336,
+      "end": 1336,
+      "bookmarkTitle": "I.1. CFD 2023-1 Project Map.pdf"
+    },
+    {
+      "item": "J.1",
+      "title": "Staff Report - Stewart Park 60",
+      "page": 1337,
+      "end": 1339,
+      "bookmarkTitle": "J.1. Staff Report - Stewart Park 60.pdf"
+    },
+    {
+      "item": "J.1",
+      "title": "Attachment A  Stewart Park_60 Percent_Presentation to Council",
+      "page": 1340,
+      "end": 1357,
+      "bookmarkTitle": "J.1. Attachment A  Stewart Park_60 Percent_Presentation to Council.pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Staff Report - Fire Apparatus Discussion",
+      "page": 1358,
+      "end": 1360,
+      "bookmarkTitle": "J.2. Staff Report - Fire Apparatus Discussion.pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment A",
+      "page": 1361,
+      "end": 1383,
+      "bookmarkTitle": "J.2. Attachment A.pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment B",
+      "page": 1384,
+      "end": 1384,
+      "bookmarkTitle": "J.2. Attachment B.pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment C",
+      "page": 1385,
+      "end": 1385,
+      "bookmarkTitle": "J.2. Attachment C.pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment D",
+      "page": 1386,
+      "end": 1386,
+      "bookmarkTitle": "J.2. Attachment D.pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment E",
+      "page": 1387,
+      "end": 1387,
+      "bookmarkTitle": "J.2. Attachment E.pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment F",
+      "page": 1388,
+      "end": 1388,
+      "bookmarkTitle": "J.2. Attachment F.pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment G",
+      "page": 1389,
+      "end": 1421,
+      "bookmarkTitle": "J.2. Attachment G.pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment H",
+      "page": 1422,
+      "end": 1447,
+      "bookmarkTitle": "J.2. Attachment H.pdf"
+    },
+    {
+      "item": "J.3",
+      "title": "Staff Report - Recycled Water Facilitator Recommendation Summary",
+      "page": 1448,
+      "end": 1449,
+      "bookmarkTitle": "J.3. Staff Report - Recycled Water Facilitator Recommendation Summary.pdf"
+    },
+    {
+      "item": "J.3",
+      "title": "Attachment A - Beaumont Valley Recycled Water Plan -  No Watermark",
+      "page": 1450,
+      "end": 1462,
+      "bookmarkTitle": "J.3. Attachment A - Beaumont Valley Recycled Water Plan -  No Watermark.pdf"
+    },
+    {
+      "item": "J.4",
+      "title": "Staff Report - Wastewater Treatment Plant Improvements",
+      "page": 1463,
+      "end": 1464,
+      "bookmarkTitle": "J.4. Staff Report - Wastewater Treatment Plant Improvements.pdf"
+    },
+    {
+      "item": "J.4",
+      "title": "Attachment A - Site Improvements RFP",
+      "page": 1465,
+      "end": 1481,
+      "bookmarkTitle": "J.4. Attachment A - Site Improvements RFP.pdf"
+    },
+    {
+      "item": "J.4",
+      "title": "Attachment B - Webb WWTP Site Improvements Proposal",
+      "page": 1482,
+      "end": 1514,
+      "bookmarkTitle": "J.4. Attachment B - Webb WWTP Site Improvements Proposal.pdf"
+    },
+    {
+      "item": "J.4",
+      "title": "Attachment C - Webb Cost Proposal",
+      "page": 1515,
+      "end": 1517,
+      "bookmarkTitle": "J.4. Attachment C - Webb Cost Proposal.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "J.4",
+      "title": "Attachment D - C23-55_Albert Webb Associates PSA",
+      "page": 1518,
+      "end": 1564,
+      "bookmarkTitle": "J.4. Attachment D - C23-55_Albert Webb Associates PSA.pdf"
+    },
+    {
+      "item": "J.5",
+      "title": "Staff Report - CCTV Truck Purchase",
+      "page": 1565,
+      "end": 1566,
+      "bookmarkTitle": "J.5. Staff Report - CCTV Truck Purchase.pdf"
+    },
+    {
+      "item": "J.5",
+      "title": "Attachment A - Beaumont Pricing 2023 - Video",
+      "page": 1567,
+      "end": 1568,
+      "bookmarkTitle": "J.5. Attachment A - Beaumont Pricing 2023 - Video.pdf"
+    },
+    {
+      "item": "J.5",
+      "title": "Attachment B - rovver_x_brochure",
+      "page": 1569,
+      "end": 1575,
+      "bookmarkTitle": "J.5. Attachment B - rovver_x_brochure.pdf"
+    },
+    {
+      "item": "J.5",
+      "title": "Attachment C - RovverX Ford Transit T350 HR EL RWD Sourcewell Quote",
+      "page": 1576,
+      "end": 1577,
+      "bookmarkTitle": "J.5. Attachment C - RovverX Ford Transit T350 HR EL RWD Sourcewell Quote.pdf"
+    },
+    {
+      "item": "J.5",
+      "title": "Attachment D - RovverX Ford Transit T350 HR EL RWD Non Sourcewell Quote",
+      "page": 1578,
+      "end": 1579,
+      "bookmarkTitle": "J.5. Attachment D - RovverX Ford Transit T350 HR EL RWD Non Sourcewell Quote.pdf"
+    },
+    {
+      "item": "J.5",
+      "title": "Attachment E - Envirosight Contract 120721",
+      "page": 1580,
+      "end": 1616,
+      "bookmarkTitle": "J.5. Attachment E - Envirosight Contract 120721.pdf"
+    },
+    {
+      "item": "J.6",
+      "title": "Staff Report - 7 EZ Rider II's",
+      "page": 1617,
+      "end": 1618,
+      "bookmarkTitle": "J.6. Staff Report - 7 EZ Rider II's.pdf"
+    },
+    {
+      "item": "J.6",
+      "title": "City of Beaumont- Qty 7 EZ Rider II (CALACT Class H Quote)[13201]",
+      "page": 1619,
+      "end": 1621,
+      "bookmarkTitle": "J.6. City of Beaumont- Qty 7 EZ Rider II (CALACT Class H Quote)[13201].pdf"
+    },
+    {
+      "item": "J.7",
+      "title": "Staff Report - Discussion and Direction on Short Term Rentals ",
+      "page": 1622,
+      "end": 1623,
+      "bookmarkTitle": "J.7. Staff Report - Discussion and Direction on Short Term Rentals .pdf"
+    },
+    {
+      "item": "J.7",
+      "title": "Attachment A - 2023.06.14 DRAFT STR Ordinance (SBEMP) copy",
+      "page": 1624,
+      "end": 1637,
+      "bookmarkTitle": "J.7. Attachment A - 2023.06.14 DRAFT STR Ordinance (SBEMP) copy.pdf"
+    },
+    {
+      "item": "J.7",
+      "title": "Attachment B - 3.28.020 Definitions",
+      "page": 1638,
+      "end": 1638,
+      "bookmarkTitle": "J.7. Attachment B - 3.28.020 Definitions.pdf"
+    },
+    {
+      "item": "J.8",
+      "title": "Staff Report - Determination of Use Downtown Mixed Use (DMU) Zone",
+      "page": 1639,
+      "end": 1641,
+      "bookmarkTitle": "J.8. Staff Report - Determination of Use Downtown Mixed Use (DMU) Zone.pdf"
+    },
+    {
+      "item": "J.8",
+      "title": "Attachment A - Request for Determination",
+      "page": 1642,
+      "end": 1642,
+      "bookmarkTitle": "J.8. Attachment A - Request for Determination.pdf"
+    },
+    {
+      "item": "J.9",
+      "title": "Staff Report - Proposed Lease Agreement for City Owned Property APN 417-110-018",
+      "page": 1643,
+      "end": 1644,
+      "bookmarkTitle": "J.9. Staff Report - Proposed Lease Agreement for City Owned Property APN 417-110-018.pdf"
+    },
+    {
+      "item": "J.9",
+      "title": "Attachment A - Payment Letter (Temporary Construction Easement) 6.20.23",
+      "page": 1645,
+      "end": 1652,
+      "bookmarkTitle": "J.9. Attachment A - Payment Letter (Temporary Construction Easement) 6.20.23.pdf"
+    },
+    {
+      "item": "J.10",
+      "title": "SBEMP Invoices - May 2023",
+      "page": 1653,
+      "end": 1667,
+      "bookmarkTitle": "J.10. SBEMP Invoices - May 2023.pdf"
+    }
+  ],
+  "items": [
+    {
+      "item": "B.1",
+      "title": "Conference with Legal Counsel regarding Potential Initiation of Litigation pursuant to Government Code 54956.9(d)(4) Two potential cases.",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "B.2",
+      "title": "Conference with Real Property Negotiators Pursuant to Government Code Section 54956.8. . Property: Southwest Corner of Beaumont Avenue and Cougar Way (APN’s 404-140-002 & 003). Agency Negotiator: City Manager Elizabeth Gibbs or her designee. Negotiating Parties: City of Beaumont",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "B.3",
+      "title": "Conference with Legal Counsel — Anticipated Litigation — significant exposure to litigation pursuant to Government Code Section 54956.9(d)(2) and/or (3) One potential case.",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "E.1",
+      "title": "Parks and Recreation Month Proclamation",
+      "sectionHeading": "ANNOUNCEMENTS / RECOGNITION / PROCLAMATIONS /",
+      "documents": [
+        {
+          "item": "E.1",
+          "title": "Proclamation - Parks and Rec Month 2023",
+          "page": 9,
+          "end": 10,
+          "bookmarkTitle": "E.1. Proclamation - Parks and Rec Month 2023.pdf"
+        }
+      ],
+      "minutes": null
+    },
+    {
+      "item": "E.2",
+      "title": "Retirement of K-9 Mila",
+      "sectionHeading": "ANNOUNCEMENTS / RECOGNITION / PROCLAMATIONS /",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "G.1",
+      "title": "Ratification of Warrants",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.1",
+          "title": "20230525 Warrants",
+          "page": 11,
+          "end": 27,
+          "bookmarkTitle": "G.1. 20230525 Warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "G.1",
+          "title": "20230602 Warrants",
+          "page": 28,
+          "end": 40,
+          "bookmarkTitle": "G.1. 20230602 Warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "G.1",
+          "title": "20230607 Warrant",
+          "page": 41,
+          "end": 64,
+          "bookmarkTitle": "G.1. 20230607 Warrant.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "timestampSeconds": 6140,
+      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: May 25, 2023 June 2, 2023 June 6, 2023"
+    },
+    {
+      "item": "G.2",
+      "title": "Approval of Minutes",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.2",
+          "title": "CC Minutes 06.6.2023",
+          "page": 65,
+          "end": 72,
+          "bookmarkTitle": "G.2. CC Minutes 06.6.2023.pdf"
+        }
+      ],
+      "minutes": null,
+      "timestampSeconds": 6140,
+      "agendaDescription": "Agenda recommendation: Approve Minutes dated June 6, 2023."
+    },
+    {
+      "item": "G.3",
+      "title": "Resolution Acknowledging the Retirement of K-9 Mila and Approving Conveyance Agreement with Ryan Brieda",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.3",
+          "title": "Staff Report - Resolution Acknowledging the Retirement of K-9 Mila and Approving Conveyance Agreement with Ryan Brieda",
+          "page": 73,
+          "end": 74,
+          "bookmarkTitle": "G.3. Staff Report - Resolution Acknowledging the Retirement of K-9 Mila and Approving Conveyance Agreement with Ryan Brieda.pdf"
+        },
+        {
+          "item": "G.3",
+          "title": "Attachment A - K9 Resolution",
+          "page": 75,
+          "end": 77,
+          "bookmarkTitle": "G.3. Attachment A - K9 Resolution.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "G.3",
+          "title": "Attachment B - K9 Sales Agreement",
+          "page": 78,
+          "end": 80,
+          "bookmarkTitle": "G.3. Attachment B - K9 Sales Agreement.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Approval of Resolution and Agreement for the Conveyance of K-9 Mila to Ryan Brieda.",
+      "timestampSeconds": 6140
+    },
+    {
+      "item": "G.4",
+      "title": "Storm Water Management Facilities Covenant and Agreement",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.4",
+          "title": "Staff Report - WQMP Covenant Agreement- Terra gen",
+          "page": 81,
+          "end": 82,
+          "bookmarkTitle": "G.4. Staff Report - WQMP Covenant Agreement- Terra gen.pdf"
+        },
+        {
+          "item": "G.4",
+          "title": "Att A WQMP Agreement Terra-gen",
+          "page": 83,
+          "end": 115,
+          "bookmarkTitle": "G.4. Att A WQMP Agreement Terra-gen.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Approve Storm Water Management WQMP/BMP Facilities Covenant and Agreement for Plot Plan (PP2021-0335), Terra-Gen.",
+      "timestampSeconds": 6140
+    },
+    {
+      "item": "G.5",
+      "title": "Storm Water Management Facilities Covenant and Agreement",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.5",
+          "title": "Staff Report - WQMP Covenant Agreement- 84 Lumber Storage Yard",
+          "page": 116,
+          "end": 117,
+          "bookmarkTitle": "G.5. Staff Report - WQMP Covenant Agreement- 84 Lumber Storage Yard.pdf"
+        },
+        {
+          "item": "G.5",
+          "title": "Att A PW2022-0951 - WQMP Agreement 84 Lumber Storage Yard",
+          "page": 118,
+          "end": 264,
+          "bookmarkTitle": "G.5. Att A PW2022-0951 - WQMP Agreement 84 Lumber Storage Yard.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Approve Storm Water Management WQMP/BMP Facilities Covenant and Agreement for Plot Plan (PP2022-00458), 84 Lumber Storage Yard.",
+      "timestampSeconds": 6140
+    },
+    {
+      "item": "G.6",
+      "title": "Memorandum of Understanding between the City of Beaumont and Riverside County Department of Environmental Health for provision of Vector Control Services",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.6",
+          "title": "Staff Report - Memorandum of Understanding with Riverside County for Vector Control Services",
+          "page": 265,
+          "end": 266,
+          "bookmarkTitle": "G.6. Staff Report - Memorandum of Understanding with Riverside County for Vector Control Services.pdf"
+        },
+        {
+          "item": "G.6",
+          "title": "Attachment A - 2023 MOU RivCo",
+          "page": 267,
+          "end": 278,
+          "bookmarkTitle": "G.6. Attachment A - 2023 MOU RivCo.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Renewal of a Memorandum of Understanding for a period of five (5) years within the City boundary.",
+      "timestampSeconds": 6140
+    },
+    {
+      "item": "G.7",
+      "title": "Approval of Fiscal Year 2024 Requisitions",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.7",
+          "title": "Staff Report - Approval of FY2024 Requisitions in Accordance with City of Beaumont Purchasing Ordinance (Ord. No. 1160)",
+          "page": 279,
+          "end": 280,
+          "bookmarkTitle": "G.7. Staff Report - Approval of FY2024 Requisitions in Accordance with City of Beaumont Purchasing Ordinance (Ord. No. 1160).pdf"
+        },
+        {
+          "item": "G.7",
+          "title": "Attachment A - Req Approval for CC v3",
+          "page": 281,
+          "end": 281,
+          "bookmarkTitle": "G.7. Attachment A - Req Approval for CC v3.pdf"
+        },
+        {
+          "item": "G.7",
+          "title": "Attachment B - Copy of Req CM Approval",
+          "page": 282,
+          "end": 283,
+          "bookmarkTitle": "G.7. Attachment B - Copy of Req CM Approval.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: In accordance with the City of Beaumont Purchasing Ordinance (Ord. No. 1160).",
+      "timestampSeconds": 6140
+    },
+    {
+      "item": "G.8",
+      "title": "Beaumont Unified School District Fingerprinting Agreement",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.8",
+          "title": "Staff Report - Beaumont Unified School District Fingerprinting Agreement",
+          "page": 284,
+          "end": 284,
+          "bookmarkTitle": "G.8. Staff Report - Beaumont Unified School District Fingerprinting Agreement.pdf"
+        },
+        {
+          "item": "G.8",
+          "title": "Attachment A - City of Beaumont Beaumont Police Department (LiveScan) 06-06-23",
+          "page": 285,
+          "end": 287,
+          "bookmarkTitle": "G.8. Attachment A - City of Beaumont Beaumont Police Department (LiveScan) 06-06-23.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Request to approve the agreement with the City of Beaumont Police Department to continue providing livescan fingerprinting services for the Beaumont Unified School District.",
+      "timestampSeconds": 6140
+    },
+    {
+      "item": "G.9",
+      "title": "Fiscal Year 2023-24 Budget Book",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.9",
+          "title": "Staff Report - Acceptance of FY 2023-24 Budget Book",
+          "page": 288,
+          "end": 289,
+          "bookmarkTitle": "G.9. Staff Report - Acceptance of FY 2023-24 Budget Book.pdf"
+        },
+        {
+          "item": "G.9",
+          "title": "Attachment A - 2024 Cleargov budget book printed version 6.16.23",
+          "page": 290,
+          "end": 843,
+          "bookmarkTitle": "G.9. Attachment A - 2024 Cleargov budget book printed version 6.16.23.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Receive and file the FY2023-24 budget book.",
+      "timestampSeconds": 6140
+    },
+    {
+      "item": "G.10",
+      "title": "School Resource Officer Agreement",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.10",
+          "title": "Staff Report - School Resource Officer Agreement",
+          "page": 844,
+          "end": 846,
+          "bookmarkTitle": "G.10. Staff Report - School Resource Officer Agreement.pdf"
+        },
+        {
+          "item": "G.10",
+          "title": "Attachment A - SRO Agreement",
+          "page": 847,
+          "end": 855,
+          "bookmarkTitle": "G.10. Attachment A - SRO Agreement.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Request to approve a three-year agreement with the Beaumont Unified School District for the Police Department to provide three School Resource Officers.",
+      "timestampSeconds": 6140
+    },
+    {
+      "item": "G.11",
+      "title": "Approval of Trustee Notification Requisition 073 for Use of Bond Proceeds to Reimburse the City of Beaumont for the Fire Station No.106 Project in the Amount of $853,871.57",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.11",
+          "title": "Staff Report - Approval of Trustee Notification Requisition No. 073 for Use of Bond Proceeds",
+          "page": 856,
+          "end": 857,
+          "bookmarkTitle": "G.11. Staff Report - Approval of Trustee Notification Requisition No. 073 for Use of Bond Proceeds.pdf"
+        },
+        {
+          "item": "G.11",
+          "title": "Attachment A - REQ 073_Redacted (2)",
+          "page": 858,
+          "end": 927,
+          "bookmarkTitle": "G.11. Attachment A - REQ 073_Redacted (2).pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Requisition 073 to send to Trustee for disbursement of bond proceeds to the City of Beaumont for Capital Improvement Project 2017-028.",
+      "timestampSeconds": 6140
+    },
+    {
+      "item": "G.12",
+      "title": "Authorize Employment Contract with Director of Water Reclamation",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.12",
+          "title": "Employment Contract - Van Belle",
+          "page": 928,
+          "end": 929,
+          "bookmarkTitle": "G.12. Employment Contract - Van Belle.pdf"
+        },
+        {
+          "item": "G.12",
+          "title": "First Amend to GM Utilities Director or Water Reclamation.km edits",
+          "page": 930,
+          "end": 931,
+          "bookmarkTitle": "G.12. First Amend to GM Utilities Director or Water Reclamation.km edits.pdf"
+        },
+        {
+          "item": "G.12",
+          "title": "Director of Water Reclamation (Chief Plant Operator)",
+          "page": 932,
+          "end": 936,
+          "bookmarkTitle": "G.12. Director of Water Reclamation (Chief Plant Operator).pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Restated Director of Water Reclamation Employment Agreement.",
+      "timestampSeconds": 6140
+    },
+    {
+      "item": "G.13",
+      "title": "Award a Professional Services Agreement to Univar, NALCO and Hasa, Inc. For Chemical Supply Services for the Wastewater Treatment Plant",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.13",
+          "title": "Staff Report - Chemical Supply Services PSAs",
+          "page": 937,
+          "end": 938,
+          "bookmarkTitle": "G.13. Staff Report - Chemical Supply Services PSAs.pdf"
+        },
+        {
+          "item": "G.13",
+          "title": "Attachment A - WWTP Chemical Supply RFP",
+          "page": 939,
+          "end": 949,
+          "bookmarkTitle": "G.13. Attachment A - WWTP Chemical Supply RFP.pdf"
+        },
+        {
+          "item": "G.13",
+          "title": "Attachment B - HASA_FY24_PSA",
+          "page": 950,
+          "end": 982,
+          "bookmarkTitle": "G.13. Attachment B - HASA_FY24_PSA.pdf"
+        },
+        {
+          "item": "G.13",
+          "title": "Attachment C - Nalco_FY24_PSA",
+          "page": 983,
+          "end": 1024,
+          "bookmarkTitle": "G.13. Attachment C - Nalco_FY24_PSA.pdf"
+        },
+        {
+          "item": "G.13",
+          "title": "Attachment D - Univar_FY24_PSA",
+          "page": 1025,
+          "end": 1157,
+          "bookmarkTitle": "G.13. Attachment D - Univar_FY24_PSA.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: City Staff is requesting approval of Professional Services Agreements for Chemical Supply Services for the Wastewater Treatment Plant.",
+      "timestampSeconds": 6140
+    },
+    {
+      "item": "I.1",
+      "title": "Continued Public Hearing from May 16, 2023 for the Formation of Community Facilities District No. 2023-1 (Fairway Canyon)",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "item": "I.1",
+          "title": "Staff Report - Formation of CFD No. 2023.1 Fairway Canyon ",
+          "page": 1158,
+          "end": 1162,
+          "bookmarkTitle": "I.1. Staff Report - Formation of CFD No. 2023.1 Fairway Canyon .pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "RESOLUTION OF FORMATION CFD 2023-1 (FAIRWAY CANYON)",
+          "page": 1163,
+          "end": 1174,
+          "bookmarkTitle": "I.1. RESOLUTION OF FORMATION CFD 2023-1 (FAIRWAY CANYON).pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "RESOLUTION OF NECESSITY TO INCUR DEBT CITY OF BEAUMONT CFD 2023-1",
+          "page": 1175,
+          "end": 1181,
+          "bookmarkTitle": "I.1. RESOLUTION OF NECESSITY TO INCUR DEBT CITY OF BEAUMONT CFD 2023-1.pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "RESOLUTION CERTIFYING ELECTION RESULTS CITY OF BEAUMONT CFD 2023-1",
+          "page": 1182,
+          "end": 1187,
+          "bookmarkTitle": "I.1. RESOLUTION CERTIFYING ELECTION RESULTS CITY OF BEAUMONT CFD 2023-1.pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "ORDINANCE CITY OF BEAUMONTCFD 2023-1 (FAIRWAY CANYON)",
+          "page": 1188,
+          "end": 1191,
+          "bookmarkTitle": "I.1. ORDINANCE CITY OF BEAUMONTCFD 2023-1 (FAIRWAY CANYON).pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "ACQUISITION AGREEMENT CITY OF BEAUMONT CFD 2023-1",
+          "page": 1192,
+          "end": 1221,
+          "bookmarkTitle": "I.1. ACQUISITION AGREEMENT CITY OF BEAUMONT CFD 2023-1.pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "Certificate ROV CFD 2023-1",
+          "page": 1222,
+          "end": 1222,
+          "bookmarkTitle": "I.1. Certificate ROV CFD 2023-1.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "I.1",
+          "title": "CFD 2023-1 - CFD Report",
+          "page": 1223,
+          "end": 1335,
+          "bookmarkTitle": "I.1. CFD 2023-1 - CFD Report.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "I.1",
+          "title": "CFD 2023-1 Project Map",
+          "page": 1336,
+          "end": 1336,
+          "bookmarkTitle": "I.1. CFD 2023-1 Project Map.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: A public hearing continued from May 16, 2023, for the formation of CFD No. 2023-1 (Fairway Canyon).",
+      "timestampSeconds": 6175
+    },
+    {
+      "item": "J.1",
+      "title": "Presentation on the Status of the Stewart Park Improvement Project – 60%-Design Plans",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.1",
+          "title": "Staff Report - Stewart Park 60",
+          "page": 1337,
+          "end": 1339,
+          "bookmarkTitle": "J.1. Staff Report - Stewart Park 60.pdf"
+        },
+        {
+          "item": "J.1",
+          "title": "Attachment A  Stewart Park_60 Percent_Presentation to Council",
+          "page": 1340,
+          "end": 1357,
+          "bookmarkTitle": "J.1. Attachment A  Stewart Park_60 Percent_Presentation to Council.pdf"
+        }
+      ],
+      "minutes": {
+        "page": 6,
+        "motion": "The minutes list the 60%-design presentation and state “receive and file”; the item does not record a separate vote."
+      },
+      "agendaDescription": "Agenda description: Provide an update on the status of the Stewart Park Improvement Project. Target 5 – Quality of Life/Well Being Goal 6 - Complete Stewart Park Improvement Project – Priority Level 3."
+    },
+    {
+      "item": "J.2",
+      "title": "Discussion and Direction on Fire Apparatus Purchase for Fire Station No. 106 – Capital Improvement Project No. PS-05",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.2",
+          "title": "Staff Report - Fire Apparatus Discussion",
+          "page": 1358,
+          "end": 1360,
+          "bookmarkTitle": "J.2. Staff Report - Fire Apparatus Discussion.pdf"
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment A",
+          "page": 1361,
+          "end": 1383,
+          "bookmarkTitle": "J.2. Attachment A.pdf"
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment B",
+          "page": 1384,
+          "end": 1384,
+          "bookmarkTitle": "J.2. Attachment B.pdf"
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment C",
+          "page": 1385,
+          "end": 1385,
+          "bookmarkTitle": "J.2. Attachment C.pdf"
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment D",
+          "page": 1386,
+          "end": 1386,
+          "bookmarkTitle": "J.2. Attachment D.pdf"
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment E",
+          "page": 1387,
+          "end": 1387,
+          "bookmarkTitle": "J.2. Attachment E.pdf"
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment F",
+          "page": 1388,
+          "end": 1388,
+          "bookmarkTitle": "J.2. Attachment F.pdf"
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment G",
+          "page": 1389,
+          "end": 1421,
+          "bookmarkTitle": "J.2. Attachment G.pdf"
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment H",
+          "page": 1422,
+          "end": 1447,
+          "bookmarkTitle": "J.2. Attachment H.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Direct staff on purchase of fire apparatus for Station No. 106.",
+      "timestampSeconds": 7777
+    },
+    {
+      "item": "J.3",
+      "title": "Presentation of Recycled Water Facilitator Findings and Recommendation",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.3",
+          "title": "Staff Report - Recycled Water Facilitator Recommendation Summary",
+          "page": 1448,
+          "end": 1449,
+          "bookmarkTitle": "J.3. Staff Report - Recycled Water Facilitator Recommendation Summary.pdf"
+        },
+        {
+          "item": "J.3",
+          "title": "Attachment A - Beaumont Valley Recycled Water Plan -  No Watermark",
+          "page": 1450,
+          "end": 1462,
+          "bookmarkTitle": "J.3. Attachment A - Beaumont Valley Recycled Water Plan -  No Watermark.pdf"
+        }
+      ],
+      "minutes": {
+        "page": 8,
+        "motion": "Council unanimously received and filed the recycled-water facilitator report."
+      },
+      "agendaDescription": "Agenda description: A Presentation of the Recycled Water Facilitator’s Report.",
+      "timestampSeconds": 14455
+    },
+    {
+      "item": "J.4",
+      "title": "Award a Professional Services Agreement to Albert A. Webb Associates to Provide Engineering Services for Wastewater Treatment Plant Site Improvements.",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.4",
+          "title": "Staff Report - Wastewater Treatment Plant Improvements",
+          "page": 1463,
+          "end": 1464,
+          "bookmarkTitle": "J.4. Staff Report - Wastewater Treatment Plant Improvements.pdf"
+        },
+        {
+          "item": "J.4",
+          "title": "Attachment A - Site Improvements RFP",
+          "page": 1465,
+          "end": 1481,
+          "bookmarkTitle": "J.4. Attachment A - Site Improvements RFP.pdf"
+        },
+        {
+          "item": "J.4",
+          "title": "Attachment B - Webb WWTP Site Improvements Proposal",
+          "page": 1482,
+          "end": 1514,
+          "bookmarkTitle": "J.4. Attachment B - Webb WWTP Site Improvements Proposal.pdf"
+        },
+        {
+          "item": "J.4",
+          "title": "Attachment C - Webb Cost Proposal",
+          "page": 1515,
+          "end": 1517,
+          "bookmarkTitle": "J.4. Attachment C - Webb Cost Proposal.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "J.4",
+          "title": "Attachment D - C23-55_Albert Webb Associates PSA",
+          "page": 1518,
+          "end": 1564,
+          "bookmarkTitle": "J.4. Attachment D - C23-55_Albert Webb Associates PSA.pdf"
+        }
+      ],
+      "minutes": {
+        "page": 9,
+        "motion": "Council unanimously awarded Albert A. Webb Associates the engineering agreement for wastewater treatment plant site improvements, not to exceed $264,680."
+      },
+      "agendaDescription": "Agenda description: Award a professional services agreement to Albert A. Webb Associates in an amount not to exceed $264,680.",
+      "timestampSeconds": 14546
+    },
+    {
+      "item": "J.5",
+      "title": "Approve a Purchase Order for the purchase of a Closed-Circuit Television (CCTV) truck system in the amount of $232,271.66 from Haaker Equipment Company",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.5",
+          "title": "Staff Report - CCTV Truck Purchase",
+          "page": 1565,
+          "end": 1566,
+          "bookmarkTitle": "J.5. Staff Report - CCTV Truck Purchase.pdf"
+        },
+        {
+          "item": "J.5",
+          "title": "Attachment A - Beaumont Pricing 2023 - Video",
+          "page": 1567,
+          "end": 1568,
+          "bookmarkTitle": "J.5. Attachment A - Beaumont Pricing 2023 - Video.pdf"
+        },
+        {
+          "item": "J.5",
+          "title": "Attachment B - rovver_x_brochure",
+          "page": 1569,
+          "end": 1575,
+          "bookmarkTitle": "J.5. Attachment B - rovver_x_brochure.pdf"
+        },
+        {
+          "item": "J.5",
+          "title": "Attachment C - RovverX Ford Transit T350 HR EL RWD Sourcewell Quote",
+          "page": 1576,
+          "end": 1577,
+          "bookmarkTitle": "J.5. Attachment C - RovverX Ford Transit T350 HR EL RWD Sourcewell Quote.pdf"
+        },
+        {
+          "item": "J.5",
+          "title": "Attachment D - RovverX Ford Transit T350 HR EL RWD Non Sourcewell Quote",
+          "page": 1578,
+          "end": 1579,
+          "bookmarkTitle": "J.5. Attachment D - RovverX Ford Transit T350 HR EL RWD Non Sourcewell Quote.pdf"
+        },
+        {
+          "item": "J.5",
+          "title": "Attachment E - Envirosight Contract 120721",
+          "page": 1580,
+          "end": 1616,
+          "bookmarkTitle": "J.5. Attachment E - Envirosight Contract 120721.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Purchase a CCTV truck system as approved in the FY 24 budget.",
+      "timestampSeconds": 15093
+    },
+    {
+      "item": "J.6",
+      "title": "Approve a Purchase Order in an Amount not to Exceed $5,701,141.10 to Creative Bus Sales for the Procurement of Seven Compressed Natural Gas (CNG) Type H El Dorado National EZ Rider II Buses",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.6",
+          "title": "Staff Report - 7 EZ Rider II's",
+          "page": 1617,
+          "end": 1618,
+          "bookmarkTitle": "J.6. Staff Report - 7 EZ Rider II's.pdf"
+        },
+        {
+          "item": "J.6",
+          "title": "City of Beaumont- Qty 7 EZ Rider II (CALACT Class H Quote)[13201]",
+          "page": 1619,
+          "end": 1621,
+          "bookmarkTitle": "J.6. City of Beaumont- Qty 7 EZ Rider II (CALACT Class H Quote)[13201].pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Transit Capital Improvement Project (CIP) No. T-21.",
+      "timestampSeconds": 15304
+    },
+    {
+      "item": "J.7",
+      "title": "Discussion and Direction on Short Term Rentals",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.7",
+          "title": "Staff Report - Discussion and Direction on Short Term Rentals ",
+          "page": 1622,
+          "end": 1623,
+          "bookmarkTitle": "J.7. Staff Report - Discussion and Direction on Short Term Rentals .pdf"
+        },
+        {
+          "item": "J.7",
+          "title": "Attachment A - 2023.06.14 DRAFT STR Ordinance (SBEMP) copy",
+          "page": 1624,
+          "end": 1637,
+          "bookmarkTitle": "J.7. Attachment A - 2023.06.14 DRAFT STR Ordinance (SBEMP) copy.pdf"
+        },
+        {
+          "item": "J.7",
+          "title": "Attachment B - 3.28.020 Definitions",
+          "page": 1638,
+          "end": 1638,
+          "bookmarkTitle": "J.7. Attachment B - 3.28.020 Definitions.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Discussion and direction to staff on development of a short-term rental ordinance."
+    },
+    {
+      "item": "J.8",
+      "title": "Determination of Use Downtown Mixed Use (DMU) Zone",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.8",
+          "title": "Staff Report - Determination of Use Downtown Mixed Use (DMU) Zone",
+          "page": 1639,
+          "end": 1641,
+          "bookmarkTitle": "J.8. Staff Report - Determination of Use Downtown Mixed Use (DMU) Zone.pdf"
+        },
+        {
+          "item": "J.8",
+          "title": "Attachment A - Request for Determination",
+          "page": 1642,
+          "end": 1642,
+          "bookmarkTitle": "J.8. Attachment A - Request for Determination.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Recommendation on a determination of use for dog boarding, training, and daycare in the Downtown Mixed Use (DMU) zone."
+    },
+    {
+      "item": "J.9",
+      "title": "Proposed Temporary Construction Easement Agreement for City Owned Property APN 417-110-018",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.9",
+          "title": "Staff Report - Proposed Lease Agreement for City Owned Property APN 417-110-018",
+          "page": 1643,
+          "end": 1644,
+          "bookmarkTitle": "J.9. Staff Report - Proposed Lease Agreement for City Owned Property APN 417-110-018.pdf"
+        },
+        {
+          "item": "J.9",
+          "title": "Attachment A - Payment Letter (Temporary Construction Easement) 6.20.23",
+          "page": 1645,
+          "end": 1652,
+          "bookmarkTitle": "J.9. Attachment A - Payment Letter (Temporary Construction Easement) 6.20.23.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Discussion of a proposed lease agreement between the City of Beaumont and Western National Resources, LLC for a temporary “laydown” yard for construction materials and equipment on City owned property located at the southwest corner of Viele Avenue and Fourth Street.",
+      "timestampSeconds": 19211
+    },
+    {
+      "item": "J.10",
+      "title": "Approval of City Attorney Invoices for the Month of May 2023",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.10",
+          "title": "SBEMP Invoices - May 2023",
+          "page": 1653,
+          "end": 1667,
+          "bookmarkTitle": "J.10. SBEMP Invoices - May 2023.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Approve invoices in the amount of"
+    }
+  ],
+  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes."
+}

@@ -1,0 +1,939 @@
+{
+  "date": "2023-07-18",
+  "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-07-18/2023-07-18-city-council-agenda-packet.pdf",
+  "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-07-18/council-minutes.pdf",
+  "video": null,
+  "packetPages": 401,
+  "agendaPages": 7,
+  "boundaryStatus": "unverified",
+  "audit": "Bookmark start pages are taken from the provided PDF. End pages are provisional estimates and were not fully verified. The City attachment list was not independently audited.",
+  "documents": [
+    {
+      "item": "D.1",
+      "title": "20230615 Warrants",
+      "page": 8,
+      "end": 29,
+      "bookmarkTitle": "D.1. 20230615 Warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.1",
+      "title": "20230622 Warrants",
+      "page": 30,
+      "end": 47,
+      "bookmarkTitle": "D.1. 20230622 Warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.1",
+      "title": "20230629 Warrants",
+      "page": 48,
+      "end": 61,
+      "bookmarkTitle": "D.1. 20230629 Warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.1",
+      "title": "20230707 Warrants",
+      "page": 62,
+      "end": 75,
+      "bookmarkTitle": "D.1. 20230707 Warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.2",
+      "title": "CC Minutes 06.20.2023",
+      "page": 76,
+      "end": 87,
+      "bookmarkTitle": "D.2. CC Minutes 06.20.2023.pdf"
+    },
+    {
+      "item": "D.3",
+      "title": "Staff Report - Declaration of Surplus Property 7.18.23",
+      "page": 88,
+      "end": 88,
+      "bookmarkTitle": "D.3. Staff Report - Declaration of Surplus Property 7.18.23.pdf"
+    },
+    {
+      "item": "D.3",
+      "title": "Attachment A - Surplus List_20230718",
+      "page": 89,
+      "end": 89,
+      "bookmarkTitle": "D.3. Attachment A - Surplus List_20230718.pdf"
+    },
+    {
+      "item": "D.4",
+      "title": "Bond Exoneration- Performance PW2023-0984 Tr31470-4 ",
+      "page": 90,
+      "end": 91,
+      "bookmarkTitle": "D.4. Bond Exoneration- Performance PW2023-0984 Tr31470-4 .pdf"
+    },
+    {
+      "item": "D.4",
+      "title": "Att A - PW2023-0984 - TR 31470-4 Monument Bond Exoneration Packet",
+      "page": 92,
+      "end": 136,
+      "bookmarkTitle": "D.4. Att A - PW2023-0984 - TR 31470-4 Monument Bond Exoneration Packet.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.5",
+      "title": "Bond Exoneration- Maintenance  PW2022-0940",
+      "page": 137,
+      "end": 138,
+      "bookmarkTitle": "D.5. Bond Exoneration- Maintenance  PW2022-0940.pdf"
+    },
+    {
+      "item": "D.5",
+      "title": "Att A - Certificate of Acceptance",
+      "page": 139,
+      "end": 140,
+      "bookmarkTitle": "D.5. Att A - Certificate of Acceptance.pdf"
+    },
+    {
+      "item": "D.5",
+      "title": "Att B - PW2022-0940 - TR 37298-1 Traffic Signal Maintenance Bond Exoneration Packet",
+      "page": 141,
+      "end": 173,
+      "bookmarkTitle": "D.5. Att B - PW2022-0940 - TR 37298-1 Traffic Signal Maintenance Bond Exoneration Packet.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "D.6",
+      "title": "Staff Report - Adopt Resolution of the City Council Ordering the Collection of Weed Abatement ",
+      "page": 174,
+      "end": 175,
+      "bookmarkTitle": "D.6. Staff Report - Adopt Resolution of the City Council Ordering the Collection of Weed Abatement .pdf"
+    },
+    {
+      "item": "D.6",
+      "title": "Attachment A - Resolution Weed Abatement 2023",
+      "page": 176,
+      "end": 177,
+      "bookmarkTitle": "D.6. Attachment A - Resolution Weed Abatement 2023.pdf"
+    },
+    {
+      "item": "D.6",
+      "title": "Attachment B - Report of Weed Abatement",
+      "page": 178,
+      "end": 180,
+      "bookmarkTitle": "D.6. Attachment B - Report of Weed Abatement.pdf"
+    },
+    {
+      "item": "D.7",
+      "title": "Staff Report - Second Reading of Ordinance Authorizing the Levy of Special Tax for CFD 2023-1 (Fairway Canyon)",
+      "page": 181,
+      "end": 184,
+      "bookmarkTitle": "D.7. Staff Report - Second Reading of Ordinance Authorizing the Levy of Special Tax for CFD 2023-1 (Fairway Canyon).pdf"
+    },
+    {
+      "item": "D.7",
+      "title": "Attachment A - ORDINANCE CITY OF BEAUMONTCFD 2023-1 (FAIRWAY CANYON)",
+      "page": 185,
+      "end": 188,
+      "bookmarkTitle": "D.7. Attachment A - ORDINANCE CITY OF BEAUMONTCFD 2023-1 (FAIRWAY CANYON).pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "Staff Report - Delinquent Sewer Service Charges on Property Tax ",
+      "page": 189,
+      "end": 190,
+      "bookmarkTitle": "F.1. Staff Report - Delinquent Sewer Service Charges on Property Tax .pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "Attachment A - Reso  - Delinquent Sewer and Sanitation Fees 2023",
+      "page": 191,
+      "end": 192,
+      "bookmarkTitle": "F.1. Attachment A - Reso  - Delinquent Sewer and Sanitation Fees 2023.pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "Attachment B - APN List ",
+      "page": 193,
+      "end": 202,
+      "bookmarkTitle": "F.1. Attachment B - APN List .pdf"
+    },
+    {
+      "item": "F.1",
+      "title": "Attachment C - Delinquent Sewer Charges Notice",
+      "page": 203,
+      "end": 204,
+      "bookmarkTitle": "F.1. Attachment C - Delinquent Sewer Charges Notice.pdf"
+    },
+    {
+      "item": "F.2",
+      "title": "Staff Report - Placement of Delinquent Solid Waste Handling Service Charges on The Property Tax Roll",
+      "page": 205,
+      "end": 206,
+      "bookmarkTitle": "F.2. Staff Report - Placement of Delinquent Solid Waste Handling Service Charges on The Property Tax Roll.pdf"
+    },
+    {
+      "item": "F.2",
+      "title": "Attachment A - Reso  - Delinquent Solid Waste Fees 2023",
+      "page": 207,
+      "end": 208,
+      "bookmarkTitle": "F.2. Attachment A - Reso  - Delinquent Solid Waste Fees 2023.pdf"
+    },
+    {
+      "item": "F.2",
+      "title": "Attachment B - Exhibit A to Resolution List of Properties",
+      "page": 209,
+      "end": 228,
+      "bookmarkTitle": "F.2. Attachment B - Exhibit A to Resolution List of Properties.pdf"
+    },
+    {
+      "item": "F.2",
+      "title": "Attachment C - PH Notice Solid Waste",
+      "page": 229,
+      "end": 229,
+      "bookmarkTitle": "F.2. Attachment C - PH Notice Solid Waste.pdf"
+    },
+    {
+      "item": "F.3",
+      "title": "Staff Report - Public Hearing and Consideration of a Resolution for the First Amendment to the City's CIP",
+      "page": 230,
+      "end": 233,
+      "bookmarkTitle": "F.3. Staff Report - Public Hearing and Consideration of a Resolution for the First Amendment to the City's CIP.pdf"
+    },
+    {
+      "item": "F.3",
+      "title": "Attachment A - Resolution CIP - Amendment 1",
+      "page": 234,
+      "end": 236,
+      "bookmarkTitle": "F.3. Attachment A - Resolution CIP - Amendment 1.pdf"
+    },
+    {
+      "item": "F.3",
+      "title": "Attachment B - FY24 CIP by funding source Amend 1",
+      "page": 237,
+      "end": 238,
+      "bookmarkTitle": "F.3. Attachment B - FY24 CIP by funding source Amend 1.pdf"
+    },
+    {
+      "item": "F.3",
+      "title": "Attachment C - Prior Year CIP FY 16-23 Amend 1",
+      "page": 239,
+      "end": 241,
+      "bookmarkTitle": "F.3. Attachment C - Prior Year CIP FY 16-23 Amend 1.pdf"
+    },
+    {
+      "item": "F.3",
+      "title": "Attachment D - Public Notice",
+      "page": 242,
+      "end": 243,
+      "bookmarkTitle": "F.3. Attachment D - Public Notice.pdf"
+    },
+    {
+      "item": "F.3",
+      "title": "Attachment D - Copy of Budget adjustment form CIP cleanup ",
+      "page": 244,
+      "end": 244,
+      "bookmarkTitle": "F.3. Attachment D - Copy of Budget adjustment form CIP cleanup .pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Staff Report - Annual Resolution Directing to Place the Levy of Special Taxes for the City's CFDs",
+      "page": 245,
+      "end": 247,
+      "bookmarkTitle": "G.1. Staff Report - Annual Resolution Directing to Place the Levy of Special Taxes for the City's CFDs.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Attachment A -  Reso 2023 for Annual Levy  2023 (Balance)",
+      "page": 248,
+      "end": 252,
+      "bookmarkTitle": "G.1. Attachment A -  Reso 2023 for Annual Levy  2023 (Balance).pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Attachment B -  Reso for Annual Levy 2023 (Fenn Recusal - IA 14 and 14B)",
+      "page": 253,
+      "end": 255,
+      "bookmarkTitle": "G.1. Attachment B -  Reso for Annual Levy 2023 (Fenn Recusal - IA 14 and 14B).pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Attachment C -  Reso 2023 for Annual Levy  2023 (Martinez Recusal - IA 9)",
+      "page": 256,
+      "end": 258,
+      "bookmarkTitle": "G.1. Attachment C -  Reso 2023 for Annual Levy  2023 (Martinez Recusal - IA 9).pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Attachment D - Reso 2023 for Annual Levy  2023 (Voigt Recusal - IA 8E)",
+      "page": 259,
+      "end": 261,
+      "bookmarkTitle": "G.1. Attachment D - Reso 2023 for Annual Levy  2023 (Voigt Recusal - IA 8E).pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Attachment E - Reso 2023 for Annual Levy  2023 (White Recusal - IA 18)",
+      "page": 262,
+      "end": 264,
+      "bookmarkTitle": "G.1. Attachment E - Reso 2023 for Annual Levy  2023 (White Recusal - IA 18).pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Attachment F",
+      "page": 265,
+      "end": 266,
+      "bookmarkTitle": "G.1. Attachment F.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "Beaumont FY2023-24 Annual Levy Presentation",
+      "page": 267,
+      "end": 272,
+      "bookmarkTitle": "G.1. Beaumont FY2023-24 Annual Levy Presentation.pdf"
+    },
+    {
+      "item": "G.2",
+      "title": "Staff Report - Fleet Camera Project A1",
+      "page": 273,
+      "end": 274,
+      "bookmarkTitle": "G.2. Staff Report - Fleet Camera Project A1.pdf"
+    },
+    {
+      "item": "G.2",
+      "title": "Attachment A - 2.1.22 Council Meeting",
+      "page": 275,
+      "end": 282,
+      "bookmarkTitle": "G.2. Attachment A - 2.1.22 Council Meeting.pdf"
+    },
+    {
+      "item": "G.2",
+      "title": "Attachment B - CA 18Bus Add Parts City of Beaumont - Q-37799 QUOTE[12345]",
+      "page": 283,
+      "end": 289,
+      "bookmarkTitle": "G.2. Attachment B - CA 18Bus Add Parts City of Beaumont - Q-37799 QUOTE[12345].pdf"
+    },
+    {
+      "item": "G.3",
+      "title": "Facility Use Policy",
+      "page": 290,
+      "end": 291,
+      "bookmarkTitle": "G.3. Facility Use Policy.pdf"
+    },
+    {
+      "item": "G.3",
+      "title": "Facility Use Policy - Beaumont Edit DS 7.12.23",
+      "page": 292,
+      "end": 305,
+      "bookmarkTitle": "G.3. Facility Use Policy - Beaumont Edit DS 7.12.23.pdf"
+    },
+    {
+      "item": "G.4",
+      "title": "Sundance SP Update",
+      "page": 306,
+      "end": 310,
+      "bookmarkTitle": "G.4. Sundance SP Update.pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Staff Report - Sign Code Ordinance ",
+      "page": 311,
+      "end": 312,
+      "bookmarkTitle": "G.5. Staff Report - Sign Code Ordinance .pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment A - clean revised 06 23 2023",
+      "page": 313,
+      "end": 339,
+      "bookmarkTitle": "G.5. Attachment A - clean revised 06 23 2023.pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment B - Sign Ordinance - redlined version",
+      "page": 340,
+      "end": 372,
+      "bookmarkTitle": "G.5. Attachment B - Sign Ordinance - redlined version.pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment C - Street Sign Areas",
+      "page": 373,
+      "end": 373,
+      "bookmarkTitle": "G.5. Attachment C - Street Sign Areas.pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment D - April 4, 2023 Staff Report - Proposed Sign Code Amendment",
+      "page": 374,
+      "end": 380,
+      "bookmarkTitle": "G.5. Attachment D - April 4, 2023 Staff Report - Proposed Sign Code Amendment.pdf"
+    },
+    {
+      "item": "G.6",
+      "title": "SBEMP June Invoices",
+      "page": 381,
+      "end": 397,
+      "bookmarkTitle": "G.6. SBEMP June Invoices.pdf"
+    },
+    {
+      "item": "M.1",
+      "title": "Truck Routes Update",
+      "page": 398,
+      "end": 400,
+      "bookmarkTitle": "M.1. Truck Routes Update.pdf"
+    },
+    {
+      "item": "M.1",
+      "title": "Attachment A Truck Priority Network",
+      "page": 401,
+      "end": 401,
+      "bookmarkTitle": "M.1. Attachment A Truck Priority Network.pdf"
+    }
+  ],
+  "items": [
+    {
+      "item": "B.1",
+      "title": "Eagle Scout Recognition",
+      "sectionHeading": "ANNOUNCEMENTS / RECOGNITION / PROCLAMATIONS /",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "B.2",
+      "title": "PD Personnel Introductions",
+      "sectionHeading": "ANNOUNCEMENTS / RECOGNITION / PROCLAMATIONS /",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "D.1",
+      "title": "Ratification of Warrants",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.1",
+          "title": "20230615 Warrants",
+          "page": 8,
+          "end": 29,
+          "bookmarkTitle": "D.1. 20230615 Warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.1",
+          "title": "20230622 Warrants",
+          "page": 30,
+          "end": 47,
+          "bookmarkTitle": "D.1. 20230622 Warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.1",
+          "title": "20230629 Warrants",
+          "page": 48,
+          "end": 61,
+          "bookmarkTitle": "D.1. 20230629 Warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "D.1",
+          "title": "20230707 Warrants",
+          "page": 62,
+          "end": 75,
+          "bookmarkTitle": "D.1. 20230707 Warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: June 15, 2023 June 22, 2023 June 29, 2023 July 7, 2023"
+    },
+    {
+      "item": "D.2",
+      "title": "Approval of Minutes",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.2",
+          "title": "CC Minutes 06.20.2023",
+          "page": 76,
+          "end": 87,
+          "bookmarkTitle": "D.2. CC Minutes 06.20.2023.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Approve Minutes dated June 20, 2023"
+    },
+    {
+      "item": "D.3",
+      "title": "Declaration of Surplus Property",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.3",
+          "title": "Staff Report - Declaration of Surplus Property 7.18.23",
+          "page": 88,
+          "end": 88,
+          "bookmarkTitle": "D.3. Staff Report - Declaration of Surplus Property 7.18.23.pdf"
+        },
+        {
+          "item": "D.3",
+          "title": "Attachment A - Surplus List_20230718",
+          "page": 89,
+          "end": 89,
+          "bookmarkTitle": "D.3. Attachment A - Surplus List_20230718.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Approve the disposal and/or auction of identified City surplus property."
+    },
+    {
+      "item": "D.4",
+      "title": "Bond Exoneration for Survey Monuments for Tract Map No. 31470-4",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.4",
+          "title": "Bond Exoneration- Performance PW2023-0984 Tr31470-4 ",
+          "page": 90,
+          "end": 91,
+          "bookmarkTitle": "D.4. Bond Exoneration- Performance PW2023-0984 Tr31470-4 .pdf"
+        },
+        {
+          "item": "D.4",
+          "title": "Att A - PW2023-0984 - TR 31470-4 Monument Bond Exoneration Packet",
+          "page": 92,
+          "end": 136,
+          "bookmarkTitle": "D.4. Att A - PW2023-0984 - TR 31470-4 Monument Bond Exoneration Packet.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Bond Exoneration for survey monuments associated with Tract Map No. 31470-4."
+    },
+    {
+      "item": "D.5",
+      "title": "Accept Public Improvements and Exonerate Maintenance Bond",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.5",
+          "title": "Bond Exoneration- Maintenance  PW2022-0940",
+          "page": 137,
+          "end": 138,
+          "bookmarkTitle": "D.5. Bond Exoneration- Maintenance  PW2022-0940.pdf"
+        },
+        {
+          "item": "D.5",
+          "title": "Att A - Certificate of Acceptance",
+          "page": 139,
+          "end": 140,
+          "bookmarkTitle": "D.5. Att A - Certificate of Acceptance.pdf"
+        },
+        {
+          "item": "D.5",
+          "title": "Att B - PW2022-0940 - TR 37298-1 Traffic Signal Maintenance Bond Exoneration Packet",
+          "page": 141,
+          "end": 173,
+          "bookmarkTitle": "D.5. Att B - PW2022-0940 - TR 37298-1 Traffic Signal Maintenance Bond Exoneration Packet.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Maintenance Bond Exoneration for traffic signal improvements associated with Tract Map No. 37298-1, Highland Springs Avenue and Starlight Avenue."
+    },
+    {
+      "item": "D.6",
+      "title": "Adopt Resolution of the City Council Ordering the Collection of Weed Abatement Charges and Directing the County Auditor to Collect Such Fees on the Tax Rolls",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.6",
+          "title": "Staff Report - Adopt Resolution of the City Council Ordering the Collection of Weed Abatement ",
+          "page": 174,
+          "end": 175,
+          "bookmarkTitle": "D.6. Staff Report - Adopt Resolution of the City Council Ordering the Collection of Weed Abatement .pdf"
+        },
+        {
+          "item": "D.6",
+          "title": "Attachment A - Resolution Weed Abatement 2023",
+          "page": 176,
+          "end": 177,
+          "bookmarkTitle": "D.6. Attachment A - Resolution Weed Abatement 2023.pdf"
+        },
+        {
+          "item": "D.6",
+          "title": "Attachment B - Report of Weed Abatement",
+          "page": 178,
+          "end": 180,
+          "bookmarkTitle": "D.6. Attachment B - Report of Weed Abatement.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Adopt resolution to allow the collection of weed abatement charges on the tax rolls."
+    },
+    {
+      "item": "D.7",
+      "title": "Levy of Special Tax of CFD 2023-1 (Fairway Canyon)",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "D.7",
+          "title": "Staff Report - Second Reading of Ordinance Authorizing the Levy of Special Tax for CFD 2023-1 (Fairway Canyon)",
+          "page": 181,
+          "end": 184,
+          "bookmarkTitle": "D.7. Staff Report - Second Reading of Ordinance Authorizing the Levy of Special Tax for CFD 2023-1 (Fairway Canyon).pdf"
+        },
+        {
+          "item": "D.7",
+          "title": "Attachment A - ORDINANCE CITY OF BEAUMONTCFD 2023-1 (FAIRWAY CANYON)",
+          "page": 185,
+          "end": 188,
+          "bookmarkTitle": "D.7. Attachment A - ORDINANCE CITY OF BEAUMONTCFD 2023-1 (FAIRWAY CANYON).pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Second reading of ordinance authorizing the levy of special tax of CFD 2023-1 (Fairway Canyon)."
+    },
+    {
+      "item": "F.1",
+      "title": "Public Hearing to Consider the Placement of Delinquent Sewer Service Charges on The Property Tax Roll",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "item": "F.1",
+          "title": "Staff Report - Delinquent Sewer Service Charges on Property Tax ",
+          "page": 189,
+          "end": 190,
+          "bookmarkTitle": "F.1. Staff Report - Delinquent Sewer Service Charges on Property Tax .pdf"
+        },
+        {
+          "item": "F.1",
+          "title": "Attachment A - Reso  - Delinquent Sewer and Sanitation Fees 2023",
+          "page": 191,
+          "end": 192,
+          "bookmarkTitle": "F.1. Attachment A - Reso  - Delinquent Sewer and Sanitation Fees 2023.pdf"
+        },
+        {
+          "item": "F.1",
+          "title": "Attachment B - APN List ",
+          "page": 193,
+          "end": 202,
+          "bookmarkTitle": "F.1. Attachment B - APN List .pdf"
+        },
+        {
+          "item": "F.1",
+          "title": "Attachment C - Delinquent Sewer Charges Notice",
+          "page": 203,
+          "end": 204,
+          "bookmarkTitle": "F.1. Attachment C - Delinquent Sewer Charges Notice.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Pursuant to City of Beaumont Municipal Code Section 13.08.370 and 13.08.380, Resolution 2013-06 and Health and Safety Code section 5470"
+    },
+    {
+      "item": "F.2",
+      "title": "Public Hearing to Consider the Placement of Delinquent Solid Waste Handling Service Charges on The Property Tax Roll",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "item": "F.2",
+          "title": "Staff Report - Placement of Delinquent Solid Waste Handling Service Charges on The Property Tax Roll",
+          "page": 205,
+          "end": 206,
+          "bookmarkTitle": "F.2. Staff Report - Placement of Delinquent Solid Waste Handling Service Charges on The Property Tax Roll.pdf"
+        },
+        {
+          "item": "F.2",
+          "title": "Attachment A - Reso  - Delinquent Solid Waste Fees 2023",
+          "page": 207,
+          "end": 208,
+          "bookmarkTitle": "F.2. Attachment A - Reso  - Delinquent Solid Waste Fees 2023.pdf"
+        },
+        {
+          "item": "F.2",
+          "title": "Attachment B - Exhibit A to Resolution List of Properties",
+          "page": 209,
+          "end": 228,
+          "bookmarkTitle": "F.2. Attachment B - Exhibit A to Resolution List of Properties.pdf"
+        },
+        {
+          "item": "F.2",
+          "title": "Attachment C - PH Notice Solid Waste",
+          "page": 229,
+          "end": 229,
+          "bookmarkTitle": "F.2. Attachment C - PH Notice Solid Waste.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Pursuant to City of Beaumont Municipal Code Section 8.12.240, and Health and Safety Code section 5470 et seq., the City may collect delinquent fees or charges for commercial, single family residential, and multifamily residential solid waste handling services on the property tax roll for those premises."
+    },
+    {
+      "item": "F.3",
+      "title": "Public Hearing and Consideration of a Resolution for the First Amendment to the City’s Fiscal Year 2023/24 – Fiscal Year 2027/28 Capital Improvement Plan and Prior-Year CIP",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "item": "F.3",
+          "title": "Staff Report - Public Hearing and Consideration of a Resolution for the First Amendment to the City's CIP",
+          "page": 230,
+          "end": 233,
+          "bookmarkTitle": "F.3. Staff Report - Public Hearing and Consideration of a Resolution for the First Amendment to the City's CIP.pdf"
+        },
+        {
+          "item": "F.3",
+          "title": "Attachment A - Resolution CIP - Amendment 1",
+          "page": 234,
+          "end": 236,
+          "bookmarkTitle": "F.3. Attachment A - Resolution CIP - Amendment 1.pdf"
+        },
+        {
+          "item": "F.3",
+          "title": "Attachment B - FY24 CIP by funding source Amend 1",
+          "page": 237,
+          "end": 238,
+          "bookmarkTitle": "F.3. Attachment B - FY24 CIP by funding source Amend 1.pdf"
+        },
+        {
+          "item": "F.3",
+          "title": "Attachment C - Prior Year CIP FY 16-23 Amend 1",
+          "page": 239,
+          "end": 241,
+          "bookmarkTitle": "F.3. Attachment C - Prior Year CIP FY 16-23 Amend 1.pdf"
+        },
+        {
+          "item": "F.3",
+          "title": "Attachment D - Public Notice",
+          "page": 242,
+          "end": 243,
+          "bookmarkTitle": "F.3. Attachment D - Public Notice.pdf"
+        },
+        {
+          "item": "F.3",
+          "title": "Attachment D - Copy of Budget adjustment form CIP cleanup ",
+          "page": 244,
+          "end": 244,
+          "bookmarkTitle": "F.3. Attachment D - Copy of Budget adjustment form CIP cleanup .pdf"
+        }
+      ],
+      "minutes": {
+        "page": 4,
+        "motion": "Council unanimously adopted the first FY2023–28 Capital Improvement Plan amendment and approved the corresponding budget adjustments."
+      },
+      "agendaDescription": "Agenda description: Approval of Resolution to amend the five-year Fiscal Year 2024-28 Capital Improvement Plan (CIP) and corresponding budget adjustments."
+    },
+    {
+      "item": "G.1",
+      "title": "Annual Resolution Directing the Riverside County Auditor-Controller to Place the Levy of Special Taxes for the City’s Community Facilities Districts on the Fiscal Year 2023-2024 County Tax Roll",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.1",
+          "title": "Staff Report - Annual Resolution Directing to Place the Levy of Special Taxes for the City's CFDs",
+          "page": 245,
+          "end": 247,
+          "bookmarkTitle": "G.1. Staff Report - Annual Resolution Directing to Place the Levy of Special Taxes for the City's CFDs.pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "Attachment A -  Reso 2023 for Annual Levy  2023 (Balance)",
+          "page": 248,
+          "end": 252,
+          "bookmarkTitle": "G.1. Attachment A -  Reso 2023 for Annual Levy  2023 (Balance).pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "Attachment B -  Reso for Annual Levy 2023 (Fenn Recusal - IA 14 and 14B)",
+          "page": 253,
+          "end": 255,
+          "bookmarkTitle": "G.1. Attachment B -  Reso for Annual Levy 2023 (Fenn Recusal - IA 14 and 14B).pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "Attachment C -  Reso 2023 for Annual Levy  2023 (Martinez Recusal - IA 9)",
+          "page": 256,
+          "end": 258,
+          "bookmarkTitle": "G.1. Attachment C -  Reso 2023 for Annual Levy  2023 (Martinez Recusal - IA 9).pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "Attachment D - Reso 2023 for Annual Levy  2023 (Voigt Recusal - IA 8E)",
+          "page": 259,
+          "end": 261,
+          "bookmarkTitle": "G.1. Attachment D - Reso 2023 for Annual Levy  2023 (Voigt Recusal - IA 8E).pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "Attachment E - Reso 2023 for Annual Levy  2023 (White Recusal - IA 18)",
+          "page": 262,
+          "end": 264,
+          "bookmarkTitle": "G.1. Attachment E - Reso 2023 for Annual Levy  2023 (White Recusal - IA 18).pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "Attachment F",
+          "page": 265,
+          "end": 266,
+          "bookmarkTitle": "G.1. Attachment F.pdf"
+        },
+        {
+          "item": "G.1",
+          "title": "Beaumont FY2023-24 Annual Levy Presentation",
+          "page": 267,
+          "end": 272,
+          "bookmarkTitle": "G.1. Beaumont FY2023-24 Annual Levy Presentation.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: The approval of this item will allow the Riverside County Auditor- Controller to levy and collect special taxes for the City’s Community Facilities Districts for the 2023-2024 fiscal year."
+    },
+    {
+      "item": "G.2",
+      "title": "Purchase and Installation of Additional Mobile View Camera Systems on Four Public Transportation Buses",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.2",
+          "title": "Staff Report - Fleet Camera Project A1",
+          "page": 273,
+          "end": 274,
+          "bookmarkTitle": "G.2. Staff Report - Fleet Camera Project A1.pdf"
+        },
+        {
+          "item": "G.2",
+          "title": "Attachment A - 2.1.22 Council Meeting",
+          "page": 275,
+          "end": 282,
+          "bookmarkTitle": "G.2. Attachment A - 2.1.22 Council Meeting.pdf"
+        },
+        {
+          "item": "G.2",
+          "title": "Attachment B - CA 18Bus Add Parts City of Beaumont - Q-37799 QUOTE[12345]",
+          "page": 283,
+          "end": 289,
+          "bookmarkTitle": "G.2. Attachment B - CA 18Bus Add Parts City of Beaumont - Q-37799 QUOTE[12345].pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: The additional four Mobile View Camera Systems will complete CIP Project T-08."
+    },
+    {
+      "item": "G.3",
+      "title": "Approval of a Facility Use Policy",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.3",
+          "title": "Facility Use Policy",
+          "page": 290,
+          "end": 291,
+          "bookmarkTitle": "G.3. Facility Use Policy.pdf"
+        },
+        {
+          "item": "G.3",
+          "title": "Facility Use Policy - Beaumont Edit DS 7.12.23",
+          "page": 292,
+          "end": 305,
+          "bookmarkTitle": "G.3. Facility Use Policy - Beaumont Edit DS 7.12.23.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Administrative policies and procedures manual for facility use to regulate the use and rental of community facilities and ensure that the process is fair and consistent at all facilities. TARGET/GOAL: Target #5-Quality of Life, Goal #5-Increase Community Events/Arts and Culture – Priority Level #2"
+    },
+    {
+      "item": "G.4",
+      "title": "Update on Sundance Specific Plan Improvement Requirements",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.4",
+          "title": "Sundance SP Update",
+          "page": 306,
+          "end": 310,
+          "bookmarkTitle": "G.4. Sundance SP Update.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Status update on remaining improvements related to the Sundance Specific Plan."
+    },
+    {
+      "item": "G.5",
+      "title": "Direction to City Staff on Proposed Amendments to Beaumont Municipal Code Section 17.07 - Signs",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.5",
+          "title": "Staff Report - Sign Code Ordinance ",
+          "page": 311,
+          "end": 312,
+          "bookmarkTitle": "G.5. Staff Report - Sign Code Ordinance .pdf"
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment A - clean revised 06 23 2023",
+          "page": 313,
+          "end": 339,
+          "bookmarkTitle": "G.5. Attachment A - clean revised 06 23 2023.pdf"
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment B - Sign Ordinance - redlined version",
+          "page": 340,
+          "end": 372,
+          "bookmarkTitle": "G.5. Attachment B - Sign Ordinance - redlined version.pdf"
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment C - Street Sign Areas",
+          "page": 373,
+          "end": 373,
+          "bookmarkTitle": "G.5. Attachment C - Street Sign Areas.pdf"
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment D - April 4, 2023 Staff Report - Proposed Sign Code Amendment",
+          "page": 374,
+          "end": 380,
+          "bookmarkTitle": "G.5. Attachment D - April 4, 2023 Staff Report - Proposed Sign Code Amendment.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Review of Code Section 17.07 – Signs for compliance with recent case law pertaining to non-commercial signage."
+    },
+    {
+      "item": "G.6",
+      "title": "Approval of City Attorney Invoices for the Month of June 2023",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "G.6",
+          "title": "SBEMP June Invoices",
+          "page": 381,
+          "end": 397,
+          "bookmarkTitle": "G.6. SBEMP June Invoices.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Approve invoices in the amount of $106,561.40."
+    },
+    {
+      "item": "M.1",
+      "title": "Update on City-Wide Truck Routes Analysis",
+      "sectionHeading": "CITY MANAGER REPORT",
+      "documents": [
+        {
+          "item": "M.1",
+          "title": "Truck Routes Update",
+          "page": 398,
+          "end": 400,
+          "bookmarkTitle": "M.1. Truck Routes Update.pdf"
+        },
+        {
+          "item": "M.1",
+          "title": "Attachment A Truck Priority Network",
+          "page": 401,
+          "end": 401,
+          "bookmarkTitle": "M.1. Attachment A Truck Priority Network.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Update of City-wide truck routes and analysis, Capital Improvement Project R-23. Strategic Plan Target #2, Infrastructure/Projects/Traffic"
+    }
+  ],
+  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes."
+}

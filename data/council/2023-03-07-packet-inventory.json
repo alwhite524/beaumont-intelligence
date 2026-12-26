@@ -1,0 +1,736 @@
+{
+  "date": "2023-03-07",
+  "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-03-07/2023-03-07-city-council-agenda-packet.pdf",
+  "minutes": "https://documents.beaumontintelligence.com/official-documents/2023-03-07/council-minutes.pdf",
+  "video": null,
+  "packetPages": 1234,
+  "agendaPages": 6,
+  "boundaryStatus": "unverified",
+  "audit": "Bookmark start pages are taken from the provided PDF. End pages are provisional estimates and were not fully verified. The City attachment list was not independently audited.",
+  "documents": [
+    {
+      "item": "E.1",
+      "title": "2023 Beaumont City Council Disclosure Training",
+      "page": 7,
+      "end": 60,
+      "bookmarkTitle": "E.1. 2023 Beaumont City Council Disclosure Training.pdf"
+    },
+    {
+      "item": "G.1",
+      "title": "20230216 warrants",
+      "page": 61,
+      "end": 84,
+      "bookmarkTitle": "G.1. 20230216 warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.1",
+      "title": "20230223 warrants",
+      "page": 85,
+      "end": 97,
+      "bookmarkTitle": "G.1. 20230223 warrants.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.2",
+      "title": "CC Minutes 02.21.2023",
+      "page": 98,
+      "end": 104,
+      "bookmarkTitle": "G.2. CC Minutes 02.21.2023.pdf"
+    },
+    {
+      "item": "G.3",
+      "title": "Staff Report - WQMP Covenant and Agreement",
+      "page": 105,
+      "end": 106,
+      "bookmarkTitle": "G.3. Staff Report - WQMP Covenant and Agreement.pdf"
+    },
+    {
+      "item": "G.3",
+      "title": "Att A PW2021-0787 - Covenant Package(1)",
+      "page": 107,
+      "end": 412,
+      "bookmarkTitle": "G.3. Att A PW2021-0787 - Covenant Package(1).pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.3",
+      "title": "Att B PW2022-0878 - Covenant Package(1)",
+      "page": 413,
+      "end": 612,
+      "bookmarkTitle": "G.3. Att B PW2022-0878 - Covenant Package(1).pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.4",
+      "title": "Staff Report - First Amendment to the Professional Services Agreement for Rogers, Anderson, Malody, Scott, LLP",
+      "page": 613,
+      "end": 614,
+      "bookmarkTitle": "G.4. Staff Report - First Amendment to the Professional Services Agreement for Rogers, Anderson, Malody, Scott, LLP.pdf"
+    },
+    {
+      "item": "G.4",
+      "title": "Attachment A - C20-20_RAMS",
+      "page": 615,
+      "end": 689,
+      "bookmarkTitle": "G.4. Attachment A - C20-20_RAMS.pdf"
+    },
+    {
+      "item": "G.4",
+      "title": "Attachment B - C20-20.1 Signed_RAMS_AM1",
+      "page": 690,
+      "end": 692,
+      "bookmarkTitle": "G.4. Attachment B - C20-20.1 Signed_RAMS_AM1.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.4",
+      "title": "Attachment C - Copy of Financial Audit Rates (002)",
+      "page": 693,
+      "end": 693,
+      "bookmarkTitle": "G.4. Attachment C - Copy of Financial Audit Rates (002).pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Staff Report - Ratification of Emergency Pump Repairs",
+      "page": 694,
+      "end": 695,
+      "bookmarkTitle": "G.5. Staff Report - Ratification of Emergency Pump Repairs.pdf"
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment A - Repair Quote",
+      "page": 696,
+      "end": 696,
+      "bookmarkTitle": "G.5. Attachment A - Repair Quote.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "G.5",
+      "title": "Attachment B - DXP Invoice",
+      "page": 697,
+      "end": 698,
+      "bookmarkTitle": "G.5. Attachment B - DXP Invoice.pdf"
+    },
+    {
+      "item": "G.6",
+      "title": "Staff Report - Update to EDC Policy re Alternates",
+      "page": 699,
+      "end": 700,
+      "bookmarkTitle": "G.6. Staff Report - Update to EDC Policy re Alternates.pdf"
+    },
+    {
+      "item": "G.6",
+      "title": "Attachment A - EDC Policies and Procedures Clean March 2023",
+      "page": 701,
+      "end": 702,
+      "bookmarkTitle": "G.6. Attachment A - EDC Policies and Procedures Clean March 2023.pdf"
+    },
+    {
+      "item": "G.7",
+      "title": "Staff Report - Procurement of professional Services Code Amendment",
+      "page": 703,
+      "end": 704,
+      "bookmarkTitle": "G.7. Staff Report - Procurement of professional Services Code Amendment.pdf"
+    },
+    {
+      "item": "G.7",
+      "title": "Attachment A - Procurement Procedures - Exempt Legal Services (002)",
+      "page": 705,
+      "end": 709,
+      "bookmarkTitle": "G.7. Attachment A - Procurement Procedures - Exempt Legal Services (002).pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "Staff Report - Resolution Adopting Updated User Fee Schedule",
+      "page": 710,
+      "end": 712,
+      "bookmarkTitle": "I.1. Staff Report - Resolution Adopting Updated User Fee Schedule.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment A - Resolution of the City Council of the City of Beaumont",
+      "page": 713,
+      "end": 718,
+      "bookmarkTitle": "I.1. Attachment A - Resolution of the City Council of the City of Beaumont.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment B - Exhibit A of Reso",
+      "page": 719,
+      "end": 730,
+      "bookmarkTitle": "I.1. Attachment B - Exhibit A of Reso.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment C - Exhibit B of Reso",
+      "page": 731,
+      "end": 735,
+      "bookmarkTitle": "I.1. Attachment C - Exhibit B of Reso.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment D - Beaumont Cost of Services Study updated 01.24.23",
+      "page": 736,
+      "end": 1168,
+      "bookmarkTitle": "I.1. Attachment D - Beaumont Cost of Services Study updated 01.24.23.pdf"
+    },
+    {
+      "item": "I.1",
+      "title": "Attachment E - Affidavit of Public Notice - Fees",
+      "page": 1169,
+      "end": 1169,
+      "bookmarkTitle": "I.1. Attachment E - Affidavit of Public Notice - Fees.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "J.1",
+      "title": "Staff Report - Request to Approve Purchase of Restroom Modular for Police Department",
+      "page": 1170,
+      "end": 1171,
+      "bookmarkTitle": "J.1. Staff Report - Request to Approve Purchase of Restroom Modular for Police Department.pdf"
+    },
+    {
+      "item": "J.1",
+      "title": "Attachment A - Restroom Modular Purchase Quote",
+      "page": 1172,
+      "end": 1174,
+      "bookmarkTitle": "J.1. Attachment A - Restroom Modular Purchase Quote.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "J.1",
+      "title": "Attachment B - Supporting,Additional Quotes",
+      "page": 1175,
+      "end": 1184,
+      "bookmarkTitle": "J.1. Attachment B - Supporting,Additional Quotes.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "J.1",
+      "title": "Attachment C - Modular Plot Plan",
+      "page": 1185,
+      "end": 1185,
+      "bookmarkTitle": "J.1. Attachment C - Modular Plot Plan.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "J.2",
+      "title": "Staff Report - Shadow Creek Playground Purchase and Install",
+      "page": 1186,
+      "end": 1188,
+      "bookmarkTitle": "J.2. Staff Report - Shadow Creek Playground Purchase and Install.pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment A - Shadow Creek Park Opt 5 Renderings",
+      "page": 1189,
+      "end": 1196,
+      "bookmarkTitle": "J.2. Attachment A - Shadow Creek Park Opt 5 Renderings.pdf",
+      "boundaryNote": "One or more boundary pages need visual review."
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment B - Quote",
+      "page": 1197,
+      "end": 1200,
+      "bookmarkTitle": "J.2. Attachment B - Quote.pdf"
+    },
+    {
+      "item": "J.2",
+      "title": "Attachment C - Letter about  Shadow Creek Park",
+      "page": 1201,
+      "end": 1201,
+      "bookmarkTitle": "J.2. Attachment C - Letter about  Shadow Creek Park.pdf"
+    },
+    {
+      "item": "J.3",
+      "title": "Staff Report - Agreement for Purchase of Mitigation Credits - Pennsylvania Avenue Widening",
+      "page": 1202,
+      "end": 1203,
+      "bookmarkTitle": "J.3. Staff Report - Agreement for Purchase of Mitigation Credits - Pennsylvania Avenue Widening.pdf"
+    },
+    {
+      "item": "J.3",
+      "title": "Attachment A - Agreement",
+      "page": 1204,
+      "end": 1213,
+      "bookmarkTitle": "J.3. Attachment A - Agreement.pdf"
+    },
+    {
+      "item": "J.3",
+      "title": "Attachment B - MMRPs",
+      "page": 1214,
+      "end": 1218,
+      "bookmarkTitle": "J.3. Attachment B - MMRPs.pdf"
+    },
+    {
+      "item": "J.4",
+      "title": "Discussion on Delegation to Washington DC",
+      "page": 1219,
+      "end": 1220,
+      "bookmarkTitle": "J.4. Discussion on Delegation to Washington DC.pdf"
+    },
+    {
+      "item": "J.4",
+      "title": "Attachment A - House Calendar",
+      "page": 1221,
+      "end": 1232,
+      "bookmarkTitle": "J.4. Attachment A - House Calendar.pdf"
+    },
+    {
+      "item": "J.5",
+      "title": "Discussion and Direction on Consent Calendar items",
+      "page": 1233,
+      "end": 1234,
+      "bookmarkTitle": "J.5. Discussion and Direction on Consent Calendar items.pdf"
+    }
+  ],
+  "items": [
+    {
+      "item": "B.1",
+      "title": "Conference with Real Property Negotiators Pursuant to Government Code Section 54956.8 Property: 826 Euclid Avenue (APN 415-333-007) , 802 Euclid Avenue (APN 415-333-009) and vacant land described as APN Numbers 415- 333 008, 010, 011 and 012) Agency negotiator: Elizabeth Gibbs",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "B.2",
+      "title": "Conference with Legal Counsel Regarding Existing Litigation Pursuant to Government Code Section 54956.9(d)(1): Megan Reeves v. City of Beaumont et. al. US Dist. C.D. Cal. Case No. 5:22-cv-01910-SB-MRW (cons. w/ 5:22-cv-02021-SB-MRW)",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "B.3",
+      "title": "Conference with Legal Counsel Regarding Existing Litigation Pursuant to",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "B.4",
+      "title": "Conference with Legal Counsel Regarding Existing Litigation Pursuant to Government Code Section 54956.9(d)(1): Omar Ochoa v. City of Beaumont et. al. Riv. Sup. Ct. Case No. CVSW2300674",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "B.5",
+      "title": "Conference with Legal Counsel Regarding Existing Litigation Pursuant to Government Code Section 54956.9(d)(1): Juan Gabriel Cazares et. al. v. City of Beaumont, Riv. Sup. Ct. Case No. CVRI2300446",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "B.6",
+      "title": "Public Employee Performance Evaluation Pursuant to Government Code Section 54957Title: City Manager",
+      "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
+      "documents": [],
+      "minutes": null
+    },
+    {
+      "item": "E.1",
+      "title": "Beaumont City Council Disclosure Training",
+      "sectionHeading": "ANNOUNCEMENTS / RECOGNITION / PROCLAMATIONS /",
+      "documents": [
+        {
+          "item": "E.1",
+          "title": "2023 Beaumont City Council Disclosure Training",
+          "page": 7,
+          "end": 60,
+          "bookmarkTitle": "E.1. 2023 Beaumont City Council Disclosure Training.pdf"
+        }
+      ],
+      "minutes": null
+    },
+    {
+      "item": "G.1",
+      "title": "Ratification of Warrants",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.1",
+          "title": "20230216 warrants",
+          "page": 61,
+          "end": 84,
+          "bookmarkTitle": "G.1. 20230216 warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "G.1",
+          "title": "20230223 warrants",
+          "page": 85,
+          "end": 97,
+          "bookmarkTitle": "G.1. 20230223 warrants.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: February 16, 2023 February 23, 2023"
+    },
+    {
+      "item": "G.2",
+      "title": "Approval of Minutes",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.2",
+          "title": "CC Minutes 02.21.2023",
+          "page": 98,
+          "end": 104,
+          "bookmarkTitle": "G.2. CC Minutes 02.21.2023.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Approve Minutes dated February 21, 2023."
+    },
+    {
+      "item": "G.3",
+      "title": "Storm Water Management Facilities Covenant and Agreement",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.3",
+          "title": "Staff Report - WQMP Covenant and Agreement",
+          "page": 105,
+          "end": 106,
+          "bookmarkTitle": "G.3. Staff Report - WQMP Covenant and Agreement.pdf"
+        },
+        {
+          "item": "G.3",
+          "title": "Att A PW2021-0787 - Covenant Package(1)",
+          "page": 107,
+          "end": 412,
+          "bookmarkTitle": "G.3. Att A PW2021-0787 - Covenant Package(1).pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "G.3",
+          "title": "Att B PW2022-0878 - Covenant Package(1)",
+          "page": 413,
+          "end": 612,
+          "bookmarkTitle": "G.3. Att B PW2022-0878 - Covenant Package(1).pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Approve Storm Water Management WQMP/BMP Facilities Covenant and Agreement for Highland Springs Remodel and G&G Pallets."
+    },
+    {
+      "item": "G.4",
+      "title": "First Amendment to the Professional Services Agreement for Rogers, Anderson, Malody & Scott, LLP for Professional Auditing Services",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.4",
+          "title": "Staff Report - First Amendment to the Professional Services Agreement for Rogers, Anderson, Malody, Scott, LLP",
+          "page": 613,
+          "end": 614,
+          "bookmarkTitle": "G.4. Staff Report - First Amendment to the Professional Services Agreement for Rogers, Anderson, Malody, Scott, LLP.pdf"
+        },
+        {
+          "item": "G.4",
+          "title": "Attachment A - C20-20_RAMS",
+          "page": 615,
+          "end": 689,
+          "bookmarkTitle": "G.4. Attachment A - C20-20_RAMS.pdf"
+        },
+        {
+          "item": "G.4",
+          "title": "Attachment B - C20-20.1 Signed_RAMS_AM1",
+          "page": 690,
+          "end": 692,
+          "bookmarkTitle": "G.4. Attachment B - C20-20.1 Signed_RAMS_AM1.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "G.4",
+          "title": "Attachment C - Copy of Financial Audit Rates (002)",
+          "page": 693,
+          "end": 693,
+          "bookmarkTitle": "G.4. Attachment C - Copy of Financial Audit Rates (002).pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Amendment to extend the term of the contract for one (1) year and increased labor costs."
+    },
+    {
+      "item": "G.5",
+      "title": "Ratification of Emergency Repair Costs for Membrane Bioreactor (MBR)",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.5",
+          "title": "Staff Report - Ratification of Emergency Pump Repairs",
+          "page": 694,
+          "end": 695,
+          "bookmarkTitle": "G.5. Staff Report - Ratification of Emergency Pump Repairs.pdf"
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment A - Repair Quote",
+          "page": 696,
+          "end": 696,
+          "bookmarkTitle": "G.5. Attachment A - Repair Quote.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "G.5",
+          "title": "Attachment B - DXP Invoice",
+          "page": 697,
+          "end": 698,
+          "bookmarkTitle": "G.5. Attachment B - DXP Invoice.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Ratify the cost of emergency repairs in the amount of $36,890.52 payable to DXP Enterprises, Inc."
+    },
+    {
+      "item": "G.6",
+      "title": "Update to the Economic Development Committee Policy and Procedures",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.6",
+          "title": "Staff Report - Update to EDC Policy re Alternates",
+          "page": 699,
+          "end": 700,
+          "bookmarkTitle": "G.6. Staff Report - Update to EDC Policy re Alternates.pdf"
+        },
+        {
+          "item": "G.6",
+          "title": "Attachment A - EDC Policies and Procedures Clean March 2023",
+          "page": 701,
+          "end": 702,
+          "bookmarkTitle": "G.6. Attachment A - EDC Policies and Procedures Clean March 2023.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Determination of authorized power of appointment to a voting seat on the Economic Development Committee."
+    },
+    {
+      "item": "G.7",
+      "title": "Second Reading to Adopt Ordinance Amending Chapter 3.02 of the Beaumont Municipal Code – Procurement of Professional Services",
+      "sectionHeading": "CONSENT CALENDAR",
+      "documents": [
+        {
+          "item": "G.7",
+          "title": "Staff Report - Procurement of professional Services Code Amendment",
+          "page": 703,
+          "end": 704,
+          "bookmarkTitle": "G.7. Staff Report - Procurement of professional Services Code Amendment.pdf"
+        },
+        {
+          "item": "G.7",
+          "title": "Attachment A - Procurement Procedures - Exempt Legal Services (002)",
+          "page": 705,
+          "end": 709,
+          "bookmarkTitle": "G.7. Attachment A - Procurement Procedures - Exempt Legal Services (002).pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Adoption of an ordinance amending Beaumont Municipal Code Chapter 3.02."
+    },
+    {
+      "item": "I.1",
+      "title": "Public Hearing and Consideration of Resolution Adopting an Updated User Fee Schedule",
+      "sectionHeading": "PUBLIC HEARINGS",
+      "documents": [
+        {
+          "item": "I.1",
+          "title": "Staff Report - Resolution Adopting Updated User Fee Schedule",
+          "page": 710,
+          "end": 712,
+          "bookmarkTitle": "I.1. Staff Report - Resolution Adopting Updated User Fee Schedule.pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "Attachment A - Resolution of the City Council of the City of Beaumont",
+          "page": 713,
+          "end": 718,
+          "bookmarkTitle": "I.1. Attachment A - Resolution of the City Council of the City of Beaumont.pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "Attachment B - Exhibit A of Reso",
+          "page": 719,
+          "end": 730,
+          "bookmarkTitle": "I.1. Attachment B - Exhibit A of Reso.pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "Attachment C - Exhibit B of Reso",
+          "page": 731,
+          "end": 735,
+          "bookmarkTitle": "I.1. Attachment C - Exhibit B of Reso.pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "Attachment D - Beaumont Cost of Services Study updated 01.24.23",
+          "page": 736,
+          "end": 1168,
+          "bookmarkTitle": "I.1. Attachment D - Beaumont Cost of Services Study updated 01.24.23.pdf"
+        },
+        {
+          "item": "I.1",
+          "title": "Attachment E - Affidavit of Public Notice - Fees",
+          "page": 1169,
+          "end": 1169,
+          "bookmarkTitle": "I.1. Attachment E - Affidavit of Public Notice - Fees.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Specific service fees to be updated based on comprehensive user fee study. The adoption of this Resolution is exempt from the California Environmental Quality Act (“CEQA,” Public Resources Code Sections 21000 et seq.), because it approves and sets forth a procedure for determining fees for the purpose of meeting the operating expenses of City departments, as set forth in Public Resources Code Section 21080(b)(8)(A) and Section 15273 of the California Environmental Quality Act Guidelines."
+    },
+    {
+      "item": "J.1",
+      "title": "Request to Approve Purchase of Restroom Modular for Police",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.1",
+          "title": "Staff Report - Request to Approve Purchase of Restroom Modular for Police Department",
+          "page": 1170,
+          "end": 1171,
+          "bookmarkTitle": "J.1. Staff Report - Request to Approve Purchase of Restroom Modular for Police Department.pdf"
+        },
+        {
+          "item": "J.1",
+          "title": "Attachment A - Restroom Modular Purchase Quote",
+          "page": 1172,
+          "end": 1174,
+          "bookmarkTitle": "J.1. Attachment A - Restroom Modular Purchase Quote.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "J.1",
+          "title": "Attachment B - Supporting,Additional Quotes",
+          "page": 1175,
+          "end": 1184,
+          "bookmarkTitle": "J.1. Attachment B - Supporting,Additional Quotes.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "J.1",
+          "title": "Attachment C - Modular Plot Plan",
+          "page": 1185,
+          "end": 1185,
+          "bookmarkTitle": "J.1. Attachment C - Modular Plot Plan.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda recommendation: Approve the purchase of the modular restrooms from Mobile Modular in the amount of $89,262.53."
+    },
+    {
+      "item": "J.2",
+      "title": "Approve a Purchase Order to GameTime, A Play-Core Company for a New Playground at Shadow Creek Park – in an Amount Not to Exceed $196,866.14 – Capital Improvement Project No. P-16",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.2",
+          "title": "Staff Report - Shadow Creek Playground Purchase and Install",
+          "page": 1186,
+          "end": 1188,
+          "bookmarkTitle": "J.2. Staff Report - Shadow Creek Playground Purchase and Install.pdf"
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment A - Shadow Creek Park Opt 5 Renderings",
+          "page": 1189,
+          "end": 1196,
+          "bookmarkTitle": "J.2. Attachment A - Shadow Creek Park Opt 5 Renderings.pdf",
+          "boundaryNote": "One or more boundary pages need visual review."
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment B - Quote",
+          "page": 1197,
+          "end": 1200,
+          "bookmarkTitle": "J.2. Attachment B - Quote.pdf"
+        },
+        {
+          "item": "J.2",
+          "title": "Attachment C - Letter about  Shadow Creek Park",
+          "page": 1201,
+          "end": 1201,
+          "bookmarkTitle": "J.2. Attachment C - Letter about  Shadow Creek Park.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Purchase order for playground equipment at Shadow Creek Park CIP No. P-16."
+    },
+    {
+      "item": "J.3",
+      "title": "Agreement for Purchase of Mitigation Bank Credits Associated with Capital Improvement Program (CIP) No. 2017-009 Pennsylvania Avenue Widening",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.3",
+          "title": "Staff Report - Agreement for Purchase of Mitigation Credits - Pennsylvania Avenue Widening",
+          "page": 1202,
+          "end": 1203,
+          "bookmarkTitle": "J.3. Staff Report - Agreement for Purchase of Mitigation Credits - Pennsylvania Avenue Widening.pdf"
+        },
+        {
+          "item": "J.3",
+          "title": "Attachment A - Agreement",
+          "page": 1204,
+          "end": 1213,
+          "bookmarkTitle": "J.3. Attachment A - Agreement.pdf"
+        },
+        {
+          "item": "J.3",
+          "title": "Attachment B - MMRPs",
+          "page": 1214,
+          "end": 1218,
+          "bookmarkTitle": "J.3. Attachment B - MMRPs.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Authorize an agreement in an amount of $80,000 for purchase of mitigation bank credits associated with CIP 2017-009 Pennsylvania Avenue Widening."
+    },
+    {
+      "item": "J.4",
+      "title": "Discussion and Direction on Sending a Legislative Delegation to Washington D.C. and Sacramento",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.4",
+          "title": "Discussion on Delegation to Washington DC",
+          "page": 1219,
+          "end": 1220,
+          "bookmarkTitle": "J.4. Discussion on Delegation to Washington DC.pdf"
+        },
+        {
+          "item": "J.4",
+          "title": "Attachment A - House Calendar",
+          "page": 1221,
+          "end": 1232,
+          "bookmarkTitle": "J.4. Attachment A - House Calendar.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Discussion and direction to staff on potentially sending a legislative delegation to Washington D.C. and Sacramento to lobby for funding for capital improvement projects."
+    },
+    {
+      "item": "J.5",
+      "title": "Discussion and Direction of Items to be Placed on the City Council’s Consent Calendar",
+      "sectionHeading": "ACTION ITEMS",
+      "documents": [
+        {
+          "item": "J.5",
+          "title": "Discussion and Direction on Consent Calendar items",
+          "page": 1233,
+          "end": 1234,
+          "bookmarkTitle": "J.5. Discussion and Direction on Consent Calendar items.pdf"
+        }
+      ],
+      "minutes": null,
+      "agendaDescription": "Agenda description: Discuss and provide direction to staff on items generally appropriate for the consent calendar."
+    }
+  ],
+  "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes."
+}
