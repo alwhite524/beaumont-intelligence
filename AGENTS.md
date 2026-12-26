@@ -8,6 +8,8 @@ For each briefing item, provide one item-specific packet link that opens the sta
 
 For each new video or agenda packet, provide a briefing, interactive agenda, and transcript when the sources permit, and review the meeting for updates to relevant Intelligence Centers. Clearly identify unavailable material and unverified attachment boundaries. Verify the meeting card and linked pages in the app, and run relevant tests before handoff.
 
+When a user cannot provide a transcript, first check for an existing project transcript or available captions. If neither exists, seek authorized access to the recording's audio and use the existing `scripts/transcribe_meeting_audio.py` workflow and locally available speech model to create a timestamped transcript when possible. Keep same-day workshop and regular-session recordings and transcripts separate. Label machine-generated transcripts, preserve their video source, check names, numbers, and decisions against reliable records, and use the transcript to identify item-specific timestamps for both the briefing and interactive agenda. Do not invent timestamps or present an incomplete transcript as complete. If audio or captions cannot be accessed, report the specific limitation and leave the unavailable links out; do not assume the user must purchase a service or already has a local media file.
+
 # Commit handoff
 
 Whenever a task leaves files changed and ready to commit, include a **Commit summary** and **Commit description** in the final response without waiting for a request. Put each field in its own plain-text code block so it can be copied separately into GitHub. Use Markdown labels outside the blocks and plain commit text inside them.

@@ -1,0 +1,23 @@
+{
+  "records": [
+    {
+      "date": "2023-05-16",
+      "regularVideo": "https://www.youtube.com/watch?v=2YM2XXdQ_No",
+      "workshopVideo": "https://www.youtube.com/watch?v=xwq_qDrj258",
+      "workshopCard": {
+        "date": "2023-05-16",
+        "cardId": "2023-05-16-workshop",
+        "video": "https://www.youtube.com/watch?v=xwq_qDrj258",
+        "videoScope": "workshop",
+        "documents": [
+          {
+            "title": "Workshop minutes PDF",
+            "url": "https://documents.beaumontintelligence.com/official-documents/2023-05-16/workshop-minutes.pdf"
+          }
+        ],
+        "briefing": "briefings/2023-05-16-workshop.html",
+        "interactiveAgenda": "briefings/2023-05-16-workshop-sources.html"
+      }
+    }
+  ]
+}

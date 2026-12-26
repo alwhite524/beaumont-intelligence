@@ -532,7 +532,8 @@
           "bookmarkTitle": "B.1. National Police Week Proclamation 2023(1).pdf"
         }
       ],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 440
     },
     {
       "item": "D.1",
@@ -557,7 +558,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: April 28, 2023 May 4, 2023"
+      "agendaDescription": "Agenda recommendation: Ratify Warrants dated: April 28, 2023 May 4, 2023",
+      "timestampSeconds": 805,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.2",
@@ -573,7 +576,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Approve Minutes dated May 2, 2023."
+      "agendaDescription": "Agenda recommendation: Approve Minutes dated May 2, 2023.",
+      "timestampSeconds": 805,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.3",
@@ -596,7 +601,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Proposed 2023 City of Beaumont Financial Policies with added language."
+      "agendaDescription": "Agenda description: Proposed 2023 City of Beaumont Financial Policies with added language.",
+      "timestampSeconds": 805,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.4",
@@ -619,7 +626,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Approve disposal and/ or auction of identified City surplus property."
+      "agendaDescription": "Agenda recommendation: Approve disposal and/ or auction of identified City surplus property.",
+      "timestampSeconds": 805,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.5",
@@ -635,7 +644,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Summary of City legislative visit to Washington D.C."
+      "agendaDescription": "Agenda description: Summary of City legislative visit to Washington D.C.",
+      "timestampSeconds": 732
     },
     {
       "item": "D.6",
@@ -673,7 +683,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Request to approve the FY 2023/24 Local Responsibility Area Wildland Protection Reimbursement Agreement with CAL FIRE."
+      "agendaDescription": "Agenda description: Request to approve the FY 2023/24 Local Responsibility Area Wildland Protection Reimbursement Agreement with CAL FIRE.",
+      "timestampSeconds": 842
     },
     {
       "item": "D.7",
@@ -696,7 +707,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Requirement per Government Code 7072 to submit report annually to its governing body."
+      "agendaDescription": "Agenda description: Requirement per Government Code 7072 to submit report annually to its governing body.",
+      "timestampSeconds": 805,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.8",
@@ -726,7 +739,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Authorize and Adopt a Resolution of the City of Beaumont Authorizing Participation."
+      "agendaDescription": "Agenda description: Authorize and Adopt a Resolution of the City of Beaumont Authorizing Participation.",
+      "timestampSeconds": 805,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.9",
@@ -773,7 +788,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Assignment and Assumption of a Development Agreement No. 06-DA-01 between the City of Beaumont and CV Communities, LLC."
+      "agendaDescription": "Agenda description: Assignment and Assumption of a Development Agreement No. 06-DA-01 between the City of Beaumont and CV Communities, LLC.",
+      "timestampSeconds": 805,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "D.10",
@@ -789,7 +806,9 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: To continue the discussion of the wastewater rate study."
+      "agendaDescription": "Agenda description: To continue the discussion of the wastewater rate study.",
+      "timestampSeconds": 805,
+      "timestampLabel": "Watch consent vote at"
     },
     {
       "item": "F.1",
@@ -836,7 +855,8 @@
         "page": 6,
         "motion": "Council approved the fourth Capital Improvement Plan amendment, 3–0; White was absent and Voigt recused."
       },
-      "agendaDescription": "Agenda description: Approval of Resolution to amend the five-year FY23-27 Capital Improvement Plan (CIP)."
+      "agendaDescription": "Agenda description: Approval of Resolution to amend the five-year FY23-27 Capital Improvement Plan (CIP).",
+      "timestampSeconds": 4289
     },
     {
       "item": "F.2",
@@ -910,7 +930,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Hold a public hearing and approve by resolution the establishment of CFD No. 2023-1, approve a resolution to incur bond indebtedness, adopt a resolution certifying election result, and introduce ordinance authorizing the levy of special taxes."
+      "agendaDescription": "Agenda description: Hold a public hearing and approve by resolution the establishment of CFD No. 2023-1, approve a resolution to incur bond indebtedness, adopt a resolution certifying election result, and introduce ordinance authorizing the levy of special taxes.",
+      "timestampSeconds": 1160
     },
     {
       "item": "G.1",
@@ -936,7 +957,8 @@
         "page": 7,
         "motion": "Council approved the FY2022–23 budget amendment, 3–0; White was absent and Voigt recused."
       },
-      "agendaDescription": "Agenda description: Review items needing budget amendments in the FY2022-2023 budget."
+      "agendaDescription": "Agenda description: Review items needing budget amendments in the FY2022-2023 budget.",
+      "timestampSeconds": 5298
     },
     {
       "item": "G.2",
@@ -968,7 +990,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Award Public Works Agreement for Police Department Perimeter Fence."
+      "agendaDescription": "Agenda description: Award Public Works Agreement for Police Department Perimeter Fence.",
+      "timestampSeconds": 1264
     },
     {
       "item": "G.3",
@@ -992,7 +1015,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Development of Capital Improvement Plan project for drainage at Wellwood Avenue and Eleventh Street."
+      "agendaDescription": "Agenda description: Development of Capital Improvement Plan project for drainage at Wellwood Avenue and Eleventh Street.",
+      "timestampSeconds": 1448
     },
     {
       "item": "G.4",
@@ -1046,7 +1070,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Selection of four (4) firms to provide on-call building and safety plan check services to meet current needs and further enhance the level of customer service."
+      "agendaDescription": "Agenda description: Selection of four (4) firms to provide on-call building and safety plan check services to meet current needs and further enhance the level of customer service.",
+      "timestampSeconds": 1983
     },
     {
       "item": "G.5",
@@ -1114,7 +1139,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Selection of six (6) consulting firms to provide on-call planning and environmental services to further enhance the level of customer service."
+      "agendaDescription": "Agenda description: Selection of six (6) consulting firms to provide on-call planning and environmental services to further enhance the level of customer service.",
+      "timestampSeconds": 2233
     },
     {
       "item": "G.6",
@@ -1137,7 +1163,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: On-Call Capital Improvement Program Project Management Services in an amount not to exceed $500,000. Strategic Plan Objectives: Priority Level 1, Target 2, Goals 1-5; Priority Level 2, Target 2, Goals 6-8; Priority Level 3, Target 2, Goal 9; Priority Level 3, Target 5, Goal 6"
+      "agendaDescription": "Agenda description: On-Call Capital Improvement Program Project Management Services in an amount not to exceed $500,000. Strategic Plan Objectives: Priority Level 1, Target 2, Goals 1-5; Priority Level 2, Target 2, Goals 6-8; Priority Level 3, Target 2, Goal 9; Priority Level 3, Target 5, Goal 6",
+      "timestampSeconds": 2465
     },
     {
       "item": "G.7",
@@ -1161,7 +1188,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Presentation of the Administrative Draft of the Objective Design Standards to obtain feedback and direction from the City Council for future consideration."
+      "agendaDescription": "Agenda description: Presentation of the Administrative Draft of the Objective Design Standards to obtain feedback and direction from the City Council for future consideration.",
+      "timestampSeconds": 2747
     },
     {
       "item": "G.8",
@@ -1184,7 +1212,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda description: Invoice 3792 in the amount of $113,094.71 for election services."
+      "agendaDescription": "Agenda description: Invoice 3792 in the amount of $113,094.71 for election services.",
+      "timestampSeconds": 3875
     },
     {
       "item": "G.9",
@@ -1200,7 +1229,8 @@
         }
       ],
       "minutes": null,
-      "agendaDescription": "Agenda recommendation: Approve invoices in the amount of $118,914.31."
+      "agendaDescription": "Agenda recommendation: Approve invoices in the amount of $118,914.31.",
+      "timestampSeconds": 4159
     },
     {
       "item": "M.1",
@@ -1215,7 +1245,8 @@
           "bookmarkTitle": "M.1. Beaumont April 2023 Fire Report.pdf"
         }
       ],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 5946
     },
     {
       "item": "M.2",
@@ -1230,7 +1261,8 @@
           "bookmarkTitle": "M.2. 2022-4 Sales Tax Report.pdf"
         }
       ],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 5972
     },
     {
       "item": "M.3",
@@ -1246,42 +1278,53 @@
           "boundaryNote": "One or more boundary pages need visual review."
         }
       ],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 5992
     },
     {
       "item": "P.1",
       "title": "Conference with Legal Counsel Regarding Potential Initiation of Litigation Pursuant to Government Code Section 54956.9(d)(4).",
       "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 11059,
+      "timestampLabel": "Watch public report at"
     },
     {
       "item": "P.2",
       "title": "Conference with Legal Counsel Regarding Existing Litigation Pursuant to Government Code Section 54956.9(d)(1): Paula Ann Wright v. City of Beaumont, Riv. Sup. Ct. Case No. CVRI2204721",
       "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 11059,
+      "timestampLabel": "Watch public report at"
     },
     {
       "item": "P.3",
       "title": "Conference with Legal Counsel Regarding Existing Litigation Pursuant to Government Code Section 54956.9(d)(1): Juan Cazares et. al. v. City of Beaumont, Riv. Sup. Ct. Case No.CVRI2300446",
       "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 11115,
+      "timestampLabel": "Watch public report at"
     },
     {
       "item": "P.4",
       "title": "Conference with Legal Counsel Regarding Existing Litigation Pursuant to Government Code Section 54956.9(d)(1): Carolyn DeRyke v. City of Beaumont, Riv. Sup. Ct. Case No. CVRI2300070",
       "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 11145,
+      "timestampLabel": "Watch public report at"
     },
     {
       "item": "P.5",
       "title": "Conference with Real Property Negotiators Pursuant to Government Code Section 54956.8. Property: 515-516 California Avenue (APN 418-091-012). Agency Negotiator: City Manager Elizabeth Gibbs or her designee. Negotiating Parties: City of Beaumont as potential purchaser and PRRO as potential",
       "sectionHeading": "PUBLIC COMMENTS REGARDING CLOSED SESSION",
       "documents": [],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 11167,
+      "timestampLabel": "Watch public report at"
     },
     {
       "item": "M",
@@ -1296,11 +1339,10 @@
           "bookmarkTitle": "M. Beaumont April 2023 Fire Report(1).pdf"
         }
       ],
-      "minutes": null
+      "minutes": null,
+      "timestampSeconds": 5866
     }
   ],
   "summary": "This briefing organizes the City Council agenda and supplied packet documents. Consult the official minutes for recorded actions; agenda descriptions are not meeting outcomes.",
-  "workshopVideo": "https://www.youtube.com/watch?v=xwq_qDrj258",
-  "transcriptAvailable": false,
-  "workshopSummary": "Workshop minutes describe a discussion of a proposed Spartan 105-foot Quint aerial ladder truck for Fire Station 106. The workshop was discussion only; a public hearing was scheduled for the regular session."
+  "transcriptAvailable": true
 }

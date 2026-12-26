@@ -40,7 +40,7 @@ def build(day):
     a=template.index('<section class="card briefing-summary"'); b=template.index('</div></section></main>',a)
     coverage_note = ('Packet document links open at the bookmarked starting page; document end boundaries have not been independently verified. The City’s online attachment list has not been independently audited.' if data.get('boundaryStatus') == 'unverified' else 'Packet ranges follow the supplied PDF bookmarks; source limitations are identified with the affected documents. The City’s online attachment list has not been independently audited.')
     transcript_available = data.get('transcriptAvailable', bool(data['video']))
-    video_note = ('A meeting recording and transcript are available. Automatically generated captions may contain errors; verify names, numbers, and votes against the recording.' if transcript_available else 'A meeting recording is available; a transcript has not been collected.' if data['video'] else 'No video or transcript has been collected for this meeting.')
+    video_note = ('A meeting recording and transcript are available. Automated transcripts may contain errors; verify names, numbers, and votes against the recording.' if transcript_available else 'A meeting recording is available; a transcript has not been collected.' if data['video'] else 'No video or transcript has been collected for this meeting.')
     if day == '2023-11-07':
         video_note += ' The transcript is incomplete and ends at 4:56:03; use the video for the remainder.'
     parts=[f'<section class="card briefing-summary" id="meeting-summary"><h2>Meeting summary</h2><p>{e(data["summary"])}</p><p class="source-note">{e(video_note)} {e(coverage_note)}</p><p><a href="{day}-sources.html">Interactive agenda →</a> · <a href="../council-intelligence.html#meeting-{day}">Back to meeting card →</a></p></section>']
@@ -67,7 +67,7 @@ def build(day):
             notes=[doc['boundaryNote'] for doc in docs if doc.get('boundaryNote')]
             if item.get('timestampSeconds') is not None:
                 t=item['timestampSeconds'];stamp=f'{t//3600}:{t%3600//60:02}:{t%60:02}'
-                links.append(f'<a class="briefing-video-link" href="{e(data["video"])}&amp;t={t}s" target="_blank" rel="noopener">Watch at {stamp} ↗</a>')
+                links.append(f'<a class="briefing-video-link" href="{e(data["video"])}&amp;t={t}s" target="_blank" rel="noopener">{e(item.get("timestampLabel", "Watch at"))} {stamp} ↗</a>')
             parts.append(' · '.join(links)+('</p><p class="source-note">'+e(' '.join(notes))+'</p>' if notes else '</p>')+f'</{tag}>')
         parts.append('</div></details>' if is_consent else '</section>')
     template=template[:a]+''.join(parts)+template[b:]
@@ -84,7 +84,7 @@ def build(day):
             key=item['item'];rec=item.get('minutes');body=f'<p>{e(minutes_note(item))}</p>'
             if item.get('timestampSeconds') is not None:
                 t=item['timestampSeconds'];stamp=f'{t//3600}:{t%3600//60:02}:{t%60:02}'
-                body+=f'<p><a href="{e(data["video"])}&amp;t={t}s" target="_blank" rel="noopener">Watch at {stamp} ↗</a></p>'
+                body+=f'<p><a href="{e(data["video"])}&amp;t={t}s" target="_blank" rel="noopener">{e(item.get("timestampLabel", "Watch at"))} {stamp} ↗</a></p>'
             if item['documents']:
                 body+='<div class="packet-documents">'
                 for doc in item['documents']:

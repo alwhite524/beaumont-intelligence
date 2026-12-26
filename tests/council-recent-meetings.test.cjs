@@ -22,12 +22,13 @@ const context = vm.createContext({
   Intl, Option: function(text, value) { this.text = text; this.value = value; }
 });
 vm.runInContext(catalog, context);
-const records = context.window.BI_COUNCIL_MEETING_SOURCES;
+const catalogRecords = context.window.BI_COUNCIL_MEETING_SOURCES;
+const records = catalogRecords.flatMap(record => record.workshopCard ? [record.workshopCard, {...record, workshopVideo:null, documents:(record.documents || []).filter(doc => !/workshop/i.test(doc.title))}] : [record]);
 for (const script of page.matchAll(/<script>([\s\S]*?)<\/script>/g)) vm.runInContext(script[1], context);
 const rendered = elements['#meeting-source-list'].innerHTML;
 const cards = [...rendered.matchAll(/<details class="briefing-card council-meeting-card" id="meeting-([^"]+)">([\s\S]*?)<\/details>/g)];
-const dates = cards.map(card => card[1]);
-assert.equal(dates.length, new Set(records.filter(record => record.date !== '2008-01-15' && !record.date.startsWith('1981-')).map(record => record.date)).size, 'All displayed catalog dates appear exactly once');
+const dates = cards.map(card => card[1].slice(0,10));
+assert.equal(dates.length, records.filter(record => record.date !== '2008-01-15' && !record.date.startsWith('1981-')).length, 'All displayed catalog dates appear exactly once');
 assert.ok(!dates.some(date => date.startsWith('1981-')), '1981 meetings are not shown');
 for (const year of new Set(dates.map(date => date.slice(0, 4)))) {
   const withinYear = dates.filter(date => date.startsWith(year));
@@ -36,8 +37,17 @@ for (const year of new Set(dates.map(date => date.slice(0, 4)))) {
 assert.ok(dates.includes('2026-01-06') && dates.includes('2026-01-13') && dates.includes('2026-01-20'));
 assert.ok(dates.some(date => date.startsWith('2015-')), 'Historical records remain available');
 assert.ok(dates.includes('2026-12-15') && dates.includes('2026-12-01'));
-for (const [date, html] of cards.map(card => [card[1], card[2]])) {
-  const record = records.find(row => row.date === date);
+const regularMay16 = cards.find(card => card[1] === '2023-05-16')?.[2];
+const workshopMay16 = cards.find(card => card[1] === '2023-05-16-workshop')?.[2];
+assert.ok(regularMay16 && workshopMay16, 'May 16 regular and workshop cards exist');
+assert.match(regularMay16, /2YM2XXdQ_No/);
+assert.doesNotMatch(regularMay16, /xwq_qDrj258|Workshop minutes/);
+assert.match(workshopMay16, /xwq_qDrj258/);
+assert.match(workshopMay16, /Workshop minutes/);
+assert.doesNotMatch(workshopMay16, /2YM2XXdQ_No|council-minutes.pdf/);
+for (const [cardId, html] of cards.map(card => [card[1], card[2]])) {
+  const record = records.find(row => (row.cardId || row.date) === cardId);
+  const date = record.date;
   const expected = [...(record.minutes ? [record.minutes] : []), ...(record.documents || []).filter(doc => /\bminutes\b/i.test(doc.title + ' ' + doc.url)).map(doc => doc.url)];
   const buttons = [...html.matchAll(/href="([^"]+)">(Meeting minutes|Special meeting minutes|Workshop minutes) →<\/a>/g)];
   assert.equal(buttons.length, new Set(expected).size, `${date} minutes buttons`);
@@ -45,7 +55,7 @@ for (const [date, html] of cards.map(card => [card[1], card[2]])) {
     const url = new URL(href, 'https://example.com/');
     const source = url.searchParams.get('url');
     assert.ok(expected.some(value => source === value || source === `../${value}`), `${date} minutes source`);
-    assert.equal(url.searchParams.get('returnUrl'), `../council-intelligence.html#meeting-${date}`);
+    assert.equal(url.searchParams.get('returnUrl'), `../council-intelligence.html#meeting-${cardId}`);
   }
   const verifiedUnavailable = date.startsWith('2026-') && date !== '2026-12-15';
   const videoAndAgendaUnavailable = verifiedUnavailable || date.startsWith('2025-');

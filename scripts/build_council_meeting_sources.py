@@ -150,6 +150,14 @@ def meeting_records() -> list[dict[str, str | None]]:
             destination = 'transcripts/' + transcript.name
         record = meetings.setdefault(date, {'date': date, 'video': None, 'packet': None})
         record['transcript'] = destination
+    # Preserve separately identified workshops on dates with regular sessions.
+    separate_workshops = ROOT / 'data/council/separate-workshops.json'
+    if separate_workshops.exists():
+        for source in json.loads(separate_workshops.read_text(encoding='utf-8'))['records']:
+            record = meetings.setdefault(source['date'], {'date': source['date'], 'video': None, 'packet': None})
+            record['video'] = source['regularVideo']
+            record['workshopVideo'] = source['workshopVideo']
+            record['workshopCard'] = source['workshopCard']
     return sorted(meetings.values(), key=lambda item: item["date"], reverse=True)
 
 

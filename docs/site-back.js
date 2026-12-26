@@ -7,7 +7,7 @@
 
   const home = new URL('index.html', script.src);
   const current = new URL(location.href);
-  const meeting = current.pathname.match(/\/briefings\/(\d{4}-\d{2}-\d{2})(?:-sources)?\.html$/);
+  const meeting = current.pathname.match(/\/briefings\/(\d{4}-\d{2}-\d{2}(?:-workshop)?)(?:-sources)?\.html$/);
   const previous = document.referrer ? new URL(document.referrer) : null;
   // A viewer return is an ordinary navigation, not the parent of a meeting record.
   // Prefer the exact meeting card over browser history to avoid a briefing/viewer loop.

@@ -52,10 +52,33 @@ test('May workshop videos remain distinct from the May 16 regular recording', ()
   assert.equal(workshop.videoScope, 'workshop');
   for (const suffix of ['', '-sources']) {
     const page = fs.readFileSync(`docs/briefings/2023-05-16${suffix}.html`, 'utf8');
+    assert.doesNotMatch(page, /xwq_qDrj258/);
+    if (suffix === '-sources') assert.match(page, /transcripts\/reader\.html\?date=2023-05-16/);
+  }
+  for (const suffix of ['', '-sources']) {
+    const page = fs.readFileSync(`docs/briefings/2023-05-16-workshop${suffix}.html`, 'utf8');
     assert.match(page, /xwq_qDrj258/);
-    assert.doesNotMatch(page, /transcripts\/reader\.html\?date=2023-05-16/);
+    assert.doesNotMatch(page, /2YM2XXdQ_No/);
   }
   const agenda = fs.readFileSync('docs/briefings/2023-05-30-sources.html', 'utf8');
   assert.match(agenda, /agenda packet, minutes, and transcript have not been collected/);
   assert.doesNotMatch(agenda, /class="agenda-record"/);
+});
+
+
+test('May 16 transcript and item timestamps point to the regular recording', () => {
+  const source = JSON.parse(fs.readFileSync('data/council/2023-05-16-packet-inventory.json', 'utf8'));
+  const card = ctx.window.BI_COUNCIL_MEETING_SOURCES.find(x => x.date === source.date);
+  const transcript = fs.readFileSync('docs/transcripts/2023-05-16-city-council-transcript.txt', 'utf8');
+  assert.match(transcript, /AI-generated transcript/);
+  assert.match(transcript, /2YM2XXdQ_No/);
+  assert.match(transcript, /\(3:06:36\)/);
+  assert.equal(card.transcript, 'transcripts/reader.html?date=2023-05-16');
+  for (const suffix of ['', '-sources']) {
+    const page = fs.readFileSync(`docs/briefings/2023-05-16${suffix}.html`, 'utf8');
+    for (const item of source.items.filter(item => item.timestampSeconds != null)) {
+      assert.ok(page.includes(`2YM2XXdQ_No&amp;t=${item.timestampSeconds}s`), `${suffix} ${item.item}`);
+    }
+    assert.match(page, /Watch public report at/);
+  }
 });

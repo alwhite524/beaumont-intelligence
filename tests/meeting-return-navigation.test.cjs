@@ -58,3 +58,11 @@ test('December 15 briefing source links return to their own item',()=>{
   assert.match(page,/id="consent-calendar">/);
   assert.match(page,/target\.closest\('\.consent-card'\)/);
 });
+
+test('separate workshop pages return to the workshop card',()=>{
+  for(const path of ['/briefings/2023-05-16-workshop.html','/briefings/2023-05-16-workshop-sources.html']){
+    const control=backControl(path,origin+'/council-intelligence.html');
+    assert.equal(control.href,origin+'/council-intelligence.html#meeting-2023-05-16-workshop');
+    assert.equal(control.label,'Back to meeting card');
+  }
+});
