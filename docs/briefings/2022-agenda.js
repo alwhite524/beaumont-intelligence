@@ -17,7 +17,10 @@
     const button = event.target.closest('[data-document]');
     if (!button) return;
     document.querySelector('#document-title').textContent = button.dataset.title;
-    const params = new URLSearchParams({url: button.dataset.document, title: button.dataset.title, returnUrl: location.href, returnLabel: 'Back to interactive agenda'});
+    const back = new URL(location.href);
+    const row = button.closest('.agenda-record');
+    if (row?.id) back.hash = row.id;
+    const params = new URLSearchParams({url: button.dataset.document, title: button.dataset.title, returnUrl: back.href, returnLabel: 'Back to interactive agenda'});
     frame.src = '../documents/viewer.html?' + params;
     dialog.showModal();
   });
