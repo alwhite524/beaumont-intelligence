@@ -1,137 +1,82 @@
-// Add recording links to both static and filter-rendered agenda entries.
+// Normalize verified agenda-item video links into the Council model controls.
 (async () => {
+  const source = document.currentScript.src;
   const date = location.pathname.split('/').pop().slice(0, 10);
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return;
-  let meeting;
+  let meeting = null;
   try {
-    const response = await fetch(new URL('agenda-video-times.json', document.currentScript.src));
-    if (!response.ok) return;
-    meeting = (await response.json())[date];
-  } catch {
-    return;
+    const response = await fetch(new URL('agenda-video-times.json', source));
+    if (response.ok) meeting = (await response.json())[date] || null;
+  } catch { /* Existing item links still work without the timestamp index. */ }
+  const root = document.querySelector('main');
+  if (!root) return;
+  function timedLink(link) {
+    try {
+      const url = new URL(link.href, location.href);
+      return /(^|\.)youtube\.com$/.test(url.hostname) && url.pathname === '/watch' && url.searchParams.has('v') && /^\d+s?$/.test(url.searchParams.get('t') || '');
+    } catch { return false; }
   }
-  if (!meeting) return;
-
-  const results = document.querySelector('#agenda-results, #source-results, #agenda-list') || document.querySelector('main');
-  if (!results) return;
-
-  function addLink(container, seconds, label) {
-    const time = [Math.floor(seconds / 3600), Math.floor(seconds / 60) % 60, seconds % 60]
-      .map((part, index) => index ? String(part).padStart(2, '0') : part).join(':');
-    const destination = new URL(meeting.video);
-    destination.searchParams.set('t', seconds + 's');
-    const link = document.createElement('a');
-    link.className = 'text-link';
-    link.href = destination.href;
-    link.target = '_blank';
-    link.rel = 'noopener';
-    link.textContent = label + ' at ' + time;
-    const line = document.createElement('p');
-    line.className = 'agenda-video-time';
-    line.append(link);
-    container.append(line);
-  }
-
-  function renderLinks() {
-    for (const row of results.querySelectorAll('details.agenda-record')) {
+  function render() {
+    for (const row of root.querySelectorAll('details.agenda-record')) {
+      if (row.querySelector('.agenda-watch-links')) continue;
       const summary = row.querySelector('summary');
-      if (!summary) continue;
-      const number = summary.querySelector('.agenda-number')?.textContent ||
-        summary.textContent.split(' · ')[0];
-      const item = number.toUpperCase().replace(/[^A-Z0-9]/g, '');
-      const seconds = meeting.items[item];
-      if (row.querySelector('.agenda-video-time, .agenda-video-note')) continue;
-      const body = row.querySelector('.agenda-body, .agenda-document-list, .agenda-documents') || row;
-      // The current Council model places a direct video button after each
-      // item's documents, including the shared consent vote where applicable.
-      if (results.hasAttribute('data-video-buttons')) {
-        if (!Number.isInteger(seconds)) {
-          const note = meeting.notes?.[item];
-          if (note) {
-            const paragraph = document.createElement('p');
-            paragraph.className = 'source-note agenda-video-note';
-            paragraph.textContent = note;
-            body.append(paragraph);
-          }
-          continue;
-        }
-        const destination = new URL(meeting.video);
-        destination.searchParams.set('t', seconds + 's');
-        const line = document.createElement('p');
-        line.className = 'agenda-video-time';
-        const link = document.createElement('a');
-        link.className = 'btn small';
-        link.href = destination.href;
-        link.target = '_blank';
-        link.rel = 'noopener';
-        link.textContent = 'Watch discussion';
-        link.setAttribute('aria-label', meeting.consent.includes(item)
-          ? `Watch the consent vote for item ${number}`
-          : `Watch discussion of item ${number}`);
-        if (meeting.consent.includes(item)) link.title = 'Watch the shared consent vote';
-        line.append(link);
-        if (meeting.consent.includes(item)) line.append(' Shared consent vote');
-        body.append(line);
-        continue;
+      const number = (summary?.querySelector('.agenda-number')?.textContent || summary?.textContent?.split(' · ')[0] || '').trim();
+      const key = number.toUpperCase().replace(/[^A-Z0-9]/g, '');
+      const links = [...row.querySelectorAll('a[href]')].filter(timedLink);
+      const sources = links.map(link => {
+        const label = link.textContent + ' ' + (link.getAttribute('aria-label') || '');
+        return {href: link.href,
+          consent: /consent/i.test(label + ' ' + (link.parentElement?.textContent || '')),
+          qualifier: /public introduction/i.test(label) ? 'Public introduction' :
+            /public report/i.test(label) ? 'Public report' :
+            /recognition/i.test(label) ? 'Recognition' :
+            /presentation/i.test(label) ? 'Presentation' :
+            /\bvote\b/i.test(label) ? 'Vote' : '',
+          approximate: /\baround\b|\bapproximate/i.test(label)};
+      });
+      if (!sources.length && Number.isInteger(meeting?.items?.[key])) {
+        const url = new URL(meeting.video);
+        url.searchParams.set('t', meeting.items[key] + 's');
+        sources.push({href:url.href, consent:(meeting.consent || []).includes(key)});
       }
-      if (!Number.isInteger(seconds)) {
-        const note = meeting.notes?.[item];
-        if (note) {
-          const paragraph = document.createElement('p');
-          paragraph.className = 'source-note agenda-video-note';
-          paragraph.textContent = note;
-          body.append(paragraph);
-        }
-        continue;
-      }
-      const existing = [...row.querySelectorAll('a[href*="&t="], a[href*="?t="]')];
-      for (const link of existing) {
-        const value = new URL(link.href).searchParams.get('t');
-        if (!/^\d+s?$/.test(value || '') || /\b\d+:\d{2}(?::\d{2})?\b/.test(link.textContent)) continue;
-        const offset = parseInt(value, 10);
-        const timestamp = [Math.floor(offset / 3600), Math.floor(offset / 60) % 60, offset % 60]
-          .map((part, index) => index ? String(part).padStart(2, '0') : part).join(':');
-        link.textContent += ` (${timestamp})`;
-      }
-      const sharedConsent = meeting.consent.includes(item);
-      // Collapse only links confirmed to point to the shared consent vote.
-      const sharedLinks = sharedConsent ? existing.filter(link => {
-        const url = new URL(link.href);
-        return url.hostname === 'www.youtube.com' &&
-          url.searchParams.get('v') === new URL(meeting.video).searchParams.get('v') &&
-          url.searchParams.get('t') === seconds + 's';
-      }) : [];
-      if (existing.length && !sharedLinks.length) continue;
-
-      const fullRecording = [...row.querySelectorAll('a[href]')].find(link =>
-        link.href === meeting.video && link.textContent.trim().startsWith('Open meeting video'));
-      if (fullRecording?.parentElement.matches('p') &&
-          /^Open meeting video[^\w]*(?:Item video timestamp not verified\.)?$/.test(fullRecording.parentElement.textContent.trim())) {
-        fullRecording.parentElement.remove();
-      }
-      if (sharedConsent) {
+      // Some older agendas record a single section-level consent vote. Only
+      // associate it with items whose own outcome explicitly says they were
+      // approved with that calendar.
+      if (!sources.length && /approved with the consent calendar/i.test(row.textContent)) {
         const section = row.closest('.agenda-section');
-        if (section && !section.querySelector(':scope > .agenda-video-time')) {
-          const holder = document.createElement('div');
-          addLink(holder, seconds, 'Watch consent vote');
-          const heading = section.querySelector(':scope > h2');
-          if (heading) heading.after(holder.firstElementChild);
-          else section.prepend(holder.firstElementChild);
-        }
-        if (section) {
-          for (const link of sharedLinks) {
-            const paragraph = link.parentElement;
-            if (paragraph.tagName === 'P' && paragraph.textContent.trim() === link.textContent.trim()) paragraph.remove();
-            else link.remove();
-          }
-          continue;
-        }
-        if (existing.length) continue;
+        const shared = section && [...section.querySelectorAll(':scope > p a[href]')].find(link => /consent vote/i.test(link.textContent) && timedLink(link));
+        if (shared) sources.push({href:shared.href, consent:true});
       }
-      addLink(body, seconds, 'Watch item');
+      if (!sources.length) {
+        const note = meeting?.notes?.[key];
+        const body = row.querySelector('.agenda-body, .agenda-document-list, .agenda-documents');
+        if (note && body && !row.querySelector('.agenda-video-note')) {
+          const p = document.createElement('p'); p.className = 'source-note agenda-video-note'; p.textContent = note; body.append(p);
+        }
+        continue;
+      }
+      const body = row.querySelector('.agenda-body, .agenda-document-list, .agenda-documents') || row;
+      const holder = document.createElement('div'); holder.className = 'agenda-watch-links';
+      for (const [i, item] of sources.entries()) {
+        const p = document.createElement('p'); p.className = 'agenda-video-time';
+        const a = document.createElement('a'); a.className = 'btn small'; a.href = item.href; a.target = '_blank'; a.rel = 'noopener';
+        a.textContent = 'Watch discussion';
+        a.setAttribute('aria-label', item.consent ? `Watch the consent vote for item ${number}` : `Watch discussion of item ${number}${sources.length > 1 ? ', recording ' + (i + 1) : ''}`);
+        p.append(a);
+        if (item.consent) p.append(' Shared consent vote');
+        else if (item.qualifier) p.append(' ' + item.qualifier);
+        if (item.approximate) p.append(' Approximate start');
+        if (sources.length > 1) p.append(' Recording ' + (i + 1));
+        holder.append(p);
+      }
+      // Add the marker first so the observer cannot duplicate controls.
+      body.append(holder);
+      for (const link of links) {
+        const parent = link.parentElement;
+        if (parent && parent.tagName === 'P' && parent.textContent.trim() === link.textContent.trim()) parent.remove();
+        else link.remove();
+      }
     }
   }
-
-  renderLinks();
-  new MutationObserver(renderLinks).observe(results, { childList: true, subtree: true });
+  render();
+  new MutationObserver(render).observe(root, {childList:true, subtree:true});
 })();
