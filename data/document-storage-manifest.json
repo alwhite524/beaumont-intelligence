@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3921,
-  "total_bytes": 63577383999,
+  "document_count": 3963,
+  "total_bytes": 68233090535,
   "documents": [
     {
       "path": "minutes/1945-1950-council-minutes.pdf",
@@ -22953,6 +22953,258 @@
       "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/2022-10-18-city-council-agenda-packet.pdf",
       "bytes": 2327922574,
       "sha256": "6a41a2ab74c899ad01ed876550087c24f5afafa8cd950bd884904412871f9ac4"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-0001-0100.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-0001-0100.pdf",
+      "bytes": 130307226,
+      "sha256": "351ccfd737749039593a46208bd22517f0083eb4c1efba7e5db54714fe370dac"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-0001-1000.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-0001-1000.pdf",
+      "bytes": 709674353,
+      "sha256": "9b8754c07c377e41b6e40621905a71b420fd77bf0a6bc10cb41a6c25b90bc3c2"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-0101-0200.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-0101-0200.pdf",
+      "bytes": 226868250,
+      "sha256": "a3457e85f3be0378271cf9912530a7bc9359ee0fbcffd21b653cde59e627eaa2"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-0201-0300.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-0201-0300.pdf",
+      "bytes": 54516289,
+      "sha256": "2e6ff6560a7caabc0df123859ca3e1de8f51ed48f7919bff4480cfce82871475"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-0301-0400.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-0301-0400.pdf",
+      "bytes": 61992661,
+      "sha256": "3a19e1d6760dbd8c4a3a49f3cf4b9293418694f5ed92067043d96b74eef90f8c"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-0401-0500.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-0401-0500.pdf",
+      "bytes": 76729713,
+      "sha256": "230d1f63a348957c8d0a9f7b77e3ccc47e90c95fbabc594b5cc931cae5399b6e"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-0501-0600.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-0501-0600.pdf",
+      "bytes": 40903846,
+      "sha256": "36fe015453634dde5a59104897c0faac5b96db07617ad24e4768836203c1d5e6"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-0601-0700.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-0601-0700.pdf",
+      "bytes": 27420062,
+      "sha256": "8106fb3e53eb3b34c7ddb14b248293ffa11054a48f951ab1203dbabe6052f73c"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-0701-0800.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-0701-0800.pdf",
+      "bytes": 28846299,
+      "sha256": "8a635ebd10c1f1d6b6b716cc869f724f347cb8a93b9524a46b4cddf53cd0fdba"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-0801-0900.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-0801-0900.pdf",
+      "bytes": 29662891,
+      "sha256": "e95566212df0453a88b0add90f82fd7b88750e267ce105c0131bf59f729e21f6"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-0901-1000.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-0901-1000.pdf",
+      "bytes": 32425068,
+      "sha256": "6136e6cb86340cf94875bff31d35fe44eafa415f03b40ade04fdb011fd4cddcd"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-1001-1100.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-1001-1100.pdf",
+      "bytes": 43680295,
+      "sha256": "7749feca178416d7c97f1e1ff6136f300eb0305e6ff296f08f3f450dca3ac26a"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-1001-2000.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-1001-2000.pdf",
+      "bytes": 730628853,
+      "sha256": "1ba80122dea48b41ee82ad7ac8787ae3d913cd35502f5989af40f2d1ac031888"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-1101-1200.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-1101-1200.pdf",
+      "bytes": 80487562,
+      "sha256": "b17a0ac960956921b17f25261026b044304d2c3ceed3980d746170c2d559c7ef"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-1201-1300.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-1201-1300.pdf",
+      "bytes": 72267094,
+      "sha256": "a283f148de49c6d5b6307607046f25a10e5cf17984d9321a6617d65d63c9f8ca"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-1301-1400.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-1301-1400.pdf",
+      "bytes": 90905632,
+      "sha256": "c6ed9b7bbcee343d7b4470779cbd86b408f0e124306dce4e90f7dff35c4f0722"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-1401-1500.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-1401-1500.pdf",
+      "bytes": 60154200,
+      "sha256": "aaf4bb2e085d54aebacc81632b5b7ecb218bb69a08ffd334cee060ff27c6afaa"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-1501-1600.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-1501-1600.pdf",
+      "bytes": 68540099,
+      "sha256": "610fba20dca5dd109d9e67ae3279db378f3a5057b5bbc40090f7d6827d198b61"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-1601-1700.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-1601-1700.pdf",
+      "bytes": 75180923,
+      "sha256": "e044bd79e86428d994bc68e4781097a70d8ff32f527e849fcd59b9bb1bd6d5c1"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-1701-1800.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-1701-1800.pdf",
+      "bytes": 77717883,
+      "sha256": "f01d256fd9d05b10e0463b81354aa8a1d8827c1c46eae46da532108794ebd132"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-1801-1900.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-1801-1900.pdf",
+      "bytes": 81894378,
+      "sha256": "a97734f8da488e5026af6af99f7820321af9de305a055ea727c60afdc3770f2d"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-1901-2000.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-1901-2000.pdf",
+      "bytes": 79798737,
+      "sha256": "15178bca36e2f215b28abffdf37dd7ccc29eb0139e41534978b0a72d92e40cce"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-2001-2100.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-2001-2100.pdf",
+      "bytes": 79233888,
+      "sha256": "a802ffadf32b3aff8420e21fb472768dfcf26f5ccca1d714cf09624049745240"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-2001-3000.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-2001-3000.pdf",
+      "bytes": 586680948,
+      "sha256": "cccd6d9b316c2b6bc335e7973c5839354b3fef5e03d3d5fabf87b996f9617e20"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-2101-2200.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-2101-2200.pdf",
+      "bytes": 79267537,
+      "sha256": "f98bcc15ed471e99a03055142117b5517444b9c16bb4d8e94897864195a25ff5"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-2201-2300.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-2201-2300.pdf",
+      "bytes": 74008404,
+      "sha256": "0638d13ded1fbadba8611f708dd5844772c4712543e9a1849bdc9d258948a664"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-2301-2400.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-2301-2400.pdf",
+      "bytes": 94395229,
+      "sha256": "41a0a594d7812b1a0b4cc6c18208a67c014fc74357f3b615427e353c1ca7e261"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-2401-2500.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-2401-2500.pdf",
+      "bytes": 71818763,
+      "sha256": "cf7ba256798176a023d09694637903844648de9b61e68e96f54c0e16cc01a7c1"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-2501-2600.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-2501-2600.pdf",
+      "bytes": 40456032,
+      "sha256": "0527a1b61033e14561a0f4f12082ca82ea34442c3f6d5da77b5322b0710062f0"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-2601-2700.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-2601-2700.pdf",
+      "bytes": 40328766,
+      "sha256": "53618ae642bbf9f98d51bbe616dc3b63230bc03d10a7dc917fc93f1b3114d25b"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-2701-2800.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-2701-2800.pdf",
+      "bytes": 35922862,
+      "sha256": "2250f2c0dfddc46234ad362602f1ab513bc86af951bec1c16834e5a86566cc4c"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-2801-2900.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-2801-2900.pdf",
+      "bytes": 34502046,
+      "sha256": "832d50b874ee0576df61bac3502a5a7980c7ec10eb1fc6a20787c6f124f63c73"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-2901-3000.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-2901-3000.pdf",
+      "bytes": 36745371,
+      "sha256": "a445600b79c587fa5ae6726483e7fca8e6ab33263cc272d85defa8825fb728e6"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-3001-3100.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-3001-3100.pdf",
+      "bytes": 36174212,
+      "sha256": "c9048f65385a357361ffbfe10d0aa0dc540e6574374f2e26bd898a11d9dc53ce"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-3001-3795.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-3001-3795.pdf",
+      "bytes": 300872816,
+      "sha256": "1b6691a60e93c427b6a352dbbbfc312d1ecb5621acad95ee98809bd59dbcff86"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-3101-3200.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-3101-3200.pdf",
+      "bytes": 35761854,
+      "sha256": "55ee376be1a7c42a5ecb42b7932c4f50bb759945a346cff4676538801a6be89b"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-3201-3300.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-3201-3300.pdf",
+      "bytes": 35572987,
+      "sha256": "c22b0ba3742517dbd8641ed10002325f968a39cc7a1a33f2122534d64546acca"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-3301-3400.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-3301-3400.pdf",
+      "bytes": 35488057,
+      "sha256": "ea79a41d54af772408a047280e3c86384f0001d438d77db01720185f8c272585"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-3401-3500.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-3401-3500.pdf",
+      "bytes": 35025374,
+      "sha256": "141b521f3231b1d7dc9e44617cf7be63201ab664b1e654a511a8cacc8244985c"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-3501-3600.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-3501-3600.pdf",
+      "bytes": 38834248,
+      "sha256": "0b6a786eda3fb16f611f4a2cedb1c6eadf3c0fa865845f3480b5083f71e83e44"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-3601-3700.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-3601-3700.pdf",
+      "bytes": 38995528,
+      "sha256": "add76f7879586d4a897b0ac139ed036797ed974ab8237e9e10118d49c136fa7e"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/viewer-segments/pages-3701-3795.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/pages-3701-3795.pdf",
+      "bytes": 45019300,
+      "sha256": "8da75ab736e58254a2f84c8d586e5cdd1c07f7e46819730efb081ba76b8c5758"
     },
     {
       "path": "records/agenda-packets/2022-11-01/2022-11-01-city-council-agenda-packet.pdf",

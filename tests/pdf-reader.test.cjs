@@ -215,3 +215,16 @@ for (const [date, item, expectedRange, explicitAgendaDate, pageSuffix] of [
     assert.ok(footer.querySelectorAll('a').some(link => link.textContent === selected.title));
   });
 }
+test('large October packet maps original pages to bounded archive segments', async () => {
+  const { reader, container, requested, sources, destroyed } = setup();
+  const source = 'https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/2022-10-18-city-council-agenda-packet.pdf';
+  await reader.open(container, source, 'October packet', { startPage: 1150, endPage: 1151 });
+  assert.match(sources[0].url, /viewer-segments\/pages-1101-1200\.pdf$/);
+  assert.equal(sources[0].disableStream, true);
+  assert.deepEqual(requested, [50]);
+  const slots = container.querySelectorAll('div').filter(x => x.className === 'pdf-reader-page');
+  assert.equal(slots[0].dataset.page, 1150);
+  assert.match(slots[0].attrs['aria-label'], /1150 of 3795/);
+  reader.clear(container);
+  assert.equal(destroyed(), 1);
+});

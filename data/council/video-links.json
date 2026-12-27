@@ -511,6 +511,18 @@
       "url": "https://www.youtube.com/watch?v=iqRhK5m5rps",
       "title": "City Council Meeting - December 20, 2022",
       "verificationStatus": "user-supplied"
+    },
+    {
+      "date": "2022-09-20",
+      "url": "https://www.youtube.com/watch?v=k0zQ-5RPim0",
+      "title": "City Council Meeting | September 20, 2022",
+      "verificationStatus": "verified-youtube-metadata"
+    },
+    {
+      "date": "2022-10-04",
+      "url": "https://www.youtube.com/watch?v=9SkQxDDWw6M",
+      "title": "City Council Meeting | October 4, 2022",
+      "verificationStatus": "verified-youtube-metadata"
     }
   ]
 }

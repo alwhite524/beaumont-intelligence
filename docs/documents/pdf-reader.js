@@ -64,13 +64,46 @@
       const lib = await library;
       if (session.closed) return;
       const useRanges = archived && /\/records\/agenda-packets\/|\/official-documents\/\d{4}\/\d{4}-council-minutes\.pdf(?:[?#]|$)/i.test(url);
-      session.task = lib.getDocument({
-        url,
+      const documentOptions = source => ({
+        url: source,
         wasmUrl: 'https://cdn.jsdelivr.net/npm/pdfjs-dist@6.2.108/wasm/',
         disableStream: useRanges,
         disableAutoFetch: useRanges,
       });
-      const pdf = await session.task.promise;
+      // The original packet exceeds 2 GB. Page-preserving archive segments keep
+      // PDF.js range requests bounded while callers retain original page numbers.
+      const octoberPacket = /^https:\/\/documents\.beaumontintelligence\.com\/records\/agenda-packets\/2022-10-18\/2022-10-18-city-council-agenda-packet\.pdf$/i.test(url);
+      let pdf;
+      if (octoberPacket) {
+        const directory = 'https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/';
+        const segments = Array.from({ length: 38 }, (_, index) => {
+          const start = index * 100 + 1;
+          const end = Math.min(start + 99, 3795);
+          const filename = `pages-${String(start).padStart(4, '0')}-${String(end).padStart(4, '0')}.pdf`;
+          return [start, end, filename];
+        });
+        const pending = new Map();
+        const tasks = [];
+        session.task = { destroy: async () => { await Promise.allSettled(tasks.map(task => task.destroy())); } };
+        pdf = {
+          numPages: 3795,
+          async getPage(number) {
+            const segment = segments.find(([start, end]) => number >= start && number <= end);
+            if (!segment) throw new RangeError('Page is outside the packet');
+            const [start, , filename] = segment;
+            if (!pending.has(filename)) {
+              const task = lib.getDocument(documentOptions(directory + filename));
+              tasks.push(task);
+              pending.set(filename, task.promise);
+            }
+            const part = await pending.get(filename);
+            return part.getPage(number - start + 1);
+          },
+        };
+      } else {
+        session.task = lib.getDocument(documentOptions(url));
+        pdf = await session.task.promise;
+      }
       if (session.closed) return;
       const first = Math.max(1, Math.min(options.startPage || 1, pdf.numPages));
       const last = Math.max(first, Math.min(options.endPage || pdf.numPages, pdf.numPages));
