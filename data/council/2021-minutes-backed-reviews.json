@@ -1018,6 +1018,108 @@
           12
         ]
       ],
+      "3": [
+        [
+          "Staff report",
+          17
+        ],
+        [
+          "Tract map 30388",
+          19
+        ],
+        [
+          "Dedication resolution",
+          23
+        ],
+        [
+          "Certificate of acceptance",
+          25
+        ]
+      ],
+      "4": [
+        [
+          "Staff report",
+          26
+        ],
+        [
+          "LCTOP resolution",
+          28
+        ],
+        [
+          "Certifications and assurances",
+          30
+        ]
+      ],
+      "6": [
+        [
+          "Staff report",
+          98
+        ],
+        [
+          "Committee application",
+          99
+        ]
+      ],
+      "7": [
+        [
+          "Staff report",
+          101
+        ],
+        [
+          "General Fund budget adjustments",
+          106
+        ],
+        [
+          "PEG Fund adjustments",
+          107
+        ],
+        [
+          "Unassigned balance analysis",
+          108
+        ],
+        [
+          "Proposed reserve allocations",
+          109
+        ]
+      ],
+      "8": [
+        [
+          "Staff report",
+          111
+        ],
+        [
+          "Capital improvement plan resolution",
+          114
+        ],
+        [
+          "Exhibit A",
+          118
+        ],
+        [
+          "Exhibit B",
+          119
+        ]
+      ],
+      "9": [
+        [
+          "Staff report",
+          126
+        ],
+        [
+          "Proposed ordinance",
+          128
+        ]
+      ],
+      "11": [
+        [
+          "Staff report",
+          288
+        ],
+        [
+          "Fire services invoice cover letter",
+          290
+        ]
+      ],
       "13": [
         [
           "Staff report",
@@ -1167,6 +1269,13 @@
       ]
     ],
     "documentNoteByItem": {
+      "3": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "4": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "6": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "7": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "8": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "9": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "11": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "13": "The listed document starts were checked; other attachment boundaries remain unverified."
     }
   },
@@ -1213,6 +1322,56 @@
           34
         ]
       ],
+      "8": [
+        [
+          "Staff report",
+          1332
+        ],
+        [
+          "Budget worksheet dated April 12",
+          1346
+        ],
+        [
+          "Budget worksheet dated April 27",
+          1349
+        ],
+        [
+          "General Fund enhancement requests",
+          1354
+        ],
+        [
+          "Wastewater Fund budget worksheet",
+          1356
+        ],
+        [
+          "Wastewater Fund enhancements",
+          1357
+        ]
+      ],
+      "10": [
+        [
+          "Staff report",
+          1374
+        ],
+        [
+          "Xylem repair estimate",
+          1375
+        ]
+      ],
+      "11": [
+        [
+          "Staff report",
+          1380
+        ],
+        [
+          "Proposed resolution",
+          1383
+        ],
+        [
+          "Wildland operating plan",
+          1385
+        ]
+      ],
       "14": [
         [
           "Staff report",
@@ -1221,6 +1380,20 @@
         [
           "Weaver Grading public works agreement",
           1423
+        ]
+      ],
+      "15": [
+        [
+          "Staff report",
+          1446
+        ],
+        [
+          "Compensation plan",
+          1447
+        ],
+        [
+          "Salary table",
+          1449
         ]
       ]
     },
@@ -1362,7 +1535,11 @@
     ],
     "documentNoteByItem": {
       "4": "The listed document starts were checked; other attachment boundaries remain unverified.",
-      "14": "The listed document starts were checked; other attachment boundaries remain unverified."
+      "8": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "10": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "11": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "14": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "15": "The listed document starts were checked; other attachment boundaries remain unverified."
     }
   }
 }
