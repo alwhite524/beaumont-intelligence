@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3910,
-  "total_bytes": 56160094939,
+  "document_count": 3921,
+  "total_bytes": 63577383999,
   "documents": [
     {
       "path": "minutes/1945-1950-council-minutes.pdf",
@@ -3159,6 +3159,12 @@
       "url": "https://documents.beaumontintelligence.com/official-documents/2022-12-06/council-minutes.pdf",
       "bytes": 4660109,
       "sha256": "c54d1647c457c8047b2acec917f6d1218acde54657761456373b963e3c252608"
+    },
+    {
+      "path": "official-documents/2022-12-06/special-meeting-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2022-12-06/special-meeting-agenda-packet.pdf",
+      "bytes": 9815763,
+      "sha256": "e072393f676fef437d80025d8d70b6a64829850155233d195f97ed03ab7a2097"
     },
     {
       "path": "official-documents/2022-12-06/special-meeting-minutes.pdf",
@@ -22911,6 +22917,66 @@
       "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-07-19/2022-07-19-city-council-agenda-package.pdf",
       "bytes": 260615720,
       "sha256": "da868cf0bb19dd0d965ebe005ee236e87b0adb4f8a072a21fa2f02502f1a6be5"
+    },
+    {
+      "path": "records/agenda-packets/2022-08-02/2022-08-02-city-council-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-08-02/2022-08-02-city-council-agenda-packet.pdf",
+      "bytes": 692963845,
+      "sha256": "eb1195932b68aee4ef4bbda02ccbdbb0a2453e0c29a4162e0fe4549362147bb5"
+    },
+    {
+      "path": "records/agenda-packets/2022-08-16/2022-08-16-city-council-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-08-16/2022-08-16-city-council-agenda-packet.pdf",
+      "bytes": 247105178,
+      "sha256": "66acd23689fa403bef3b130e12743842306f3ae59b16b3f61819e832edcab53f"
+    },
+    {
+      "path": "records/agenda-packets/2022-08-25/2022-08-25-city-council-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-08-25/2022-08-25-city-council-agenda-packet.pdf",
+      "bytes": 2897377,
+      "sha256": "a065bc865651dc47242965284ee0d50c0523d3232d823575ae2a908382366d65"
+    },
+    {
+      "path": "records/agenda-packets/2022-09-06/2022-09-06-city-council-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-09-06/2022-09-06-city-council-agenda-packet.pdf",
+      "bytes": 983021459,
+      "sha256": "c9a69f20132c4621d5ef9156b140f78a556b6024ca8cbdce3c5a2d6f12f32947"
+    },
+    {
+      "path": "records/agenda-packets/2022-09-20/2022-09-20-city-council-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-09-20/2022-09-20-city-council-agenda-packet.pdf",
+      "bytes": 670467455,
+      "sha256": "5f07f7d296a908c6ad92c1cafddee91778df52640a8a365b3f47d405f2f67a74"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-18/2022-10-18-city-council-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/2022-10-18-city-council-agenda-packet.pdf",
+      "bytes": 2327922574,
+      "sha256": "6a41a2ab74c899ad01ed876550087c24f5afafa8cd950bd884904412871f9ac4"
+    },
+    {
+      "path": "records/agenda-packets/2022-11-01/2022-11-01-city-council-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-11-01/2022-11-01-city-council-agenda-packet.pdf",
+      "bytes": 432996642,
+      "sha256": "b168357f9262fdaf799e4e89df87680f73991010024b822e3dc41f12d1f0a41f"
+    },
+    {
+      "path": "records/agenda-packets/2022-11-15/2022-11-15-city-council-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-11-15/2022-11-15-city-council-agenda-packet.pdf",
+      "bytes": 448756814,
+      "sha256": "6d8fd1333765deb6a6e1852a4791ef2f3b5c94d1a18e8c7c8585d8dc232ec271"
+    },
+    {
+      "path": "records/agenda-packets/2022-12-06/2022-12-06-city-council-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-12-06/2022-12-06-city-council-agenda-packet.pdf",
+      "bytes": 891989279,
+      "sha256": "455359ce3289a2bb12822f3e8976eb854aca4c9c70e6efe08c2bc612290bf778"
+    },
+    {
+      "path": "records/agenda-packets/2022-12-20/2022-12-20-city-council-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-12-20/2022-12-20-city-council-agenda-packet.pdf",
+      "bytes": 709352674,
+      "sha256": "c554a814e8edcd3959035ca867b1daa90ccd673c5da3f03c162827d879ee9db8"
     },
     {
       "path": "records/agenda-packets/2023-01-17/2023-01-17-city-council-agenda-packet.pdf",

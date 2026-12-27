@@ -95,10 +95,16 @@
         "1",
         "Action",
         "City Clerk certificate of facts under Elections Code section 10229",
-        "Council unanimously appointed A.J. Patel city treasurer and Elaine Morgan city clerk. A motion to appoint Gary Sigritz city clerk died for lack of a second."
+        "Council unanimously appointed A.J. Patel city treasurer and Elaine Morgan city clerk. A motion to appoint Gary Sigritz city clerk died for lack of a second.",
+        637,
+        "discussion"
       ]
     ],
-    "summary": "Council appointed A.J. Patel city treasurer and Elaine Morgan city clerk at a special meeting."
+    "summary": "Council appointed A.J. Patel city treasurer and Elaine Morgan city clerk at a special meeting.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-08-25/2022-08-25-city-council-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 2
+    }
   },
   "2022-04-19": {
     "kind": "Regular meeting",
@@ -337,6 +343,86 @@
         [
           "Attachment G · Public Trust investment report",
           67
+        ]
+      ],
+      "4": [
+        [
+          "Staff report",
+          87
+        ],
+        [
+          "Attachment A · PW2021-0674 agreement and bond package",
+          90
+        ],
+        [
+          "Attachment B · PW2021-0675 agreement and bond package",
+          136
+        ],
+        [
+          "Attachment C · PW2021-0679 agreement and bond package",
+          181
+        ],
+        [
+          "Attachment D · PW2021-0700 agreement and bond package",
+          222
+        ],
+        [
+          "Attachment E · PW2021-0701 agreement and bond package",
+          267
+        ],
+        [
+          "Attachment F · PW2021-0703 agreement and bond package",
+          309
+        ],
+        [
+          "Attachment G · PW2021-0704 agreement and bond package",
+          352
+        ],
+        [
+          "Attachment H · PW2021-0706 agreement and bond package",
+          395
+        ],
+        [
+          "Attachment I · PW2021-0707 agreement and bond package",
+          438
+        ],
+        [
+          "Attachment J · PW2021-0711 agreement and bond package",
+          481
+        ],
+        [
+          "Attachment K · PW2021-0712 agreement and bond package",
+          526
+        ],
+        [
+          "Attachment L · PW2021-0713 agreement and bond package",
+          568
+        ],
+        [
+          "Attachment M · PW2021-0714 agreement and bond package",
+          612
+        ]
+      ],
+      "5": [
+        [
+          "Staff report",
+          653
+        ],
+        [
+          "Attachment A · PW2021-0752 bond package",
+          655
+        ],
+        [
+          "Attachment B · PW2021-0755 bond package",
+          682
+        ],
+        [
+          "Attachment C · PW2021-0756 bond package",
+          715
+        ],
+        [
+          "Attachment D · PW2021-0762 bond package",
+          754
         ]
       ],
       "7": [
@@ -662,6 +748,44 @@
           80
         ]
       ],
+      "5": [
+        [
+          "Staff report",
+          81
+        ],
+        [
+          "Attachment A · PW2022-0839 bond package",
+          84
+        ],
+        [
+          "Attachment B · PW2022-0840 bond package",
+          137
+        ],
+        [
+          "Attachment C · PW2022-0841 bond package",
+          188
+        ],
+        [
+          "Attachment D · PW2022-0842 bond package",
+          244
+        ],
+        [
+          "Attachment E · PW2022-0843 bond package",
+          298
+        ],
+        [
+          "Attachment F · PW2022-0844 bond package",
+          348
+        ],
+        [
+          "Attachment G · PW2022-0845 bond package",
+          396
+        ],
+        [
+          "Attachment H · PW2022-0846 bond package",
+          446
+        ]
+      ],
       "6": [
         [
           "Staff report",
@@ -670,6 +794,32 @@
         [
           "Attachment A · parcel map 37938",
           502
+        ]
+      ],
+      "7": [
+        [
+          "Staff report",
+          506
+        ],
+        [
+          "Attachment A · tract map",
+          510
+        ],
+        [
+          "Attachment B · PW2021-0625 bond package",
+          515
+        ],
+        [
+          "Attachment C · PW2021-0632 bond package",
+          551
+        ],
+        [
+          "Attachment D · PW2021-0633 bond package",
+          590
+        ],
+        [
+          "Attachment E · PW2021-0655 bond package",
+          625
         ]
       ],
       "8": [
@@ -970,6 +1120,50 @@
     },
     "packetBasis": "Printed item markers identify item starts; individual attachment boundaries have not been independently verified.",
     "documentsByItem": {
+      "4": [
+        [
+          "Staff report",
+          59
+        ],
+        [
+          "Attachment A · PW2018-0308 bond package",
+          62
+        ],
+        [
+          "Attachment B · PW2020-0459 bond package",
+          103
+        ],
+        [
+          "Attachment C · PW2020-0612 bond package",
+          123
+        ],
+        [
+          "Attachment D · PW2021-0678 bond package",
+          169
+        ]
+      ],
+      "5": [
+        [
+          "Staff report",
+          205
+        ],
+        [
+          "Attachment A · certificate of acceptance",
+          207
+        ],
+        [
+          "Attachment B · PW2022-0861 bond package",
+          209
+        ],
+        [
+          "Attachment C · PW2022-0862 bond package",
+          224
+        ],
+        [
+          "Attachment D · PW2022-0863 bond package",
+          235
+        ]
+      ],
       "6": [
         [
           "Staff report",
@@ -988,6 +1182,20 @@
         [
           "Attachment A · resolution",
           262
+        ]
+      ],
+      "8": [
+        [
+          "Staff report",
+          287
+        ],
+        [
+          "Attachment A · tract map 36307 package",
+          290
+        ],
+        [
+          "Attachment B · tract map 36307-1 package",
+          377
         ]
       ],
       "9": [
@@ -1577,61 +1785,81 @@
         "1",
         "Consent",
         "Approval of August minutes",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        4159,
+        "consent vote"
       ],
       [
         "2",
         "Consent",
         "Ratification of warrants",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        4159,
+        "consent vote"
       ],
       [
         "3",
         "Consent",
         "Public improvements and maintenance bond",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        4159,
+        "consent vote"
       ],
       [
         "4",
         "Consent",
         "Bond exoneration and maintenance bonds",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        4159,
+        "consent vote"
       ],
       [
         "5",
         "Consent",
         "Tract map lien releases",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        4159,
+        "consent vote"
       ],
       [
         "6",
         "Consent",
         "Fairway Canyon sewer lift station dedication",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        4159,
+        "consent vote"
       ],
       [
         "7",
         "Consent",
         "Conflict of interest code amendment",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        4159,
+        "consent vote"
       ],
       [
         "8",
         "Consent",
         "Street rehabilitation notices of completion",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        4159,
+        "consent vote"
       ],
       [
         "9",
         "Consent",
         "Fire Station 106 mitigation credit letter of credit",
-        "Approved unanimously on consent; the authorized amount was up to $67,200."
+        "Approved unanimously on consent; the authorized amount was up to $67,200.",
+        4159,
+        "consent vote"
       ],
       [
         "10",
         "Action",
         "BolaWrap systems purchase",
-        "Council unanimously approved 20 systems with accessories and warranties."
+        "Council unanimously approved 20 systems with accessories and warranties.",
+        4177,
+        "discussion"
       ],
       [
         "11",
@@ -1643,13 +1871,17 @@
         "12",
         "Action",
         "Pennsylvania Avenue widening bids",
-        "Council unanimously rejected all bids and authorized readvertising."
+        "Council unanimously rejected all bids and authorized readvertising.",
+        5241,
+        "discussion"
       ],
       [
         "13",
         "Action",
         "Industrial land-use policy",
-        "Council unanimously accepted redlines including a 1,000-foot setback and named the policy PLUS."
+        "Council unanimously accepted redlines including a 1,000-foot setback and named the policy PLUS.",
+        5498,
+        "discussion"
       ],
       [
         "14",
@@ -1669,7 +1901,26 @@
         "Public-right-of-way signs",
         "The minutes list an update on Beaumont Municipal Code section 17.07.080(F)."
       ]
-    ]
+    ],
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-09-06/2022-09-06-city-council-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 7,
+      "2": 15,
+      "3": 67,
+      "4": 140,
+      "5": 308,
+      "6": 706,
+      "7": 721,
+      "8": 728,
+      "9": 732,
+      "10": 756,
+      "11": 760,
+      "12": 769,
+      "13": 771,
+      "14": 784,
+      "15": 800,
+      "16": 802
+    }
   },
   "2022-10-18": {
     "kind": "Regular and closed sessions",
@@ -1771,7 +2022,18 @@
         22307,
         "discussion"
       ]
-    ]
+    ],
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/2022-10-18-city-council-agenda-packet.pdf",
+    "packetPageByItem": {
+      "G.1": 6,
+      "G.2": 30,
+      "G.3": 39,
+      "G.4": 64,
+      "G.5": 72,
+      "G.6": 85,
+      "G.7": 152,
+      "H.1": 157
+    }
   },
   "2022-11-15": {
     "kind": "Regular and closed sessions",
@@ -1912,8 +2174,8 @@
         "consent vote"
       ],
       [
-        "G.12",
-        "Consent",
+        "I.2",
+        "Action",
         "Beaumont Youth Council",
         "Council unanimously approved creation of the advisory board.",
         6320,
@@ -1974,7 +2236,7 @@
         "discussion"
       ],
       [
-        "I.2",
+        "I.3",
         "Action",
         "Police station owner’s representative",
         "Council directed staff to issue a request for proposals.",
@@ -1982,7 +2244,7 @@
         "discussion"
       ],
       [
-        "I.3",
+        "I.4",
         "Action",
         "Citywide truck routes",
         "Council directed staff to research enforcement and signage and discuss a future subcommittee.",
@@ -1990,7 +2252,7 @@
         "discussion"
       ],
       [
-        "I.4",
+        "I.5",
         "Action",
         "Pennsylvania Avenue grade separation engineering",
         "Council unanimously approved the Moffatt & Nichol amendment up to $144,705.",
@@ -1998,7 +2260,7 @@
         "discussion"
       ],
       [
-        "I.5",
+        "I.6",
         "Action",
         "Wastewater laboratory testing services",
         "Council unanimously approved an extension through June 30, 2024, up to $191,000.",
@@ -2006,7 +2268,7 @@
         "discussion"
       ],
       [
-        "I.6",
+        "I.7",
         "Action",
         "October city attorney invoices",
         "The minutes record a motion to approve $97,518.15; a vote is not stated.",
@@ -2019,7 +2281,32 @@
         "October department project updates",
         "The minutes list the update."
       ]
-    ]
+    ],
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-11-15/2022-11-15-city-council-agenda-packet.pdf",
+    "packetPageByItem": {
+      "G.1": 10,
+      "G.2": 51,
+      "G.3": 60,
+      "G.4": 104,
+      "G.5": 138,
+      "G.6": 144,
+      "G.7": 148,
+      "G.8": 153,
+      "G.9": 170,
+      "G.10": 198,
+      "G.11": 203,
+      "H.1": 216,
+      "H.2": 231,
+      "H.3": 248,
+      "H.4": 316,
+      "H.5": 335,
+      "I.1": 367,
+      "I.2": 386,
+      "I.3": 411,
+      "I.4": 418,
+      "I.5": 422,
+      "I.6": 514
+    }
   },
   "2022-12-06": {
     "kind": "Special and regular meetings",
@@ -2265,7 +2552,39 @@
         21340,
         "public report"
       ]
-    ]
+    ],
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-12-06/2022-12-06-city-council-agenda-packet.pdf",
+    "specialAgenda": "https://documents.beaumontintelligence.com/official-documents/2022-12-06/special-meeting-agenda-packet.pdf",
+    "packetPageByItem": {
+      "Special-D.1": 3,
+      "B.1": 8,
+      "D.1": 20,
+      "D.2": 73,
+      "D.3": 84,
+      "D.4": 89,
+      "D.5": 93,
+      "D.6": 111,
+      "D.7": 127,
+      "D.8": 144,
+      "D.9": 149,
+      "D.10": 311,
+      "D.11": 350,
+      "D.12": 388,
+      "D.13": 401,
+      "D.14": 443,
+      "D.15": 453,
+      "F.1": 457,
+      "F.2": 477,
+      "F.3": 479,
+      "F.4": 549,
+      "F.5": 556,
+      "F.6": 640,
+      "F.7": 644
+    },
+    "packetByItem": {
+      "Special-D.1": "https://documents.beaumontintelligence.com/official-documents/2022-12-06/special-meeting-agenda-packet.pdf"
+    },
+    "specialAgendaTitle": "Special meeting agenda packet PDF"
   },
   "2022-12-20": {
     "kind": "Regular and closed sessions",
@@ -2460,7 +2779,29 @@
         "The minutes list the update."
       ]
     ],
-    "agenda": "https://pub-beaumont.escribemeetings.com/FileStream.ashx?DocumentId=736"
+    "agenda": "https://pub-beaumont.escribemeetings.com/FileStream.ashx?DocumentId=736",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-12-20/2022-12-20-city-council-agenda-packet.pdf",
+    "packetPageByItem": {
+      "G.1": 7,
+      "G.2": 63,
+      "G.3": 73,
+      "G.4": 123,
+      "G.5": 180,
+      "G.6": 221,
+      "G.7": 299,
+      "G.8": 338,
+      "G.9": 376,
+      "G.10": 433,
+      "G.11": 480,
+      "I.1": 527,
+      "I.2": 584,
+      "I.3": 591,
+      "I.4": 596,
+      "I.5": 622,
+      "I.6": 832,
+      "I.7": 833,
+      "I.8": 837
+    }
   },
   "2022-05-19": {
     "kind": "Budget workshop",
@@ -2750,5 +3091,607 @@
         ]
       ]
     }
+  },
+  "2022-08-02": {
+    "kind": "Regular meeting",
+    "items": [
+      [
+        "1",
+        "Presentation",
+        "Purple Heart Day proclamation",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "2",
+        "Presentation",
+        "Cherry Festival Association presentation",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "3",
+        "Consent",
+        "Approval of July 19 minutes",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "4",
+        "Consent",
+        "Ratification of warrants",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "5",
+        "Consent",
+        "Security agreement and bonds",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "6",
+        "Consent",
+        "Bond exoneration and maintenance bonds",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "7",
+        "Consent",
+        "Collection of weed abatement charges",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "8",
+        "Consent",
+        "HASA chemical supply contract amendment",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "9",
+        "Consent",
+        "NorthStar chemical supply contract amendment",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "10",
+        "Consent",
+        "Perricone Juices pretreatment agreement",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "11",
+        "Public Hearing",
+        "Delinquent sewer service charges",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "12",
+        "Public Hearing",
+        "Delinquent solid waste charges",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "13",
+        "Action",
+        "Letter to Riverside County Board of Supervisors",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "14",
+        "Action",
+        "City manager employment agreement",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "15",
+        "Action",
+        "Compensation plan and salary table",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "16",
+        "Action",
+        "Community facilities district special taxes",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "17",
+        "Action",
+        "Westside Fire Station construction agreement",
+        "Council unanimously awarded Kemcorp Construction a contract not to exceed $7,475,000 and authorized change orders up to $638,500. The minutes list this as item 18 after an agenda adjustment."
+      ],
+      [
+        "18",
+        "Action",
+        "Veterans and first responders memorial plaza",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "19",
+        "Action",
+        "Banking services contract",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "20",
+        "Action",
+        "Veile Avenue traffic mitigation",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "21",
+        "Action",
+        "Local emergency declaration",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "22",
+        "Action",
+        "Industrial land use management policy",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "23",
+        "Reports",
+        "Park projects at a glance",
+        "See the official minutes for the action or discussion recorded for this item."
+      ]
+    ],
+    "summary": "This preliminary index covers the regular-session agenda. Consult the official minutes for meeting actions and closed-session matters.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-08-02/2022-08-02-city-council-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 8,
+      "3": 9,
+      "4": 16,
+      "5": 60,
+      "6": 103,
+      "7": 210,
+      "8": 217,
+      "9": 229,
+      "10": 237,
+      "11": 274,
+      "12": 289,
+      "13": 311,
+      "14": 314,
+      "15": 330,
+      "16": 335,
+      "17": 365,
+      "18": 425,
+      "19": 433,
+      "20": 876,
+      "21": 883,
+      "22": 893,
+      "23": 901
+    },
+    "packetBasis": "Packet page starts were identified from printed item markers or the published agenda. Individual attachment boundaries remain unverified."
+  },
+  "2022-08-16": {
+    "kind": "Regular meeting",
+    "items": [
+      [
+        "1",
+        "Consent",
+        "Approval of August 2 minutes",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "2",
+        "Consent",
+        "Ratification of warrants",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "3",
+        "Consent",
+        "Fourth quarter budget update",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "4",
+        "Consent",
+        "Fourth quarter investment report",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "5",
+        "Consent",
+        "Tract 27971 lien release",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "6",
+        "Consent",
+        "Teleconference meetings",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "7",
+        "Consent",
+        "Recycled content purchasing policy",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "8",
+        "Action",
+        "Stewart Park improvement project",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "9",
+        "Action",
+        "Three Rings Ranch Park playground purchase",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "10",
+        "Action",
+        "Electric police motorcycles",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "11",
+        "Action",
+        "Federal equitable sharing agreement",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "12",
+        "Action",
+        "Wastewater treatment plant change order 24",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "13",
+        "Action",
+        "Wastewater treatment plant change order 25",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "14",
+        "Action",
+        "Lift station spare pump purchase",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "15",
+        "Action",
+        "Spare variable frequency drives",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "16",
+        "Action",
+        "Vactor and patch truck rental agreement",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "17",
+        "Action",
+        "Schedule budget and fire station workshop",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "18",
+        "Action",
+        "July city attorney invoices",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "19",
+        "Reports",
+        "Legacy Highlands scoping meeting",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "20",
+        "Reports",
+        "Sales tax update",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "21",
+        "Reports",
+        "HDL California forecast",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "22",
+        "Reports",
+        "Department projects schedule updates",
+        "See the official minutes for the action or discussion recorded for this item."
+      ]
+    ],
+    "summary": "This preliminary index covers the regular-session agenda. Consult the official minutes for meeting actions and closed-session matters.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-08-16/2022-08-16-city-council-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 7,
+      "2": 16,
+      "3": 63,
+      "4": 73,
+      "5": 155,
+      "6": 175,
+      "7": 182,
+      "8": 197,
+      "9": 214,
+      "10": 221,
+      "11": 227,
+      "12": 235,
+      "13": 238,
+      "14": 327,
+      "15": 342,
+      "16": 347,
+      "17": 372,
+      "18": 373,
+      "19": 383,
+      "20": 384,
+      "21": 386,
+      "22": 390
+    },
+    "packetBasis": "Packet page starts were identified from printed item markers or the published agenda. Individual attachment boundaries remain unverified."
+  },
+  "2022-09-20": {
+    "kind": "Regular meeting",
+    "items": [
+      [
+        "1",
+        "Consent",
+        "Approval of September 6 minutes",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "2",
+        "Consent",
+        "Ratification of warrants",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "3",
+        "Consent",
+        "CalRecycle grant applications",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "4",
+        "Consent",
+        "SmartCovers contract",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "5",
+        "Consent",
+        "Teleconference meetings",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "6",
+        "Action",
+        "Sports Park turf reduction study",
+        "Council discussed turf and artificial turf options and directed staff to explore options and costs and bring them back."
+      ],
+      [
+        "7",
+        "Action",
+        "Cost of services study",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "8",
+        "Public Hearing",
+        "Housing element update and related amendments",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "9",
+        "Action",
+        "Police Department feasibility update",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "10",
+        "Action",
+        "Re-appropriation of unexpended expenditures",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "11",
+        "Action",
+        "Summer concert series costs",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "12",
+        "Action",
+        "Municipal election update",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "13",
+        "Action",
+        "August city attorney invoices",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "14",
+        "Reports",
+        "August department project updates",
+        "See the official minutes for the action or discussion recorded for this item."
+      ]
+    ],
+    "summary": "This preliminary index covers the regular-session agenda. Consult the official minutes for meeting actions and closed-session matters.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-09-20/2022-09-20-city-council-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 7,
+      "2": 14,
+      "3": 55,
+      "4": 59,
+      "5": 68,
+      "6": 73,
+      "7": 118,
+      "8": 582,
+      "9": 1145,
+      "10": 1187,
+      "11": 1193,
+      "12": 1200,
+      "13": 1201,
+      "14": 1216
+    },
+    "packetBasis": "Packet page starts were identified from printed item markers or the published agenda. Individual attachment boundaries remain unverified."
+  },
+  "2022-11-01": {
+    "kind": "Regular meeting",
+    "items": [
+      [
+        "G.1",
+        "Consent",
+        "Ratification of warrants",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "G.2",
+        "Consent",
+        "Approval of October 18 minutes",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "G.3",
+        "Consent",
+        "Beaumont Unified School District cooperative agreement",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "G.4",
+        "Consent",
+        "Fire Station 106 sewer dedication",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "G.5",
+        "Consent",
+        "Quarterly investment report",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "G.6",
+        "Consent",
+        "Monthly financial reports",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "G.7",
+        "Consent",
+        "Surplus property",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "G.8",
+        "Consent",
+        "Commission and committee vacancies",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "G.9",
+        "Consent",
+        "Development impact fee adjustments",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "G.10",
+        "Consent",
+        "Rotary Club facility fee waiver",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "H.1",
+        "Public Hearing",
+        "Beaumont Marketplace specific plan amendment",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "H.2",
+        "Public Hearing",
+        "Tentative parcel map 38519",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "H.3",
+        "Public Hearing",
+        "Capital improvement plan and budget amendment",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "H.4",
+        "Public Hearing",
+        "Downtown zoning amendments",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "H.5",
+        "Public Hearing",
+        "Tract map 32850",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "I.1",
+        "Action",
+        "Downtown revitalization plan",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "I.2",
+        "Action",
+        "Pennsylvania Avenue widening construction",
+        "Council approved the construction award and authorized change orders by a 4–0 vote."
+      ],
+      [
+        "I.3",
+        "Action",
+        "Stewart Park preliminary design",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "I.4",
+        "Action",
+        "Sixth Street medians",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "I.5",
+        "Action",
+        "Position allocation changes",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "I.6",
+        "Action",
+        "Downtown homeless intervention program",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "O.1",
+        "Reports",
+        "Project fact sheet",
+        "See the official minutes for the action or discussion recorded for this item."
+      ],
+      [
+        "O.2",
+        "Reports",
+        "Sales tax update",
+        "See the official minutes for the action or discussion recorded for this item."
+      ]
+    ],
+    "summary": "This preliminary index covers the regular-session agenda. Consult the official minutes for meeting actions and closed-session matters.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-11-01/2022-11-01-city-council-agenda-packet.pdf",
+    "packetPageByItem": {
+      "G.1": 8,
+      "G.2": 20,
+      "G.3": 27,
+      "G.4": 48,
+      "G.5": 60,
+      "G.6": 120,
+      "G.7": 130,
+      "G.8": 136,
+      "G.9": 140,
+      "G.10": 161,
+      "H.1": 168,
+      "H.2": 271
+    },
+    "packetBasis": "Packet page starts were identified from printed item markers or the published agenda. Individual attachment boundaries remain unverified."
   }
 }

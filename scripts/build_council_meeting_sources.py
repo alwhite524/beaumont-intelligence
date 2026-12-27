@@ -169,7 +169,7 @@ def meeting_records() -> list[dict[str, str | None]]:
             if review.get('specialAgenda'):
                 documents = record.setdefault('documents', [])
                 if not any(d.get('url') == review['specialAgenda'] for d in documents):
-                    documents.append({'title': 'Special closed session agenda PDF', 'url': review['specialAgenda']})
+                    documents.append({'title': review.get('specialAgendaTitle', 'Special closed session agenda PDF'), 'url': review['specialAgenda']})
     # Preserve separately identified workshops on dates with regular sessions.
     separate_workshops = ROOT / 'data/council/separate-workshops.json'
     if separate_workshops.exists():
