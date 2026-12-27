@@ -3,26 +3,456 @@
     "kind": "Closed and regular sessions",
     "summary": "Council approved the consent calendar, considered the FY 2022 budget timeline, and authorized a subrogation agreement acknowledgement. The minutes also report actions on two closed-session matters.",
     "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-01-05-agenda-packet.pdf",
-    "packetPageByItem": {"CS1": 2, "CS2": 2, "CS3": 2, "1": 5, "2": 17, "3": 63, "4": 64, "5": 71, "6": 72},
-    "documentsByItem": {
-      "1": [["December 15, 2020 minutes", 5]],
-      "2": [["Warrants packet materials", 17]],
-      "3": [["Staff report", 63]],
-      "4": [["Staff report and agreement materials", 64]],
-      "5": [["Pending litigation report", 71]],
-      "6": [["Department projects schedule updates", 72]]
+    "packetPageByItem": {
+      "1": 5,
+      "2": 17,
+      "3": 63,
+      "4": 64,
+      "5": 71,
+      "6": 72,
+      "CS1": 2,
+      "CS2": 2,
+      "CS3": 2
     },
-    "documentNoteByItem": {"2": "Individual warrant document boundaries have not been verified.", "4": "Individual agreement document boundaries have not been verified.", "6": "Individual project update boundaries have not been verified."},
+    "documentsByItem": {
+      "1": [
+        [
+          "December 15, 2020 minutes",
+          5
+        ]
+      ],
+      "2": [
+        [
+          "Warrants packet materials",
+          17
+        ]
+      ],
+      "3": [
+        [
+          "Staff report",
+          63
+        ]
+      ],
+      "4": [
+        [
+          "Staff report and agreement materials",
+          64
+        ]
+      ],
+      "5": [
+        [
+          "Pending litigation report",
+          71
+        ]
+      ],
+      "6": [
+        [
+          "Department projects schedule updates",
+          72
+        ]
+      ]
+    },
+    "documentNoteByItem": {
+      "2": "Individual warrant document boundaries have not been verified.",
+      "4": "Individual agreement document boundaries have not been verified.",
+      "6": "Individual project update boundaries have not been verified."
+    },
     "items": [
-      ["CS1", "Closed Session", "Labor negotiations", "The minutes report no reportable action."],
-      ["CS2", "Closed Session", "Southwest Regional Council of Carpenters litigation", "Council authorized defense of the case once served, 4–0; Martinez was absent."],
-      ["CS3", "Closed Session", "Weka change-order dispute", "Council denied the claim, 4–0; Martinez was absent."],
-      ["1", "Consent", "Approval of minutes", "Council approved the December 15, 2020 minutes as part of the consent calendar, 4–0; Martinez was absent."],
-      ["2", "Consent", "Ratification of warrants", "Council approved the consent calendar, including warrants dated September 10, 17 and 24 and October 1, 2020, 4–0; Martinez was absent."],
-      ["3", "Action", "FY 2022 budget timeline", "The minutes record approval, 4–0, of a motion to receive and file or provide direction concerning the proposed timeline; Martinez was absent."],
-      ["4", "Action", "ERMAC subrogation agreement acknowledgement", "Council authorized the city manager to execute the acknowledgement and consent to the agreement with George Hills Company, 4–0; Martinez was absent."],
-      ["5", "City Attorney Report", "Status of pending litigation", "A pending litigation status report was included in the packet; the minutes do not record a separate vote on this item."],
-      ["6", "City Manager Report", "Department project updates", "Department project schedule updates were included in the packet; the minutes do not record a separate vote on this item."]
+      [
+        "CS1",
+        "Closed Session",
+        "Labor negotiations",
+        "The minutes report no reportable action."
+      ],
+      [
+        "CS2",
+        "Closed Session",
+        "Southwest Regional Council of Carpenters litigation",
+        "Council authorized defense of the case once served, 4–0; Martinez was absent."
+      ],
+      [
+        "CS3",
+        "Closed Session",
+        "Weka change-order dispute",
+        "Council denied the claim, 4–0; Martinez was absent."
+      ],
+      [
+        "1",
+        "Consent",
+        "Approval of minutes",
+        "Council approved the December 15, 2020 minutes as part of the consent calendar, 4–0; Martinez was absent."
+      ],
+      [
+        "2",
+        "Consent",
+        "Ratification of warrants",
+        "Council approved the consent calendar, including warrants dated September 10, 17 and 24 and October 1, 2020, 4–0; Martinez was absent."
+      ],
+      [
+        "3",
+        "Action",
+        "FY 2022 budget timeline",
+        "The minutes record approval, 4–0, of a motion to receive and file or provide direction concerning the proposed timeline; Martinez was absent."
+      ],
+      [
+        "4",
+        "Action",
+        "ERMAC subrogation agreement acknowledgement",
+        "Council authorized the city manager to execute the acknowledgement and consent to the agreement with George Hills Company, 4–0; Martinez was absent."
+      ],
+      [
+        "5",
+        "City Attorney Report",
+        "Status of pending litigation",
+        "A pending litigation status report was included in the packet; the minutes do not record a separate vote on this item."
+      ],
+      [
+        "6",
+        "City Manager Report",
+        "Department project updates",
+        "Department project schedule updates were included in the packet; the minutes do not record a separate vote on this item."
+      ]
     ]
+  },
+  "2021-01-19": {
+    "kind": "Closed and regular sessions",
+    "summary": "The minutes record a unanimous consent vote, a public hearing on Fairway Canyon conditions, and motions concerning fire services, park projects and other matters. The minutes do not record vote results for every motion.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-01-19-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 7,
+      "2": 11,
+      "3": 17,
+      "4": 133,
+      "5": 183,
+      "6": 198,
+      "7": 240,
+      "8": 245,
+      "9": 338,
+      "10": 347,
+      "11": 364,
+      "CS1": 2,
+      "CS2": 2
+    },
+    "documentsByItem": {
+      "1": [
+        [
+          "January 5, 2021 minutes",
+          7
+        ]
+      ],
+      "2": [
+        [
+          "Staff report and financial schedules",
+          11
+        ]
+      ],
+      "3": [
+        [
+          "Staff report and dedication materials",
+          17
+        ]
+      ],
+      "4": [
+        [
+          "Staff report and specific plan materials",
+          133
+        ]
+      ],
+      "5": [
+        [
+          "Staff report and contract materials",
+          183
+        ]
+      ],
+      "6": [
+        [
+          "Staff report and fire invoice materials",
+          198
+        ]
+      ],
+      "7": [
+        [
+          "Staff report and grant materials",
+          240
+        ]
+      ],
+      "8": [
+        [
+          "Staff report and conceptual plan materials",
+          245
+        ],
+        [
+          "Beaumont Plunge pool study",
+          283
+        ]
+      ],
+      "9": [
+        [
+          "Staff report and grant program materials",
+          338
+        ]
+      ],
+      "10": [
+        [
+          "Staff report and COVID-19 materials",
+          347
+        ]
+      ],
+      "11": [
+        [
+          "City attorney invoice materials",
+          364
+        ]
+      ]
+    },
+    "items": [
+      [
+        "CS1",
+        "Closed Session",
+        "Weka change-order dispute",
+        "The minutes report no discussion and no reportable action."
+      ],
+      [
+        "CS2",
+        "Closed Session",
+        "Labor negotiations",
+        "The minutes report no reportable action."
+      ],
+      [
+        "1",
+        "Consent",
+        "Approval of January 5 minutes",
+        "The consent calendar was approved unanimously."
+      ],
+      [
+        "2",
+        "Consent",
+        "FY 2021 budget to actual through December 2020",
+        "The consent calendar was approved unanimously."
+      ],
+      [
+        "3",
+        "Consent",
+        "Pardee Homes land dedications",
+        "The consent calendar was approved unanimously."
+      ],
+      [
+        "4",
+        "Public Hearing",
+        "Fairway Canyon specific plan amendment",
+        "The minutes record a motion to adopt the amendment, but do not state a vote result."
+      ],
+      [
+        "5",
+        "Action",
+        "Webb Municipal Finance contract extension",
+        "Council unanimously approved the first contract amendment."
+      ],
+      [
+        "6",
+        "Action",
+        "First-quarter fire services invoice",
+        "The minutes record a motion to approve $917,453.30; they do not state a vote result."
+      ],
+      [
+        "7",
+        "Action",
+        "Three Rings Ranch Park grant application",
+        "The minutes record a motion to adopt the resolution and direct submission of the grant application; they do not state a vote result."
+      ],
+      [
+        "8",
+        "Action",
+        "Stewart Park conceptual plan",
+        "The minutes record a motion to approve the draft plan and direct staff to proceed; they do not state a vote result."
+      ],
+      [
+        "9",
+        "Action",
+        "Small Business Assistance Grant Program",
+        "Council reached consensus to direct staff to launch a second round."
+      ],
+      [
+        "10",
+        "Action",
+        "COVID-19 staff update",
+        "The minutes list the update without recording a separate motion or vote."
+      ],
+      [
+        "11",
+        "Action",
+        "December 2020 city attorney invoices",
+        "Council unanimously approved $72,194.47 in invoices."
+      ]
+    ],
+    "documentNoteByItem": {
+      "2": "Other individual attachment boundaries have not been independently verified.",
+      "3": "Other individual attachment boundaries have not been independently verified.",
+      "4": "Other individual attachment boundaries have not been independently verified.",
+      "5": "Other individual attachment boundaries have not been independently verified.",
+      "6": "Other individual attachment boundaries have not been independently verified.",
+      "7": "Other individual attachment boundaries have not been independently verified.",
+      "8": "Other individual attachment boundaries have not been independently verified.",
+      "9": "Other individual attachment boundaries have not been independently verified.",
+      "10": "Other individual attachment boundaries have not been independently verified.",
+      "11": "Other individual attachment boundaries have not been independently verified."
+    }
+  },
+  "2021-02-23": {
+    "kind": "Special closed session",
+    "summary": "The special meeting addressed labor negotiations with SEIU. The minutes report no reportable action.",
+    "items": [
+      [
+        "1",
+        "Closed Session",
+        "Conference with labor negotiators",
+        "The minutes report no reportable action.",
+        758,
+        "item introduction"
+      ]
+    ]
+  },
+  "2021-02-02": {
+    "kind": "Closed and regular sessions",
+    "summary": "Council unanimously approved the consent calendar and recorded unanimous action on the audit, professional services, fire station repairs, wastewater service and other items.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-02-02-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 6,
+      "2": 11,
+      "3": 116,
+      "4": 144,
+      "5": 440,
+      "6": 609,
+      "7": 791,
+      "8": 811,
+      "9": 854,
+      "10": 862,
+      "11": 868,
+      "12": 874,
+      "13": 882,
+      "CS1": 2,
+      "CS2": 2,
+      "CS3": 2
+    },
+    "items": [
+      [
+        "CS1",
+        "Closed Session",
+        "Settlement agreement concerning tentative tract map 32850",
+        "Council unanimously approved an amendment to the existing settlement agreement."
+      ],
+      [
+        "CS2",
+        "Closed Session",
+        "Labor negotiations",
+        "The minutes report no reportable action."
+      ],
+      [
+        "CS3",
+        "Closed Session",
+        "Workers’ compensation cases",
+        "The minutes report no reportable action."
+      ],
+      [
+        "1",
+        "Consent",
+        "Approval of January 19 minutes",
+        "Council approved the consent calendar unanimously."
+      ],
+      [
+        "2",
+        "Consent",
+        "Ratification of warrants",
+        "Council approved the consent calendar unanimously."
+      ],
+      [
+        "3",
+        "Consent",
+        "Potrero Boulevard and Fourth Street traffic signal bonds",
+        "Council approved the consent calendar unanimously."
+      ],
+      [
+        "4",
+        "Consent",
+        "Survey monumentation and bond exonerations",
+        "Council approved the consent calendar unanimously."
+      ],
+      [
+        "5",
+        "Action",
+        "FY 2020 audited financial statements and internal controls",
+        "Council unanimously received and filed the audited statements and associated reports."
+      ],
+      [
+        "6",
+        "Action",
+        "Building and plan check service agreements",
+        "Council unanimously approved one-year extensions for Interwest, Scott Fazekas and Willdan."
+      ],
+      [
+        "7",
+        "Action",
+        "Moffatt & Nichol environmental services amendment",
+        "Council unanimously approved a $64,528 amendment, with a total contract amount not to exceed $411,669."
+      ],
+      [
+        "8",
+        "Action",
+        "Fire station roof repair",
+        "Council unanimously awarded a $49,800 contract to 4 Seasons Roofing and authorized change orders up to $4,980."
+      ],
+      [
+        "9",
+        "Action",
+        "Wastewater service request for Desert Lawn Drive parcel",
+        "Council unanimously approved the wastewater service request."
+      ],
+      [
+        "10",
+        "Action",
+        "Police support services supervisor position",
+        "Council unanimously approved unfreezing the position."
+      ],
+      [
+        "11",
+        "Action",
+        "Local emergency declaration",
+        "Council unanimously voted to make no change to the declaration."
+      ],
+      [
+        "12",
+        "Legislative Updates",
+        "January 2021 Townsend legislative update",
+        "The minutes list the update without recording a separate vote."
+      ],
+      [
+        "13",
+        "City Manager Report",
+        "January 2021 department project updates",
+        "The minutes list the project schedule updates without recording a separate vote."
+      ]
+    ],
+    "documentNoteByItem": {
+      "2": "Individual attachment boundaries have not been independently verified.",
+      "3": "Individual attachment boundaries have not been independently verified.",
+      "4": "Individual attachment boundaries have not been independently verified.",
+      "5": "Individual attachment boundaries have not been independently verified.",
+      "6": "Individual attachment boundaries have not been independently verified.",
+      "7": "Individual attachment boundaries have not been independently verified.",
+      "8": "Individual attachment boundaries have not been independently verified.",
+      "9": "Individual attachment boundaries have not been independently verified.",
+      "10": "Individual attachment boundaries have not been independently verified.",
+      "11": "Individual attachment boundaries have not been independently verified.",
+      "12": "Individual attachment boundaries have not been independently verified.",
+      "13": "Individual attachment boundaries have not been independently verified."
+    },
+    "documentsByItem": {
+      "1": [
+        [
+          "January 19, 2021 minutes",
+          6
+        ]
+      ]
+    }
   }
 }

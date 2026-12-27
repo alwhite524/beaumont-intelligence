@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3974,
-  "total_bytes": 69922455114,
+  "document_count": 3983,
+  "total_bytes": 73566686061,
   "documents": [
     {
       "path": "minutes/1945-1950-council-minutes.pdf",
@@ -22821,6 +22821,60 @@
       "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-01-05-agenda-packet.pdf",
       "bytes": 61022403,
       "sha256": "2b90bb0be761253da9479ab56fc62dae1f097aede404bc7d87b01343abe0b1c2"
+    },
+    {
+      "path": "records/agenda-packets/2021-intake/2021-01-19-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-01-19-agenda-packet.pdf",
+      "bytes": 246237193,
+      "sha256": "99b74614408a9cf04de44edbf71489cd58945bd9c9f50a03671744c81bf7345d"
+    },
+    {
+      "path": "records/agenda-packets/2021-intake/2021-02-02-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-02-02-agenda-packet.pdf",
+      "bytes": 569048318,
+      "sha256": "3e80aff49e381ce2b559e0efaab3d5d167845b01369e7e1545966eb400c0719e"
+    },
+    {
+      "path": "records/agenda-packets/2021-intake/2021-02-16-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-02-16-agenda-packet.pdf",
+      "bytes": 362552356,
+      "sha256": "402c2015b919bf1024c26022bbd1d46881d9e9eb265edaf90dbd31889a0405eb"
+    },
+    {
+      "path": "records/agenda-packets/2021-intake/2021-03-02-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-03-02-agenda-packet.pdf",
+      "bytes": 241113009,
+      "sha256": "d8fabdc1f5dce201dde6954285bb55796f304b9e22f207b0467c8a8a328ac62a"
+    },
+    {
+      "path": "records/agenda-packets/2021-intake/2021-03-16-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-03-16-agenda-packet.pdf",
+      "bytes": 494865403,
+      "sha256": "6e77b03ccc9e4c0063318dae2ec55ba935c29681a2606e0998eac0de1bae2672"
+    },
+    {
+      "path": "records/agenda-packets/2021-intake/2021-04-06-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-04-06-agenda-packet.pdf",
+      "bytes": 170101614,
+      "sha256": "3b52f60af904797feebece78278332c4c2a1746cbf38346854746fa5118391e6"
+    },
+    {
+      "path": "records/agenda-packets/2021-intake/2021-04-20-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-04-20-agenda-packet.pdf",
+      "bytes": 455515326,
+      "sha256": "d465af64b3576d953442149b132558bfe5543a5b6a75e41ff8495964b583cb2b"
+    },
+    {
+      "path": "records/agenda-packets/2021-intake/2021-05-04-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-05-04-agenda-packet.pdf",
+      "bytes": 835925506,
+      "sha256": "3b2e1c0ab303f2fcd4b6dbfa0ee3fc62b70ebf2cdd1747d1edacc92000e3263d"
+    },
+    {
+      "path": "records/agenda-packets/2021-intake/2021-05-18-agenda-packet.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-05-18-agenda-packet.pdf",
+      "bytes": 268872222,
+      "sha256": "45d6758fe696e145aa509bf6eaa83a8c3e644816cd208a8f2423b0e636f89bc5"
     },
     {
       "path": "records/agenda-packets/2021/2021-06-01_City-Council_Agenda-Packet.pdf",

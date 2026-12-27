@@ -535,6 +535,27 @@
       "url": "https://www.youtube.com/watch?v=4H70B0FTVnU",
       "title": "City Council Meeting | August 2, 2022",
       "verificationStatus": "verified-youtube-metadata"
+    },
+    {
+      "date": "2021-01-19",
+      "url": "https://www.youtube.com/watch?v=e1PtM4XtRCs",
+      "title": "City of Beaumont - City Council (January 19, 2021)",
+      "verificationStatus": "verified-youtube-metadata",
+      "transcriptStatus": "YouTube reports captions unavailable"
+    },
+    {
+      "date": "2021-02-23",
+      "url": "https://www.youtube.com/watch?v=Sjk0FqS3m9U",
+      "title": "City of Beaumont - City Council - Special Closed Session",
+      "verificationStatus": "title and session subject checked; date supplied by user",
+      "transcriptStatus": "YouTube automatic captions for public portion"
+    },
+    {
+      "date": "2021-02-02",
+      "url": "https://www.youtube.com/watch?v=GaTT9RGh-Rw",
+      "title": "City of Beaumont - City Council Meeting (February 2, 2021)",
+      "verificationStatus": "verified-youtube-metadata",
+      "transcriptStatus": "User will provide priority transcript"
     }
   ]
 }
