@@ -556,6 +556,20 @@
       "title": "City of Beaumont - City Council Meeting (February 2, 2021)",
       "verificationStatus": "verified-youtube-metadata",
       "transcriptStatus": "User will provide priority transcript"
+    },
+    {
+      "date": "2021-03-02",
+      "url": "https://www.youtube.com/watch?v=tYbgz6loYmU",
+      "title": "City of Beaumont - City Council (March 2, 2021)",
+      "verificationStatus": "verified-youtube-metadata",
+      "transcriptStatus": "YouTube automatic captions collected"
+    },
+    {
+      "date": "2021-02-16",
+      "url": "https://www.youtube.com/watch?v=lZyZNV8D0Ls",
+      "title": "City of Beaumont - City Council (February 16, 2021)",
+      "verificationStatus": "verified-youtube-metadata",
+      "transcriptStatus": "User will provide priority transcript"
     }
   ]
 }

@@ -202,7 +202,9 @@
   // packet pages belong together.
   const agendaMarkupSources = async (url) => {
     try {
-      const back = new URL(params.get("returnUrl"), window.location.href);
+      // A briefing can return to itself while identifying the corresponding
+      // agenda item separately for its attachment list.
+      const back = new URL(params.get("agendaUrl") || params.get("returnUrl"), window.location.href);
       if (back.origin !== window.location.origin || !/\/briefings\/\d{4}-\d{2}-\d{2}(?:-workshop)?-sources\.html$/.test(back.pathname)) return [];
       let page;
       try {
@@ -413,7 +415,12 @@
     if (hostDialog) hostDialog.close();
     else viewerBackLink.click();
   };
-  document.querySelector('#pdf-back').addEventListener('click', backToAgenda);
+  const pdfBack = document.querySelector('#pdf-back');
+  if (!hostDialog && returnLabel) {
+    pdfBack.setAttribute('aria-label', returnLabel);
+    pdfBack.title = returnLabel;
+  }
+  pdfBack.addEventListener('click', backToAgenda);
   viewerBackLink.addEventListener('click', event => {
     if (!hostDialog) return;
     event.preventDefault();

@@ -35,8 +35,16 @@
       ],
       "4": [
         [
-          "Staff report and agreement materials",
+          "Staff report",
           64
+        ],
+        [
+          "Acknowledgement and consent",
+          66
+        ],
+        [
+          "ERMAC subrogation agreement",
+          68
         ]
       ],
       "5": [
@@ -54,7 +62,7 @@
     },
     "documentNoteByItem": {
       "2": "Individual warrant document boundaries have not been verified.",
-      "4": "Individual agreement document boundaries have not been verified.",
+      "4": "Other individual agreement boundaries have not been independently verified.",
       "6": "Individual project update boundaries have not been verified."
     },
     "items": [
@@ -112,7 +120,11 @@
         "Department project updates",
         "Department project schedule updates were included in the packet; the minutes do not record a separate vote on this item."
       ]
-    ]
+    ],
+    "staffTitleByItem": {
+      "3": "FY 2022 Budget Timeline",
+      "4": "Authorize Acknowledgement and Consent to ERMAC Subrogation Agreement with George Hills Company, Inc."
+    }
   },
   "2021-01-19": {
     "kind": "Closed and regular sessions",
@@ -154,8 +166,24 @@
       ],
       "4": [
         [
-          "Staff report and specific plan materials",
+          "Staff report",
           133
+        ],
+        [
+          "Redlined conditions of approval",
+          138
+        ],
+        [
+          "General plan land use map",
+          178
+        ],
+        [
+          "Zoning map",
+          179
+        ],
+        [
+          "Aerial photograph",
+          180
         ]
       ],
       "5": [
@@ -296,6 +324,17 @@
       "9": "Other individual attachment boundaries have not been independently verified.",
       "10": "Other individual attachment boundaries have not been independently verified.",
       "11": "Other individual attachment boundaries have not been independently verified."
+    },
+    "staffTitleByItem": {
+      "2": "FY 2021 General Fund and Wastewater Fund Budget to Actual through December 2020",
+      "3": "Resolutions of the City of Beaumont Authorizing the City Manager to Accept Offers of Dedication of Parcels for Landscape Maintenance; Approve and Record the Certificates of Acceptance and Grant Deeds from Pardee Homes to the City of Beaumont",
+      "4": "Public Hearing Regarding Specific Plan Amendment (SP2020-0004) a City Initiated Request to Amend the Conditions of Approval for the Commonly Referred to Fairway Canyon/Tournament Hills Specific Plan that Include the Deletion of Condition 30.PLANNING.4 and 30.PLANNING.19, and the Update of Several Conditions to Reflect City of Beaumont in Place of the County of Riverside",
+      "5": "First Amendment to Contract with Webb Municipal Finance, LLC for a One-Year Extension through March 1, 2022",
+      "6": "Approval of Invoice from Riverside County Fire Department for First Quarter Fire Services",
+      "7": "Adopt a Resolution of the City of Beaumont City Council Approving Application for the State of California Per Capita Grant Funds",
+      "8": "Approval of the Draft Stewart Park Conceptual Plan - Capital Improvement Projects P-01 and P-10",
+      "9": "Direction to City Staff Regarding the Launch of the Second Round of Beaumont Small Business Assistance Grant Program (BAP)",
+      "10": "COVID-19 Update by City Staff"
     }
   },
   "2021-02-23": {
@@ -436,7 +475,7 @@
       "2": "Individual attachment boundaries have not been independently verified.",
       "3": "Individual attachment boundaries have not been independently verified.",
       "4": "Individual attachment boundaries have not been independently verified.",
-      "5": "Individual attachment boundaries have not been independently verified.",
+      "5": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "6": "Individual attachment boundaries have not been independently verified.",
       "7": "Individual attachment boundaries have not been independently verified.",
       "8": "Individual attachment boundaries have not been independently verified.",
@@ -452,7 +491,498 @@
           "January 19, 2021 minutes",
           6
         ]
+      ],
+      "3": [
+        [
+          "Staff report",
+          116
+        ]
+      ],
+      "4": [
+        [
+          "Staff report",
+          144
+        ]
+      ],
+      "5": [
+        [
+          "Staff report",
+          440
+        ],
+        [
+          "FY 2020 annual financial report",
+          444
+        ],
+        [
+          "Internal control and compliance report",
+          584
+        ],
+        [
+          "Appropriations limit procedures report",
+          595
+        ],
+        [
+          "Auditor communication",
+          598
+        ]
+      ],
+      "6": [
+        [
+          "Staff report",
+          609
+        ]
+      ],
+      "7": [
+        [
+          "Staff report",
+          791
+        ]
+      ],
+      "8": [
+        [
+          "Staff report",
+          811
+        ]
+      ],
+      "9": [
+        [
+          "Staff report",
+          854
+        ]
+      ],
+      "10": [
+        [
+          "Staff report",
+          862
+        ]
+      ],
+      "11": [
+        [
+          "Staff report",
+          868
+        ]
       ]
+    },
+    "staffTitleByItem": {
+      "3": "Accept Performance and Payment Bonds and Security Agreement for Traffic Signal Improvements at the Intersection of Potrero Boulevard and Fourth Street",
+      "4": "Accept Survey Monumentation for Tract Nos. 31468-6, 31468-7, 31469-4, 31469-6, 31469-7, 31469-8, 31469-9, and 37426; Authorize the Mayor to Sign the Certificate of Acceptance; and Authorize the City Manager to Exonerate the Associated Monumentation Bonds",
+      "5": "FY 2020 Audited Financial Statements and Internal Control Findings",
+      "6": "First Amendment to the Professional Service Agreements with Interwest Consulting Group, Inc., Scott Fazekas and Associates, Inc. and Willdan Engineering for Building and Plan Check Services for One-Year Extension through July 1, 2022",
+      "9": "Request for Wastewater Service to a 44 Acre Parcel (APN 413-290- 041) located on Desert Lawn Drive in the City of Calimesa TTM37802)",
+      "10": "Approval to Unfreeze the Support Services Supervisor Position for Police Department",
+      "11": "Review of Local Emergency Declaration Established via the Adoption of City of Beaumont Resolution No. 2020-07 Adopted on March 17, 2020"
+    }
+  },
+  "2021-03-02": {
+    "kind": "Closed and regular sessions",
+    "summary": "Council unanimously approved the consent calendar, continued a capital improvement hearing, authorized disaster recovery services, and discussed fire service agreement costs.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-03-02-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 6,
+      "2": 13,
+      "3": 53,
+      "4": 63,
+      "5": 68,
+      "6": 74,
+      "7": 75,
+      "8": 114,
+      "9": 160,
+      "10": 248,
+      "CS1": 2,
+      "CS2": 2,
+      "CS3": 2
+    },
+    "documentsByItem": {
+      "1": [
+        [
+          "February 16 minutes",
+          6
+        ],
+        [
+          "February 23 special minutes",
+          12
+        ]
+      ],
+      "2": [
+        [
+          "Staff report",
+          13
+        ]
+      ],
+      "3": [
+        [
+          "Staff report",
+          53
+        ]
+      ],
+      "4": [
+        [
+          "Staff report",
+          63
+        ]
+      ],
+      "5": [
+        [
+          "Staff report",
+          68
+        ]
+      ],
+      "6": [
+        [
+          "Staff report",
+          74
+        ]
+      ],
+      "7": [
+        [
+          "Staff report",
+          75
+        ],
+        [
+          "Professional services agreement",
+          77
+        ],
+        [
+          "Nth Generation proposal",
+          88
+        ]
+      ],
+      "8": [
+        [
+          "Staff report",
+          114
+        ]
+      ],
+      "9": [
+        [
+          "Staff report",
+          160
+        ]
+      ]
+    },
+    "documentNoteByItem": {
+      "2": "Individual attachment boundaries have not been independently verified.",
+      "3": "Individual attachment boundaries have not been independently verified.",
+      "4": "Individual attachment boundaries have not been independently verified.",
+      "5": "Individual attachment boundaries have not been independently verified.",
+      "6": "Individual attachment boundaries have not been independently verified.",
+      "7": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "8": "Individual attachment boundaries have not been independently verified.",
+      "9": "Individual attachment boundaries have not been independently verified.",
+      "10": "Individual attachment boundaries have not been independently verified."
+    },
+    "items": [
+      [
+        "CS1",
+        "Closed Session",
+        "Potential initiation of litigation",
+        "The minutes report no reportable action."
+      ],
+      [
+        "CS2",
+        "Closed Session",
+        "Labor negotiations",
+        "The minutes report no reportable action."
+      ],
+      [
+        "CS3",
+        "Closed Session",
+        "Workers’ compensation litigation",
+        "The minutes report no reportable action."
+      ],
+      [
+        "1",
+        "Consent",
+        "Approval of minutes",
+        "Council approved the consent calendar unanimously.",
+        6197
+      ],
+      [
+        "2",
+        "Consent",
+        "Woodside survey bonds and tract maps",
+        "Council approved the consent calendar unanimously.",
+        6197
+      ],
+      [
+        "3",
+        "Consent",
+        "Hybrid vehicle for environmental compliance",
+        "Council approved the consent calendar unanimously.",
+        6197
+      ],
+      [
+        "4",
+        "Consent",
+        "Community Services work truck",
+        "Council approved the consent calendar unanimously.",
+        6197
+      ],
+      [
+        "5",
+        "Consent",
+        "FY 2021 budget to actual through January 2021",
+        "A council member discussed the report before the unanimous consent vote.",
+        5948,
+        "discussion"
+      ],
+      [
+        "6",
+        "Public Hearing",
+        "Capital improvement plan revisions",
+        "Council unanimously continued the hearing to March 16.",
+        6228
+      ],
+      [
+        "7",
+        "Action",
+        "Disaster recovery and backup services",
+        "Council unanimously authorized a $179,897.12 contract with Nth Generation Computing.",
+        6345
+      ],
+      [
+        "8",
+        "Action",
+        "Beaumont Basin Watermaster liaisons",
+        "The minutes record White and Martinez as liaisons and Fenn as alternate.",
+        6656
+      ],
+      [
+        "9",
+        "Action",
+        "Fire protection and emergency services agreements",
+        "Council reached consensus to request the county’s basis for overhead costs and budget forecasts.",
+        7209
+      ],
+      [
+        "10",
+        "City Manager Report",
+        "February department project updates",
+        "A project update was included in the packet.",
+        9291
+      ]
+    ],
+    "staffTitleByItem": {
+      "2": "Accept Performance Bonds and Security Agreements for Survey Monuments from Woodside 05S, LP and Final Approval of Tract Map Nos. 37697 and 37698, Located in the Oak Valley and SCPGA Golf Course Specific Plan",
+      "3": "Authorize the Purchase of a Ford Fusion SEL Hybrid for Environmental Compliance Manager in the Amount of $28,839.10 from Fairview Ford",
+      "4": "Approve the Purchase of a Ford F150 Super Crew Work Truck for the Community Services Department in the Amount of $28,019.44 from Fairview Ford",
+      "5": "FY 2021 General Fund and Wastewater Fund Budget to Actual through January 2021",
+      "6": "Public Hearing Continued to March 16, 2021, Regarding Revisions to the Approved City Prior Year Capital Improvement Project Plan and the Fiscal Year 2021 – 2025 Capital Improvement Project Plans",
+      "8": "Mayoral Appointment of Liaisons to Beaumont Basin Watermaster Board",
+      "9": "Consideration of Cooperative Agreements Between the City of Beaumont, City of Banning, Riverside County and State of California for the Provision of Fire Protection, Rescue, Fire Marshal and Emergency Medical Services"
+    }
+  },
+  "2021-02-16": {
+    "kind": "Closed and regular sessions",
+    "summary": "Council approved the consent calendar, extended a tire-business moratorium, and authorized wastewater control, police technology, and investment management services.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-02-16-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 6,
+      "2": 12,
+      "3": 20,
+      "4": 26,
+      "5": 225,
+      "6": 226,
+      "7": 228,
+      "8": 274,
+      "9": 298,
+      "10": 519,
+      "11": 528,
+      "CS1": 2,
+      "CS2": 2
+    },
+    "documentsByItem": {
+      "1": [
+        [
+          "February 2, 2021 minutes",
+          6
+        ]
+      ],
+      "2": [
+        [
+          "Staff report",
+          12
+        ]
+      ],
+      "3": [
+        [
+          "Staff report",
+          20
+        ]
+      ],
+      "4": [
+        [
+          "Staff report",
+          26
+        ]
+      ],
+      "5": [
+        [
+          "Staff report",
+          225
+        ]
+      ],
+      "6": [
+        [
+          "Staff report",
+          226
+        ]
+      ],
+      "7": [
+        [
+          "Staff report",
+          228
+        ]
+      ],
+      "8": [
+        [
+          "Staff report",
+          274
+        ],
+        [
+          "Mobile equipment quote",
+          276
+        ],
+        [
+          "Equipment and services quote",
+          277
+        ],
+        [
+          "Vigilant invoice",
+          279
+        ],
+        [
+          "Vigilant enterprise service agreement",
+          281
+        ]
+      ],
+      "9": [
+        [
+          "Staff report",
+          298
+        ],
+        [
+          "Investment advisor request for proposals",
+          300
+        ],
+        [
+          "Professional services agreement",
+          339
+        ],
+        [
+          "Public Trust Advisors proposal",
+          349
+        ]
+      ],
+      "10": [
+        [
+          "Staff report",
+          519
+        ]
+      ]
+    },
+    "documentNoteByItem": {
+      "2": "Individual attachment boundaries have not been independently verified.",
+      "3": "Individual attachment boundaries have not been independently verified.",
+      "4": "Individual attachment boundaries have not been independently verified.",
+      "5": "Individual attachment boundaries have not been independently verified.",
+      "6": "Individual attachment boundaries have not been independently verified.",
+      "7": "Individual attachment boundaries have not been independently verified.",
+      "8": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "9": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "10": "Individual attachment boundaries have not been independently verified.",
+      "11": "Individual attachment boundaries have not been independently verified."
+    },
+    "items": [
+      [
+        "CS1",
+        "Closed Session",
+        "Potential initiation of litigation",
+        "The minutes report no reportable action."
+      ],
+      [
+        "CS2",
+        "Closed Session",
+        "City of Beaumont v. Norton Rose",
+        "The minutes report no reportable action."
+      ],
+      [
+        "1",
+        "Consent",
+        "Approval of February 2 minutes",
+        "Council approved the consent calendar unanimously."
+      ],
+      [
+        "2",
+        "Consent",
+        "Surplus property donation to historical society",
+        "Council approved the consent calendar unanimously."
+      ],
+      [
+        "3",
+        "Public Hearing",
+        "Tire sales and repair moratorium",
+        "Council extended the urgency ordinance for one year, 4–1; White voted no."
+      ],
+      [
+        "4",
+        "Action",
+        "On-call environmental services",
+        "Council unanimously approved one-year extensions for Chambers Group and PlaceWorks."
+      ],
+      [
+        "5",
+        "Action",
+        "SCADA services purchase order",
+        "Council unanimously approved a purchase order not to exceed $100,000 for SKM Engineering."
+      ],
+      [
+        "6",
+        "Action",
+        "Fellowship Church incident command facilities",
+        "Council unanimously authorized staff to create a facilities use agreement."
+      ],
+      [
+        "7",
+        "Action",
+        "Non-consensual towing agreements",
+        "Council unanimously received and filed the report."
+      ],
+      [
+        "8",
+        "Action",
+        "Automatic license plate reader technology",
+        "Council unanimously approved updated equipment, maintenance funding, and the Vigilant service agreement."
+      ],
+      [
+        "9",
+        "Action",
+        "Investment advisor and portfolio management",
+        "Council unanimously approved a three-year agreement with Public Trust Advisors and two optional one-year extensions."
+      ],
+      [
+        "10",
+        "Action",
+        "2021 legislative platform",
+        "Council unanimously approved the platform."
+      ],
+      [
+        "11",
+        "Action",
+        "January 2021 city attorney invoices",
+        "Council unanimously approved $78,225 in invoices."
+      ]
+    ],
+    "staffTitleByItem": {
+      "2": "Request from the San Gorgonio Pass Historical Society for a Donation of Surplus Property",
+      "3": "Hold a Public Hearing and Adopt Final One (1) Year Extension of Ordinance No. 1121 of an Interim Urgency Ordinance for a Temporary Moratorium Prohibiting Tire Sales and Tire Repair Establishments",
+      "4": "First Amendment to the Professional Services Agreements with Chambers Group, Inc., and PlaceWorks, Inc., for On-Call Environmental Services for a One-Year Extension through July 1, 2022",
+      "5": "Approval of Purchase Order, Not to Exceed $100,000 for SCADA Services Provided by SKM Engineering, LLC",
+      "6": "Authorize City Staff to Create a Facilities Use Agreement with the Fellowship Church for Establishment of an Incident Command Post to be Used in the Event of Floods, Mud Slides and Debris Flows Resulting from the Apple Fire and El Dorado Fires",
+      "7": "Report from City Staff Regarding the Execution of Non-Consensual Towing Services Agreements",
+      "8": "Approval to Replace/Update ALPR Technology",
+      "9": "Contract for Investment Advisor and Portfolio Management Services",
+      "10": "Approval of the City of Beaumont Legislative Platform for 2021"
     }
   }
 }

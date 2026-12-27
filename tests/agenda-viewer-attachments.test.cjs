@@ -9,10 +9,12 @@ function makeElement(url, title, kind = 'documentUrl') {
   return { dataset: { [kind]: url, title }, hasAttribute: () => false, closest: () => null, textContent: title };
 }
 function makeRow(id, docs) { return { id, querySelectorAll: () => docs }; }
-function setup(rows, back) {
+function setup(rows, back, agendaUrl) {
   const page = { querySelectorAll: () => rows };
-  const parent = { location: { pathname: new URL(back).pathname }, document: page };
-  const context = { URL, URLSearchParams, params: new URLSearchParams({ returnUrl: back }), window: { location: { href: 'https://example.test/documents/viewer.html', origin: 'https://example.test' }, parent }, agendaDocumentUrl: item => item.archiveUrl || item.officialUrl };
+  const parent = { location: { pathname: new URL(agendaUrl || back).pathname }, document: page };
+  const params = new URLSearchParams({ returnUrl: back });
+  if (agendaUrl) params.set('agendaUrl', agendaUrl);
+  const context = { URL, URLSearchParams, params, window: { location: { href: 'https://example.test/documents/viewer.html', origin: 'https://example.test' }, parent }, agendaDocumentUrl: item => item.archiveUrl || item.officialUrl };
   return vm.runInNewContext(`${extract}\nagendaMarkupSources`, context);
 }
 
@@ -24,6 +26,13 @@ test('viewer finds attachments in the selected item across archived document but
   assert.deepEqual(Array.from(result, x => x.title), ['Staff report', 'Attachment A']);
   assert.equal(result[1].archiveUrl, 'https://example.test/a.pdf#page=5');
   assert.equal((await lookup('https://example.test/a.pdf#page=5')).length, 2);
+});
+
+test('briefing return uses the separate same-item agenda for attachments', async () => {
+  const rows = [makeRow('item-8', [makeElement('https://example.test/packet.pdf#page=10','Staff report'), makeElement('https://example.test/packet.pdf#page=12','Agreement')]), makeRow('item-9', [makeElement('https://example.test/packet.pdf#page=20','Other item')])];
+  const lookup = setup(rows, 'https://example.test/briefings/2021-02-16.html#item-8', 'https://example.test/briefings/2021-02-16-sources.html#item-8');
+  assert.deepEqual(Array.from(await lookup('https://example.test/packet.pdf#page=10'), x => x.title), ['Staff report', 'Agreement']);
+  assert.equal((await setup(rows, 'https://example.test/briefings/2021-02-16.html#item-8', 'https://untrusted.test/briefings/2021-02-16-sources.html#item-8')('https://example.test/packet.pdf#page=10')).length, 0);
 });
 
 test('viewer refuses to combine ambiguous items and uses an explicit return anchor', async () => {
