@@ -42,6 +42,38 @@
       const seconds = meeting.items[item];
       if (row.querySelector('.agenda-video-time, .agenda-video-note')) continue;
       const body = row.querySelector('.agenda-body, .agenda-document-list, .agenda-documents') || row;
+      // The current Council model places a direct video button after each
+      // item's documents, including the shared consent vote where applicable.
+      if (results.hasAttribute('data-video-buttons')) {
+        if (!Number.isInteger(seconds)) {
+          const note = meeting.notes?.[item];
+          if (note) {
+            const paragraph = document.createElement('p');
+            paragraph.className = 'source-note agenda-video-note';
+            paragraph.textContent = note;
+            body.append(paragraph);
+          }
+          continue;
+        }
+        const destination = new URL(meeting.video);
+        destination.searchParams.set('t', seconds + 's');
+        const line = document.createElement('p');
+        line.className = 'agenda-video-time';
+        const link = document.createElement('a');
+        link.className = 'btn small';
+        link.href = destination.href;
+        link.target = '_blank';
+        link.rel = 'noopener';
+        link.textContent = 'Watch discussion';
+        link.setAttribute('aria-label', meeting.consent.includes(item)
+          ? `Watch the consent vote for item ${number}`
+          : `Watch discussion of item ${number}`);
+        if (meeting.consent.includes(item)) link.title = 'Watch the shared consent vote';
+        line.append(link);
+        if (meeting.consent.includes(item)) line.append(' Shared consent vote');
+        body.append(line);
+        continue;
+      }
       if (!Number.isInteger(seconds)) {
         const note = meeting.notes?.[item];
         if (note) {
