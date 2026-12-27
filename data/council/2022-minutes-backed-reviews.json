@@ -4390,6 +4390,205 @@
         "Council unanimously canceled the meeting."
       ]
     ],
-    "summary": "The official minutes document the actions below. The agenda packet has not been collected."
+    "summary": "The official minutes document the actions below. The supplied packet is linked at verified item starts; some attachment boundaries remain under review.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-04/2022-10-04-city-council-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 8,
+      "2": 15,
+      "3": 52,
+      "4": 105,
+      "5": 217,
+      "6": 226,
+      "7": 290,
+      "8": 387,
+      "9": 557,
+      "10": 566,
+      "11": 573,
+      "12": 580,
+      "13": 590,
+      "14": 598,
+      "15": 605,
+      "16": 634,
+      "17": 642,
+      "18": 650,
+      "19": 686,
+      "20": 698,
+      "21": 786,
+      "22": 794,
+      "23": 853
+    },
+    "documentsByItem": {
+      "3": [
+        [
+          "Staff report",
+          52
+        ],
+        [
+          "Certificate of acceptance",
+          54
+        ],
+        [
+          "PW2020-0544 maintenance bond packet",
+          56
+        ],
+        [
+          "PW2022-0818 maintenance bond packet",
+          77
+        ]
+      ],
+      "5": [
+        [
+          "Staff report",
+          217
+        ],
+        [
+          "Interagency service agreement",
+          220
+        ]
+      ],
+      "9": [
+        [
+          "Staff report",
+          557
+        ],
+        [
+          "Governmental funds activity",
+          564
+        ],
+        [
+          "Proprietary funds activity",
+          565
+        ]
+      ],
+      "10": [
+        [
+          "Staff report",
+          566
+        ],
+        [
+          "Tyler Technologies contract amendments",
+          568
+        ]
+      ],
+      "11": [
+        [
+          "Staff report",
+          573
+        ],
+        [
+          "Policy on land use and sensitive receptors",
+          574
+        ]
+      ],
+      "12": [
+        [
+          "Staff report",
+          580
+        ],
+        [
+          "Packet resolution attachment (teleconference resolution)",
+          582
+        ],
+        [
+          "Facility use application",
+          585
+        ],
+        [
+          "Fee waiver request",
+          589
+        ]
+      ],
+      "13": [
+        [
+          "Staff report",
+          590
+        ],
+        [
+          "Packet resolution attachment (teleconference resolution)",
+          592
+        ],
+        [
+          "Facility use application",
+          595
+        ],
+        [
+          "Fee waiver request",
+          597
+        ]
+      ],
+      "16": [
+        [
+          "Staff report",
+          634
+        ],
+        [
+          "Tesla savings analysis",
+          636
+        ],
+        [
+          "Self-Generation Incentive Program brochure",
+          640
+        ]
+      ],
+      "17": [
+        [
+          "Staff report",
+          642
+        ],
+        [
+          "Outstanding bonds by district",
+          644
+        ]
+      ],
+      "19": [
+        [
+          "Staff report",
+          686
+        ],
+        [
+          "Engineering development technician job description",
+          688
+        ],
+        [
+          "Public Works and Wastewater organization charts",
+          692
+        ]
+      ],
+      "20": [
+        [
+          "Staff report",
+          698
+        ],
+        [
+          "Motorola proposal and agreements",
+          700
+        ]
+      ],
+      "21": [
+        [
+          "Staff report",
+          786
+        ],
+        [
+          "Mark Thomas agreement amendment",
+          788
+        ]
+      ],
+      "22": [
+        [
+          "Staff report",
+          794
+        ],
+        [
+          "Professional services agreement",
+          796
+        ]
+      ]
+    },
+    "packetBasis": "Item starts are verified from the packet. Selected attachment starts are verified; others remain under review.",
+    "documentNoteByItem": {
+      "12": "The packet’s resolution attachment concerns teleconferencing rather than the fee waiver described in the staff report.",
+      "13": "The packet’s resolution attachment concerns teleconferencing rather than the fee waiver described in the staff report."
+    }
   }
 }
