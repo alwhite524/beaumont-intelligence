@@ -1,0 +1,28 @@
+{
+  "2021-01-05": {
+    "kind": "Closed and regular sessions",
+    "summary": "Council approved the consent calendar, considered the FY 2022 budget timeline, and authorized a subrogation agreement acknowledgement. The minutes also report actions on two closed-session matters.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-01-05-agenda-packet.pdf",
+    "packetPageByItem": {"CS1": 2, "CS2": 2, "CS3": 2, "1": 5, "2": 17, "3": 63, "4": 64, "5": 71, "6": 72},
+    "documentsByItem": {
+      "1": [["December 15, 2020 minutes", 5]],
+      "2": [["Warrants packet materials", 17]],
+      "3": [["Staff report", 63]],
+      "4": [["Staff report and agreement materials", 64]],
+      "5": [["Pending litigation report", 71]],
+      "6": [["Department projects schedule updates", 72]]
+    },
+    "documentNoteByItem": {"2": "Individual warrant document boundaries have not been verified.", "4": "Individual agreement document boundaries have not been verified.", "6": "Individual project update boundaries have not been verified."},
+    "items": [
+      ["CS1", "Closed Session", "Labor negotiations", "The minutes report no reportable action."],
+      ["CS2", "Closed Session", "Southwest Regional Council of Carpenters litigation", "Council authorized defense of the case once served, 4–0; Martinez was absent."],
+      ["CS3", "Closed Session", "Weka change-order dispute", "Council denied the claim, 4–0; Martinez was absent."],
+      ["1", "Consent", "Approval of minutes", "Council approved the December 15, 2020 minutes as part of the consent calendar, 4–0; Martinez was absent."],
+      ["2", "Consent", "Ratification of warrants", "Council approved the consent calendar, including warrants dated September 10, 17 and 24 and October 1, 2020, 4–0; Martinez was absent."],
+      ["3", "Action", "FY 2022 budget timeline", "The minutes record approval, 4–0, of a motion to receive and file or provide direction concerning the proposed timeline; Martinez was absent."],
+      ["4", "Action", "ERMAC subrogation agreement acknowledgement", "Council authorized the city manager to execute the acknowledgement and consent to the agreement with George Hills Company, 4–0; Martinez was absent."],
+      ["5", "City Attorney Report", "Status of pending litigation", "A pending litigation status report was included in the packet; the minutes do not record a separate vote on this item."],
+      ["6", "City Manager Report", "Department project updates", "Department project schedule updates were included in the packet; the minutes do not record a separate vote on this item."]
+    ]
+  }
+}

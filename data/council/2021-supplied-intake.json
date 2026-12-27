@@ -1,5 +1,5 @@
 {
-  "description": "User-supplied 2021 meeting intake. Do not publish links or transcribe until instructed. Dates and session identities require verification.",
+  "description": "User-supplied 2021 meeting source intake. Integration is authorized; verify dates, sessions and availability before publishing.",
   "packets": [
     {
       "date": "2021-01-05",
@@ -198,7 +198,8 @@
     {
       "date": "2021-01-05",
       "url": "https://www.youtube.com/watch?v=-_qNH2l-YWQ",
-      "status": "user supplied; metadata unverified"
+      "status": "user supplied; metadata unverified",
+      "availability": "YouTube reported video unavailable when checked."
     },
     {
       "date": "2021-01-19",
@@ -333,5 +334,15 @@
       "url": "https://www.youtube.com/watch?v=jggfcoCFQCY",
       "status": "user supplied; metadata unverified"
     }
-  ]
+  ],
+  "transcriptRequests": {
+    "note": "Reserved for user-provided YouTube transcripts, in priority order.",
+    "dates": [
+      "2021-05-04",
+      "2021-03-16",
+      "2021-04-20",
+      "2021-02-02",
+      "2021-02-16"
+    ]
+  }
 }
