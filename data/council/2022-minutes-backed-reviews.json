@@ -261,6 +261,36 @@
     },
     "packetBasis": "Printed item markers identify item starts; individual attachment boundaries have not been independently verified.",
     "documentsByItem": {
+      "7": [
+        [
+          "Staff report",
+          806
+        ],
+        [
+          "Attachment A · resolution",
+          808
+        ]
+      ],
+      "8": [
+        [
+          "Staff report",
+          813
+        ],
+        [
+          "Attachment A · resolution",
+          815
+        ]
+      ],
+      "9": [
+        [
+          "Staff report",
+          821
+        ],
+        [
+          "Attachment A · Dell quote",
+          823
+        ]
+      ],
       "11": [
         [
           "Item 11 packet materials",
@@ -632,7 +662,129 @@
       "17": 527,
       "18": 531
     },
-    "packetBasis": "Printed item markers identify item starts; individual attachment boundaries have not been independently verified."
+    "packetBasis": "Printed item markers identify item starts; individual attachment boundaries have not been independently verified.",
+    "documentsByItem": {
+      "6": [
+        [
+          "Staff report",
+          252
+        ],
+        [
+          "Attachment A · resolution",
+          253
+        ]
+      ],
+      "7": [
+        [
+          "Staff report",
+          261
+        ],
+        [
+          "Attachment A · resolution",
+          262
+        ]
+      ],
+      "9": [
+        [
+          "Staff report",
+          424
+        ],
+        [
+          "Attachment A · resolution",
+          428
+        ]
+      ],
+      "10": [
+        [
+          "Staff report",
+          431
+        ],
+        [
+          "Attachment A · resolution",
+          433
+        ],
+        [
+          "Attachment B · certifications and assurances",
+          435
+        ],
+        [
+          "Attachment C · authorized agent form",
+          439
+        ]
+      ],
+      "11": [
+        [
+          "Staff report",
+          440
+        ],
+        [
+          "Attachment A · resolution",
+          443
+        ],
+        [
+          "Attachment B · street list and map",
+          445
+        ]
+      ],
+      "12": [
+        [
+          "Staff report",
+          448
+        ],
+        [
+          "Attachment A · draft letter",
+          450
+        ]
+      ],
+      "13": [
+        [
+          "Staff report",
+          452
+        ],
+        [
+          "Attachment A · bond accountability information",
+          453
+        ]
+      ],
+      "14": [
+        [
+          "Staff report",
+          459
+        ],
+        [
+          "Attachment A · public works agreement",
+          461
+        ],
+        [
+          "Attachment C · supplemental proposal",
+          486
+        ]
+      ],
+      "16": [
+        [
+          "Staff report",
+          505
+        ],
+        [
+          "Attachment A · maintenance services agreement",
+          507
+        ],
+        [
+          "Attachment B · quote",
+          525
+        ]
+      ],
+      "17": [
+        [
+          "Staff report",
+          527
+        ],
+        [
+          "Attachment A · employment agreement amendment",
+          529
+        ]
+      ]
+    }
   },
   "2022-06-21": {
     "kind": "Regular and closed sessions",
@@ -853,7 +1005,131 @@
       "22": 530,
       "23": 571
     },
-    "packetBasis": "Printed item markers identify item starts; individual attachment boundaries have not been independently verified."
+    "packetBasis": "Printed item markers identify item starts; individual attachment boundaries have not been independently verified.",
+    "documentsByItem": {
+      "6": [
+        [
+          "Staff report",
+          54
+        ],
+        [
+          "Attachment A · general fund budget report",
+          56
+        ],
+        [
+          "Attachment B · wastewater fund budget report",
+          59
+        ]
+      ],
+      "7": [
+        [
+          "Staff report",
+          61
+        ],
+        [
+          "Attachment A · resolution",
+          65
+        ]
+      ],
+      "8": [
+        [
+          "Staff report",
+          68
+        ],
+        [
+          "Attachment A · contract amendment",
+          70
+        ]
+      ],
+      "9": [
+        [
+          "Staff report",
+          75
+        ],
+        [
+          "Attachment A · resolution",
+          77
+        ],
+        [
+          "Attachment B · general plan annual progress report",
+          79
+        ]
+      ],
+      "10": [
+        [
+          "Staff report",
+          96
+        ],
+        [
+          "Attachment A · resolution",
+          98
+        ]
+      ],
+      "13": [
+        [
+          "Staff report",
+          188
+        ],
+        [
+          "Attachment A · resolution",
+          190
+        ]
+      ],
+      "15": [
+        [
+          "Staff report",
+          424
+        ],
+        [
+          "Attachment A · business associate agreement",
+          426
+        ],
+        [
+          "Attachment B · joint powers agreement",
+          435
+        ]
+      ],
+      "17": [
+        [
+          "Staff report",
+          485
+        ],
+        [
+          "Attachment A · memorandum of understanding",
+          487
+        ]
+      ],
+      "18": [
+        [
+          "Staff report",
+          491
+        ],
+        [
+          "Attachment A · vehicles and equipment list",
+          493
+        ]
+      ],
+      "19": [
+        [
+          "Staff report",
+          497
+        ],
+        [
+          "Attachment A · requisition summary",
+          498
+        ]
+      ],
+      "20": [
+        [
+          "Staff report",
+          505
+        ],
+        [
+          "Attachment A · enterprise agreement",
+          507
+        ]
+      ]
+    }
   },
   "2022-09-06": {
     "kind": "Regular and closed sessions",
@@ -1049,19 +1325,25 @@
         "I.1",
         "Action",
         "September city attorney invoices",
-        "Council unanimously approved invoices of $113,859.40."
+        "Council unanimously approved invoices of $113,859.40.",
+        22128,
+        "discussion"
       ],
       [
         "O.1",
         "Reports",
         "Parks grants",
-        "The minutes record an announcement of parks grants."
+        "The minutes record an announcement of parks grants.",
+        22256,
+        "discussion"
       ],
       [
         "O.2",
         "Reports",
         "September department project schedule",
-        "The minutes list the project update."
+        "The minutes list the project update.",
+        22307,
+        "discussion"
       ]
     ]
   },
@@ -1965,6 +2247,58 @@
     },
     "packetBasis": "Printed item markers identify item starts; individual attachment boundaries have not been independently verified.",
     "documentsByItem": {
+      "6": [
+        [
+          "Staff report",
+          64
+        ],
+        [
+          "Attachment A · employment agreement",
+          65
+        ],
+        [
+          "Attachment B · job description",
+          75
+        ]
+      ],
+      "8": [
+        [
+          "Staff report",
+          89
+        ],
+        [
+          "Attachment A · invoice",
+          91
+        ],
+        [
+          "Attachment C · professional services agreement",
+          92
+        ]
+      ],
+      "10": [
+        [
+          "Staff report",
+          122
+        ],
+        [
+          "Attachment A · maintenance services agreement",
+          124
+        ],
+        [
+          "Attachment B · proposal",
+          132
+        ]
+      ],
+      "13": [
+        [
+          "Staff report",
+          179
+        ],
+        [
+          "Attachment A · invoice",
+          181
+        ]
+      ],
       "14": [
         [
           "Item 14 packet materials",
@@ -1973,6 +2307,20 @@
         [
           "Attachment A · surplus list",
           184
+        ]
+      ],
+      "15": [
+        [
+          "Staff report",
+          185
+        ],
+        [
+          "Attachment A · public works agreement",
+          189
+        ],
+        [
+          "Attachment D · camera quote",
+          206
         ]
       ]
     }
