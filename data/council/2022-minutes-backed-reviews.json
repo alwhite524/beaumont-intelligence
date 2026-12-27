@@ -4436,6 +4436,24 @@
           77
         ]
       ],
+      "4": [
+        [
+          "Staff report",
+          105
+        ],
+        [
+          "TMDL Task Force amendment 3",
+          107
+        ],
+        [
+          "Existing agreement and amendments 1 and 2",
+          130
+        ],
+        [
+          "Draft Task Force budget",
+          205
+        ]
+      ],
       "5": [
         [
           "Staff report",
@@ -4444,6 +4462,64 @@
         [
           "Interagency service agreement",
           220
+        ]
+      ],
+      "6": [
+        [
+          "Staff report",
+          226
+        ],
+        [
+          "PW2022-0921 monument bond packet",
+          228
+        ],
+        [
+          "PW2022-0922 monument bond packet",
+          248
+        ],
+        [
+          "PW2022-0923 monument bond packet",
+          269
+        ]
+      ],
+      "7": [
+        [
+          "Staff report",
+          290
+        ],
+        [
+          "PW2022-0821 agreement and bond",
+          294
+        ],
+        [
+          "PW2022-0815 agreement and bond",
+          327
+        ]
+      ],
+      "8": [
+        [
+          "Staff report",
+          387
+        ],
+        [
+          "Zoning code text and proposed amendments",
+          396
+        ],
+        [
+          "Accessory dwelling unit draft",
+          517
+        ],
+        [
+          "Accessory dwelling unit ordinance",
+          547
+        ],
+        [
+          "Zoning amendments ordinance",
+          549
+        ],
+        [
+          "Accessory dwelling unit draft copy",
+          552
         ]
       ],
       "9": [
@@ -4516,6 +4592,62 @@
           597
         ]
       ],
+      "14": [
+        [
+          "Staff report",
+          598
+        ],
+        [
+          "Automobile for hire application",
+          600
+        ],
+        [
+          "Certificate of liability insurance",
+          602
+        ],
+        [
+          "Vehicle photographs",
+          603
+        ]
+      ],
+      "15": [
+        [
+          "Staff report",
+          605
+        ],
+        [
+          "Redlined conditions of approval",
+          611
+        ],
+        [
+          "Tentative tract map",
+          621
+        ],
+        [
+          "General plan land use map",
+          622
+        ],
+        [
+          "Zoning map",
+          623
+        ],
+        [
+          "Aerial photograph",
+          624
+        ],
+        [
+          "Prior council record and supporting materials",
+          626
+        ],
+        [
+          "Public hearing notice",
+          631
+        ],
+        [
+          "September 4 public comment",
+          632
+        ]
+      ],
       "16": [
         [
           "Staff report",
@@ -4538,6 +4670,24 @@
         [
           "Outstanding bonds by district",
           644
+        ],
+        [
+          "CFD program update presentation",
+          645
+        ]
+      ],
+      "18": [
+        [
+          "Staff report",
+          650
+        ],
+        [
+          "Market analysis data",
+          652
+        ],
+        [
+          "Retail Coach presentation",
+          678
         ]
       ],
       "19": [
@@ -4585,10 +4735,11 @@
         ]
       ]
     },
-    "packetBasis": "Item starts are verified from the packet. Selected attachment starts are verified; others remain under review.",
+    "packetBasis": "Item starts and the identified attachment starts were checked against the supplied packet. Some attachments require further verification.",
     "documentNoteByItem": {
       "12": "The packet’s resolution attachment concerns teleconferencing rather than the fee waiver described in the staff report.",
-      "13": "The packet’s resolution attachment concerns teleconferencing rather than the fee waiver described in the staff report."
+      "13": "The packet’s resolution attachment concerns teleconferencing rather than the fee waiver described in the staff report.",
+      "15": "The staff report lists an August 16 applicant letter, but its starting page has not been identified in the supplied packet."
     }
   }
 }

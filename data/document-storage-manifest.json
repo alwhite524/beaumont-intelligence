@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3964,
-  "total_bytes": 69047269599,
+  "document_count": 3973,
+  "total_bytes": 69861432711,
   "documents": [
     {
       "path": "minutes/1945-1950-council-minutes.pdf",
@@ -22953,6 +22953,60 @@
       "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-04/2022-10-04-city-council-agenda-packet.pdf",
       "bytes": 814179064,
       "sha256": "9206870a01106c982af3bcf0e10096b2694eee7adc3007ab899ab94dcc30b59d"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-04/viewer-segments/pages-0001-0100.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-04/viewer-segments/pages-0001-0100.pdf",
+      "bytes": 103225473,
+      "sha256": "789cc358e5e7fbe941adef0d31a0ee7dd68f838f98238966130a63bf586fd05d"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-04/viewer-segments/pages-0101-0200.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-04/viewer-segments/pages-0101-0200.pdf",
+      "bytes": 78313827,
+      "sha256": "e1f0d70c9784f47c1a5efec039af013bfb55a8d34da65ea29eda5928e3c21909"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-04/viewer-segments/pages-0201-0300.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-04/viewer-segments/pages-0201-0300.pdf",
+      "bytes": 179998064,
+      "sha256": "af9f23801be095672b396915c0a0070629a24df5213303b2ab9cc872ba4f0e14"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-04/viewer-segments/pages-0301-0400.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-04/viewer-segments/pages-0301-0400.pdf",
+      "bytes": 137198837,
+      "sha256": "84a86c217d5ded88493447457b50ccb7f1c1b356b6d44715aaba07d912d59a58"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-04/viewer-segments/pages-0401-0500.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-04/viewer-segments/pages-0401-0500.pdf",
+      "bytes": 72281214,
+      "sha256": "cf66d77eb4aa5656e818bf25fe037a1dd83dc8f0c663666fffc56ce9697d82a5"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-04/viewer-segments/pages-0501-0600.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-04/viewer-segments/pages-0501-0600.pdf",
+      "bytes": 63438423,
+      "sha256": "c0bd489d8e328bf6f7fc664047c2fee4ec38dc60e74612f1473b46dedca2c8bc"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-04/viewer-segments/pages-0601-0700.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-04/viewer-segments/pages-0601-0700.pdf",
+      "bytes": 66784077,
+      "sha256": "f196b1043caf1926d5f80a809483c3be58ffd3473daae8bfb2339c2afcfe1302"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-04/viewer-segments/pages-0701-0800.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-04/viewer-segments/pages-0701-0800.pdf",
+      "bytes": 75236373,
+      "sha256": "d04e7a63452d91c921c054fb7d4d90ffbd5c807f89b264834a66cbf976126963"
+    },
+    {
+      "path": "records/agenda-packets/2022-10-04/viewer-segments/pages-0801-0853.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-04/viewer-segments/pages-0801-0853.pdf",
+      "bytes": 37686824,
+      "sha256": "da9f6e0007ec9cbbc2549b7eb13dcbed744296d001adaa3969679c3754e2387f"
     },
     {
       "path": "records/agenda-packets/2022-10-18/2022-10-18-city-council-agenda-packet.pdf",

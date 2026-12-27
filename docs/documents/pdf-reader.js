@@ -70,15 +70,18 @@
         disableStream: useRanges,
         disableAutoFetch: useRanges,
       });
-      // The original packet exceeds 2 GB. Page-preserving archive segments keep
-      // PDF.js range requests bounded while callers retain original page numbers.
-      const octoberPacket = /^https:\/\/documents\.beaumontintelligence\.com\/records\/agenda-packets\/2022-10-18\/2022-10-18-city-council-agenda-packet\.pdf$/i.test(url);
+      // Page-preserving segments keep large packets responsive while callers
+      // and attachment links retain the original packet page numbers.
+      const packetMatch = url.match(/^https:\/\/documents\.beaumontintelligence\.com\/records\/agenda-packets\/(2022-10-(?:04|18))\/\1-city-council-agenda-packet\.pdf$/i);
+      const pageCounts = { '2022-10-04': 853, '2022-10-18': 3795 };
       let pdf;
-      if (octoberPacket) {
-        const directory = 'https://documents.beaumontintelligence.com/records/agenda-packets/2022-10-18/viewer-segments/';
-        const segments = Array.from({ length: 38 }, (_, index) => {
+      if (packetMatch) {
+        const date = packetMatch[1];
+        const pageCount = pageCounts[date];
+        const directory = `https://documents.beaumontintelligence.com/records/agenda-packets/${date}/viewer-segments/`;
+        const segments = Array.from({ length: Math.ceil(pageCount / 100) }, (_, index) => {
           const start = index * 100 + 1;
-          const end = Math.min(start + 99, 3795);
+          const end = Math.min(start + 99, pageCount);
           const filename = `pages-${String(start).padStart(4, '0')}-${String(end).padStart(4, '0')}.pdf`;
           return [start, end, filename];
         });
@@ -86,7 +89,7 @@
         const tasks = [];
         session.task = { destroy: async () => { await Promise.allSettled(tasks.map(task => task.destroy())); } };
         pdf = {
-          numPages: 3795,
+          numPages: pageCount,
           async getPage(number) {
             const segment = segments.find(([start, end]) => number >= start && number <= end);
             if (!segment) throw new RangeError('Page is outside the packet');
