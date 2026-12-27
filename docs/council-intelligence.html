@@ -44,7 +44,7 @@
     </div></section>
   </main>
   <footer class="footer"><div class="wrap footer-grid"><div class="footer-brand"><a aria-label="Beaumont Intelligence home" class="footer-home" href="index.html"><img alt="" src="mbf-logo.png"><div><strong>Moving Beaumont Forward</strong><p>Beaumont Intelligence</p></div></a></div><div><strong>Connecting Today's Decisions to Tomorrow's Beaumont.</strong><p>Official records, historical context, and plain-English civic intelligence.</p></div><div><strong>Quick Links</strong><nav aria-label="Footer navigation" class="footer-nav"><a href="index.html">Home</a><a href="council-intelligence.html">Council Intelligence</a><a href="documents/index.html">Research Library</a></nav></div></div></footer>
-  <script src="council-meeting-sources.js?v=02eb95a94622"></script>
+  <script src="council-meeting-sources.js?v=ca3db8c585dd"></script>
   <script>
     (() => {
       const records = [...new Map((window.BI_COUNCIL_MEETING_SOURCES || [])
@@ -64,7 +64,7 @@
         const videoAndAgendaUnavailable = verifiedUnavailable || record.date.startsWith('2025-');
         const agendaPath = record.interactiveAgenda;
         const workshop = record.videoScope === 'workshop' || /workshop/i.test(record.transcript || '') || (!record.minutes && !record.packet && (record.documents || []).some(doc => /workshop/i.test(doc.title)));
-        const transcriptLink = record.transcript ? `<a class="btn small secondary" href="${record.transcript}">${(workshop || record.workshopVideo) ? 'Read workshop transcript' : 'Read transcript'} →</a>` : '';
+        const transcriptLink = record.transcript ? `<a class="btn small secondary" href="${record.transcript}">${record.transcriptIncomplete ? ((workshop || record.workshopVideo) ? 'Read partial workshop transcript' : 'Read partial transcript') : ((workshop || record.workshopVideo) ? 'Read workshop transcript' : 'Read transcript')} →</a>` : '';
         const interactiveAgenda = agendaPath ? `<a class="btn small secondary" href="${agendaPath}">Interactive agenda →</a>` : '';
         const minuteDocs = [...(record.minutes ? [{url: record.minutes, title: 'Meeting minutes'}] : []),
           ...(record.documents || []).filter(doc => /\bminutes\b/i.test(doc.title + ' ' + doc.url))];

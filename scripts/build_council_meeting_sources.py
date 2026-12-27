@@ -155,6 +155,8 @@ def meeting_records() -> list[dict[str, str | None]]:
             destination = 'transcripts/' + transcript.name
         record = meetings.setdefault(date, {'date': date, 'video': None, 'packet': None})
         record['transcript'] = destination
+        if '[Transcript truncated]' in transcript.read_text(encoding='utf-8', errors='replace'):
+            record['transcriptIncomplete'] = True
     # Original City-hosted packets identified during the 2022 workshop review.
     historical_reviews = ROOT / 'data/council/2022-minutes-backed-reviews.json'
     if historical_reviews.exists():
@@ -164,6 +166,10 @@ def meeting_records() -> list[dict[str, str | None]]:
                 record['packet'] = review['packet']
             if review.get('agenda'):
                 record['agenda'] = review['agenda']
+            if review.get('specialAgenda'):
+                documents = record.setdefault('documents', [])
+                if not any(d.get('url') == review['specialAgenda'] for d in documents):
+                    documents.append({'title': 'Special closed session agenda PDF', 'url': review['specialAgenda']})
     # Preserve separately identified workshops on dates with regular sessions.
     separate_workshops = ROOT / 'data/council/separate-workshops.json'
     if separate_workshops.exists():

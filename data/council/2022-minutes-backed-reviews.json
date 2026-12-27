@@ -9,7 +9,8 @@
         "Council approved a motion to exercise the contract termination provision without cause, 4–0, with Santos abstaining."
       ]
     ],
-    "summary": "Council took action on an employee contract in a special closed session."
+    "summary": "Council took action on an employee contract in a special closed session.",
+    "agenda": "https://documents.beaumontintelligence.com/official-documents/2022-04-08/special-closed-session-agenda.pdf"
   },
   "2022-04-11": {
     "kind": "Special closed session",
@@ -21,7 +22,8 @@
         "Council unanimously appointed Elizabeth Gibbs interim city manager, effective immediately."
       ]
     ],
-    "summary": "Council appointed Elizabeth Gibbs interim city manager in a special closed session."
+    "summary": "Council appointed Elizabeth Gibbs interim city manager in a special closed session.",
+    "agenda": "https://documents.beaumontintelligence.com/official-documents/2022-04-11/special-closed-session-agenda.pdf"
   },
   "2022-04-27": {
     "kind": "Budget workshop",
@@ -30,10 +32,17 @@
         "1",
         "Action",
         "Draft FY 2023 citywide budget",
-        "Council reviewed the proposed budget and gave guidance for modifications and research for a subsequent workshop."
+        "Council reviewed the proposed budget and gave guidance for modifications and research for a subsequent workshop.",
+        1022,
+        "discussion"
       ]
     ],
-    "summary": "Council reviewed the draft citywide budget and provided guidance for a subsequent workshop."
+    "summary": "Council reviewed the draft citywide budget and provided guidance for a subsequent workshop.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-04-27/2022-04-27-council-workshop-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 3
+    },
+    "packetBasis": "Printed item markers identify item starts; individual attachment boundaries have not been independently verified."
   },
   "2022-08-25": {
     "kind": "Special meeting",
@@ -225,7 +234,44 @@
         "The minutes list the department projects update under the interim city manager report."
       ]
     ],
-    "summary": "Council approved an interim city manager agreement, held hearings on specialized police equipment and the short-range transit plan, and considered financial, wastewater and parks matters. Consent items 1–3 and 5–10 passed together; item 4 was considered separately."
+    "summary": "Council approved an interim city manager agreement, held hearings on specialized police equipment and the short-range transit plan, and considered financial, wastewater and parks matters. Consent items 1–3 and 5–10 passed together; item 4 was considered separately.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-04-19/2022-04-19-city-council-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 8,
+      "2": 16,
+      "3": 48,
+      "4": 87,
+      "5": 653,
+      "6": 782,
+      "7": 806,
+      "8": 813,
+      "9": 821,
+      "10": 828,
+      "11": 840,
+      "12": 859,
+      "13": 942,
+      "14": 958,
+      "15": 976,
+      "16": 991,
+      "17": 998,
+      "18": 1010,
+      "19": 1019,
+      "20": 1023,
+      "21": 1041
+    },
+    "packetBasis": "Printed item markers identify item starts; individual attachment boundaries have not been independently verified.",
+    "documentsByItem": {
+      "11": [
+        [
+          "Item 11 packet materials",
+          840
+        ],
+        [
+          "Attachment A · policy manual cover",
+          857
+        ]
+      ]
+    }
   },
   "2022-05-03": {
     "kind": "Regular and closed sessions",
@@ -234,91 +280,121 @@
         "1",
         "Presentation",
         "Recycled water update",
-        "Albert A. Webb Associates presented an update; the minutes record public comments."
+        "Albert A. Webb Associates presented an update; the minutes record public comments.",
+        581,
+        "presentation"
       ],
       [
         "2",
         "Consent",
         "Approval of April 19 minutes",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        5720,
+        "consent vote"
       ],
       [
         "3",
         "Consent",
         "Ratification of warrants",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        5720,
+        "consent vote"
       ],
       [
         "4",
         "Consent",
         "Specialized police equipment policy ordinance",
-        "Council adopted the second reading on consent."
+        "Council adopted the second reading on consent.",
+        5720,
+        "consent vote"
       ],
       [
         "5",
         "Consent",
         "Security agreement and bonds",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        5720,
+        "consent vote"
       ],
       [
         "6",
         "Consent",
         "Parcel map 37938",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        5720,
+        "consent vote"
       ],
       [
         "7",
         "Consent",
         "Tract map 37696 and bonds",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        5720,
+        "consent vote"
       ],
       [
         "8",
         "Consent",
         "Local emergency and teleconference meetings",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        5720,
+        "consent vote"
       ],
       [
         "9",
         "Consent",
         "Building and plan-check service extensions",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        5720,
+        "consent vote"
       ],
       [
         "10",
         "Consent",
         "On-call environmental-service extensions",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        5720,
+        "consent vote"
       ],
       [
         "11",
         "Action",
         "Community services director employment agreement",
-        "Council unanimously approved the agreement with Doug Story and authorized the interim city manager to sign."
+        "Council unanimously approved the agreement with Doug Story and authorized the interim city manager to sign.",
+        5741,
+        "discussion"
       ],
       [
         "12",
         "Action",
         "Wildland protection reimbursement agreement",
-        "Council unanimously approved the FY 2022/23 Cal Fire agreement for $40,493.70."
+        "Council unanimously approved the FY 2022/23 Cal Fire agreement for $40,493.70.",
+        6082,
+        "discussion"
       ],
       [
         "13",
         "Action",
         "Citywide traffic signal maintenance",
-        "Council unanimously awarded a three-year agreement to Crosstown Electrical & Data, not to exceed $53,100."
+        "Council unanimously awarded a three-year agreement to Crosstown Electrical & Data, not to exceed $53,100.",
+        6322,
+        "discussion"
       ],
       [
         "14",
         "Action",
         "Letter opposing Assembly Bill 2011",
-        "Council unanimously approved the mayor signing a letter of opposition."
+        "Council unanimously approved the mayor signing a letter of opposition.",
+        6940,
+        "discussion"
       ],
       [
         "15",
         "Reports",
         "Current pending litigation",
-        "The minutes list this under the city attorney report."
+        "The minutes list this under the city attorney report.",
+        7162,
+        "public report"
       ],
       [
         "16",
@@ -330,16 +406,53 @@
         "CS-1",
         "Closed Session",
         "City manager appointment",
-        "The minutes report no reportable action."
+        "The minutes report no reportable action.",
+        10441,
+        "public report"
       ],
       [
         "Special-CS-1",
         "Special Closed Session",
         "Anticipated litigation: Noble Creek Vistas Specific Plan",
-        "The separate special-session minutes report no reportable action."
+        "The separate special-session minutes report no reportable action.",
+        10500,
+        "public introduction"
       ]
     ],
-    "summary": "Council heard a recycled-water update, approved the consent calendar, and acted on personnel, fire-protection and traffic-signal agreements. The regular and special closed sessions reported no action."
+    "summary": "Council heard a recycled-water update, approved the consent calendar, and acted on personnel, fire-protection and traffic-signal agreements. The regular and special closed sessions reported no action.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-05-03/2022-05-03-city-council-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 7,
+      "2": 18,
+      "3": 27,
+      "4": 65,
+      "5": 81,
+      "6": 498,
+      "7": 506,
+      "8": 662,
+      "9": 669,
+      "10": 778,
+      "11": 980,
+      "12": 996,
+      "13": 1020,
+      "14": 1162,
+      "15": 1187,
+      "16": 1188
+    },
+    "packetBasis": "Printed item markers identify item starts; individual attachment boundaries have not been independently verified.",
+    "specialAgenda": "https://documents.beaumontintelligence.com/official-documents/2022-05-03/special-closed-session-agenda.pdf",
+    "documentsByItem": {
+      "4": [
+        [
+          "Item 4 packet materials",
+          65
+        ],
+        [
+          "Attachment A · policy manual cover",
+          80
+        ]
+      ]
+    }
   },
   "2022-06-07": {
     "kind": "Regular and closed sessions",
@@ -367,97 +480,129 @@
         "2",
         "Consent",
         "Approval of May 17 minutes",
-        "Approved 4–0 on consent, with Martinez absent."
+        "Approved 4–0 on consent, with Martinez absent.",
+        5280,
+        "consent vote"
       ],
       [
         "3",
         "Consent",
         "Ratification of warrants",
-        "Approved 4–0 on consent, with Martinez absent."
+        "Approved 4–0 on consent, with Martinez absent.",
+        5280,
+        "consent vote"
       ],
       [
         "4",
         "Consent",
         "Bond exoneration and maintenance bonds",
-        "Approved 4–0 on consent, with Martinez absent."
+        "Approved 4–0 on consent, with Martinez absent.",
+        5280,
+        "consent vote"
       ],
       [
         "5",
         "Consent",
         "Public improvements and bond exoneration",
-        "Approved 4–0 on consent, with Martinez absent."
+        "Approved 4–0 on consent, with Martinez absent.",
+        5280,
+        "consent vote"
       ],
       [
         "6",
         "Consent",
         "Second Street and Pennsylvania Avenue dedication",
-        "Approved 4–0 on consent, with Martinez absent."
+        "Approved 4–0 on consent, with Martinez absent.",
+        5280,
+        "consent vote"
       ],
       [
         "7",
         "Consent",
         "Sorenstam Drive dedication",
-        "Approved 4–0 on consent, with Martinez absent."
+        "Approved 4–0 on consent, with Martinez absent.",
+        5280,
+        "consent vote"
       ],
       [
         "8",
         "Consent",
         "Tract maps 36307 and 36307-1",
-        "Approved 4–0 on consent, with Martinez absent."
+        "Approved 4–0 on consent, with Martinez absent.",
+        5280,
+        "consent vote"
       ],
       [
         "9",
         "Consent",
         "Local emergency and teleconferencing",
-        "Approved 4–0 on consent, with Martinez absent."
+        "Approved 4–0 on consent, with Martinez absent.",
+        5280,
+        "consent vote"
       ],
       [
         "10",
         "Consent",
         "Low Carbon Transit Operations Program free-fare promotion",
-        "Approved 4–0 on consent, with Martinez absent."
+        "Approved 4–0 on consent, with Martinez absent.",
+        5280,
+        "consent vote"
       ],
       [
         "11",
         "Consent",
         "SB 1 road project list",
-        "Approved 4–0 on consent, with Martinez absent."
+        "Approved 4–0 on consent, with Martinez absent.",
+        5280,
+        "consent vote"
       ],
       [
         "12",
         "Action",
         "Letter to Riverside County Board of Supervisors",
-        "Council directed a member to attend a Board meeting and seek a workshop for Beaumont and Cherry Valley residents on the warehouse building process. Lara was directed to work with staff on edits."
+        "Council directed a member to attend a Board meeting and seek a workshop for Beaumont and Cherry Valley residents on the warehouse building process. Lara was directed to work with staff on edits.",
+        5301,
+        "discussion"
       ],
       [
         "13",
         "Action",
         "Bond accountability information",
-        "Council directed the Finance and Audit Committee to publish the document in an easy-to-find place on the City website."
+        "Council directed the Finance and Audit Committee to publish the document in an easy-to-find place on the City website.",
+        8181,
+        "discussion"
       ],
       [
         "14",
         "Action",
         "Rangel Park concrete agreement",
-        "Council ratified the TSR Construction and Inspection agreement, not to exceed $101,200 including contingency, 4–0."
+        "Council ratified the TSR Construction and Inspection agreement, not to exceed $101,200 including contingency, 4–0.",
+        8420,
+        "discussion"
       ],
       [
         "15",
         "Action",
         "Rangel Park sports-field lighting controls",
-        "Council approved an installation agreement up to $46,750 and directed a letter to Southern California Edison about energizing the lights, 4–0."
+        "Council approved an installation agreement up to $46,750 and directed a letter to Southern California Edison about energizing the lights, 4–0.",
+        8580,
+        "discussion"
       ],
       [
         "16",
         "Action",
         "Rangel Park fence maintenance",
-        "Council approved an agreement with UC Fence up to $49,100, 4–0."
+        "Council approved an agreement with UC Fence up to $49,100, 4–0.",
+        8861,
+        "discussion"
       ],
       [
         "17",
         "Action",
         "Chief of Police employment agreement",
-        "Council authorized the first amendment, 4–0."
+        "Council authorized the first amendment, 4–0.",
+        9080,
+        "discussion"
       ],
       [
         "18",
@@ -465,7 +610,29 @@
         "Park capital improvement projects update",
         "The minutes list the update and a recommended receive-and-file action."
       ]
-    ]
+    ],
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-06-07/2022-06-07-city-council-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 7,
+      "2": 8,
+      "3": 14,
+      "4": 59,
+      "5": 205,
+      "6": 252,
+      "7": 261,
+      "8": 287,
+      "9": 424,
+      "10": 431,
+      "11": 440,
+      "12": 448,
+      "13": 452,
+      "14": 459,
+      "15": 488,
+      "16": 505,
+      "17": 527,
+      "18": 531
+    },
+    "packetBasis": "Printed item markers identify item starts; individual attachment boundaries have not been independently verified."
   },
   "2022-06-21": {
     "kind": "Regular and closed sessions",
@@ -499,121 +666,161 @@
         "3",
         "Action",
         "Letters concerning railroad incident",
-        "Council directed staff to send letters as written and seek other agencies’ participation."
+        "Council directed staff to send letters as written and seek other agencies’ participation.",
+        5242,
+        "discussion"
       ],
       [
         "4",
         "Consent",
         "Approval of June 7 minutes",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        8080,
+        "consent vote"
       ],
       [
         "5",
         "Consent",
         "Ratification of warrants",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        8080,
+        "consent vote"
       ],
       [
         "6",
         "Consent",
         "General Fund and Wastewater budget-to-actual report",
-        "Received and filed on consent."
+        "Received and filed on consent.",
+        8080,
+        "consent vote"
       ],
       [
         "7",
         "Consent",
         "Local emergency and teleconferencing",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        8080,
+        "consent vote"
       ],
       [
         "8",
         "Consent",
         "NV5 professional-services amendment",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        8080,
+        "consent vote"
       ],
       [
         "9",
         "Consent",
         "2021 General Plan annual progress report",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        8080,
+        "consent vote"
       ],
       [
         "10",
         "Consent",
         "November 2022 municipal election",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        8080,
+        "consent vote"
       ],
       [
         "11",
         "Consent",
         "Westside fire station bids",
-        "Council rejected all bids and authorized readvertising on consent."
+        "Council rejected all bids and authorized readvertising on consent.",
+        8080,
+        "consent vote"
       ],
       [
         "12",
         "Public Hearing",
         "FY 2022–23 budget, appropriation limit and capital plan",
-        "Council unanimously adopted the appropriation limit, operating budget and FY 2023–27 capital plan."
+        "Council unanimously adopted the appropriation limit, operating budget and FY 2023–27 capital plan.",
+        8100,
+        "discussion"
       ],
       [
         "13",
         "Successor Agency",
         "Request for dissolution",
-        "The Successor Agency unanimously requested formal dissolution from the Oversight Board."
+        "The Successor Agency unanimously requested formal dissolution from the Oversight Board.",
+        8521,
+        "discussion"
       ],
       [
         "14",
         "Action",
         "Cost allocation plans",
-        "Council unanimously approved both plans."
+        "Council unanimously approved both plans.",
+        8782,
+        "discussion"
       ],
       [
         "15",
         "Action",
         "Keenan and fire-district benefits agreements",
-        "Council unanimously authorized the agreements."
+        "Council unanimously authorized the agreements.",
+        11421,
+        "discussion"
       ],
       [
         "16",
         "Action",
         "Swiftly transit subscription",
-        "Council unanimously approved a five-year subscription not to exceed $249,200."
+        "Council unanimously approved a five-year subscription not to exceed $249,200.",
+        11641,
+        "discussion"
       ],
       [
         "17",
         "Action",
         "Banning free-fare promotion memorandum",
-        "Council unanimously approved the memorandum."
+        "Council unanimously approved the memorandum.",
+        11921,
+        "discussion"
       ],
       [
         "18",
         "Action",
         "Vehicle and equipment pre-approvals",
-        "Council approved purchases within budget authority 4–0; Fenn recused."
+        "Council approved purchases within budget authority 4–0; Fenn recused.",
+        12061,
+        "discussion"
       ],
       [
         "19",
         "Action",
         "FY 2023 requisitions over $25,000",
-        "Council unanimously approved the listed requisitions with amounts specified in the attachment."
+        "Council unanimously approved the listed requisitions with amounts specified in the attachment.",
+        12280,
+        "discussion"
       ],
       [
         "20",
         "Action",
         "ESRI enterprise agreement",
-        "Council approved the agreement 4–0; White recused."
+        "Council approved the agreement 4–0; White recused.",
+        12401,
+        "discussion"
       ],
       [
         "21",
         "Action",
         "April city attorney invoices",
-        "Council unanimously approved $135,442.80 in invoices; the city attorney recused."
+        "Council unanimously approved $135,442.80 in invoices; the city attorney recused.",
+        12782,
+        "discussion"
       ],
       [
         "22",
         "Action",
         "Letters opposing Assembly bills",
-        "Council unanimously approved letters opposing AB 1778, AB 2438 and AB 2237."
+        "Council unanimously approved letters opposing AB 1778, AB 2438 and AB 2237.",
+        12841,
+        "discussion"
       ],
       [
         "23",
@@ -621,7 +828,32 @@
         "May project updates",
         "The minutes list the project updates under the city manager report."
       ]
-    ]
+    ],
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-06-21/2022-06-21-city-council-agenda-packet.pdf",
+    "packetPageByItem": {
+      "3": 8,
+      "4": 13,
+      "5": 20,
+      "6": 54,
+      "7": 61,
+      "8": 68,
+      "9": 75,
+      "10": 96,
+      "11": 101,
+      "12": 149,
+      "13": 188,
+      "14": 193,
+      "15": 424,
+      "16": 465,
+      "17": 485,
+      "18": 491,
+      "19": 497,
+      "20": 505,
+      "21": 514,
+      "22": 530,
+      "23": 571
+    },
+    "packetBasis": "Printed item markers identify item starts; individual attachment boundaries have not been independently verified."
   },
   "2022-09-06": {
     "kind": "Regular and closed sessions",
@@ -745,55 +977,73 @@
         "B.1",
         "Closed Session",
         "Existing litigation: Mileena Garcia et al.",
-        "Council unanimously authorized defense of the case."
+        "Council unanimously authorized defense of the case.",
+        366,
+        "public introduction"
       ],
       [
         "G.1",
         "Consent",
         "Ratification of warrants",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        4500,
+        "consent vote"
       ],
       [
         "G.2",
         "Consent",
         "Approval of October 4 minutes",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        4500,
+        "consent vote"
       ],
       [
         "G.3",
         "Consent",
         "Public improvements and bond exoneration",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        4500,
+        "consent vote"
       ],
       [
         "G.4",
         "Consent",
         "State highway electrical facilities cost-sharing",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        4500,
+        "consent vote"
       ],
       [
         "G.5",
         "Consent",
         "Highland Springs Avenue dedication",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        4500,
+        "consent vote"
       ],
       [
         "G.6",
         "Consent",
         "Sewer improvement bond exoneration",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        4500,
+        "consent vote"
       ],
       [
         "G.7",
         "Consent",
         "Reauthorization of teleconference meetings",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        4500,
+        "consent vote"
       ],
       [
         "H.1",
         "Public Hearing",
         "Exeter Cherry Valley project",
-        "Council voted against certifying the EIR and approving the related plan, map, plot plans and development agreement; White recused."
+        "Council voted against certifying the EIR and approving the related plan, map, plot plans and development agreement; White recused.",
+        4522,
+        "discussion"
       ],
       [
         "I.1",
@@ -823,31 +1073,41 @@
         "B.1",
         "Closed Session",
         "Police managers labor negotiations",
-        "The minutes report no closed-session action; related open-session action appears under D.1."
+        "The minutes report no closed-session action; related open-session action appears under D.1.",
+        363,
+        "public introduction"
       ],
       [
         "B.2",
         "Closed Session",
         "Existing litigation",
-        "No reportable action."
+        "No reportable action.",
+        380,
+        "public introduction"
       ],
       [
         "B.3",
         "Closed Session",
         "Anticipated litigation: tract map 32850",
-        "No reportable action."
+        "No reportable action.",
+        401,
+        "public introduction"
       ],
       [
         "B.4",
         "Closed Session",
         "Anticipated litigation: Noble Creek Vistas",
-        "No reportable action."
+        "No reportable action.",
+        421,
+        "public introduction"
       ],
       [
         "B.5",
         "Closed Session",
         "Potential initiation of litigation",
-        "No reportable action."
+        "No reportable action.",
+        441,
+        "public introduction"
       ],
       [
         "D.1",
@@ -859,103 +1119,137 @@
         "G.1",
         "Consent",
         "Ratification of warrants",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        6120,
+        "consent vote"
       ],
       [
         "G.2",
         "Consent",
         "Approval of November 1 minutes",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        6120,
+        "consent vote"
       ],
       [
         "G.3",
         "Consent",
         "Downtown and citywide zoning amendments",
-        "Council separately and unanimously adopted the second reading."
+        "Council separately and unanimously adopted the second reading.",
+        6141,
+        "discussion"
       ],
       [
         "G.4",
         "Consent",
         "Sewer bond exoneration",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        6120,
+        "consent vote"
       ],
       [
         "G.5",
         "Consent",
         "Annual fire inspection report",
-        "Received and filed on consent."
+        "Received and filed on consent.",
+        6120,
+        "consent vote"
       ],
       [
         "G.6",
         "Consent",
         "Abandoned vehicle abatement program",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        6120,
+        "consent vote"
       ],
       [
         "G.7",
         "Consent",
         "Teleconference meetings",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        6120,
+        "consent vote"
       ],
       [
         "G.8",
         "Consent",
         "Youth basketball facility fee waiver",
-        "Approved unanimously on consent."
+        "Approved unanimously on consent.",
+        6120,
+        "consent vote"
       ],
       [
         "G.9",
         "Consent",
         "Master drainage plan engineering amendment",
-        "Approved on consent, not to exceed $61,847."
+        "Approved on consent, not to exceed $61,847.",
+        6120,
+        "consent vote"
       ],
       [
         "G.10",
         "Consent",
         "Gymnasium air conditioning and electrical costs",
-        "Ratified on consent for $37,760."
+        "Ratified on consent for $37,760.",
+        6120,
+        "consent vote"
       ],
       [
         "G.11",
         "Consent",
         "Pennsylvania Avenue mitigation letter of credit",
-        "Authorized on consent, not to exceed $96,000."
+        "Authorized on consent, not to exceed $96,000.",
+        6120,
+        "consent vote"
       ],
       [
         "G.12",
         "Consent",
         "Beaumont Youth Council",
-        "Council unanimously approved creation of the advisory board."
+        "Council unanimously approved creation of the advisory board.",
+        6320,
+        "discussion"
       ],
       [
         "H.1",
         "Public Hearing",
         "2022 California Building Standards Code",
-        "Council unanimously approved the first reading."
+        "Council unanimously approved the first reading.",
+        7000,
+        "discussion"
       ],
       [
         "H.2",
         "Public Hearing",
         "2022 California Fire Code",
-        "Council unanimously approved the first reading."
+        "Council unanimously approved the first reading.",
+        7200,
+        "discussion"
       ],
       [
         "H.3",
         "Public Hearing",
         "Community Development Block Grant applications",
-        "Council unanimously authorized applications for Downtown Blight Abatement and the Boys & Girls Club, subject to stated funding conditions."
+        "Council unanimously authorized applications for Downtown Blight Abatement and the Boys & Girls Club, subject to stated funding conditions.",
+        7361,
+        "discussion"
       ],
       [
         "H.4",
         "Public Hearing",
         "Beaumont Crossroads II development agreement",
-        "Council unanimously approved the first reading of a partial assignment."
+        "Council unanimously approved the first reading of a partial assignment.",
+        7860,
+        "discussion"
       ],
       [
         "H.5",
         "Public Hearing",
         "Tract map 32850 and settlement amendment",
-        "Council unanimously approved modifications and the third settlement amendment."
+        "Council unanimously approved modifications and the third settlement amendment.",
+        8245,
+        "discussion"
       ],
       [
         "H.6",
@@ -967,37 +1261,49 @@
         "I.1",
         "Action",
         "Noble Creek Vistas status update",
-        "The minutes record a project update."
+        "The minutes record a project update.",
+        8741,
+        "discussion"
       ],
       [
         "I.2",
         "Action",
         "Police station owner’s representative",
-        "Council directed staff to issue a request for proposals."
+        "Council directed staff to issue a request for proposals.",
+        9520,
+        "discussion"
       ],
       [
         "I.3",
         "Action",
         "Citywide truck routes",
-        "Council directed staff to research enforcement and signage and discuss a future subcommittee."
+        "Council directed staff to research enforcement and signage and discuss a future subcommittee.",
+        9760,
+        "discussion"
       ],
       [
         "I.4",
         "Action",
         "Pennsylvania Avenue grade separation engineering",
-        "Council unanimously approved the Moffatt & Nichol amendment up to $144,705."
+        "Council unanimously approved the Moffatt & Nichol amendment up to $144,705.",
+        12060,
+        "discussion"
       ],
       [
         "I.5",
         "Action",
         "Wastewater laboratory testing services",
-        "Council unanimously approved an extension through June 30, 2024, up to $191,000."
+        "Council unanimously approved an extension through June 30, 2024, up to $191,000.",
+        12324,
+        "discussion"
       ],
       [
         "I.6",
         "Action",
         "October city attorney invoices",
-        "The minutes record a motion to approve $97,518.15; a vote is not stated."
+        "The minutes record a motion to approve $97,518.15; a vote is not stated.",
+        12402,
+        "discussion"
       ],
       [
         "O.1",
@@ -1015,181 +1321,241 @@
         "Special-C.1",
         "Special meeting",
         "Recognition of outgoing elected officials",
-        "The special-meeting minutes record recognition of outgoing officials."
+        "The special-meeting minutes record recognition of outgoing officials.",
+        622,
+        "recognition"
       ],
       [
         "Special-D.1",
         "Special meeting",
         "Election results",
-        "Council unanimously certified the November 8 municipal election results."
+        "Council unanimously certified the November 8 municipal election results.",
+        820,
+        "discussion"
       ],
       [
         "Special-D.2",
         "Special meeting",
         "Council reorganization",
-        "Council unanimously ratified selection of the mayor and mayor pro tempore under the sequential process."
+        "Council unanimously ratified selection of the mayor and mayor pro tempore under the sequential process.",
+        1265,
+        "discussion"
       ],
       [
         "B.1",
         "Presentation",
         "Coachella Valley rail project",
-        "The regular-meeting minutes list an update."
+        "The regular-meeting minutes list an update.",
+        4241,
+        "presentation"
       ],
       [
         "D.1",
         "Consent",
         "Ratification of warrants",
-        "Approved unanimously on consent; the minutes note non-substantive changes to D.5."
+        "Approved unanimously on consent; the minutes note non-substantive changes to D.5.",
+        5501,
+        "consent vote"
       ],
       [
         "D.2",
         "Consent",
         "Approval of November 15 minutes",
-        "Approved unanimously on consent; the minutes note non-substantive changes to D.5."
+        "Approved unanimously on consent; the minutes note non-substantive changes to D.5.",
+        5501,
+        "consent vote"
       ],
       [
         "D.3",
         "Consent",
         "Teleconference meetings",
-        "Approved unanimously on consent; the minutes note non-substantive changes to D.5."
+        "Approved unanimously on consent; the minutes note non-substantive changes to D.5.",
+        5501,
+        "consent vote"
       ],
       [
         "D.4",
         "Consent",
         "Police professional training purchase order",
-        "Approved unanimously on consent; the minutes note non-substantive changes to D.5."
+        "Approved unanimously on consent; the minutes note non-substantive changes to D.5.",
+        5501,
+        "consent vote"
       ],
       [
         "D.5",
         "Consent",
         "Beaumont Crossroads II agreement assignment",
-        "Approved unanimously on consent; the minutes note non-substantive changes to D.5."
+        "Approved unanimously on consent; the minutes note non-substantive changes to D.5.",
+        5501,
+        "consent vote"
       ],
       [
         "D.6",
         "Consent",
         "2022 building standards ordinance",
-        "Approved unanimously on consent; the minutes note non-substantive changes to D.5."
+        "Approved unanimously on consent; the minutes note non-substantive changes to D.5.",
+        5501,
+        "consent vote"
       ],
       [
         "D.7",
         "Consent",
         "2022 fire code ordinance",
-        "Approved unanimously on consent; the minutes note non-substantive changes to D.5."
+        "Approved unanimously on consent; the minutes note non-substantive changes to D.5.",
+        5501,
+        "consent vote"
       ],
       [
         "D.8",
         "Consent",
         "Corrected FY 2021–22 appropriations limit",
-        "Approved unanimously on consent; the minutes note non-substantive changes to D.5."
+        "Approved unanimously on consent; the minutes note non-substantive changes to D.5.",
+        5501,
+        "consent vote"
       ],
       [
         "D.9",
         "Consent",
         "Bond exonerations",
-        "Approved unanimously on consent; the minutes note non-substantive changes to D.5."
+        "Approved unanimously on consent; the minutes note non-substantive changes to D.5.",
+        5501,
+        "consent vote"
       ],
       [
         "D.10",
         "Consent",
         "Tract map 31462-20",
-        "Approved unanimously on consent; the minutes note non-substantive changes to D.5."
+        "Approved unanimously on consent; the minutes note non-substantive changes to D.5.",
+        5501,
+        "consent vote"
       ],
       [
         "D.11",
         "Consent",
         "Tract map 31462-24",
-        "Approved unanimously on consent; the minutes note non-substantive changes to D.5."
+        "Approved unanimously on consent; the minutes note non-substantive changes to D.5.",
+        5501,
+        "consent vote"
       ],
       [
         "D.12",
         "Consent",
         "Revenue and Cost Specialists agreement extension",
-        "Approved unanimously on consent; the minutes note non-substantive changes to D.5."
+        "Approved unanimously on consent; the minutes note non-substantive changes to D.5.",
+        5501,
+        "consent vote"
       ],
       [
         "D.13",
         "Consent",
         "Lisa Wise Consulting housing-element extension",
-        "Approved unanimously on consent; the minutes note non-substantive changes to D.5."
+        "Approved unanimously on consent; the minutes note non-substantive changes to D.5.",
+        5501,
+        "consent vote"
       ],
       [
         "D.14",
         "Consent",
         "October budget status report",
-        "Approved unanimously on consent; the minutes note non-substantive changes to D.5."
+        "Approved unanimously on consent; the minutes note non-substantive changes to D.5.",
+        5501,
+        "consent vote"
       ],
       [
         "D.15",
         "Consent",
         "Oak Valley Parkway/I-10 signalization notice of completion",
-        "Approved unanimously on consent; the minutes note non-substantive changes to D.5."
+        "Approved unanimously on consent; the minutes note non-substantive changes to D.5.",
+        5501,
+        "consent vote"
       ],
       [
         "F.1",
         "Action",
         "Downtown Business Incentive Program",
-        "Council unanimously approved the program as presented."
+        "Council unanimously approved the program as presented.",
+        5521,
+        "discussion"
       ],
       [
         "F.2",
         "Action",
         "2023 Cherry Festival sponsorship",
-        "Council unanimously approved $100,000 subject to audits for 2022 and 2023, with the City covering 75% of audit costs."
+        "Council unanimously approved $100,000 subject to audits for 2022 and 2023, with the City covering 75% of audit costs.",
+        6820,
+        "discussion"
       ],
       [
         "F.3",
         "Action",
         "Beaumont Mesa lift station engineering",
-        "Council unanimously approved the Webb amendment up to $56,639."
+        "Council unanimously approved the Webb amendment up to $56,639.",
+        8721,
+        "discussion"
       ],
       [
         "F.4",
         "Action",
         "Pennsylvania Avenue grade separation engineering",
-        "Council unanimously approved a preliminary engineering agreement with Union Pacific up to $450,000."
+        "Council unanimously approved a preliminary engineering agreement with Union Pacific up to $450,000.",
+        8982,
+        "discussion"
       ],
       [
         "F.5",
         "Action",
         "Sewer rate study",
-        "Council unanimously awarded a Raftelis agreement up to $41,313."
+        "Council unanimously awarded a Raftelis agreement up to $41,313.",
+        9122,
+        "discussion"
       ],
       [
         "F.6",
         "Action",
         "Planning Commission meeting day",
-        "The minutes list the proposed change and resolution without an explicit recorded vote."
+        "The minutes list the proposed change and resolution without an explicit recorded vote.",
+        9341,
+        "discussion"
       ],
       [
         "F.7",
         "Action",
         "Finance and Audit Committee",
-        "Council directed staff to prepare an ordinance addressing meeting frequency and committee size."
+        "Council directed staff to prepare an ordinance addressing meeting frequency and committee size.",
+        9561,
+        "discussion"
       ],
       [
         "Q.1",
         "Closed Session",
         "Existing litigation: Mileena Garcia et al.",
-        "No reportable action."
+        "No reportable action.",
+        21280,
+        "public report"
       ],
       [
         "Q.2",
         "Closed Session",
         "Anticipated litigation",
-        "No reportable action."
+        "No reportable action.",
+        21302,
+        "public report"
       ],
       [
         "Q.3",
         "Closed Session",
         "Potential initiation of litigation",
-        "No reportable action."
+        "No reportable action.",
+        21323,
+        "public report"
       ],
       [
         "Q.4",
         "Closed Session",
         "Existing litigation: Megan Reeves",
-        "Council unanimously authorized defense of the case."
+        "Council unanimously authorized defense of the case.",
+        21340,
+        "public report"
       ]
     ]
   },
@@ -1201,127 +1567,169 @@
         "B.1",
         "Closed Session",
         "Real property negotiations",
-        "No reportable action."
+        "No reportable action.",
+        580,
+        "public introduction"
       ],
       [
         "B.2",
         "Closed Session",
         "City of Beaumont v. Torcal LLC and Kieran McKiernan",
-        "No reportable action."
+        "No reportable action.",
+        620,
+        "public introduction"
       ],
       [
         "B.3",
         "Closed Session",
         "Paula Ann Wright litigation",
-        "Council unanimously authorized defense of the case."
+        "Council unanimously authorized defense of the case.",
+        641,
+        "public introduction"
       ],
       [
         "G.1",
         "Consent",
         "Ratification of warrants",
-        "The minutes list this consent item; the extracted minutes do not record the consent vote."
+        "The minutes list this consent item; the extracted minutes do not record the consent vote.",
+        4620,
+        "consent vote"
       ],
       [
         "G.2",
         "Consent",
         "Approval of December 6 minutes",
-        "The minutes list this consent item; the extracted minutes do not record the consent vote."
+        "The minutes list this consent item; the extracted minutes do not record the consent vote.",
+        4620,
+        "consent vote"
       ],
       [
         "G.3",
         "Consent",
         "Tract map 27971-7 monument bond",
-        "The minutes list this consent item; the extracted minutes do not record the consent vote."
+        "The minutes list this consent item; the extracted minutes do not record the consent vote.",
+        4620,
+        "consent vote"
       ],
       [
         "G.4",
         "Consent",
         "Parcel map 36426 bond exoneration",
-        "The minutes list this consent item; the extracted minutes do not record the consent vote."
+        "The minutes list this consent item; the extracted minutes do not record the consent vote.",
+        4620,
+        "consent vote"
       ],
       [
         "G.5",
         "Consent",
         "Tract map 31462-16",
-        "The minutes list this consent item; the extracted minutes do not record the consent vote."
+        "The minutes list this consent item; the extracted minutes do not record the consent vote.",
+        4620,
+        "consent vote"
       ],
       [
         "G.6",
         "Consent",
         "Tract 37298-1 public improvements",
-        "The minutes list this consent item; the extracted minutes do not record the consent vote."
+        "The minutes list this consent item; the extracted minutes do not record the consent vote.",
+        4620,
+        "consent vote"
       ],
       [
         "G.7",
         "Consent",
         "Tract map 31462-23",
-        "The minutes list this consent item; the extracted minutes do not record the consent vote."
+        "The minutes list this consent item; the extracted minutes do not record the consent vote.",
+        4620,
+        "consent vote"
       ],
       [
         "G.8",
         "Consent",
         "Tract map 31462-25",
-        "The minutes list this consent item; the extracted minutes do not record the consent vote."
+        "The minutes list this consent item; the extracted minutes do not record the consent vote.",
+        4620,
+        "consent vote"
       ],
       [
         "G.9",
         "Consent",
         "Tree maintenance contract extension",
-        "The minutes list this consent item; the extracted minutes do not record the consent vote."
+        "The minutes list this consent item; the extracted minutes do not record the consent vote.",
+        4620,
+        "consent vote"
       ],
       [
         "G.10",
         "Consent",
         "Development impact fee annual report",
-        "The minutes list this consent item; the extracted minutes do not record the consent vote."
+        "The minutes list this consent item; the extracted minutes do not record the consent vote.",
+        4620,
+        "consent vote"
       ],
       [
         "G.11",
         "Consent",
         "Transit triennial performance audit",
-        "The minutes list this consent item; the extracted minutes do not record the consent vote."
+        "The minutes list this consent item; the extracted minutes do not record the consent vote.",
+        4620,
+        "consent vote"
       ],
       [
         "I.1",
         "Action",
         "Board, committee and commission appointments",
-        "The minutes record individual appointment votes; Lara and White recused."
+        "The minutes record individual appointment votes; Lara and White recused.",
+        5661,
+        "discussion"
       ],
       [
         "I.2",
         "Action",
         "Mayoral board and committee appointments",
-        "The minutes list the appointments."
+        "The minutes list the appointments.",
+        10785,
+        "discussion"
       ],
       [
         "I.3",
         "Action",
         "Finance and Audit Committee ordinance",
-        "Council unanimously directed staff to prepare an ordinance reflecting the stated seven-member structure."
+        "Council unanimously directed staff to prepare an ordinance reflecting the stated seven-member structure.",
+        4682,
+        "discussion"
       ],
       [
         "I.4",
         "Action",
         "Recreation fees",
-        "Council directed staff to revise details and bring the matter back."
+        "Council directed staff to revise details and bring the matter back.",
+        11361,
+        "discussion"
       ],
       [
         "I.5",
         "Action",
         "FY 2021–22 annual financial report",
-        "The minutes record approval of a receive-and-file motion; the vote tally is not stated."
+        "The minutes record approval of a receive-and-file motion; the vote tally is not stated.",
+        14080,
+        "discussion"
       ],
       [
         "I.6",
         "Action",
         "Strategic planning workshop",
-        "Council reached consensus on January 28, 2023."
+        "Council reached consensus on January 28, 2023.",
+        14242,
+        "discussion"
       ],
       [
         "I.7",
         "Action",
         "FY 2023–24 budget timeline",
-        "The minutes record approval of a receive-and-file motion or input to staff; the tally is not stated."
+        "The minutes record approval of a receive-and-file motion or input to staff; the tally is not stated.",
+        14442,
+        "discussion"
       ],
       [
         "I.8",
@@ -1333,7 +1741,9 @@
         "I.9",
         "Action",
         "December city attorney invoices",
-        "Council unanimously approved $102,443; the city attorney recused."
+        "Council unanimously approved $102,443; the city attorney recused.",
+        14540,
+        "discussion"
       ],
       [
         "O.1",
@@ -1346,8 +1756,8 @@
   },
   "2022-05-19": {
     "kind": "Budget workshop",
-    "summary": "The published agenda scheduled a review of the second draft FY 2023 budget and requested guidance before the budget returned for adoption. Meeting minutes and a transcript have not been collected.",
-    "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-f2a38dde429143e7b434df2849dc1057.pdf",
+    "summary": "The published agenda scheduled a review of the second draft FY 2023 budget and requested guidance before the budget returned for adoption. Meeting minutes have not been collected.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-05-19/2022-05-19-council-workshop-agenda-packet.pdf",
     "documents": [
       [
         "Staff report",
@@ -1363,13 +1773,19 @@
         "1",
         "Action",
         "Second draft FY 2023 citywide budget",
-        "The agenda requested review of the proposed budget changes and guidance to staff. The workshop outcome has not been verified."
+        "The agenda requested review of the proposed budget changes and guidance to staff. The workshop outcome has not been verified.",
+        481,
+        "discussion"
       ]
-    ]
+    ],
+    "packetPageByItem": {
+      "1": 3
+    },
+    "packetBasis": "Printed item markers identify item starts; individual attachment boundaries have not been independently verified."
   },
   "2022-10-25": {
     "kind": "Budget workshop",
-    "summary": "The published agenda scheduled a budget workshop and financial update, seeking direction on fund balance policy and budget and capital-plan amendments. Meeting minutes and a transcript have not been collected.",
+    "summary": "The published agenda scheduled a budget workshop and financial update, seeking direction on fund balance policy and budget and capital-plan amendments. Meeting minutes have not been collected.",
     "packet": "https://pub-beaumont.escribemeetings.com/FileStream.ashx?DocumentId=361",
     "documents": [
       [
@@ -1382,8 +1798,183 @@
         "C.1",
         "Action",
         "Budget workshop and financial update",
-        "The agenda requested staff direction on the recommended fund balance policy and budget and capital-plan amendments. The workshop outcome has not been verified."
+        "The agenda requested staff direction on the recommended fund balance policy and budget and capital-plan amendments. The workshop outcome has not been verified.",
+        6940,
+        "budget presentation"
       ]
     ]
+  },
+  "2022-05-17": {
+    "kind": "Regular and closed sessions",
+    "summary": "Council considered employment, budget, fire, recreation, weed-abatement and police matters. The minutes record that the Sports Park turf agreement was tabled.",
+    "items": [
+      [
+        "CS-1",
+        "Closed Session",
+        "SEIU labor negotiations",
+        "The minutes report no reportable action."
+      ],
+      [
+        "CS-2",
+        "Closed Session",
+        "Workers’ compensation cases",
+        "The minutes report no reportable action."
+      ],
+      [
+        "CS-3",
+        "Closed Session",
+        "Noble Creek Vistas anticipated litigation",
+        "The minutes report no reportable action."
+      ],
+      [
+        "1",
+        "Presentation",
+        "Kids to Parks Day proclamation",
+        "The minutes list the proclamation."
+      ],
+      [
+        "2",
+        "Consent",
+        "Approval of minutes",
+        "The minutes list the consent item without a recorded consent vote."
+      ],
+      [
+        "3",
+        "Consent",
+        "Ratification of warrants",
+        "The minutes list the consent item without a recorded consent vote."
+      ],
+      [
+        "4",
+        "Consent",
+        "Local emergency declaration",
+        "The minutes list the consent item without a recorded consent vote."
+      ],
+      [
+        "5",
+        "Consent",
+        "April budget-to-actual report",
+        "The minutes list the consent item without a recorded consent vote."
+      ],
+      [
+        "6",
+        "Action",
+        "Deputy city manager employment contract",
+        "Council unanimously approved the agreement and authorized the interim city manager to sign."
+      ],
+      [
+        "7",
+        "Action",
+        "FY 2022 budget amendment 4",
+        "Council unanimously approved the adjustments in Attachment A."
+      ],
+      [
+        "8",
+        "Action",
+        "Fourth of July entertainment and fireworks",
+        "Council unanimously approved agreements up to $29,000 and $26,000, respectively."
+      ],
+      [
+        "9",
+        "Action",
+        "Sports Park turfplaning and seeding",
+        "Council unanimously tabled the item to June 21."
+      ],
+      [
+        "10",
+        "Action",
+        "City property weed abatement",
+        "Council unanimously approved an agreement up to $140,000."
+      ],
+      [
+        "11",
+        "Action",
+        "Private property weed abatement",
+        "Council unanimously authorized an additional $60,000 and directed a hearing on proposed rates."
+      ],
+      [
+        "12",
+        "Action",
+        "Economic development website",
+        "Council unanimously approved the EDSuite agreement."
+      ],
+      [
+        "13",
+        "Action",
+        "Battery-operated extrication equipment",
+        "Council unanimously approved the $43,432.77 purchase."
+      ],
+      [
+        "14",
+        "Action",
+        "Surplus property",
+        "Council unanimously approved auction and disposal of unsold items."
+      ],
+      [
+        "15",
+        "Action",
+        "Police perimeter fencing and security",
+        "Council unanimously approved secured parking, fencing and security camera actions."
+      ],
+      [
+        "16",
+        "Action",
+        "Recycled water 2 × 2 committee meetings",
+        "The mayor reaffirmed the liaisons."
+      ],
+      [
+        "17",
+        "Action",
+        "April city attorney invoices",
+        "Council unanimously approved $126,393.45; the city attorney recused."
+      ],
+      [
+        "18",
+        "Reports",
+        "April project updates",
+        "The minutes list the update."
+      ],
+      [
+        "19",
+        "Reports",
+        "County Good Neighbor Policy",
+        "The minutes list the discussion."
+      ]
+    ],
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-05-17/2022-05-17-city-council-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 7,
+      "2": 8,
+      "3": 19,
+      "4": 44,
+      "5": 55,
+      "6": 64,
+      "7": 79,
+      "8": 89,
+      "9": 110,
+      "10": 122,
+      "11": 136,
+      "12": 139,
+      "13": 179,
+      "14": 182,
+      "15": 185,
+      "16": 209,
+      "17": 211,
+      "18": 226,
+      "19": 254
+    },
+    "packetBasis": "Printed item markers identify item starts; individual attachment boundaries have not been independently verified.",
+    "documentsByItem": {
+      "14": [
+        [
+          "Item 14 packet materials",
+          182
+        ],
+        [
+          "Attachment A · surplus list",
+          184
+        ]
+      ]
+    }
   }
 }
