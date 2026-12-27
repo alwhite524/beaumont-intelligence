@@ -1017,6 +1017,16 @@
           "March 2 minutes",
           12
         ]
+      ],
+      "13": [
+        [
+          "Staff report",
+          366
+        ],
+        [
+          "Second Street preliminary design report",
+          371
+        ]
       ]
     },
     "items": [
@@ -1155,6 +1165,204 @@
         "Status of litigation",
         "The minutes list the litigation status report."
       ]
-    ]
+    ],
+    "documentNoteByItem": {
+      "13": "The listed document starts were checked; other attachment boundaries remain unverified."
+    }
+  },
+  "2021-05-04": {
+    "kind": "Closed and regular sessions",
+    "summary": "Council reviewed the proposed budget and capital plan, considered development standards, and addressed infrastructure and park projects.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-05-04-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 6,
+      "2": 22,
+      "3": 29,
+      "4": 32,
+      "5": 51,
+      "6": 1221,
+      "7": 1324,
+      "8": 1332,
+      "9": 1362,
+      "10": 1374,
+      "11": 1380,
+      "12": 1407,
+      "13": 1415,
+      "14": 1421,
+      "15": 1446,
+      "16": 1450,
+      "CS1": 2,
+      "CS2": 2,
+      "CS3": 2,
+      "CS4": 2
+    },
+    "documentsByItem": {
+      "2": [
+        [
+          "April 20 minutes",
+          22
+        ]
+      ],
+      "4": [
+        [
+          "Staff report",
+          32
+        ],
+        [
+          "FY 2020 single audit report",
+          34
+        ]
+      ],
+      "14": [
+        [
+          "Staff report",
+          1421
+        ],
+        [
+          "Weaver Grading public works agreement",
+          1423
+        ]
+      ]
+    },
+    "items": [
+      [
+        "CS1",
+        "Closed Session",
+        "Labor negotiations",
+        "The minutes report no reportable action."
+      ],
+      [
+        "CS2",
+        "Closed Session",
+        "Potential initiation of litigation",
+        "The minutes report no reportable action."
+      ],
+      [
+        "CS3",
+        "Closed Session",
+        "Real property negotiations",
+        "The minutes report no reportable action."
+      ],
+      [
+        "CS4",
+        "Closed Session",
+        "Potential initiation of litigation",
+        "The minutes report no discussion."
+      ],
+      [
+        "1",
+        "Consent",
+        "Ratification of warrants",
+        "The minutes record a motion to approve the consent calendar; captions record the roll call.",
+        6247
+      ],
+      [
+        "2",
+        "Consent",
+        "Approval of April 20 minutes",
+        "The minutes record a motion to approve the consent calendar; captions record the roll call.",
+        6247
+      ],
+      [
+        "3",
+        "Consent",
+        "DoubleMap subscription renewal",
+        "The minutes record a motion to approve the consent calendar; captions record the roll call.",
+        6247
+      ],
+      [
+        "4",
+        "Consent",
+        "FY 2020 single audit report",
+        "The minutes record a motion to approve the consent calendar; captions record the roll call.",
+        6247
+      ],
+      [
+        "5",
+        "Consent",
+        "2020 maximum benefit monitoring report",
+        "The minutes record a motion to approve the consent calendar; captions record the roll call.",
+        6247
+      ],
+      [
+        "6",
+        "Action",
+        "Retail market analysis update",
+        "Council unanimously received and filed the report.",
+        6305
+      ],
+      [
+        "7",
+        "Action",
+        "Draft FY 2022–2026 capital improvement plan",
+        "Council unanimously directed staff to return with the draft plan for adoption.",
+        8505
+      ],
+      [
+        "8",
+        "Action",
+        "FY 2022 citywide budget",
+        "Council reached consensus to bring the proposed budget back for adoption.",
+        10421
+      ],
+      [
+        "9",
+        "Action",
+        "Development standards for storage and other uses",
+        "Council directed staff to provide additional information and suggested standards.",
+        14887
+      ],
+      [
+        "10",
+        "Action",
+        "Lower Oak Valley lift station emergency repair",
+        "Council unanimously ratified emergency repairs up to $40,000.",
+        16253
+      ],
+      [
+        "11",
+        "Action",
+        "Wildland protection reimbursement agreement",
+        "Council unanimously approved the agreement.",
+        16428
+      ],
+      [
+        "12",
+        "Action",
+        "Police vehicle purchase adjustment",
+        "Council unanimously authorized an additional $7,884.07; the minutes record a total of $40,307.25.",
+        16551
+      ],
+      [
+        "13",
+        "Action",
+        "Community Services vehicle purchases",
+        "Council unanimously approved purchases not to exceed $147,538.05, with a preference for Fairview Ford.",
+        16748
+      ],
+      [
+        "14",
+        "Action",
+        "Stewart Park pool and pavilion demolition",
+        "The minutes record a motion to award Weaver Grading a contract up to $60,200, with conditions on debris disposal and a fallback bidder; they do not state a vote result.",
+        17196
+      ],
+      [
+        "15",
+        "Action",
+        "Compensation plan and salary table",
+        "Council unanimously approved the plan and table."
+      ],
+      [
+        "16",
+        "City Manager Report",
+        "April department project updates",
+        "The minutes list the project updates."
+      ]
+    ],
+    "documentNoteByItem": {
+      "4": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "14": "The listed document starts were checked; other attachment boundaries remain unverified."
+    }
   }
 }
