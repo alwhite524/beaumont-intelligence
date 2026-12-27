@@ -2975,109 +2975,145 @@
         "2",
         "Consent",
         "Approval of minutes",
-        "The minutes list the consent item without a recorded consent vote."
+        "The recording shows unanimous approval on the consent calendar; the minutes list the item without a recorded consent vote.",
+        5283,
+        "consent vote"
       ],
       [
         "3",
         "Consent",
         "Ratification of warrants",
-        "The minutes list the consent item without a recorded consent vote."
+        "The recording shows unanimous approval on the consent calendar; the minutes list the item without a recorded consent vote.",
+        5283,
+        "consent vote"
       ],
       [
         "4",
         "Consent",
         "Local emergency declaration",
-        "The minutes list the consent item without a recorded consent vote."
+        "The recording shows unanimous approval on the consent calendar; the minutes list the item without a recorded consent vote.",
+        5283,
+        "consent vote"
       ],
       [
         "5",
         "Consent",
         "April budget-to-actual report",
-        "The minutes list the consent item without a recorded consent vote."
+        "The recording shows unanimous approval on the consent calendar; the minutes list the item without a recorded consent vote.",
+        5283,
+        "consent vote"
       ],
       [
         "6",
         "Action",
         "Deputy city manager employment contract",
-        "Council unanimously approved the agreement and authorized the interim city manager to sign."
+        "Council unanimously approved the agreement and authorized the interim city manager to sign.",
+        5369,
+        "discussion"
       ],
       [
         "7",
         "Action",
         "FY 2022 budget amendment 4",
-        "Council unanimously approved the adjustments in Attachment A."
+        "Council unanimously approved the adjustments in Attachment A.",
+        5814,
+        "discussion"
       ],
       [
         "8",
         "Action",
         "Fourth of July entertainment and fireworks",
-        "Council unanimously approved agreements up to $29,000 and $26,000, respectively."
+        "Council unanimously approved agreements up to $29,000 and $26,000, respectively.",
+        8638,
+        "discussion"
       ],
       [
         "9",
         "Action",
         "Sports Park turfplaning and seeding",
-        "Council unanimously tabled the item to June 21."
+        "Council unanimously tabled the item to June 21.",
+        8867,
+        "discussion"
       ],
       [
         "10",
         "Action",
         "City property weed abatement",
-        "Council unanimously approved an agreement up to $140,000."
+        "Council unanimously approved an agreement up to $140,000.",
+        10044,
+        "discussion"
       ],
       [
         "11",
         "Action",
         "Private property weed abatement",
-        "Council unanimously authorized an additional $60,000 and directed a hearing on proposed rates."
+        "Council unanimously authorized an additional $60,000 and directed a hearing on proposed rates.",
+        10482,
+        "discussion"
       ],
       [
         "12",
         "Action",
         "Economic development website",
-        "Council unanimously approved the EDSuite agreement."
+        "Council unanimously approved the EDSuite agreement.",
+        11220,
+        "discussion"
       ],
       [
         "13",
         "Action",
         "Battery-operated extrication equipment",
-        "Council unanimously approved the $43,432.77 purchase."
+        "Council unanimously approved the $43,432.77 purchase.",
+        11664,
+        "discussion"
       ],
       [
         "14",
         "Action",
         "Surplus property",
-        "Council unanimously approved auction and disposal of unsold items."
+        "Council unanimously approved auction and disposal of unsold items.",
+        11906,
+        "discussion"
       ],
       [
         "15",
         "Action",
         "Police perimeter fencing and security",
-        "Council unanimously approved secured parking, fencing and security camera actions."
+        "Council unanimously approved secured parking, fencing and security camera actions.",
+        12072,
+        "discussion"
       ],
       [
         "16",
         "Action",
         "Recycled water 2 × 2 committee meetings",
-        "The mayor reaffirmed the liaisons."
+        "The mayor reaffirmed the liaisons.",
+        12991,
+        "discussion"
       ],
       [
         "17",
         "Action",
         "April city attorney invoices",
-        "Council unanimously approved $126,393.45; the city attorney recused."
+        "Council unanimously approved $126,393.45; the city attorney recused.",
+        13332,
+        "discussion"
       ],
       [
         "18",
         "Reports",
         "April project updates",
-        "The minutes list the update."
+        "The minutes list the update.",
+        14052,
+        "discussion"
       ],
       [
         "19",
         "Reports",
         "County Good Neighbor Policy",
-        "The minutes list the discussion."
+        "The minutes list the discussion.",
+        14107,
+        "discussion"
       ]
     ],
     "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2022-05-17/2022-05-17-city-council-agenda-packet.pdf",
@@ -3213,115 +3249,153 @@
         "1",
         "Presentation",
         "Purple Heart Day proclamation",
-        "Proclamation presented."
+        "Proclamation presented.",
+        5119,
+        "discussion"
       ],
       [
         "2",
         "Presentation",
         "Cherry Festival Association presentation",
-        "Presentation listed in the minutes."
+        "Presentation listed in the minutes.",
+        5190,
+        "discussion"
       ],
       [
         "3",
         "Consent",
         "Approval of July 19 minutes",
-        "Approved as part of the consent calendar by a unanimous vote."
+        "Approved as part of the consent calendar by a unanimous vote.",
+        5654,
+        "consent vote"
       ],
       [
         "4",
         "Consent",
         "Ratification of warrants",
-        "Approved as part of the consent calendar by a unanimous vote."
+        "Approved as part of the consent calendar by a unanimous vote.",
+        5654,
+        "consent vote"
       ],
       [
         "5",
         "Consent",
         "Security agreement and bonds",
-        "Approved as part of the consent calendar by a unanimous vote."
+        "Approved as part of the consent calendar by a unanimous vote.",
+        5654,
+        "consent vote"
       ],
       [
         "6",
         "Consent",
         "Bond exoneration and maintenance bonds",
-        "Approved as part of the consent calendar by a unanimous vote."
+        "Approved as part of the consent calendar by a unanimous vote.",
+        5654,
+        "consent vote"
       ],
       [
         "7",
         "Consent",
         "Collection of weed abatement charges",
-        "Approved as part of the consent calendar by a unanimous vote."
+        "Approved as part of the consent calendar by a unanimous vote.",
+        5654,
+        "consent vote"
       ],
       [
         "8",
         "Consent",
         "HASA chemical supply contract amendment",
-        "Approved as part of the consent calendar by a unanimous vote."
+        "Approved as part of the consent calendar by a unanimous vote.",
+        5654,
+        "consent vote"
       ],
       [
         "9",
         "Consent",
         "NorthStar chemical supply contract amendment",
-        "Approved as part of the consent calendar by a unanimous vote."
+        "Approved as part of the consent calendar by a unanimous vote.",
+        5654,
+        "consent vote"
       ],
       [
         "10",
         "Consent",
         "Perricone Juices pretreatment agreement",
-        "Approved as part of the consent calendar by a unanimous vote."
+        "Approved as part of the consent calendar by a unanimous vote.",
+        5654,
+        "consent vote"
       ],
       [
         "11",
         "Public Hearing",
         "Delinquent sewer service charges",
-        "Council adopted the sewer-fee collection resolution unanimously, removing protested accounts. The minutes call this item 12 after the agenda adjustment."
+        "Council adopted the sewer-fee collection resolution unanimously, removing protested accounts. The minutes call this item 12 after the agenda adjustment.",
+        10404,
+        "discussion"
       ],
       [
         "12",
         "Public Hearing",
         "Delinquent solid waste charges",
-        "Council unanimously adopted the solid-waste collection resolution. The minutes call this item 13 after the agenda adjustment."
+        "Council unanimously adopted the solid-waste collection resolution. The minutes call this item 13 after the agenda adjustment.",
+        11562,
+        "discussion"
       ],
       [
         "13",
         "Action",
         "Letter to Riverside County Board of Supervisors",
-        "Received; no action was taken. The minutes call this item 14 after the agenda adjustment."
+        "Received; no action was taken. The minutes call this item 14 after the agenda adjustment.",
+        12780,
+        "discussion"
       ],
       [
         "14",
         "Action",
         "City manager employment agreement",
-        "Council unanimously approved the city manager employment agreement. The minutes call this item 15."
+        "Council unanimously approved the city manager employment agreement. The minutes call this item 15.",
+        13450,
+        "discussion"
       ],
       [
         "15",
         "Action",
         "Compensation plan and salary table",
-        "Council unanimously approved the compensation plan and salary table. The minutes call this item 16."
+        "Council unanimously approved the compensation plan and salary table. The minutes call this item 16.",
+        13557,
+        "discussion"
       ],
       [
         "16",
         "Action",
         "Community facilities district special taxes",
-        "Council adopted the special tax resolutions in separate votes, with recusals on certain improvement areas. The minutes call this item 17."
+        "Council adopted the special tax resolutions in separate votes, with recusals on certain improvement areas. The minutes call this item 17.",
+        13767,
+        "discussion"
       ],
       [
         "17",
         "Action",
         "Westside Fire Station construction agreement",
-        "Council unanimously awarded Kemcorp Construction a contract not to exceed $7,475,000 and authorized change orders up to $638,500. The minutes list this as item 18 after an agenda adjustment."
+        "Council unanimously awarded Kemcorp Construction a contract not to exceed $7,475,000 and authorized change orders up to $638,500. The minutes list this as item 18 after an agenda adjustment.",
+        14790,
+        "discussion"
       ],
       [
         "18",
         "Action",
         "Veterans and first responders memorial plaza",
-        "Council received the concept plans and authorized staff to seek a landscape architect. The minutes call this item 19."
+        "Council received the concept plans and authorized staff to seek a landscape architect. The minutes call this item 19.",
+        15190,
+        "discussion"
       ],
       [
         "19",
         "Action",
         "Banking services contract",
-        "Council unanimously authorized the banking services agreement. The minutes call this item 20."
+        "Council unanimously authorized the banking services agreement. The minutes call this item 20.",
+        16840,
+        "discussion"
       ],
       [
         "20",
@@ -3339,7 +3413,9 @@
         "22",
         "Action",
         "Industrial land use management policy",
-        "Council discussed the draft policy and directed staff to make modifications. It was moved after consent and appears as item 11 in the minutes."
+        "Council discussed the draft policy and directed staff to make modifications. It was moved after consent and appears as item 11 in the minutes.",
+        5670,
+        "discussion"
       ],
       [
         "23",
@@ -3544,7 +3620,85 @@
       "21": 386,
       "22": 390
     },
-    "packetBasis": "Packet page starts were identified from printed item markers or the published agenda. Individual attachment boundaries remain unverified."
+    "packetBasis": "Packet page starts were identified from printed item markers or the published agenda. Individual attachment boundaries remain unverified.",
+    "documentsByItem": {
+      "3": [
+        [
+          "Staff report",
+          63
+        ],
+        [
+          "Summary of governmental funds",
+          71
+        ],
+        [
+          "Summary of proprietary and enterprise funds",
+          72
+        ]
+      ],
+      "6": [
+        [
+          "Staff report",
+          175
+        ],
+        [
+          "Emergency and teleconference resolution",
+          179
+        ]
+      ],
+      "7": [
+        [
+          "Staff report",
+          182
+        ],
+        [
+          "Draft purchasing policy",
+          184
+        ]
+      ],
+      "8": [
+        [
+          "Staff report",
+          197
+        ],
+        [
+          "Survey results presentation",
+          199
+        ]
+      ],
+      "9": [
+        [
+          "Staff report",
+          214
+        ],
+        [
+          "Playground concept design",
+          216
+        ],
+        [
+          "Playground quote",
+          220
+        ]
+      ],
+      "10": [
+        [
+          "Staff report",
+          221
+        ],
+        [
+          "Motorcycle invoice",
+          223
+        ],
+        [
+          "Radio and communications installation quote",
+          225
+        ],
+        [
+          "Police graphics quote",
+          226
+        ]
+      ]
+    }
   },
   "2022-09-20": {
     "kind": "Regular meeting",
@@ -3930,7 +4084,113 @@
       "H.1": 168,
       "H.2": 271
     },
-    "packetBasis": "Packet page starts were identified from printed item markers or the published agenda. Individual attachment boundaries remain unverified."
+    "packetBasis": "Packet page starts were identified from printed item markers or the published agenda. Individual attachment boundaries remain unverified.",
+    "documentsByItem": {
+      "G.3": [
+        [
+          "Staff report",
+          27
+        ],
+        [
+          "Cooperative agreement",
+          29
+        ],
+        [
+          "Amendment No. 1",
+          46
+        ]
+      ],
+      "G.4": [
+        [
+          "Staff report",
+          48
+        ],
+        [
+          "Offer of dedication resolution",
+          50
+        ],
+        [
+          "Certificate of acceptance",
+          54
+        ],
+        [
+          "Offer of dedication easement",
+          55
+        ]
+      ],
+      "G.7": [
+        [
+          "Staff report",
+          130
+        ],
+        [
+          "Surplus property report",
+          131
+        ]
+      ],
+      "G.8": [
+        [
+          "Staff report",
+          136
+        ],
+        [
+          "Local appointment list",
+          137
+        ],
+        [
+          "Public notice",
+          139
+        ]
+      ],
+      "G.9": [
+        [
+          "Staff report",
+          140
+        ],
+        [
+          "Local transportation fee adjustments",
+          143
+        ],
+        [
+          "Development impact fee adjustments",
+          144
+        ],
+        [
+          "Historic transportation fee adjustments",
+          145
+        ],
+        [
+          "Historic development impact fee adjustments",
+          146
+        ],
+        [
+          "Engineering News-Record cost indices",
+          147
+        ],
+        [
+          "Consumer Price Index report",
+          158
+        ]
+      ],
+      "G.10": [
+        [
+          "Staff report",
+          161
+        ],
+        [
+          "Fee waiver resolution",
+          163
+        ],
+        [
+          "Fee waiver request",
+          165
+        ],
+        [
+          "Facility use application",
+          166
+        ]
+      ]
+    }
   },
   "2022-10-04": {
     "kind": "Closed and regular meeting",

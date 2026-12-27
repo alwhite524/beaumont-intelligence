@@ -6,6 +6,21 @@ const vm = require('node:vm');
 const directory = 'docs/briefings/';
 const read = name => fs.readFileSync(directory + name, 'utf8');
 
+test('numbered 2022 agendas keep disclosure and document controls in separate columns', () => {
+  const css = read('archived-agenda.css');
+  assert.match(css, /summary:has\(> \.agenda-number\):has\(> \.agenda-title\)::after\s*\{\s*grid-column:\s*3;\s*grid-row:\s*1;/);
+  assert.match(css, /> \.agenda-title\s*\{[^}]*grid-column:\s*2;[^}]*min-width:\s*0;[^}]*overflow-wrap:\s*anywhere;/);
+  assert.match(css, /grid-template-columns:\s*3\.25rem minmax\(0, 1fr\) auto/);
+  assert.match(css, /\.packet-document,\s*\.agenda-document\s*\{\s*display:\s*grid;\s*grid-template-columns:\s*minmax\(0, 1fr\) auto;/);
+  assert.match(css, /\.packet-document,\s*\.agenda-document\s*\{\s*grid-template-columns:\s*1fr;/);
+  for (const date of ['2022-08-16', '2022-09-20', '2022-10-18', '2022-11-15', '2022-12-06']) {
+    const html = read(`${date}-sources.html`);
+    assert.match(html, /archived-agenda\.css\?v=3/);
+    assert.match(html, /<summary><span class="agenda-number">[^<]+<\/span><span class="agenda-title">/);
+    assert.match(html, /class="agenda-document"><span>[^<]+<\/span><button[^>]+class="btn small"/);
+  }
+});
+
 test('each dated agenda uses the shared December 1 layout', () => {
   const names = fs.readdirSync(directory).filter(name => /^\d{4}-\d\d-\d\d-sources\.html$/.test(name));
   for (const name of names) {
