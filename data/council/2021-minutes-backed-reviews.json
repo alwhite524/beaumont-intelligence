@@ -1110,6 +1110,32 @@
           128
         ]
       ],
+      "10": [
+        [
+          "Staff report",
+          132
+        ],
+        [
+          "Attachment A · Proposed resolution",
+          136
+        ],
+        [
+          "Attachment B · Proposed ordinance",
+          141
+        ],
+        [
+          "Attachment C · Nexus study fact sheet",
+          150
+        ],
+        [
+          "Attachment D · 2020 nexus study",
+          151
+        ],
+        [
+          "Attachment E · Mitigation fee implementation manual",
+          223
+        ]
+      ],
       "11": [
         [
           "Staff report",
@@ -1275,6 +1301,7 @@
       "7": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "8": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "9": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "10": "Listed attachment starts match the staff report and packet; embedded sections and end boundaries have not all been independently verified.",
       "11": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "13": "The listed document starts were checked; other attachment boundaries remain unverified."
     }
@@ -1320,6 +1347,32 @@
         [
           "FY 2020 single audit report",
           34
+        ]
+      ],
+      "5": [
+        [
+          "Staff report",
+          51
+        ],
+        [
+          "Attachment A · 2020 monitoring report",
+          53
+        ],
+        [
+          "Attachment B · Figures",
+          90
+        ],
+        [
+          "Attachment C · Tables",
+          127
+        ],
+        [
+          "Attachment D · Appendices A–I",
+          142
+        ],
+        [
+          "Attachment E · Appendices J–S",
+          683
         ]
       ],
       "8": [
@@ -1535,6 +1588,7 @@
     ],
     "documentNoteByItem": {
       "4": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "5": "Listed attachment starts match the staff report and packet; embedded sections and end boundaries have not all been independently verified.",
       "8": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "10": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "11": "The listed document starts were checked; other attachment boundaries remain unverified.",
