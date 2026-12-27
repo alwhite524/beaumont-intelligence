@@ -6,6 +6,9 @@
   const fallback = document.querySelector('#viewer-original');
   if (!dialog || !frame || !title) return;
 
+  const initialItem = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (initialItem?.matches(".agenda-record")) initialItem.open = true;
+
   const viewer = new URL('../documents/viewer.html', location.href);
   document.addEventListener('click', event => {
     const link = event.target.closest('a[href]');

@@ -135,11 +135,9 @@
       clearPdf();
     }
 
-    const documentCollection = documentLibrary.filter(
-      (item) =>
-        item.meetingLabel === record.meetingLabel &&
-        item.agendaItem === record.agendaItem
-    );
+    const documentCollection = record.meetingLabel && record.agendaItem
+      ? documentLibrary.filter(item => item.meetingLabel === record.meetingLabel && item.agendaItem === record.agendaItem)
+      : [record];
     const otherDocuments = documentCollection.filter(item => item.id !== record.id);
     resetAttachmentFooter();
     viewerAttachments.hidden = !openPdf;
@@ -253,11 +251,12 @@
     if (!date) return Promise.resolve([]);
     if (!sourceLists.has(date)) {
       sourceLists.set(date, new Promise(resolve => {
+        const previousArrays = new Map(Object.entries(window).filter(([, value]) => Array.isArray(value)));
         const script = document.createElement("script");
         script.src = `../briefings/${date}-sources.js`;
         script.onload = () => {
           const list = Object.keys(window)
-            .filter(key => /^BI_.*_SOURCES$/.test(key) && Array.isArray(window[key]))
+            .filter(key => /^BI_/.test(key) && Array.isArray(window[key]) && previousArrays.get(key) !== window[key])
             .map(key => window[key])
             .find(items => items.some(item => agendaDocumentUrl(item) === url));
           resolve(list || []);
@@ -330,11 +329,13 @@
         return known ? { ...known, ...item } : item;
       }) : catalog;
       if (activeStandaloneUrl !== url) return;
-      const selected = items.find(item => agendaDocumentUrl(item) === url);
+      const matches = items.filter(item => agendaDocumentUrl(item) === url);
+      const itemKeys = new Set(matches.map(item => `${item.section || ""}\u0000${item.item || ""}`));
+      const selected = itemKeys.size === 1 && matches[0]?.item ? matches[0] : null;
       const endPage = /^#page=\d+$/i.test(new URL(url).hash) ? selected?.packet_page_end : undefined;
       renderStandaloneDocument(url, filename, endPage);
       if (!selected) return;
-      const otherDocuments = items.filter(item => item.item === selected.item && agendaDocumentUrl(item) !== url);
+      const otherDocuments = items.filter(item => item.item === selected.item && (markup.length || (item.section || "") === (selected.section || "")) && agendaDocumentUrl(item) !== url);
       if (!otherDocuments.length) return;
       const label = viewerAttachments.querySelector("strong");
       label.textContent = "Other Attachments";
@@ -413,6 +414,11 @@
     else viewerBackLink.click();
   };
   document.querySelector('#pdf-back').addEventListener('click', backToAgenda);
+  viewerBackLink.addEventListener('click', event => {
+    if (!hostDialog) return;
+    event.preventDefault();
+    hostDialog.close();
+  });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape') { event.preventDefault(); backToAgenda(); }
   });

@@ -11,7 +11,7 @@ function makeElement(url, title, kind = 'documentUrl') {
 function makeRow(id, docs) { return { id, querySelectorAll: () => docs }; }
 function setup(rows, back) {
   const page = { querySelectorAll: () => rows };
-  const parent = { location: { pathname: '/briefings/2023-01-17-sources.html' }, document: page };
+  const parent = { location: { pathname: new URL(back).pathname }, document: page };
   const context = { URL, URLSearchParams, params: new URLSearchParams({ returnUrl: back }), window: { location: { href: 'https://example.test/documents/viewer.html', origin: 'https://example.test' }, parent }, agendaDocumentUrl: item => item.archiveUrl || item.officialUrl };
   return vm.runInNewContext(`${extract}\nagendaMarkupSources`, context);
 }
@@ -37,4 +37,38 @@ test('viewer refuses to combine ambiguous items and uses an explicit return anch
 test('viewer does not load an unrelated or external return page as an agenda', async () => {
   const lookup = setup([], 'https://untrusted.test/briefings/2023-01-17-sources.html');
   assert.equal((await lookup('https://example.test/a.pdf')).length, 0);
+});
+
+
+test('all static agenda rows group their document links by their own item', async () => {
+  const files = fs.readdirSync('docs/briefings').filter(name => /^\d{4}-\d{2}-\d{2}-sources\.html$/.test(name) && !fs.existsSync('docs/briefings/' + name.replace(/\.html$/, '.js')));
+  let checked = 0, meetings = 0;
+  const decode = value => value.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>');
+  for (const file of files) {
+    const html = fs.readFileSync('docs/briefings/' + file, 'utf8');
+    const rows = [];
+    for (const match of html.matchAll(/<details\b([^>]*class="[^"]*agenda-record[^"]*"[^>]*)>([\s\S]*?)<\/details>/g)) {
+      const id = /\bid="([^"]+)"/.exec(match[1])?.[1];
+      if (!id) continue;
+      const docs = [];
+      for (const tag of match[2].match(/<(?:button|a)\b[^>]+>/g) || []) {
+        const attr = name => new RegExp('\\b' + name + '="([^"]*)"').exec(tag)?.[1];
+        const url = attr('data-document-url') || attr('data-document') || attr('data-url');
+        if (!url || !/^https?:/.test(decode(url))) continue;
+        const title = decode(attr('data-title') || attr('data-document-title') || 'View document');
+        docs.push(makeElement(decode(url), title));
+      }
+      if (docs.length) rows.push(makeRow(id, docs));
+    }
+    if (!rows.length) continue;
+    meetings++;
+    for (const row of rows) for (const doc of row.querySelectorAll()) {
+      const back = 'https://example.test/briefings/' + file + '#' + row.id;
+      const found = await setup(rows, back)(doc.dataset.documentUrl);
+      assert.deepEqual(Array.from(found, item => item.archiveUrl), row.querySelectorAll().map(item => item.dataset.documentUrl), file + ' ' + row.id);
+      checked++;
+    }
+  }
+  assert.ok(meetings >= 20, 'Expected coverage of static historical agendas');
+  assert.ok(checked >= 500, 'Expected coverage of historical agenda documents');
 });
