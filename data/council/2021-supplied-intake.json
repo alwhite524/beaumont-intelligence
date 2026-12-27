@@ -1,0 +1,337 @@
+{
+  "description": "User-supplied 2021 meeting intake. Do not publish links or transcribe until instructed. Dates and session identities require verification.",
+  "packets": [
+    {
+      "date": "2021-01-05",
+      "originalFilename": "January 5, 2021 City Council Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-01-05-agenda-packet.pdf",
+      "bytes": 61022403,
+      "sha256": "2b90bb0be761253da9479ab56fc62dae1f097aede404bc7d87b01343abe0b1c2",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-01-19",
+      "originalFilename": "January 19, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-01-19-agenda-packet.pdf",
+      "bytes": 246237193,
+      "sha256": "99b74614408a9cf04de44edbf71489cd58945bd9c9f50a03671744c81bf7345d",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-02-02",
+      "originalFilename": "February 2, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-02-02-agenda-packet.pdf",
+      "bytes": 569048318,
+      "sha256": "3e80aff49e381ce2b559e0efaab3d5d167845b01369e7e1545966eb400c0719e",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-02-16",
+      "originalFilename": "February 16, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-02-16-agenda-packet.pdf",
+      "bytes": 362552356,
+      "sha256": "402c2015b919bf1024c26022bbd1d46881d9e9eb265edaf90dbd31889a0405eb",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-03-02",
+      "originalFilename": "March 2, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-03-02-agenda-packet.pdf",
+      "bytes": 241113009,
+      "sha256": "d8fabdc1f5dce201dde6954285bb55796f304b9e22f207b0467c8a8a328ac62a",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-03-16",
+      "originalFilename": "March 16, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-03-16-agenda-packet.pdf",
+      "bytes": 494865403,
+      "sha256": "6e77b03ccc9e4c0063318dae2ec55ba935c29681a2606e0998eac0de1bae2672",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-04-06",
+      "originalFilename": "April 6, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-04-06-agenda-packet.pdf",
+      "bytes": 170101614,
+      "sha256": "3b52f60af904797feebece78278332c4c2a1746cbf38346854746fa5118391e6",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-04-20",
+      "originalFilename": "April 20, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-04-20-agenda-packet.pdf",
+      "bytes": 455515326,
+      "sha256": "d465af64b3576d953442149b132558bfe5543a5b6a75e41ff8495964b583cb2b",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-05-04",
+      "originalFilename": "May 4, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-05-04-agenda-packet.pdf",
+      "bytes": 835925506,
+      "sha256": "3b2e1c0ab303f2fcd4b6dbfa0ee3fc62b70ebf2cdd1747d1edacc92000e3263d",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-05-18",
+      "originalFilename": "May 18, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-05-18-agenda-packet.pdf",
+      "bytes": 268872222,
+      "sha256": "45d6758fe696e145aa509bf6eaa83a8c3e644816cd208a8f2423b0e636f89bc5",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-06-15",
+      "originalFilename": "June 15, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-06-15-agenda-packet.pdf",
+      "bytes": 636147380,
+      "sha256": "b77688941efd5eaff316974c53fa25c2e3849732fc1a32cc823baa30f571bf9b",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-06-29",
+      "originalFilename": "June 29, 2021 Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-06-29-agenda-packet.pdf",
+      "bytes": 1311660,
+      "sha256": "4be87a9724a4e660fc680be51afea99e1fafebc40844f56d9733ff4b61fcc17d",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-07-20",
+      "originalFilename": "July 20, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-07-20-agenda-packet.pdf",
+      "bytes": 1072476222,
+      "sha256": "1ca34fcd42ca7264e9944dca12c9c13ce82cdb544e89d4cf57575fb956ee13be",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-07-22",
+      "originalFilename": "July 22, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-07-22-agenda-packet.pdf",
+      "bytes": 32309079,
+      "sha256": "db53f02015df2fe977e3d3f6ecd3638dfcf8b21f25ddf876b0958781f2e9c259",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-08-03",
+      "originalFilename": "Aug 3, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-08-03-agenda-packet.pdf",
+      "bytes": 361782892,
+      "sha256": "1c2b219dba0f4f807d6fe77426f4f638914006c2887e060b5bf0c5801375f68f",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-08-17",
+      "originalFilename": "Aug 17, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-08-17-agenda-packet.pdf",
+      "bytes": 1184551010,
+      "sha256": "eaaf59dd9a3ac4393d95cf9500ab9ea08fb5323e0105eb194321773b1fbe3423",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-09-07",
+      "originalFilename": "Sept 7, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-09-07-agenda-packet.pdf",
+      "bytes": 839251809,
+      "sha256": "d02bb753b3e356bc4551d7e014a1920768c5b2d9dd6c2e2f2102d9a326882f48",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-09-14",
+      "originalFilename": "Sept 14, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-09-14-agenda-packet.pdf",
+      "bytes": 47378768,
+      "sha256": "67ee5c712698e36a7780aace1a2b18751e931b54dcc5ea32d327469321bb41cf",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-09-21",
+      "originalFilename": "Sept 21, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-09-21-agenda-packet.pdf",
+      "bytes": 293898413,
+      "sha256": "8da09aa61f0e1c1d5dde61984f84d11b69c3faa76f91ea4fc856eada005d41f4",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-10-05",
+      "originalFilename": "Oct 5, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-10-05-agenda-packet.pdf",
+      "bytes": 680530165,
+      "sha256": "83a15f55cda74477c326bebdd74d1e00941fd42b32788eb14ac14f2316411f7f",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-11-02",
+      "originalFilename": "Nov 2, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-11-02-agenda-packet.pdf",
+      "bytes": 398823920,
+      "sha256": "868e1f5c3637878116665a668199bc68c707a006876528bd06e30d445259c770",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-11-15",
+      "originalFilename": "Nov 15, 2021 Budget Workshop Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-11-15-budget-workshop.pdf",
+      "bytes": 22251215,
+      "sha256": "f740e13d012a31930fdb3c4689e3dade8823036aa6f65f036e4945f6198e426e",
+      "session": "budget workshop"
+    },
+    {
+      "date": "2021-11-16",
+      "originalFilename": "Nov 16, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-11-16-agenda-packet.pdf",
+      "bytes": 323091778,
+      "sha256": "896669832681932a00fcefbc4a35820e3f0304a94ece367afe0edfd124253fe5",
+      "session": "session to verify"
+    },
+    {
+      "date": "2021-12-21",
+      "originalFilename": "Dec 21, 2021 CC Agenda Packet.pdf",
+      "localPath": "records/agenda-packets/2021-intake/2021-12-21-agenda-packet.pdf",
+      "bytes": 373801594,
+      "sha256": "a084b93c1f87521a91f787936ad3b923c09b6e584003950dedbfaf2727306e86",
+      "session": "session to verify"
+    }
+  ],
+  "videos": [
+    {
+      "date": "2021-01-05",
+      "url": "https://www.youtube.com/watch?v=-_qNH2l-YWQ",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-01-19",
+      "url": "https://www.youtube.com/watch?v=e1PtM4XtRCs",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-02-02",
+      "url": "https://www.youtube.com/watch?v=GaTT9RGh-Rw",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-02-16",
+      "url": "https://www.youtube.com/watch?v=lZyZNV8D0Ls",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-02-23",
+      "url": "https://www.youtube.com/watch?v=Sjk0FqS3m9U",
+      "status": "user supplied; metadata unverified",
+      "session": "special closed session",
+      "alternateUploads": [
+        "https://www.youtube.com/watch?v=7byWfyOLaQ8"
+      ]
+    },
+    {
+      "date": "2021-03-02",
+      "url": "https://www.youtube.com/watch?v=tYbgz6loYmU",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-03-16",
+      "url": "https://www.youtube.com/watch?v=ChnzlPqASDY",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-04-06",
+      "url": "https://www.youtube.com/watch?v=3t1LudQisCs",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-04-20",
+      "url": "https://www.youtube.com/watch?v=fBS-RnJP3cs",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-05-04",
+      "url": "https://www.youtube.com/watch?v=RfVQO7Nfudk",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-06-15",
+      "url": "https://www.youtube.com/watch?v=xHv5vc_prIU",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-06-29",
+      "url": "https://www.youtube.com/watch?v=buTSigCHI5U",
+      "status": "user supplied; metadata unverified",
+      "session": "special closed session",
+      "part": 1
+    },
+    {
+      "date": "2021-06-29",
+      "url": "https://www.youtube.com/watch?v=6AuL6zqgfxY",
+      "status": "user supplied; metadata unverified",
+      "session": "special closed session",
+      "part": 2
+    },
+    {
+      "date": "2021-07-20",
+      "url": "https://www.youtube.com/watch?v=jbgP27Rfdbk",
+      "status": "user supplied; metadata unverified",
+      "alternateUploads": [
+        "https://www.youtube.com/watch?v=DLVQTtJnv1c",
+        "https://www.youtube.com/watch?v=lOAkXg9ruvk"
+      ]
+    },
+    {
+      "date": "2021-07-22",
+      "url": "https://www.youtube.com/watch?v=_KY-D-LV5eY",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-08-03",
+      "url": "https://www.youtube.com/watch?v=5C3GkQ9SPHw",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-08-17",
+      "url": "https://www.youtube.com/watch?v=6RqiFuVEYfo",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-09-07",
+      "url": "https://www.youtube.com/watch?v=b9qvsUo_PAs",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-09-21",
+      "url": "https://www.youtube.com/watch?v=hWXJxZzdk0k",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-10-05",
+      "url": "https://www.youtube.com/watch?v=WeymU2NcxJo",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-10-19",
+      "url": "https://www.youtube.com/watch?v=vx_ux_vbRXY",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-11-02",
+      "url": "https://www.youtube.com/watch?v=fQiIufaEEaY",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-11-16",
+      "url": "https://www.youtube.com/watch?v=6hFMA_aoxPY",
+      "status": "user supplied; metadata unverified"
+    },
+    {
+      "date": "2021-12-07",
+      "url": "https://www.youtube.com/watch?v=m7D4YMJtTKg",
+      "status": "user supplied; metadata unverified",
+      "note": "Title does not include date; verify against recording"
+    },
+    {
+      "date": "2021-12-21",
+      "url": "https://www.youtube.com/watch?v=jggfcoCFQCY",
+      "status": "user supplied; metadata unverified"
+    }
+  ]
+}
