@@ -2033,6 +2033,96 @@
       "G.6": 85,
       "G.7": 152,
       "H.1": 157
+    },
+    "documentsByItem": {
+      "G.3": [
+        [
+          "Staff report",
+          39
+        ],
+        [
+          "Certificate of acceptance",
+          42
+        ],
+        [
+          "Maintenance bond exoneration packet",
+          44
+        ]
+      ],
+      "G.4": [
+        [
+          "Staff report",
+          64
+        ],
+        [
+          "Electrical facilities cost-sharing agreement",
+          66
+        ],
+        [
+          "Exhibit A",
+          71
+        ]
+      ],
+      "G.5": [
+        [
+          "Staff report",
+          72
+        ],
+        [
+          "Offer of dedication resolution",
+          75
+        ],
+        [
+          "Certificate of acceptance",
+          77
+        ],
+        [
+          "Offer of dedication easement",
+          78
+        ]
+      ],
+      "G.6": [
+        [
+          "Staff report",
+          85
+        ],
+        [
+          "PW2022-0895 bond exoneration packet",
+          88
+        ],
+        [
+          "PW2022-0897 bond exoneration packet",
+          120
+        ]
+      ],
+      "G.7": [
+        [
+          "Staff report",
+          152
+        ],
+        [
+          "Teleconference resolution",
+          154
+        ]
+      ],
+      "H.1": [
+        [
+          "Staff report",
+          157
+        ],
+        [
+          "Final environmental impact report",
+          177
+        ],
+        [
+          "Resolution certifying the EIR",
+          1532
+        ],
+        [
+          "Draft environmental impact report",
+          1535
+        ]
+      ]
     }
   },
   "2022-11-15": {
