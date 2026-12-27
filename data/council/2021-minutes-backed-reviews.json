@@ -984,5 +984,168 @@
       "9": "Contract for Investment Advisor and Portfolio Management Services",
       "10": "Approval of the City of Beaumont Legislative Platform for 2021"
     }
+  },
+  "2021-03-16": {
+    "kind": "Closed and regular sessions",
+    "summary": "Council approved the consent calendar, budget adjustments and capital plan revisions, and considered sewer and development fees. Item 18 was removed.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-03-16-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 8,
+      "2": 12,
+      "3": 17,
+      "4": 26,
+      "5": 34,
+      "6": 98,
+      "7": 101,
+      "8": 111,
+      "9": 126,
+      "10": 132,
+      "11": 288,
+      "12": 333,
+      "13": 366,
+      "14": 549,
+      "15": 641,
+      "16": 646,
+      "17": 649,
+      "19": 664,
+      "CS1": 2,
+      "CS2": 2
+    },
+    "documentsByItem": {
+      "2": [
+        [
+          "March 2 minutes",
+          12
+        ]
+      ]
+    },
+    "items": [
+      [
+        "CS1",
+        "Closed Session",
+        "Labor negotiations",
+        "No reportable action."
+      ],
+      [
+        "CS2",
+        "Closed Session",
+        "Real property negotiations",
+        "No reportable action."
+      ],
+      [
+        "1",
+        "Consent",
+        "Ratification of warrants",
+        "Council unanimously approved the consent calendar."
+      ],
+      [
+        "2",
+        "Consent",
+        "Approval of March 2 minutes",
+        "Council unanimously approved the consent calendar."
+      ],
+      [
+        "3",
+        "Consent",
+        "Cougar Ranch parcel dedication",
+        "Council unanimously approved the consent calendar."
+      ],
+      [
+        "4",
+        "Consent",
+        "Transit camera funding certifications",
+        "Council unanimously approved the consent calendar."
+      ],
+      [
+        "5",
+        "Consent",
+        "2020 General Plan annual progress report",
+        "Council unanimously approved the consent calendar."
+      ],
+      [
+        "6",
+        "Action",
+        "Finance and Audit Committee appointment",
+        "Council unanimously appointed Cesar Marrufo."
+      ],
+      [
+        "7",
+        "Action",
+        "Budget adjustments and reserve allocations",
+        "Council unanimously approved budget adjustments and, in a separate motion, reserve allocations."
+      ],
+      [
+        "8",
+        "Public Hearing",
+        "Capital improvement plan amendments",
+        "Council unanimously adopted the capital plan amendment."
+      ],
+      [
+        "9",
+        "Public Hearing",
+        "Sewer SCADA and wet weather flow standards",
+        "Council unanimously approved the ordinance first reading."
+      ],
+      [
+        "10",
+        "Public Hearing",
+        "Development mitigation fee",
+        "Council unanimously continued the item and hearing to April 20."
+      ],
+      [
+        "11",
+        "Action",
+        "Second-quarter fire services invoice",
+        "Council unanimously approved payment of $1,146,793.33."
+      ],
+      [
+        "12",
+        "Action",
+        "Police and animal control vehicles",
+        "Council approved the purchases 4–0; Fenn recused himself."
+      ],
+      [
+        "13",
+        "Action",
+        "Second Street Extension",
+        "Council unanimously received the update and directed final engineering."
+      ],
+      [
+        "14",
+        "Action",
+        "IH-10 corridor strategic plan",
+        "Council unanimously accepted the concept and authorized stakeholder coordination."
+      ],
+      [
+        "15",
+        "Action",
+        "2021 legislation tracking list",
+        "Council reached consensus to move AB 37 and SB 765 to evaluate status."
+      ],
+      [
+        "16",
+        "Action",
+        "Law enforcement legislative update",
+        "The minutes record a motion to receive and file but do not state a vote result."
+      ],
+      [
+        "17",
+        "Action",
+        "February 2021 city attorney invoices",
+        "Council unanimously approved $79,714.70; the city attorney recused himself."
+      ],
+      [
+        "18",
+        "Action",
+        "Council meeting invocation rotation",
+        "The item was removed from discussion."
+      ],
+      [
+        "19",
+        "City Attorney Report",
+        "Status of litigation",
+        "The minutes list the litigation status report."
+      ]
+    ]
   }
 }
