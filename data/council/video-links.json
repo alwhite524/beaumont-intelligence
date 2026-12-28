@@ -584,6 +584,16 @@
       "title": "City of Beaumont - City Council (April 20, 2021)",
       "verificationStatus": "verified-youtube-metadata",
       "transcriptStatus": "User will provide priority transcript"
+    },
+    {
+      "date": "2021-06-29",
+      "url": "https://www.youtube.com/watch?v=buTSigCHI5U",
+      "title": "City of Beaumont - Special Closed Session - City Council Meeting (June 29, 2021) - Part 1",
+      "verificationStatus": "verified-youtube-metadata",
+      "additionalVideos": [
+        "https://www.youtube.com/watch?v=6AuL6zqgfxY"
+      ],
+      "transcriptStatus": "Automatic captions for part 1 only"
     }
   ]
 }

@@ -2122,5 +2122,32 @@
         "The minutes list the litigation status report."
       ]
     ]
+  },
+  "2021-06-29": {
+    "kind": "Special closed session",
+    "summary": "The minutes record a motion authorizing the city attorney to join the Watermaster in opposing two motions in the San Timoteo watershed litigation; they do not record a vote result.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-06-29-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 2
+    },
+    "documentsByItem": {
+      "1": [
+        [
+          "Special session agenda",
+          2,
+          2
+        ]
+      ]
+    },
+    "items": [
+      [
+        "1",
+        "Closed Session",
+        "San Timoteo watershed litigation",
+        "The minutes record a motion to join the Watermaster in opposing two motions; they do not state a vote result.",
+        27,
+        "public introduction"
+      ]
+    ]
   }
 }
