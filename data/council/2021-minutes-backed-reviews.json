@@ -1157,11 +1157,13 @@
       "11": [
         [
           "Staff report",
-          288
+          288,
+          289
         ],
         [
-          "Fire services invoice cover letter",
-          290
+          "Second-quarter fire services invoice and supporting schedules",
+          290,
+          332
         ]
       ],
       "12": [
@@ -1395,7 +1397,7 @@
       "8": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "9": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "10": "Listed attachment starts and end pages were checked against the packet; embedded sections are not separately listed.",
-      "11": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "11": "The scanned invoice and supporting schedules run through the end of the item; internal schedule boundaries have not all been verified.",
       "12": "Document starts and listed end pages were checked against the scanned pages; the blank page 352 is not listed.",
       "13": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "17": "The scanned invoice materials extend through the end of this item."
@@ -1537,15 +1539,33 @@
       "11": [
         [
           "Staff report",
-          1380
+          1380,
+          1381
+        ],
+        [
+          "Agreement cost calculation",
+          1382,
+          1382
         ],
         [
           "Proposed resolution",
-          1383
+          1383,
+          1384
         ],
         [
-          "Wildland operating plan",
-          1385
+          "Wildland operating plan and map",
+          1385,
+          1394
+        ],
+        [
+          "Wildland protection reimbursement agreement",
+          1395,
+          1402
+        ],
+        [
+          "State agreement summary",
+          1403,
+          1406
         ]
       ],
       "12": [
@@ -1600,11 +1620,38 @@
       "14": [
         [
           "Staff report",
-          1421
+          1421,
+          1422
         ],
         [
-          "Weaver Grading public works agreement",
-          1423
+          "Public works agreement",
+          1423,
+          1435
+        ],
+        [
+          "Exhibit A · Invitation for bids",
+          1436,
+          1437
+        ],
+        [
+          "Exhibit B · Bid schedule and scope",
+          1438,
+          1441
+        ],
+        [
+          "Exhibit C · Construction schedule",
+          1442,
+          1442
+        ],
+        [
+          "Exhibit D · Insurance certificate",
+          1443,
+          1444
+        ],
+        [
+          "Marked project site image",
+          1445,
+          1445
         ]
       ],
       "15": [
@@ -1764,10 +1811,10 @@
       "5": "Listed attachment starts and end pages were checked against the packet; embedded sections are not separately listed.",
       "8": "The listed document starts were checked, including the scanned fund balance projections; other boundaries remain unverified.",
       "10": "The listed document starts were checked; other attachment boundaries remain unverified.",
-      "11": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "11": "Scanned document starts and end pages were checked against the packet; the agreement cost calculation appears before the main agreement.",
       "12": "The scanned document starts and end pages were checked against the packet.",
       "13": "The scanned document starts and end pages were checked against the packet.",
-      "14": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "14": "Scanned agreement, exhibit, and site image page ranges were checked against the packet.",
       "15": "The listed document starts were checked; other attachment boundaries remain unverified."
     }
   }
