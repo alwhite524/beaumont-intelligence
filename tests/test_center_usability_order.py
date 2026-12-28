@@ -88,6 +88,39 @@ class CenterUsabilityOrderTests(unittest.TestCase):
             with self.subTest(page=page):
                 self.assertLess(html.index(subject), html.index(update))
 
+    def test_project_key_records_are_newest_first(self):
+        pages = {
+            'short-term-rentals.html': ['November 17, 2026', 'October 20, 2026'],
+            'beaumont-pointe.html': ['September 2025 · Annexation finalized', 'June 4, 2024', 'Planning record'],
+            'beaumont-transit-yard.html': ['August 18, 2026', 'July 21, 2026', 'July 2024 to June 2025'],
+            'mesa-lift-station.html': ['October 6, 2026', 'October 15, 2024', 'October 17, 2023', 'January 17, 2023', 'February 15, 2022'],
+            'fire-station-106.html': ['June 17, 2025', 'April 2024', 'March 1, 2022'],
+        }
+        for page, labels in pages.items():
+            text = (DOCS / page).read_text(encoding='utf-8')
+            section = re.search(r'<section\b[^>]*aria-labelledby="record-heading"[^>]*>.*?</section>', text, re.S)[0]
+            with self.subTest(page=page):
+                positions = [section.index(label) for label in labels]
+                self.assertEqual(positions, sorted(positions))
+                self.assertIn('newest first', section)
+
+    def test_center_breadcrumb_labels_match_directory(self):
+        directory = (DOCS / 'intelligence-centers.html').read_text(encoding='utf-8')
+        for page, name in [('beaumont-pointe.html', 'Growth &amp; Development'),
+                           ('cherry-festival.html', 'Parks &amp; Recreation'),
+                           ('beaumont-transit-yard.html', 'Streets &amp; Transportation')]:
+            with self.subTest(page=page):
+                self.assertIn(name, directory)
+                self.assertIn(name, (DOCS / page).read_text(encoding='utf-8'))
+
+    def test_finance_records_start_with_core_sources(self):
+        html = (DOCS / 'budget-records.html').read_text(encoding='utf-8')
+        self.assertLess(html.index('id="core-documents"'), html.index('id="recent-authorizations"'))
+        section = re.search(r'<section\b[^>]*id="recent-actions"[^>]*>.*?</section>', html, re.S)[0]
+        labels = ['August 4 · G.13', 'July 21 · I.3', 'July 21 · J.1', 'June 16 · I.1']
+        positions = [section.index(label) for label in labels]
+        self.assertEqual(positions, sorted(positions))
+
     def test_finance_recent_actions_newest_first(self):
         for page in ['records', 'funding', 'council-actions', 'evidence', 'questions']:
             html = (DOCS / f'budget-{page}.html').read_text(encoding='utf-8')
