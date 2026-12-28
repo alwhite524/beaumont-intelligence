@@ -669,3 +669,7 @@ html:has(.page-contents-sticky) {
   padding: 0;
   border-radius: 50%;
 }
+
+/* Show topic navigation without hiding options in a menu. */
+.center-nav-direct{flex-wrap:wrap;overflow-x:visible}
+.center-nav-direct a{white-space:normal;line-height:1.25}

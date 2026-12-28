@@ -121,6 +121,45 @@ class CenterUsabilityOrderTests(unittest.TestCase):
         positions = [section.index(label) for label in labels]
         self.assertEqual(positions, sorted(positions))
 
+    def test_center_topic_navigation_shows_direct_links(self):
+        expected = {
+            'animal-control': ['operations', 'contracts', 'municipal-code', 'sheltering', 'performance'],
+            'potrero-interchange': ['design', 'construction', 'impact'],
+            'pennsylvania-grade-separation': ['design', 'delivery', 'schedule'],
+        }
+        checked = 0
+        for prefix, topics in expected.items():
+            for path in DOCS.glob(prefix + '*.html'):
+                html = path.read_text(encoding='utf-8')
+                nav = re.search(r'<nav\b[^>]*center-nav-direct[^>]*>.*?</nav>', html, re.S)
+                if not nav:
+                    continue
+                with self.subTest(page=path.name):
+                    self.assertNotIn('<select', nav[0])
+                    for topic in topics:
+                        self.assertIn(f'href="{prefix}-{topic}.html"', nav[0])
+                    self.assertIn(f'href="{path.name}"', nav[0])
+                    self.assertEqual(nav[0].count('aria-current="page"'), 1)
+                checked += 1
+        self.assertEqual(checked, 27)
+
+    def test_previous_next_follows_topic_navigation(self):
+        sequences = {
+            'stewart-park': ['stewart-park', 'stewart-park-history', 'stewart-park-features', 'stewart-park-funding', 'stewart-park-council-actions', 'stewart-park-questions', 'stewart-park-evidence'],
+            'animal-control': ['animal-control', 'animal-control-history', 'animal-control-operations', 'animal-control-contracts', 'animal-control-municipal-code', 'animal-control-sheltering', 'animal-control-performance', 'animal-control-budget-staffing', 'animal-control-evidence'],
+            'potrero-interchange': ['potrero-interchange', 'potrero-interchange-history', 'potrero-interchange-design', 'potrero-interchange-construction', 'potrero-interchange-impact', 'potrero-interchange-funding', 'potrero-interchange-council-actions', 'potrero-interchange-questions', 'potrero-interchange-evidence'],
+            'pennsylvania-grade-separation': ['pennsylvania-grade-separation', 'pennsylvania-grade-separation-history', 'pennsylvania-grade-separation-design', 'pennsylvania-grade-separation-delivery', 'pennsylvania-grade-separation-schedule', 'pennsylvania-grade-separation-funding', 'pennsylvania-grade-separation-council-actions', 'pennsylvania-grade-separation-questions', 'pennsylvania-grade-separation-evidence'],
+        }
+        for sequence in sequences.values():
+            for i, name in enumerate(sequence):
+                html = (DOCS / f'{name}.html').read_text(encoding='utf-8')
+                nav = re.search(r'<nav\b[^>]*class="page-nav"[^>]*>.*?</nav>', html, re.S)[0]
+                links = re.findall(r'href="([^"]+)"', nav)
+                before = f'{sequence[i - 1]}.html' if i else 'intelligence-centers.html'
+                after = f'{sequence[i + 1]}.html' if i + 1 < len(sequence) else 'intelligence-centers.html'
+                with self.subTest(page=name):
+                    self.assertEqual(links, [before, after])
+
     def test_finance_recent_actions_newest_first(self):
         for page in ['records', 'funding', 'council-actions', 'evidence', 'questions']:
             html = (DOCS / f'budget-{page}.html').read_text(encoding='utf-8')
