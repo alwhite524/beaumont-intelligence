@@ -12,7 +12,7 @@
     const terms = query ? query.split(' ') : [];
     let matches = 0;
     cards.forEach(card => {
-      const area = normalize(card.querySelector('h3').textContent + ' ' + card.querySelector(':scope > p').textContent);
+      const area = normalize(card.querySelector('h3').textContent);
       let visible = 0;
       card.querySelectorAll('.center-links a').forEach(link => {
         const searchable = normalize(area + ' ' + link.textContent + ' ' + (link.dataset.search || ''));
