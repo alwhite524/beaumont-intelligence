@@ -30,9 +30,9 @@ def render(page):
 <article class="story-card"><h3>Is construction funded or awarded?</h3><p>The reviewed records do not establish a construction award or full funding. The October project estimate is $88,475,000 with $8,462,372 identified and an $80,012,628 gap. No expenditure is inferred from authorization.</p></article>
 <article class="story-card"><h3>What would resolve the remaining questions?</h3><p>Final site and space-program records, environmental review, design procurement, financing, and later-phase authorizations would establish the delivery schedule.</p></article></div>'''
     elif page == 'police-history':
-        details = '<p><strong>October 20, 2026 milestone:</strong> The station advanced from the earlier space-needs, concept, readiness and strategic-priority actions to a conditional program-management agreement and present Phase I authority. Earlier cost and acreage descriptions below remain historical snapshots.</p>'
+        details = '<p><strong>October 20, 2026 milestone:</strong> The station advanced from the earlier space-needs, concept, readiness and strategic-priority actions to a conditional program-management agreement and present Phase I authority. Earlier cost and acreage descriptions on this page remain historical snapshots.</p>'
     elif page in ('police-operations', 'police-staffing'):
-        details = '<p>This facility-planning action does not establish new operating capacity, additional authorized positions, filled staffing, or a station opening date. Operations and staffing figures below retain their own source dates.</p>'
+        details = '<p>This facility-planning action does not establish new operating capacity, additional authorized positions, filled staffing, or a station opening date. Operations and staffing figures on this page retain their own source dates.</p>'
     return f'''{START}
 <section class="section compact" id="station-status"><div class="wrap">
 <div class="section-heading"><div><div class="eyebrow">Station record · October 20, 2026</div><h2>Phase I authorized; later phases conditional</h2></div></div>

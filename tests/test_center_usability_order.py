@@ -61,6 +61,33 @@ class CenterUsabilityOrderTests(unittest.TestCase):
         self.assertEqual(dates, sorted(dates, reverse=True))
         self.assertIn('newest first', output)
 
+    def test_oak_valley_status_latest_first_and_before_topic_navigation(self):
+        html = (DOCS / 'oak-valley-village.html').read_text(encoding='utf-8')
+        self.assertLess(html.index('Where things stand'), html.index('Explore the project'))
+        self.assertLess(html.index('November 24, 2026 · Developer update'),
+                        html.index('September 30, 2026 · Developer’s progress snapshot'))
+        self.assertLess(html.index('September 30, 2026 · Developer’s progress snapshot'),
+                        html.index('August 4, 2026 · Construction milestone'))
+
+    def test_topic_specific_content_precedes_repeated_updates(self):
+        pages = [
+            ('police-history.html', 'Police history', 'id="station-status"'),
+            ('police-operations.html', 'Major technology actions', 'id="station-status"'),
+            ('police-staffing.html', 'Police positions expanded', 'id="station-status"'),
+            ('police-evidence.html', 'Axon technology agreement action', 'id="station-status"'),
+            ('budget-funding.html', 'Funding records by purpose', 'id="recent-authorizations"'),
+            ('budget-questions.html', 'Does an adopted budget show what was spent?', 'id="recent-authorizations"'),
+            ('budget-evidence.html', 'Budgets and audited results', 'id="recent-authorizations"'),
+            ('downtown-revitalization-history.html', 'Downtown history', 'id="current-actions"'),
+            ('downtown-revitalization-plan.html', 'Gateways and identity', 'id="current-actions"'),
+            ('downtown-revitalization-questions.html', 'Has the downtown project been approved?', 'id="current-actions"'),
+            ('downtown-revitalization-evidence.html', 'plan adoption', 'id="current-actions"'),
+        ]
+        for page, subject, update in pages:
+            html = (DOCS / page).read_text(encoding='utf-8')
+            with self.subTest(page=page):
+                self.assertLess(html.index(subject), html.index(update))
+
     def test_finance_recent_actions_newest_first(self):
         for page in ['records', 'funding', 'council-actions', 'evidence', 'questions']:
             html = (DOCS / f'budget-{page}.html').read_text(encoding='utf-8')
