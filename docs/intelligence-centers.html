@@ -17,6 +17,13 @@
   <link href="styles.css" rel="stylesheet"/>
 
   <style>
+    .topic-jumps { margin: 0 0 26px; }
+    .topic-jumps strong { display: block; margin-bottom: 10px; color: #082f63; }
+    .topic-jump-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .topic-jump-links a { display: inline-block; padding: 9px 12px; border: 1px solid #b9cfe2; border-radius: 8px; background: #fff; color: #0b3567; font-weight: 700; text-decoration: none; line-height: 1.3; }
+    .topic-jump-links a:hover, .topic-jump-links a:focus-visible { background: #e5f0fa; text-decoration: underline; }
+    .center-card { scroll-margin-top: 110px; }
+
     .center-directory {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -285,11 +292,24 @@
     <div class="section-heading">
       <div>
         <div class="eyebrow">Explore by topic</div>
-        <h2>Intelligence Centers</h2>
+        <h2>Browse by topic</h2>
       </div>
       <p>Choose a subject to explore its history, current documented status, Council decisions, and sources.</p>
     </div>
 
+
+    <nav class="topic-jumps" aria-label="Jump to a topic area">
+      <strong>Jump to a topic area</strong>
+      <div class="topic-jump-links">
+        <a href="#public-works-mobility">Streets &amp; Transportation</a>
+        <a href="#public-safety">Public Safety</a>
+        <a href="#growth-community-development">Growth &amp; Development</a>
+        <a href="#economic-development">Business &amp; Downtown</a>
+        <a href="#parks-community-services">Parks &amp; Recreation</a>
+        <a href="#finance-government">City Finances &amp; Government</a>
+        <a href="#utilities-environment">Utilities &amp; Environment</a>
+      </div>
+    </nav>
 
     <div class="center-directory">
       <article class="center-card" id="public-works-mobility">

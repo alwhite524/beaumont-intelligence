@@ -182,6 +182,33 @@ class CenterUsabilityOrderTests(unittest.TestCase):
         self.assertLess(html.index('Questions about Beaumont PD technology?'), html.index('id="station-status"'))
         self.assertLess(html.index('Research still being developed'), html.index('id="station-status"'))
 
+    def test_directory_jump_links_target_topic_areas(self):
+        html = (DOCS / 'intelligence-centers.html').read_text(encoding='utf-8')
+        nav = re.search(r'<nav class="topic-jumps".*?</nav>', html, re.S)[0]
+        expected = ['public-works-mobility', 'public-safety', 'growth-community-development',
+                    'economic-development', 'parks-community-services', 'finance-government',
+                    'utilities-environment']
+        self.assertEqual(re.findall(r'href="#([^"]+)"', nav), expected)
+        for target in expected:
+            self.assertIn(f'id="{target}"', html)
+
+    def test_center_breadcrumbs_link_to_the_relevant_topic_area(self):
+        pages = {
+            'animal-control-history.html': 'public-safety',
+            'police-staffing.html': 'public-safety',
+            'potrero-interchange-design.html': 'public-works-mobility',
+            'pennsylvania-grade-separation.html': 'public-works-mobility',
+            'stewart-park-features.html': 'parks-community-services',
+            'downtown-revitalization-history.html': 'economic-development',
+            'budget-records.html': 'finance-government',
+        }
+        for page, area in pages.items():
+            html = (DOCS / page).read_text(encoding='utf-8')
+            breadcrumb = re.search(r'<nav\b[^>]*class="breadcrumbs"[^>]*>.*?</nav>', html, re.S)[0]
+            with self.subTest(page=page):
+                self.assertEqual(breadcrumb.count('intelligence-centers.html#' + area), 1)
+                self.assertLess(breadcrumb.index('index.html'), breadcrumb.index('intelligence-centers.html#' + area))
+
     def test_finance_recent_actions_newest_first(self):
         for page in ['records', 'funding', 'council-actions', 'evidence', 'questions']:
             html = (DOCS / f'budget-{page}.html').read_text(encoding='utf-8')
