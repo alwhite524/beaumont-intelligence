@@ -6,6 +6,7 @@
   const modeInputs = [...document.querySelectorAll('input[name="search-mode"]')];
   const topics = document.querySelector('#topics');
   const count = document.querySelector('#count');
+  const reset = document.querySelector('#reset-search');
   const empty = document.querySelector('#empty');
   if (!search || !topic || !meeting || !topics || !count) return;
 
@@ -243,6 +244,21 @@
   search.addEventListener('keydown', event => {
     if (event.key === 'Enter' && !event.isComposing) render();
   });
+  if (reset) {
+    reset.hidden = false;
+    reset.addEventListener('click', () => {
+      search.value = '';
+      topic.value = 'all';
+      topic.disabled = false;
+      const allMode = modeInputs.find(input => input.value === 'all');
+      if (allMode) modeInputs.forEach(input => { input.checked = input === allMode; });
+      meetingOptions(records);
+      meeting.value = 'all';
+      search.placeholder = 'Try “budget,” “Pennsylvania,” or “J.2”…';
+      render();
+      search.focus();
+    });
+  }
   topic.addEventListener('change', render);
   meeting.addEventListener('change', render);
   modeInputs.forEach(input => input.addEventListener('change', () => {

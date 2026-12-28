@@ -14,6 +14,8 @@ const topic = control('all');
 const meeting = control('all');
 meeting.innerHTML = '';
 const count = { textContent: '' };
+const reset = control('');
+search.focus = () => { search.focused = true; };
 const empty = { hidden: false };
 const rows = Array.from({ length: 3 }, () => ({ hidden: false, querySelector: () => null, dataset: {} }));
 const groups = Array.from({ length: 2 }, () => ({ hidden: false }));
@@ -27,7 +29,7 @@ const modes = ['documents', 'transcripts', 'minutes'].map(value => ({ ...control
 const document = {
   querySelector(selector) {
     return ({ '#search': search, '#topic': topic, '#meeting': meeting,
-      '#topics': topics, '#count': count, '#empty': empty })[selector] || null;
+      '#topics': topics, '#count': count, '#empty': empty, '#reset-search': reset })[selector] || null;
   },
   querySelectorAll(selector) {
     return selector === '.library-hero .status span' ? statuses : selector === 'input[name="search-mode"]' ? modes : [];
@@ -161,5 +163,14 @@ search.listeners.keydown({ key: 'Enter' });
 assert.equal(timers.size, 0);
 const titles = [...topics.results.innerHTML.matchAll(/<h3>(.*?)<\/h3>/g)].map(match => match[1]);
 assert.ok(titles.indexOf('2020 Council minutes') < titles.indexOf('2018 transcript'));
+
+topic.value = 'parks'; meeting.value = '2026-08-18';
+reset.listeners.click();
+assert.equal(search.value, '');
+assert.equal(topic.value, 'all');
+assert.equal(meeting.value, 'all');
+assert.equal(allMode.checked, true);
+assert.equal(search.focused, true);
+assert.match(count.textContent, /3 source collections/);
 
 console.log('Research Library documents, transcripts and minutes behavior passed.');
