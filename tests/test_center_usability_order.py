@@ -160,6 +160,28 @@ class CenterUsabilityOrderTests(unittest.TestCase):
                 with self.subTest(page=name):
                     self.assertEqual(links, [before, after])
 
+    def test_utilities_historical_records_follow_current_and_run_newest_first(self):
+        pages = {
+            'wastewater-treatment-plant-improvements.html': [
+                'id="record-heading"', 'More historical Council records',
+                'id="council-2022-12-06-f-3"', 'id="2022-laboratory-contract-extension"',
+                'id="2022-council-change-orders"', 'id="july-2021-wastewater-workshop"',
+                'id="april-2021-change-order"', 'id="council-2018-04-17"'],
+            'mesa-lift-station.html': [
+                'id="record-heading"', 'More Council records',
+                'id="2025-water-service-agreement"', 'id="2022-mesa-design-amendment"'],
+        }
+        for page, labels in pages.items():
+            html = (DOCS / page).read_text(encoding='utf-8')
+            with self.subTest(page=page):
+                positions = [html.index(label) for label in labels]
+                self.assertEqual(positions, sorted(positions))
+
+    def test_police_question_topics_before_station_detail(self):
+        html = (DOCS / 'police-questions.html').read_text(encoding='utf-8')
+        self.assertLess(html.index('Questions about Beaumont PD technology?'), html.index('id="station-status"'))
+        self.assertLess(html.index('Research still being developed'), html.index('id="station-status"'))
+
     def test_finance_recent_actions_newest_first(self):
         for page in ['records', 'funding', 'council-actions', 'evidence', 'questions']:
             html = (DOCS / f'budget-{page}.html').read_text(encoding='utf-8')
