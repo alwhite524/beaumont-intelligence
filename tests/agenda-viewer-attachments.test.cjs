@@ -28,6 +28,17 @@ test('viewer finds attachments in the selected item across archived document but
   assert.equal((await lookup('https://example.test/a.pdf#page=5')).length, 2);
 });
 
+test('viewer uses only valid audited end pages from agenda documents', async () => {
+  const first = makeElement('https://example.test/packet.pdf#page=336', 'Quote');
+  first.dataset.endPage = '337';
+  const second = makeElement('https://example.test/packet.pdf#page=338', 'Next quote');
+  second.dataset.endPage = '337';
+  const lookup = setup([makeRow('item-12', [first, second])], 'https://example.test/briefings/2021-03-16-sources.html#item-12');
+  const found = await lookup(first.dataset.documentUrl);
+  assert.equal(found[0].packet_page_end, 337);
+  assert.equal(found[1].packet_page_end, undefined);
+});
+
 test('briefing return uses the separate same-item agenda for attachments', async () => {
   const rows = [makeRow('item-8', [makeElement('https://example.test/packet.pdf#page=10','Staff report'), makeElement('https://example.test/packet.pdf#page=12','Agreement')]), makeRow('item-9', [makeElement('https://example.test/packet.pdf#page=20','Other item')])];
   const lookup = setup(rows, 'https://example.test/briefings/2021-02-16.html#item-8', 'https://example.test/briefings/2021-02-16-sources.html#item-8');

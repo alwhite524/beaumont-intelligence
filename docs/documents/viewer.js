@@ -228,7 +228,10 @@
           if (!documentUrl) return [];
           const container = element.closest(".packet-document, .agenda-document");
           documentTitle ||= container?.querySelector("strong")?.textContent || element.textContent;
-          return [{ item, title: documentTitle.trim(), archiveUrl: new URL(documentUrl, back.href).href }];
+          const end = Number(element.dataset.endPage);
+          const start = Number(new URL(documentUrl, back.href).hash.match(/^#page=(\d+)$/i)?.[1]);
+          return [{ item, title: documentTitle.trim(), archiveUrl: new URL(documentUrl, back.href).href,
+            ...(Number.isInteger(end) && start > 0 && end >= start ? { packet_page_end: end } : {}) }];
         });
         return docs;
       });

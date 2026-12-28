@@ -1113,27 +1113,33 @@
       "10": [
         [
           "Staff report",
-          132
+          132,
+          135
         ],
         [
           "Attachment A · Proposed resolution",
-          136
+          136,
+          140
         ],
         [
           "Attachment B · Proposed ordinance",
-          141
+          141,
+          149
         ],
         [
           "Attachment C · Nexus study fact sheet",
+          150,
           150
         ],
         [
           "Attachment D · 2020 nexus study",
-          151
+          151,
+          222
         ],
         [
           "Attachment E · Mitigation fee implementation manual",
-          223
+          223,
+          287
         ]
       ],
       "11": [
@@ -1144,6 +1150,78 @@
         [
           "Fire services invoice cover letter",
           290
+        ]
+      ],
+      "12": [
+        [
+          "Staff report",
+          333,
+          335
+        ],
+        [
+          "Gosch Chevrolet quote",
+          336,
+          337
+        ],
+        [
+          "Moss Bros. quotes",
+          338,
+          340
+        ],
+        [
+          "Malibu specifications",
+          341,
+          351
+        ],
+        [
+          "Rotolo Chevrolet quote",
+          353,
+          354
+        ],
+        [
+          "Paradise Chevrolet quote",
+          355,
+          355
+        ],
+        [
+          "10-8 Retrofit Malibu estimate",
+          356,
+          357
+        ],
+        [
+          "South Bay Ford quote",
+          358,
+          358
+        ],
+        [
+          "F-350 order confirmation",
+          359,
+          360
+        ],
+        [
+          "Raceway Ford quote",
+          361,
+          361
+        ],
+        [
+          "Ken Grody Ford quote",
+          362,
+          362
+        ],
+        [
+          "Graphix Systems estimate",
+          363,
+          363
+        ],
+        [
+          "California Truck Equipment quote",
+          364,
+          364
+        ],
+        [
+          "10-8 Retrofit animal control truck estimate",
+          365,
+          365
         ]
       ],
       "13": [
@@ -1301,8 +1379,9 @@
       "7": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "8": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "9": "The listed document starts were checked; other attachment boundaries remain unverified.",
-      "10": "Listed attachment starts match the staff report and packet; embedded sections and end boundaries have not all been independently verified.",
+      "10": "Listed attachment starts and end pages were checked against the packet; embedded sections are not separately listed.",
       "11": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "12": "Document starts and listed end pages were checked against the scanned pages; the blank page 352 is not listed.",
       "13": "The listed document starts were checked; other attachment boundaries remain unverified."
     }
   },
@@ -1352,27 +1431,33 @@
       "5": [
         [
           "Staff report",
-          51
+          51,
+          52
         ],
         [
           "Attachment A · 2020 monitoring report",
-          53
+          53,
+          89
         ],
         [
           "Attachment B · Figures",
-          90
+          90,
+          126
         ],
         [
           "Attachment C · Tables",
-          127
+          127,
+          141
         ],
         [
           "Attachment D · Appendices A–I",
-          142
+          142,
+          682
         ],
         [
           "Attachment E · Appendices J–S",
-          683
+          683,
+          1220
         ]
       ],
       "8": [
@@ -1588,7 +1673,7 @@
     ],
     "documentNoteByItem": {
       "4": "The listed document starts were checked; other attachment boundaries remain unverified.",
-      "5": "Listed attachment starts match the staff report and packet; embedded sections and end boundaries have not all been independently verified.",
+      "5": "Listed attachment starts and end pages were checked against the packet; embedded sections are not separately listed.",
       "8": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "10": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "11": "The listed document starts were checked; other attachment boundaries remain unverified.",
