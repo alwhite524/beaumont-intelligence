@@ -9,13 +9,14 @@
   const normalize = value => value.toLocaleLowerCase().trim().replace(/\s+/g, ' ');
   const filter = () => {
     const query = normalize(input.value);
+    const terms = query ? query.split(' ') : [];
     let matches = 0;
     cards.forEach(card => {
       const area = normalize(card.querySelector('h3').textContent + ' ' + card.querySelector(':scope > p').textContent);
-      const areaMatches = query && area.includes(query);
       let visible = 0;
       card.querySelectorAll('.center-links a').forEach(link => {
-        const show = !query || areaMatches || normalize(link.textContent).includes(query);
+        const searchable = normalize(area + ' ' + link.textContent + ' ' + (link.dataset.search || ''));
+        const show = terms.every(term => searchable.includes(term));
         link.hidden = !show;
         if (show) visible++;
       });

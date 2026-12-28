@@ -59,7 +59,8 @@
   const compact = value => norm(value).replace(/\s+/g, '');
   const matchesQuery = (value, query) => {
     const searchable = norm(value);
-    return searchable.includes(query) || compact(searchable).includes(compact(query));
+    return searchable.includes(query) || compact(searchable).includes(compact(query)) ||
+      query.split(' ').filter(Boolean).every(term => searchable.includes(term));
   };
   const destinationFor = record => record.type === transcriptType
     ? { href: record.url, label: 'Read transcript' }
@@ -115,6 +116,19 @@
         covered += separator.length + parts[++end].length;
       }
       return { ...segments[first], text: segments.slice(first, end + 1).map(segment => segment.text).join(' ') };
+    }
+    // For words in a different order, require them within a short caption window
+    // so the video link still leads to the relevant discussion.
+    const terms = norm(query).split(' ').filter(Boolean);
+    for (let first = 0; first < segments.length && terms.length; first++) {
+      let text = '';
+      for (let end = first; end < segments.length && segments[end].seconds - segments[first].seconds <= 30; end++) {
+        text += (text ? ' ' : '') + segments[end].text;
+        const searchable = norm(text);
+        if (terms.every(term => searchable.includes(term))) {
+          return { ...segments[first], text };
+        }
+      }
     }
     return null;
   };
