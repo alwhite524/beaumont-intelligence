@@ -1992,5 +1992,135 @@
         "The minutes list the project updates."
       ]
     ]
+  },
+  "2021-04-20": {
+    "kind": "Closed and regular sessions",
+    "summary": "Council approved the consent calendar and took action on transit planning, development fees, financing, streets and wastewater projects.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-04-20-agenda-packet.pdf",
+    "packetPageByItem": {
+      "1": 7,
+      "2": 51,
+      "3": 58,
+      "4": 88,
+      "5": 107,
+      "6": 182,
+      "7": 338,
+      "8": 401,
+      "9": 438,
+      "10": 452,
+      "11": 462,
+      "12": 485,
+      "13": 568,
+      "14": 571,
+      "15": 586,
+      "CS1": 2
+    },
+    "documentsByItem": {
+      "2": [
+        [
+          "April 6 minutes",
+          51,
+          57
+        ]
+      ]
+    },
+    "items": [
+      [
+        "CS1",
+        "Closed Session",
+        "Labor negotiations",
+        "The minutes report no reportable action."
+      ],
+      [
+        "1",
+        "Consent",
+        "Ratification of warrants",
+        "Council unanimously approved the consent calendar."
+      ],
+      [
+        "2",
+        "Consent",
+        "Approval of April 6 minutes",
+        "Council unanimously approved the consent calendar."
+      ],
+      [
+        "3",
+        "Consent",
+        "Olivewood street improvement bonds",
+        "Council unanimously approved the consent calendar."
+      ],
+      [
+        "4",
+        "Consent",
+        "Wolverine Worldwide economic development subsidy report",
+        "Council unanimously approved the consent calendar."
+      ],
+      [
+        "5",
+        "Public Hearing",
+        "Short-range transit plan",
+        "Council unanimously adopted the plan as presented."
+      ],
+      [
+        "6",
+        "Public Hearing",
+        "Habitat conservation development mitigation fee",
+        "Council unanimously approved the resolution and ordinance first reading."
+      ],
+      [
+        "7",
+        "Action",
+        "Fairway Canyon community facilities district",
+        "Council unanimously adopted resolutions of intention and approved a reimbursement agreement."
+      ],
+      [
+        "8",
+        "Action",
+        "Jan-Pro custodial services amendment",
+        "Council unanimously approved the $73,922.26 amendment with a corrected completion date."
+      ],
+      [
+        "9",
+        "Action",
+        "Hydraulic modeling services",
+        "Council unanimously approved an Akel Engineering agreement not to exceed $100,000."
+      ],
+      [
+        "10",
+        "Action",
+        "Street rehabilitation and enhancement",
+        "Council unanimously approved street selections and authorized solicitation of bids."
+      ],
+      [
+        "11",
+        "Action",
+        "Title, classification and salary changes",
+        "Council unanimously approved the listed changes."
+      ],
+      [
+        "12",
+        "Action",
+        "Wastewater plant change order 19",
+        "Council unanimously approved a motion recorded as not to exceed $95,560.60. The item title states $98,556.60; the discrepancy requires verification."
+      ],
+      [
+        "13",
+        "Action",
+        "Wastewater plant potable water connection",
+        "Council unanimously authorized a $30,275 deposit and additional expenses if needed."
+      ],
+      [
+        "14",
+        "Action",
+        "March city attorney invoices",
+        "Council unanimously approved $85,657; the city attorney recused himself."
+      ],
+      [
+        "15",
+        "City Attorney Report",
+        "Status of pending litigation",
+        "The minutes list the litigation status report."
+      ]
+    ]
   }
 }
