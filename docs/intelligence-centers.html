@@ -125,9 +125,9 @@
 
     .center-links a {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 3px;
       padding: 10px 12px;
       border-radius: 9px;
       background: #eef5fb;
@@ -145,7 +145,8 @@
     .center-links small {
       color: #667487;
       font-weight: 700;
-      text-align: right;
+      text-align: left;
+      line-height: 1.4;
     }
 
     @media (max-width: 760px) {
@@ -265,7 +266,7 @@
       <aside>
         <strong>Built for context</strong>
         <span>
-          Each center connects current conditions with the decisions,
+          Each topic connects documented conditions with the decisions,
           records, and history that produced them.
         </span>
       </aside>
@@ -283,136 +284,104 @@
 
     <div class="section-heading">
       <div>
-        <div class="eyebrow">Explore by public service</div>
+        <div class="eyebrow">Explore by topic</div>
         <h2>Intelligence Centers</h2>
       </div>
-      <p>Projects remain detailed destinations, but now live inside broader civic-service areas.</p>
+      <p>Choose a subject to explore its history, current documented status, Council decisions, and sources.</p>
     </div>
 
 
     <div class="center-directory">
       <article class="center-card" id="public-works-mobility">
-
-        <span class="center-number">1</span>
-        <h3>Public Works &amp; Mobility</h3>
+        <h3>Streets &amp; Transportation</h3>
         <p>Roads, rail crossings, interchanges, street maintenance, capital infrastructure, traffic, and transportation.</p>
-        <details class="center-disclosure">
-          <summary>Explore links</summary>
-          <div class="center-links">
-            <a href="potrero-interchange.html"><span>Potrero Interchange</span><small>Project center →</small></a>
-            <a href="pennsylvania-grade-separation.html"><span>Pennsylvania Avenue</span><small>Project center →</small></a>
-            <a href="street-rehabilitation.html"><span>Citywide Street Rehabilitation</span><small>Project center →</small></a>
-            <a href="beaumont-transit-yard.html"><span>Beaumont Transit Yard</span><small>Project center →</small></a>
-            <a href="highland-springs-avenue.html"><span>Highland Springs Avenue Improvements</span><small>Project center →</small></a>
-            <a href="citywide-traffic-analysis.html"><span>Citywide Traffic Analysis</span><small>Project center →</small></a>
+        <div class="center-links">
+            <a href="potrero-interchange.html"><span>Potrero Interchange</span><small>Interchange design, funding and construction</small></a>
+            <a href="pennsylvania-grade-separation.html"><span>Pennsylvania Avenue</span><small>Railroad crossing, design, funding and schedule</small></a>
+            <a href="street-rehabilitation.html"><span>Citywide Street Rehabilitation</span><small>Street maintenance and pavement decisions</small></a>
+            <a href="beaumont-transit-yard.html"><span>Beaumont Transit Yard</span><small>Transit facility plans and decisions</small></a>
+            <a href="highland-springs-avenue.html"><span>Highland Springs Avenue Improvements</span><small>Road and signal improvements</small></a>
+            <a href="citywide-traffic-analysis.html"><span>Citywide Traffic Analysis</span><small>Traffic study and Council decisions</small></a>
           </div>
-        </details>
 
       </article>
 
 
       <article class="center-card" id="public-safety">
 
-        <span class="center-number">2</span>
-
         <h3>Public Safety</h3>
         <p>Police, fire and emergency services, public-safety technology, preparedness, and animal services.</p>
-        <details class="center-disclosure">
-          <summary>Explore links</summary>
-          <div class="center-links">
-            <a href="police.html"><span>Police</span><small>Service center →</small></a>
-            <a href="new-police-station.html"><span>New Police Station</span><small>Project center →</small></a>
-            <a href="animal-control.html"><span>Animal Control</span><small>Service center →</small></a>
-            <a href="fire-services.html"><span>Fire Services</span><small>Service center →</small></a>
-            <a href="emergency-services-coordinator.html"><span>Emergency Services Coordinator</span><small>Project center →</small></a>
+        <div class="center-links">
+            <a href="police.html"><span>Police</span><small>Operations, staffing, facilities and technology</small></a>
+            <a href="new-police-station.html"><span>New Police Station</span><small>Planning, estimated cost and funding</small></a>
+            <a href="animal-control.html"><span>Animal Control</span><small>Field services, sheltering and agreements</small></a>
+            <a href="fire-services.html"><span>Fire Services</span><small>Stations, coverage and service agreements</small></a>
+            <a href="emergency-services-coordinator.html"><span>Emergency Services Coordinator</span><small>Emergency planning and coordination</small></a>
           </div>
-        </details>
 
       </article>
 
 
       <article class="center-card" id="growth-community-development">
 
-        <span class="center-number">3</span>
-
-        <h3>Growth &amp; Community Development</h3>
+        <h3>Growth &amp; Development</h3>
         <p>Planning, zoning, development review, building safety, neighborhood standards, signage, and land-use policy.</p>
-        <details class="center-disclosure">
-          <summary>Explore links</summary>
-          <div class="center-links">
-            <a href="land-policy.html"><span>Land Policy / PLUS</span><small>Policy center →</small></a>
-            <a href="dossiers/billboards.html"><span>Billboards &amp; Sign Policy</span><small>Issue dossier →</small></a>
-            <a href="short-term-rentals.html"><span>Short-Term Rental Ordinance</span><small>Project center →</small></a>
-            <a href="beaumont-pointe.html"><span>Beaumont Pointe Specific Plan</span><small>Project center →</small></a>
-            <a href="oak-valley-village.html"><span>Oak Valley Village</span><small>Project center →</small></a>
-            <a href="noble-creek-vistas.html"><span>Noble Creek Vistas Specific Plan</span><small>Project center →</small></a>
+        <div class="center-links">
+            <a href="land-policy.html"><span>Land Policy / PLUS</span><small>Warehouse and logistics policy and its history</small></a>
+            <a href="dossiers/billboards.html"><span>Billboards &amp; Sign Policy</span><small>Sign rules, agreements and Council history</small></a>
+            <a href="short-term-rentals.html"><span>Short-Term Rental Ordinance</span><small>Ordinance and Council records</small></a>
+            <a href="beaumont-pointe.html"><span>Beaumont Pointe Specific Plan</span><small>Specific plan, approvals and annexation</small></a>
+            <a href="oak-valley-village.html"><span>Oak Valley Village</span><small>Shopping center plans, businesses and infrastructure</small></a>
+            <a href="noble-creek-vistas.html"><span>Noble Creek Vistas Specific Plan</span><small>Specific plan and development records</small></a>
           </div>
-        </details>
 
       </article>
 
 <article class="center-card" id="economic-development">
 
-  <span class="center-number">4</span>
-
-  <h3>Economic Development</h3>
+  <h3>Business &amp; Downtown</h3>
   <p>Downtown revitalization, business attraction and retention, incentives, opportunity zones, and economic strategy.</p>
-  <details class="center-disclosure">
-    <summary>Explore links</summary>
-    <div class="center-links">
-      <a href="downtown-revitalization.html"><span>Downtown Revitalization</span><small>Project center →</small></a>
-      <a href="downtown-revitalization-business.html"><span>Downtown Business Programs</span><small>Program records →</small></a>
-      <a href="beaumont-nights.html"><span>Beaumont Nights</span><small>Project center →</small></a>
-      <a href="economic-development-strategic-plan.html"><span>Economic Development Strategic Plan</span><small>Project center →</small></a>
+  <div class="center-links">
+      <a href="downtown-revitalization.html"><span>Downtown Revitalization</span><small>Downtown plans, public improvements and investment</small></a>
+      <a href="downtown-revitalization-business.html"><span>Downtown Business Programs</span><small>Business incentives and related decisions</small></a>
+      <a href="beaumont-nights.html"><span>Beaumont Nights</span><small>Event records and City decisions</small></a>
+      <a href="economic-development-strategic-plan.html"><span>Economic Development Strategic Plan</span><small>Economic strategy and Council records</small></a>
     </div>
-  </details>
 
 </article>
 
 <article class="center-card" id="parks-community-services">
-  <span class="center-number">5</span>
-  <h3>Parks &amp; Community Services</h3>
+  <h3>Parks &amp; Recreation</h3>
   <p>Parks, recreation, community facilities, public spaces, programs, events, and neighborhood quality of life.</p>
-  <details class="center-disclosure">
-    <summary>Explore links</summary>
-    <div class="center-links">
-      <a href="cherry-festival.html"><span>Cherry Festival</span><small>Project center · History, venues, and City support →</small></a>
-      <a href="stewart-park.html"><span>Stewart Park Revitalization</span><small>Project center →</small></a>
-      <a href="community-recreation-center-study.html"><span>Community Recreation Center Study</span><small>Project center →</small></a>
-      <a href="trevino-park-skate-amenities.html"><span>Trevino Park Temporary Skate Amenities</span><small>Project center →</small></a>
-      <a href="sports-park-wildflower-improvements.html"><span>Sports Park and Wildflower Park Improvements</span><small>Project center →</small></a>
+  <div class="center-links">
+      <a href="cherry-festival.html"><span>Cherry Festival</span><small>History, venues and City support</small></a>
+      <a href="stewart-park.html"><span>Stewart Park Revitalization</span><small>Renovation plans, funding and construction records</small></a>
+      <a href="community-recreation-center-study.html"><span>Community Recreation Center Study</span><small>Facility study and Council records</small></a>
+      <a href="trevino-park-skate-amenities.html"><span>Trevino Park Temporary Skate Amenities</span><small>Temporary skate amenities and procurement</small></a>
+      <a href="sports-park-wildflower-improvements.html"><span>Sports Park and Wildflower Park Improvements</span><small>Park improvements and Council records</small></a>
     </div>
-  </details>
 </article>
 
 <article class="center-card" id="finance-government">
-  <span class="center-number">6</span>
-  <h3>Finance &amp; City Government</h3>
+  <h3>City Finances &amp; Government</h3>
   <p>Budgets, financial performance, capital funding, contracts, Council governance, strategy, and public accountability.</p>
-  <details class="center-disclosure">
-    <summary>Explore links</summary>
-    <div class="center-links">
-      <a href="budget.html"><span>Finance Center</span><small>Financial center →</small></a>
-      <a href="wrcog-restitution.html"><span>WRCOG &amp; Restitution</span><small>Financial evidence →</small></a>
-      <a href="council-intelligence.html"><span>Council Intelligence</span><small>Meetings &amp; actions →</small></a>
-      <a href="documents/index.html"><span>Research Library</span><small>Primary sources →</small></a>
+  <div class="center-links">
+      <a href="budget.html"><span>Finance Center</span><small>Budgets, capital projects, audits and payments</small></a>
+      <a href="wrcog-restitution.html"><span>WRCOG &amp; Restitution</span><small>Settlement, recoveries and restitution records</small></a>
+      <a href="council-intelligence.html"><span>Council Intelligence</span><small>Meeting agendas, briefings, minutes and video</small></a>
+      <a href="documents/index.html"><span>Research Library</span><small>Search public records and transcripts</small></a>
     </div>
-  </details>
 </article>
 
 <article class="center-card" id="utilities-environment">
-  <span class="center-number">7</span>
   <h3>Utilities &amp; Environment</h3>
   <p>Wastewater, solid waste, sustainability, environmental compliance, utility planning, and long-term resilience.</p>
-  <details class="center-disclosure">
-    <summary>Explore links</summary>
-    <div class="center-links">
-      <a href="mesa-lift-station.html"><span>Mesa Lift Station Upgrade</span><small>Project center →</small></a>
-      <a href="wastewater-treatment-plant-improvements.html"><span>Wastewater Treatment Plant Improvements</span><small>Project center →</small></a>
-      <a href="organics-recycling.html"><span>Organics Recycling and Waivers</span><small>Project center →</small></a>
-      <a href="sustainability-plan.html"><span>Beaumont Sustainability Plan</span><small>Project center →</small></a>
+  <div class="center-links">
+      <a href="mesa-lift-station.html"><span>Mesa Lift Station Upgrade</span><small>Wastewater infrastructure and Council decisions</small></a>
+      <a href="wastewater-treatment-plant-improvements.html"><span>Wastewater Treatment Plant Improvements</span><small>Plant upgrades, funding and construction decisions</small></a>
+      <a href="organics-recycling.html"><span>Organics Recycling and Waivers</span><small>Recycling requirements and waiver records</small></a>
+      <a href="sustainability-plan.html"><span>Beaumont Sustainability Plan</span><small>Planning and Council records</small></a>
     </div>
-  </details>
 </article>
 
     </div>

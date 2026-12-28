@@ -16,7 +16,10 @@ def publish(page, content):
     html = path.read_text(encoding='utf-8')
     html = re.sub(re.escape(START) + r'.*?' + re.escape(END) + r'\n?', '', html, flags=re.S)
     assert html.count('</main>') == 1, page
-    html = html.replace('</main>', START + '\n' + content + '\n' + END + '\n</main>')
+    block = START + '\n' + content + '\n' + END + '\n'
+    nav = re.search(r'<section\b[^>]*class="[^"]*page-nav-section[^"]*"[^>]*>', html)
+    insertion = nav.start() if nav else html.index('</main>')
+    html = html[:insertion] + block + html[insertion:]
     path.write_text(html, encoding='utf-8')
 
 

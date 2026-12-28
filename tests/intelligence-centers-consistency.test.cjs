@@ -26,7 +26,10 @@ for (const page of centerPages) {
 }
 
 const directory = fs.readFileSync('docs/intelligence-centers.html', 'utf8');
-assert.equal((directory.match(/class="center-number"/g) || []).length, 7);
+assert.equal((directory.match(/<article class="center-card" id=/g) || []).length, 7);
+assert.doesNotMatch(directory, /<details class="center-disclosure"/);
+assert.match(directory, /href="oak-valley-village\.html"/);
+assert.match(directory, /href="dossiers\/billboards\.html"/);
 const parksCard = directory.match(/<article class="center-card" id="parks-community-services">[\s\S]*?<\/article>/)?.[0] || '';
 assert.match(parksCard, /href="cherry-festival\.html"/);
 assert.equal((directory.match(/href="cherry-festival\.html"/g) || []).length, 1);
