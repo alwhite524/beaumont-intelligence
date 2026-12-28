@@ -1012,6 +1012,18 @@
       "CS2": 2
     },
     "documentsByItem": {
+      "1": [
+        [
+          "Warrant summary",
+          8,
+          8
+        ],
+        [
+          "Check report",
+          9,
+          11
+        ]
+      ],
       "2": [
         [
           "March 2 minutes",
@@ -1191,11 +1203,6 @@
         [
           "South Bay Ford quote",
           358,
-          358
-        ],
-        [
-          "F-350 order confirmation",
-          359,
           360
         ],
         [
@@ -1232,6 +1239,13 @@
         [
           "Second Street preliminary design report",
           371
+        ]
+      ],
+      "17": [
+        [
+          "City attorney invoice materials",
+          649,
+          663
         ]
       ]
     },
@@ -1373,6 +1387,7 @@
       ]
     ],
     "documentNoteByItem": {
+      "1": "The scanned warrant summary and check report page ranges were checked.",
       "3": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "4": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "6": "The listed document starts were checked; other attachment boundaries remain unverified.",
@@ -1382,7 +1397,8 @@
       "10": "Listed attachment starts and end pages were checked against the packet; embedded sections are not separately listed.",
       "11": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "12": "Document starts and listed end pages were checked against the scanned pages; the blank page 352 is not listed.",
-      "13": "The listed document starts were checked; other attachment boundaries remain unverified."
+      "13": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "17": "The scanned invoice materials extend through the end of this item."
     }
   },
   "2021-05-04": {
@@ -1412,6 +1428,18 @@
       "CS4": 2
     },
     "documentsByItem": {
+      "1": [
+        [
+          "Warrant summaries · signed and unsigned copies",
+          6,
+          7
+        ],
+        [
+          "Check report · March 12–18",
+          8,
+          21
+        ]
+      ],
       "2": [
         [
           "April 20 minutes",
@@ -1484,6 +1512,16 @@
         [
           "Wastewater Fund enhancements",
           1357
+        ],
+        [
+          "FY 2020–21 fund balance projections",
+          1358,
+          1359
+        ],
+        [
+          "FY 2021–22 fund balance projections",
+          1360,
+          1361
         ]
       ],
       "10": [
@@ -1508,6 +1546,55 @@
         [
           "Wildland operating plan",
           1385
+        ]
+      ],
+      "12": [
+        [
+          "Staff report",
+          1407,
+          1408
+        ],
+        [
+          "Raceway Ford quote",
+          1409,
+          1409
+        ],
+        [
+          "South Bay Ford quote and order confirmation",
+          1410,
+          1412
+        ],
+        [
+          "Ken Grody Ford vehicle information",
+          1413,
+          1414
+        ]
+      ],
+      "13": [
+        [
+          "Staff report",
+          1415,
+          1416
+        ],
+        [
+          "Fairview Ford F-150 quote",
+          1417,
+          1417
+        ],
+        [
+          "Fairview Ford F-250 quote",
+          1418,
+          1418
+        ],
+        [
+          "F-150 vehicle information",
+          1419,
+          1419
+        ],
+        [
+          "F-250 vehicle information",
+          1420,
+          1420
         ]
       ],
       "14": [
@@ -1672,11 +1759,14 @@
       ]
     ],
     "documentNoteByItem": {
+      "1": "The scanned document starts and end pages were checked against the packet.",
       "4": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "5": "Listed attachment starts and end pages were checked against the packet; embedded sections are not separately listed.",
-      "8": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "8": "The listed document starts were checked, including the scanned fund balance projections; other boundaries remain unverified.",
       "10": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "11": "The listed document starts were checked; other attachment boundaries remain unverified.",
+      "12": "The scanned document starts and end pages were checked against the packet.",
+      "13": "The scanned document starts and end pages were checked against the packet.",
       "14": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "15": "The listed document starts were checked; other attachment boundaries remain unverified."
     }
