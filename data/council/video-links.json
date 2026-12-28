@@ -594,6 +594,13 @@
         "https://www.youtube.com/watch?v=6AuL6zqgfxY"
       ],
       "transcriptStatus": "Automatic captions for part 1 only"
+    },
+    {
+      "date": "2021-07-22",
+      "url": "https://www.youtube.com/watch?v=_KY-D-LV5eY",
+      "title": "City of Beaumont - City Council (July 22, 2021)",
+      "verificationStatus": "verified-youtube-metadata",
+      "transcriptStatus": "YouTube automatic captions"
     }
   ]
 }
