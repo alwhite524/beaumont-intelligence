@@ -1817,5 +1817,180 @@
       "14": "Scanned agreement, exhibit, and site image page ranges were checked against the packet.",
       "15": "The listed document starts were checked; other attachment boundaries remain unverified."
     }
+  },
+  "2021-04-06": {
+    "kind": "Closed and regular sessions",
+    "summary": "Council considered wastewater repairs, refunding bonds, public safety and transportation funding. The packet contains item-number stamps that differ from the published agenda; links are mapped by document content.",
+    "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-04-06-agenda-packet.pdf",
+    "packetPageByItem": {
+      "2": 94,
+      "3": 101,
+      "4": 103,
+      "5": 127,
+      "6": 133,
+      "7": 142,
+      "8": 155,
+      "9": 161,
+      "10": 8,
+      "11": 175,
+      "12": 180,
+      "13": 198,
+      "14": 204,
+      "15": 229,
+      "16": 232,
+      "17": 237,
+      "18": 243,
+      "19": 246,
+      "CS1": 2,
+      "CS2": 2
+    },
+    "documentsByItem": {
+      "2": [
+        [
+          "March 16 minutes",
+          94,
+          100
+        ]
+      ],
+      "10": [
+        [
+          "Warrant materials",
+          8,
+          93
+        ]
+      ]
+    },
+    "documentNoteByItem": {
+      "2": "Packet item stamps differ from the published agenda; this link is matched by document content.",
+      "10": "Packet item stamps differ from the published agenda; this link is matched by document content. Individual warrant boundaries remain unverified."
+    },
+    "items": [
+      [
+        "CS1",
+        "Closed Session",
+        "Labor negotiations",
+        "The minutes report no reportable action."
+      ],
+      [
+        "CS2",
+        "Closed Session",
+        "Real property negotiations",
+        "The minutes report no reportable action."
+      ],
+      [
+        "1",
+        "Recognition",
+        "Police officer recognition",
+        "The minutes list recognition of officers receiving CHP 10851 pins."
+      ],
+      [
+        "2",
+        "Consent",
+        "Approval of March 16 minutes",
+        "The minutes list the item, but the recorded consent motion names items 3 through 10."
+      ],
+      [
+        "3",
+        "Consent",
+        "Council travel and training reimbursements",
+        "The minutes record unanimous approval of consent items 3 through 10."
+      ],
+      [
+        "4",
+        "Consent",
+        "Emergency wastewater repairs",
+        "The minutes record unanimous approval of consent items 3 through 10, including $39,382.60 in repairs."
+      ],
+      [
+        "5",
+        "Consent",
+        "Sewer SCADA and wet-weather flow ordinance",
+        "The minutes record unanimous approval of consent items 3 through 10."
+      ],
+      [
+        "6",
+        "Consent",
+        "Olivewood tract lien release",
+        "The minutes record unanimous approval of consent items 3 through 10."
+      ],
+      [
+        "7",
+        "Consent",
+        "Cougar Way right-of-way dedication",
+        "The minutes record unanimous approval of consent items 3 through 10."
+      ],
+      [
+        "8",
+        "Consent",
+        "FY 2021 budget to actual through February",
+        "The minutes record unanimous approval of consent items 3 through 10."
+      ],
+      [
+        "9",
+        "Consent",
+        "Tyler Technologies contract amendment",
+        "The minutes record unanimous approval of consent items 3 through 10."
+      ],
+      [
+        "10",
+        "Consent",
+        "Ratification of warrants",
+        "The minutes record a unanimous vote on warrants and also list them in the consent motion."
+      ],
+      [
+        "11",
+        "Action",
+        "CFD 93-1 proposed refunding bonds",
+        "The remaining council directed staff to proceed with all five improvement areas and return with information; Santos recused himself."
+      ],
+      [
+        "12",
+        "Action",
+        "City branding initiative",
+        "Council requested multiple design ideas and unanimously approved the tile design estimate."
+      ],
+      [
+        "13",
+        "Action",
+        "Compensation plan and salary table",
+        "Staff was directed to return with additional information."
+      ],
+      [
+        "14",
+        "Action",
+        "Patrol canine proposal",
+        "Council unanimously authorized the canine, vehicle and associated equipment purchases, subject to specified limits."
+      ],
+      [
+        "15",
+        "Action",
+        "Federal transportation funding requests",
+        "Council unanimously authorized funding requests for Pennsylvania widening and Potrero interchange phase 2."
+      ],
+      [
+        "16",
+        "Action",
+        "Annual contract review",
+        "Council unanimously authorized preparation of proposed agreement extensions."
+      ],
+      [
+        "17",
+        "Action",
+        "Local emergency declaration",
+        "Council voted 4–1 to make no change, with the next review no sooner than June 17; White voted no."
+      ],
+      [
+        "18",
+        "Legislative Updates",
+        "AB 986 film tax credit",
+        "The minutes list the legislative item without a separate recorded vote."
+      ],
+      [
+        "19",
+        "City Manager Report",
+        "March department project updates",
+        "The minutes list the project updates."
+      ]
+    ]
   }
 }
