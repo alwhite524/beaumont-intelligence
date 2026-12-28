@@ -608,6 +608,18 @@
       "title": "City of Beaumont - City Council Meeting (June 15, 2021)",
       "verificationStatus": "verified-youtube-metadata",
       "transcriptStatus": "No project transcript; YouTube caption export timed out"
+    },
+    {
+      "date": "2021-07-20",
+      "url": "https://www.youtube.com/watch?v=lOAkXg9ruvk",
+      "title": "City of Beaumont - City Council Meeting July 20, 2021",
+      "verificationStatus": "verified-youtube-title-coverage-unverified",
+      "additionalVideos": [
+        "https://www.youtube.com/watch?v=jbgP27Rfdbk",
+        "https://www.youtube.com/watch?v=DLVQTtJnv1c"
+      ],
+      "additionalVideosStatus": "Both unavailable when checked",
+      "transcriptStatus": "No YouTube transcript available"
     }
   ]
 }
