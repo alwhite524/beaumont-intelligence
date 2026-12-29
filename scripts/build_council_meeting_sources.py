@@ -155,7 +155,8 @@ def meeting_records() -> list[dict[str, str | None]]:
             destination = 'transcripts/' + transcript.name
         record = meetings.setdefault(date, {'date': date, 'video': None, 'packet': None})
         record['transcript'] = destination
-        if '[Transcript truncated]' in transcript.read_text(encoding='utf-8', errors='replace'):
+        transcript_text = transcript.read_text(encoding='utf-8', errors='replace')
+        if '[Transcript truncated]' in transcript_text or re.search(r'^Incomplete transcript:', transcript_text, re.M):
             record['transcriptIncomplete'] = True
     # Original City-hosted packets identified during the 2022 workshop review.
     historical_reviews = ROOT / 'data/council/2022-minutes-backed-reviews.json'

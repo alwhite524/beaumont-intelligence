@@ -936,5 +936,7 @@
     }
   ],
   "summary": "Agenda descriptions are proposals. Consult the official minutes for recorded actions.",
-  "transcriptAvailable": false
+  "transcriptAvailable": true,
+  "transcriptNote": "The automatic captions begin at 0:12:31; the beginning of the recording is not transcribed.",
+  "transcriptIncomplete": true
 }

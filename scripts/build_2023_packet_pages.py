@@ -47,12 +47,13 @@ def build(day):
     a=template.index('<section class="card briefing-summary"'); b=template.index('</div></section></main>',a)
     coverage_note = 'Some documents are grouped together.' if data.get('boundaryStatus') == 'unverified' else ''
     transcript_available = data.get('transcriptAvailable', bool(data['video']))
+    transcript_label = 'Read partial transcript' if data.get('transcriptIncomplete') else 'Read transcript'
     video_note = ('A meeting recording and transcript are available. Automated transcripts may contain errors; verify names, numbers, and votes against the recording.' if transcript_available else 'A meeting recording is available; a transcript has not been collected.' if data['video'] else 'No video or transcript has been collected for this meeting.')
     if data.get('transcriptNote'):
         video_note += ' ' + data['transcriptNote']
     if day == '2023-11-07':
         video_note += ' The transcript is incomplete and ends at 4:56:03; use the video for the remainder.'
-    parts=[f'<section class="card briefing-summary" id="meeting-summary"><h2>Meeting summary</h2><p>{e(data["summary"])}</p><p class="source-note">{e(video_note)} {e(coverage_note)}</p><p><a href="{day}-sources.html">Interactive agenda →</a> · <a href="../council-intelligence.html#meeting-{day}">Back to meeting card →</a></p></section>']
+    parts=[f'<section class="card briefing-summary" id="meeting-summary"><h2>Meeting summary</h2><p>{e(data["summary"])}</p><p class="source-note">{e(video_note)} {e(coverage_note)}</p><p>{f'<a href="../transcripts/reader.html?date={day}">{transcript_label} →</a> · ' if transcript_available else ''}<a href="{day}-sources.html">Interactive agenda →</a> · <a href="../council-intelligence.html#meeting-{day}">Back to meeting card →</a></p></section>']
     if data.get('workshopVideo'):
         parts.append(f'<section class="card briefing-summary" id="workshop"><h2>Separate workshop recording</h2><p>{e(data.get("workshopSummary", "The workshop was held separately from the regular meeting."))}</p><p class="source-note">The workshop agenda packet and transcript have not been collected.</p><p><a href="{e(data["workshopVideo"])}" target="_blank" rel="noopener">Watch workshop video ↗</a></p></section>')
     if day == '2023-12-05':
@@ -115,7 +116,7 @@ def build(day):
     if data.get('workshopVideo'):
         actions+=f'<a class="btn" href="{e(data["workshopVideo"])}" target="_blank" rel="noopener">Watch separate workshop ↗</a>'
     if transcript_available:
-        actions+=f'<a class="btn" href="../transcripts/reader.html?date={day}">Read transcript →</a>'
+        actions+=f'<a class="btn" href="../transcripts/reader.html?date={day}">{transcript_label} →</a>'
     actions+='</div>'
     header=re.sub(r'<div class="status-actions">.*?</div>',lambda _:actions,header,count=1)
     header=re.sub(r'<p class="source-note">(?:<strong>Source coverage:</strong>\s*)?.*?</p>',f'<p class="source-note"><strong>Source coverage:</strong> {e(coverage_note)} {e(video_note)}</p>',header,count=1)
