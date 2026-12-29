@@ -74,7 +74,7 @@ def build_page(date, source_namespace='BI_SPRING'):
             if item.get('description'):body+='<p><strong>Published agenda description:</strong> '+escape(item['description'])+'</p>'
             if item.get('recommendation'):body+='<p><strong>Published recommendation:</strong> '+escape(item['recommendation'])+'</p>'
             if item.get('outcome'):
-                body+='<p><strong>Minutes record:</strong> '+escape(item['outcome'])+'</p><p class="source-note">Source: official minutes.</p>'
+                body+='<p><strong>Minutes record:</strong> '+escape(item['outcome'])+'</p>'
                 if show_minutes_links and not timestamp_links_only:
                     body+=f'<button class="btn small secondary" data-minutes-page="{item["page"]}" data-title="{escape(label+" minutes · "+key,quote=True)}">View minutes page {item["page"]}</button>'
             elif minutes_url:
