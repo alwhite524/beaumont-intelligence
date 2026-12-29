@@ -1,5 +1,9 @@
 (() => {
   const supplementalIndex = [{
+    title: 'Oak Valley Interchange Intelligence Center', url: 'oak-valley-interchange.html', category: 'Intelligence Center',
+    description: 'I-10 and Oak Valley Parkway interchange history, alternatives, environmental review, funding and CIP questions.',
+    text: 'Oak Valley Parkway interchange I-10 freeway bridge Dokken Caltrans PA ED environmental TUMF Pardee Tri Pointe CIP 2017-027 funding project history widening', aliases: ['Oak Valley interchange', 'Oak Valley bridge', 'I-10 Oak Valley']
+  }, {
     title: 'Land Policy Intelligence Center', url: 'land-policy.html', category: 'Intelligence Center',
     description: "The establishment and evolution of Beaumont's Policy on Land Use and Sensitive Receptors (PLUS).",
     text: 'land policy PLUS sensitive receptors logistics warehouse distribution mitigation community benefit fee AB 98 adoption September 2022', aliases: ['PLUS', 'land use policy', 'warehouse policy']
