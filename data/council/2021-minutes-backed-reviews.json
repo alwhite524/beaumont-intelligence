@@ -1823,15 +1823,15 @@
     "summary": "Council considered wastewater repairs, refunding bonds, public safety and transportation funding. The packet contains item-number stamps that differ from the published agenda; links are mapped by document content.",
     "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-04-06-agenda-packet.pdf",
     "packetPageByItem": {
-      "2": 94,
-      "3": 101,
-      "4": 103,
-      "5": 127,
-      "6": 133,
-      "7": 142,
-      "8": 155,
-      "9": 161,
-      "10": 8,
+      "2": 8,
+      "3": 94,
+      "4": 101,
+      "5": 103,
+      "6": 127,
+      "7": 133,
+      "8": 142,
+      "9": 155,
+      "10": 161,
       "11": 175,
       "12": 180,
       "13": 198,
@@ -1847,22 +1847,22 @@
     "documentsByItem": {
       "2": [
         [
-          "March 16 minutes",
-          94,
-          100
-        ]
-      ],
-      "10": [
-        [
           "Warrant materials",
           8,
           93
         ]
+      ],
+      "3": [
+        [
+          "March 16 minutes",
+          94,
+          100
+        ]
       ]
     },
     "documentNoteByItem": {
-      "2": "Packet item stamps differ from the published agenda; this link is matched by document content.",
-      "10": "Packet item stamps differ from the published agenda; this link is matched by document content. Individual warrant boundaries remain unverified."
+      "2": "Packet item stamps differ from the published agenda; this link is matched by document content. Individual warrant boundaries remain unverified.",
+      "3": "Packet item stamps differ from the published agenda; this link is matched by document content."
     },
     "items": [
       [
@@ -1886,56 +1886,56 @@
       [
         "2",
         "Consent",
-        "Approval of March 16 minutes",
-        "The minutes list the item, but the recorded consent motion names items 3 through 10."
+        "Ratification of warrants",
+        "Council pulled the warrants for a question and approved them in a separate unanimous vote."
       ],
       [
         "3",
+        "Consent",
+        "Approval of March 16 minutes",
+        "Council approved consent items 3 through 10 unanimously."
+      ],
+      [
+        "4",
         "Consent",
         "Council travel and training reimbursements",
         "The minutes record unanimous approval of consent items 3 through 10."
       ],
       [
-        "4",
+        "5",
         "Consent",
         "Emergency wastewater repairs",
         "The minutes record unanimous approval of consent items 3 through 10, including $39,382.60 in repairs."
       ],
       [
-        "5",
+        "6",
         "Consent",
         "Sewer SCADA and wet-weather flow ordinance",
         "The minutes record unanimous approval of consent items 3 through 10."
       ],
       [
-        "6",
+        "7",
         "Consent",
         "Olivewood tract lien release",
         "The minutes record unanimous approval of consent items 3 through 10."
       ],
       [
-        "7",
+        "8",
         "Consent",
         "Cougar Way right-of-way dedication",
         "The minutes record unanimous approval of consent items 3 through 10."
       ],
       [
-        "8",
+        "9",
         "Consent",
         "FY 2021 budget to actual through February",
         "The minutes record unanimous approval of consent items 3 through 10."
       ],
       [
-        "9",
+        "10",
         "Consent",
         "Tyler Technologies contract amendment",
         "The minutes record unanimous approval of consent items 3 through 10."
-      ],
-      [
-        "10",
-        "Consent",
-        "Ratification of warrants",
-        "The minutes record a unanimous vote on warrants and also list them in the consent motion."
       ],
       [
         "11",
@@ -1991,7 +1991,8 @@
         "March department project updates",
         "The minutes list the project updates."
       ]
-    ]
+    ],
+    "coverage": "The published packet and minutes identify the items and recorded actions. The transcript confirms that warrants were item 2 and were pulled for a separate vote. Item-specific timestamps and individual attachment boundaries require further review."
   },
   "2021-04-20": {
     "kind": "Closed and regular sessions",
