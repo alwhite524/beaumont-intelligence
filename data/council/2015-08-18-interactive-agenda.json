@@ -208,7 +208,7 @@
       "outcome": "No reportable action."
     }
   ],
-  "sourceCoverage": "Includes the published agenda and all 30 supplied attachments. Outcomes are based on the official meeting minutes. Recorded decisions are cited to the official minutes.",
+  "sourceCoverage": "The agenda and supporting documents are available below. Recorded decisions come from the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-08-18/2015-08-18-city-council-agenda-package.pdf",
   "documentsSource": "data/council/2015-08-18-agenda.json",
   "itemDocumentLinks": true

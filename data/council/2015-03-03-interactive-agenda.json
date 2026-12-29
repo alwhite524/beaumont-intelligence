@@ -109,7 +109,7 @@
       "outcome": "Approved on consent."
     }
   ],
-  "sourceCoverage": "The archived package includes the published agenda and available source files. Item links identify attachments that can be matched to the published agenda. Recorded decisions are cited to the official minutes.",
+  "sourceCoverage": "The agenda and available documents are linked below. Recorded decisions come from the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-03-03/2015-03-03-city-council-agenda-package.pdf",
   "documentsSource": "data/council/2015-03-03-agenda.json"
 }

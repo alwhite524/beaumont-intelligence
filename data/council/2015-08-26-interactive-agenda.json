@@ -28,7 +28,7 @@
       "outcome": "The special meeting adjourned at 10:17 p.m."
     }
   ],
-  "sourceCoverage": "Includes the special-meeting agenda, proposed operating budget and budget presentation. The two supplied agenda copies show the same agenda. Recorded decisions are cited to the official minutes.",
+  "sourceCoverage": "The special-meeting agenda, proposed operating budget, and budget presentation are available below. Recorded decisions come from the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-08-26/2015-08-26-city-council-agenda-package.pdf",
   "documentsSource": "data/council/2015-08-26-agenda.json",
   "itemDocumentLinks": true
