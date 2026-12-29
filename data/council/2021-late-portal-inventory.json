@@ -1,0 +1,123 @@
+{
+  "source": "https://beaumont-ca.municodemeetings.com/meetings3/home",
+  "note": "Portal-listed packet URLs require public-access and completeness checks. Local packet title pages and page counts are recorded where checked. A missing video marker does not establish that no recording exists.",
+  "meetings": [
+    {
+      "date": "2021-07-20",
+      "type": "regular",
+      "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-755bc07430ce458e847fc77398652dfc.pdf",
+      "localPacket": "docs/records/agenda-packets/2021-intake/2021-07-20-agenda-packet.pdf",
+      "localPacketPages": 1610,
+      "localTitlePageVerified": true,
+      "portalVideoListed": true,
+      "knownVideo": "https://www.youtube.com/watch?v=lOAkXg9ruvk",
+      "videoEvidence": "Existing card; coverage unverified."
+    },
+    {
+      "date": "2021-07-22",
+      "type": "workshop",
+      "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-1567d09ecdd3435c9a40ca5ffe378675.pdf",
+      "localPacket": "docs/records/agenda-packets/2021-intake/2021-07-22-agenda-packet.pdf",
+      "localPacketPages": 51,
+      "localTitlePageVerified": true,
+      "portalVideoListed": true
+    },
+    {
+      "date": "2021-08-03",
+      "type": "regular",
+      "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-ec7a7a81383d448dbe4eb9389917ba75.pdf",
+      "localPacket": "docs/records/agenda-packets/2021-intake/2021-08-03-agenda-packet.pdf",
+      "localPacketPages": 550,
+      "localTitlePageVerified": true,
+      "portalVideoListed": true,
+      "knownVideo": "https://www.youtube.com/watch?v=5C3GkQ9SPHw"
+    },
+    {
+      "date": "2021-08-17",
+      "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-f916bdd525244ab9a947b89ed855c688.pdf",
+      "portalVideoListed": true,
+      "knownVideo": "https://www.youtube.com/watch?v=6RqiFuVEYfo",
+      "videoEvidence": "YouTube title identifies the August 17, 2021 City Council meeting; the opening captions also state the date. Recording duration shown as 4:09:42.",
+      "captionSource": "docs/transcripts/2021-08-17-city-council-auto-captions.txt",
+      "captionStatus": "YouTube automatic captions exported from 2:12 through 4:09:22. Captions jump from 9:35 to 1:11:46, when the regular session resumes after closed session. Accuracy and other coverage have not been independently verified.",
+      "localPacket": "docs/records/agenda-packets/2021-intake/2021-08-17-agenda-packet.pdf",
+      "localPacketPages": 1534,
+      "localTitlePageVerified": true,
+      "archivePacket": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-08-17-agenda-packet.pdf?v=20261229",
+      "archiveEvidence": "Uploaded with the project sync; remote size and SHA-256 metadata verified. Local browser viewer could not display the remote PDF, so rendered page access remains unverified."
+    },
+    {
+      "date": "2021-09-07",
+      "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-87cb923983ac47a58b642d29926c6367.pdf",
+      "portalVideoListed": true,
+      "localPacket": "docs/records/agenda-packets/2021-intake/2021-09-07-agenda-packet.pdf",
+      "localPacketPages": 771,
+      "localTitlePageVerified": true,
+      "knownVideo": "https://www.youtube.com/watch?v=b9qvsUo_PAs",
+      "videoEvidence": "Embedded on the City portal meeting page; playback and coverage unverified."
+    },
+    {
+      "date": "2021-09-21",
+      "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-597fd52f6a854b67b3f8be0a8b43363b.pdf",
+      "portalVideoListed": true,
+      "localPacket": "docs/records/agenda-packets/2021-intake/2021-09-21-agenda-packet.pdf",
+      "localPacketPages": 433,
+      "localTitlePageVerified": true,
+      "knownVideo": "https://www.youtube.com/watch?v=hWXJxZzdk0k",
+      "videoEvidence": "Embedded on the City portal meeting page; playback and coverage unverified."
+    },
+    {
+      "date": "2021-10-05",
+      "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-788be7f707754b068d4a692415cf6cde.pdf",
+      "portalVideoListed": true,
+      "localPacket": "docs/records/agenda-packets/2021-intake/2021-10-05-agenda-packet.pdf",
+      "localPacketPages": 508,
+      "localTitlePageVerified": true,
+      "knownVideo": "https://www.youtube.com/watch?v=WeymU2NcxJo",
+      "videoEvidence": "Embedded on the City portal meeting page; playback and coverage unverified."
+    },
+    {
+      "date": "2021-10-19",
+      "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-8d1f1988ac9d40778762a7522b4b95fd.pdf",
+      "portalVideoListed": false
+    },
+    {
+      "date": "2021-11-02",
+      "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-5ca74230e6d4407bb878f47c062c6a47.pdf",
+      "portalVideoListed": false,
+      "localPacket": "docs/records/agenda-packets/2021-intake/2021-11-02-agenda-packet.pdf",
+      "localPacketPages": 466,
+      "localTitlePageVerified": true
+    },
+    {
+      "date": "2021-11-16",
+      "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-c69ef261e39148dd9322ef4906ae73c1.pdf",
+      "portalVideoListed": false,
+      "localPacket": "docs/records/agenda-packets/2021-intake/2021-11-16-agenda-packet.pdf",
+      "localPacketPages": 492,
+      "localTitlePageVerified": true
+    },
+    {
+      "date": "2021-12-07",
+      "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-92206b4490214951aa0bcc25f94841bd.pdf",
+      "portalVideoListed": false,
+      "localPacket": "docs/records/agenda-packets/2021/2021-12-07_City-Council_Agenda-Packet.pdf",
+      "localPacketPages": 602,
+      "localTitlePageVerified": true
+    },
+    {
+      "date": "2021-12-21",
+      "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-873dc0c60b2847b883456dbcc1e092b7.pdf",
+      "portalVideoListed": false,
+      "localPacket": "docs/records/agenda-packets/2021-intake/2021-12-21-agenda-packet.pdf",
+      "localPacketPages": 434,
+      "localTitlePageVerified": true
+    }
+  ],
+  "exclusions": [
+    {
+      "date": "2021-09-14",
+      "reason": "Local packet is a Planning Commission meeting, not City Council."
+    }
+  ]
+}
