@@ -179,7 +179,7 @@
       "outcome": "The minutes record adjournment at 10:36 p.m."
     }
   ],
-  "sourceCoverage": "This archive file combines the four-page City Council agenda with 14 supporting documents, including the redacted October invoices. The minutes are in the City’s 2015 compilation. Video offsets use the collected transcript. Recorded decisions are cited to the official minutes.",
+  "sourceCoverage": "The documents include redacted October invoices. Recorded decisions come from the official minutes; video timestamps are approximate.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-11-17/2015-11-17-city-council-agenda-package.pdf",
   "documentsSource": "data/council/2015-11-17-agenda.json",
   "timestampLinksOnly": true,

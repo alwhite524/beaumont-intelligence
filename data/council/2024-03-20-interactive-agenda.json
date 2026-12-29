@@ -28,7 +28,7 @@
       "outcome": "The meeting adjourned at 6:47 p.m."
     }
   ],
-  "sourceCoverage": "The published special-meeting agenda is one page. Outcomes are based on the official special-meeting minutes. Recorded decisions are cited to the official minutes.",
+  "sourceCoverage": "Recorded decisions come from the official special-meeting minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/official-documents/2024-03-20/agenda.pdf",
   "documentsSource": "data/council/2024-03-20-agenda.json"
 }

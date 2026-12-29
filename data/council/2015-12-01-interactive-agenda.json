@@ -221,7 +221,7 @@
       "timestampSeconds": 21840
     }
   ],
-  "sourceCoverage": "This archive file assembles the six-page City Council agenda and 20 supplied supporting PDFs. Recorded outcomes are linked to the December 1 meeting pages in the City’s 2015 minutes compilation. Recorded decisions are cited to the official minutes.",
+  "sourceCoverage": "The agenda and supporting documents are available below. Recorded decisions come from the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-12-01/2015-12-01-city-council-agenda-package.pdf",
   "documentsSource": "data/council/2015-12-01-agenda.json",
   "transcriptStatus": "supplied",

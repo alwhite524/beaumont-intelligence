@@ -218,7 +218,7 @@
       "timestampSeconds": 26009
     }
   ],
-  "sourceCoverage": "Item document links use the original packet pagination. Related material is grouped where a single agenda item spans multiple supporting records. Recorded decisions are cited to the official minutes.",
+  "sourceCoverage": "Related documents are grouped by agenda item. Recorded decisions come from the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-03-19/2024-03-19-agenda-package.pdf",
   "documentsSource": "data/council/2024-03-19-agenda.json",
   "transcriptStatus": "available"

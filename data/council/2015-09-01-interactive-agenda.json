@@ -183,7 +183,7 @@
       "outcome": "No reportable action."
     }
   ],
-  "sourceCoverage": "The archive assembles the four-page City agenda and 12 supplied attachments, including both Community Outlook files. Outcomes link to the official 2015 minutes compilation. Recorded decisions are cited to the official minutes.",
+  "sourceCoverage": "The agenda and supporting documents include both Community Outlook files. Recorded decisions come from the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2015-09-01/2015-09-01-city-council-agenda-package.pdf",
   "documentsSource": "data/council/2015-09-01-agenda.json",
   "itemDocumentLinks": true

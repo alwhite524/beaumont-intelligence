@@ -281,7 +281,7 @@
       "timestampSeconds": 9386
     }
   ],
-  "sourceCoverage": "The supplied packet contains seven agenda pages and 662 pages of supporting material. The linked ranges cover every page of the packet. Attachments embedded within a larger exhibit open with that exhibit. Recorded decisions are cited to the official minutes.",
+  "sourceCoverage": "The agenda and supporting documents are available below. Recorded decisions come from the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2023-09-05/2023-09-05-city-council-agenda-package.pdf",
   "documentsSource": "data/council/2023-09-05-agenda.json"
 }

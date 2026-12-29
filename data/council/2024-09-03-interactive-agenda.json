@@ -192,7 +192,7 @@
       "timestampSeconds": 16338
     }
   ],
-  "sourceCoverage": "The first five pages of the supplied 437-page packet contain the published agenda. The agenda’s page references identify ten supporting-material ranges in the stored PDF. Recorded decisions are cited to the official minutes.",
+  "sourceCoverage": "The agenda and supporting documents are available below. Some documents are grouped together. Recorded decisions come from the official minutes.",
   "packetArchiveUrl": "https://documents.beaumontintelligence.com/records/agenda-packets/2024-09-03/2024-09-03-city-council-agenda-package.pdf",
   "documentsSource": "data/council/2024-09-03-agenda.json",
   "minutesFirstPage": 1,
