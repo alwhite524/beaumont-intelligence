@@ -15,6 +15,13 @@ def label(day):
     d=date.fromisoformat(day)
     return f'{d:%B} {d.day}, {d.year}'
 def anchor(key): return 'item-'+key.lower().replace('.', '-')
+def display_boundary_note(note):
+    notes = {
+        'One or more boundary pages need visual review.': 'Some document sections still need review.',
+        'The final page repeats the description and pricing page separately bookmarked as Attachment B.': 'The final page repeats the description and pricing page listed separately as Attachment B.',
+        'The supplied application shows pages 1–3 of a four-page form; page 4 is not present in this bookmarked section.': 'The supplied application shows pages 1–3 of a four-page form; page 4 is not present in this section.',
+    }
+    return notes.get(note, note)
 def viewer(url,title,day,key):
     args={'url':url,'title':title,'agendaDate':day,'returnUrl':f'../briefings/{day}.html#{anchor(key)}','returnLabel':'Return to briefing item'}
     return '../documents/viewer.html?'+e(urlencode(args))
@@ -65,8 +72,8 @@ def build(day):
             if docs:
                 first=min(docs,key=lambda doc: doc['page'])
                 url=packet+'#page='+str(first['page'])
-                links.append(f'<a href="{viewer(url,"Agenda item packet",day,key)}">View agenda item packet · page {first["page"]}</a>')
-            notes=[doc['boundaryNote'] for doc in docs if doc.get('boundaryNote')]
+                links.append(f'<a href="{viewer(url,"Agenda item packet",day,key)}">View agenda item packet</a>')
+            notes=list(dict.fromkeys(display_boundary_note(doc['boundaryNote']) for doc in docs if doc.get('boundaryNote')))
             if item.get('timestampSeconds') is not None:
                 t=item['timestampSeconds'];stamp=f'{t//3600}:{t%3600//60:02}:{t%60:02}'
                 links.append(f'<a class="briefing-video-link" href="{e(data["video"])}&amp;t={t}s" target="_blank" rel="noopener">{e(item.get("timestampLabel", "Watch at"))} {stamp} ↗</a>')
@@ -91,10 +98,8 @@ def build(day):
                 body+='<div class="packet-documents">'
                 for doc in item['documents']:
                     url=packet+'#page='+str(doc['page'])
-                    pages = str(doc['page']) if data.get('boundaryStatus') == 'unverified' or doc['page'] == doc['end'] else f'{doc["page"]}–{doc["end"]}'
-                    page_label = 'page' if data.get('boundaryStatus') == 'unverified' or doc['page'] == doc['end'] else 'pages'
-                    note = f' {e(doc["boundaryNote"])}' if doc.get('boundaryNote') else ''
-                    body+=f'<article class="packet-document"><div><strong>{e(doc["title"])}</strong><p class="source-note">{'Starts on packet' if data.get('boundaryStatus') == 'unverified' else 'Packet'} {page_label} {pages}.{note}</p></div><button class="btn small" data-document-url="{e(url)}" data-title="{e(doc["title"])}">View document</button></article>'
+                    note = f'<p class="source-note">{e(display_boundary_note(doc["boundaryNote"]))}</p>' if doc.get('boundaryNote') else ''
+                    body+=f'<article class="packet-document"><div><strong>{e(doc["title"])}</strong>{note}</div><button class="btn small" data-document-url="{e(url)}" data-title="{e(doc["title"])}">View document</button></article>'
                 body+='</div>'
             entries.append(f'<details class="agenda-record" id="{anchor(key)}" data-section="{e(sec)}"><summary><span class="agenda-number">{e(key)}</span><strong class="agenda-title">{e(item["title"])}</strong></summary><div class="agenda-body">{body}</div></details>')
         if entries:groups.append(f'<section class="agenda-section"><h2>{e(sec)}</h2>{"".join(entries)}</section>')
@@ -113,12 +118,12 @@ def build(day):
         actions+=f'<a class="btn" href="../transcripts/reader.html?date={day}">Read transcript →</a>'
     actions+='</div>'
     header=re.sub(r'<div class="status-actions">.*?</div>',lambda _:actions,header,count=1)
-    header=re.sub(r'<p class="source-note"><strong>Source coverage:</strong>.*?</p>',f'<p class="source-note"><strong>Source coverage:</strong> {e(coverage_note)} {e(video_note)}</p>',header,count=1)
+    header=re.sub(r'<p class="source-note">(?:<strong>Source coverage:</strong>\s*)?.*?</p>',f'<p class="source-note"><strong>Source coverage:</strong> {e(coverage_note)} {e(video_note)}</p>',header,count=1)
     header=re.sub(r'<details class="meeting-recording">.*?</details>','',header,count=1)
     header=header.replace('<option>Meeting</option><option>Recognitions</option><option>Action</option>',''.join(f'<option>{e(x)}</option>' for x in ORDER))
     header=re.sub(r'<script type="application/json" id="agenda-config">.*?</script>',f'<script type="application/json" id="agenda-config">{json.dumps({"date":day,"label":lab,"minutesUrl":minutes})}</script>',header,count=1)
     header=header.replace('</head>','<style>@media(max-width:650px){.agenda-record summary{grid-template-columns:3.25rem minmax(0,1fr) auto;gap:10px}.agenda-record summary strong{grid-column:2;grid-row:1}.agenda-record summary::after{grid-column:3;grid-row:1}}</style></head>')
-    (ROOT/f'docs/briefings/{day}-sources.html').write_text(header,encoding='utf-8')
+    (ROOT/f'docs/briefings/{day}-sources.html').write_text(header.replace('<strong>Source coverage:</strong> ', '').replace('<strong>Video navigation:</strong> ', ''),encoding='utf-8')
 
 if __name__=='__main__':
     for day in DATES:

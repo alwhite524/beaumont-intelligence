@@ -69,6 +69,60 @@ source_link = f'wrcog-restitution-evidence.html#{terms["sourceId"]}'
 rows = ''.join(f'<tr><th scope="row">{escape(t["range"])}</th><td>{t["wrcogPercent"]}%</td><td>{t["beaumontPercent"]}%</td></tr>' for t in terms['allocation']['tiers'])
 findings = ''.join(f'<article class="feature"><h3>{escape(f["title"])}</h3><p>{escape(f["text"])}</p><p><small>Packet pages {escape(f["packetPages"])}; Item 3 extract pages {escape(f["extractPages"])}</small></p></article>' for f in terms['findings'])
 overview += f'<section class="section compact alt" id="settlement"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Settlement terms</div><h2>May 2017 settlement approval copy</h2></div><p><a class="text-link" href="{source_link}">View source and approval-copy limitations →</a></p></div><p>The unsigned clean agreement appears after the comparison version in Item 3.</p><h3>Third Party Claim recovery shares</h3><p>Section 1.3.5; packet page 164, extract page 20. These brackets apply to qualifying recoveries, not the entire amount at a single rate. No actual distribution is calculated here.</p><table><thead><tr><th>Recovery bracket</th><th>WRCOG</th><th>Beaumont</th></tr></thead><tbody>{rows}</tbody></table><div class="feature-grid">{findings}</div><p><a class="text-link" href="wrcog-restitution-evidence.html#{terms["originalAgreementSourceId"]}">View the original April agreement and exhibits →</a></p></div></section>'
+def reader_notes(note):
+    replacements = {'User-supplied City agenda export; page 1 visually reviewed. ': 'Supplied City agenda. ',
+     ' See data/council/2015-09-15.json for attachment provenance.': '',
+     'Preserved from user-supplied September 15, 2015 agenda export. Relevant page visually reviewed. ': 'From '
+                                                                                                         'the '
+                                                                                                         'supplied '
+                                                                                                         'September '
+                                                                                                         '15, '
+                                                                                                         '2015 '
+                                                                                                         'agenda. ',
+     'User-supplied ExportedContents (1).Zip; date confirmed on page 1 and litigation entries visually reviewed on page 3. ': 'Supplied '
+                                                                                                                              'March '
+                                                                                                                              '3 '
+                                                                                                                              'meeting '
+                                                                                                                              'record. ',
+     'User-supplied 227-page compilation preserved byte-for-byte. Relevant report-out pages visually reviewed; March 3 meeting header confirmed on PDF page 22. ': 'The '
+                                                                                                                                                                   'supplied '
+                                                                                                                                                                   'compilation '
+                                                                                                                                                                   'includes '
+                                                                                                                                                                   'the '
+                                                                                                                                                                   'March '
+                                                                                                                                                                   '3 '
+                                                                                                                                                                   'meeting. ',
+     'User-supplied ExportedContents (2).Zip; relevant page visually reviewed. Compilation contains 204 pages; ': 'In '
+                                                                                                                  'the '
+                                                                                                                  'supplied '
+                                                                                                                  'minutes '
+                                                                                                                  'compilation, ',
+     'User-supplied ExportedContents (2).Zip; relevant page visually reviewed. ': 'In the supplied '
+                                                                                  'minutes, ',
+     '189-page user-supplied compilation preserved byte-for-byte. Five cited action pages visually reviewed, including vote marks rather than relying on OCR. ': '',
+     '226-page packet; 148 pages have fewer than 100 extractable text characters. Agenda pages 1–2 visually reviewed; attachments require further visual/OCR review. ': 'Attachments '
+                                                                                                                                                                        'in '
+                                                                                                                                                                        'the '
+                                                                                                                                                                        'supplied '
+                                                                                                                                                                        'packet '
+                                                                                                                                                                        'need '
+                                                                                                                                                                        'further '
+                                                                                                                                                                        'review. ',
+     '199-page compilation; three cited pages visually reviewed. ': '',
+     '188-page compilation preserved byte-for-byte. Cited pages visually reviewed. ': '',
+     'User-supplied ExportedContents (3).Zip. Page 1 visually reviewed. ': 'In the supplied meeting '
+                                                                           'record, ',
+     'User-supplied agenda package preserved byte-for-byte. Cited pages visually reviewed. ': 'Supplied '
+                                                                                              'agenda '
+                                                                                              'package. ',
+     'User-supplied agenda attachment preserved byte-for-byte. ': 'Supplied agenda attachment. '}
+    for original, display in replacements.items():
+        note = note.replace(original, display)
+    note = note.replace('In the supplied minutes, Clerk signature', 'In the supplied minutes, clerk signature')
+    note = note.replace('In the supplied meeting record, Case names and numbers retained',
+                        'In the supplied meeting record, case names and numbers are retained')
+    return note
+
 cards = []
 search = [{'title': 'WRCOG & Restitution Intelligence Center', 'url': CENTER + '.html', 'category': 'Intelligence Center', 'description': 'Settlement approval-copy terms and documented Council actions; actual collections and allocations remain unverified.', 'text': 'WRCOG restitution Urban Logic Beaumont recoveries My Story evidence CalPERS', 'aliases': []}]
 for s in sources:
@@ -79,7 +133,8 @@ for s in sources:
     link += ''.join(f' <a class="text-link" href="{escape(path, quote=True)}">Related evidence record →</a>' for path in s.get('crossLinks', []))
     page_refs = ', '.join(s.get('pageReferences', []))
     citation = f'<p>Page reference: {escape(page_refs)}</p>' if page_refs else ''
-    limitations = f'<p><strong>Review notes:</strong> {escape(s.get("notes") or "")}</p>' if s.get('notes') else ''
+    display_notes = reader_notes(s.get("notes") or "")
+    limitations = f'<p><strong>Review notes:</strong> {escape(display_notes)}</p>' if display_notes else ''
     cards.append(f'<article class="story-card" id="{escape(sid)}"><span>{escape(sid)}</span><h3>{escape(s["title"])}</h3><p><strong>{escape(s["verificationStatus"])}</strong> · {escape(s.get("publisher", ""))}</p><p>{escape(s.get("summary", ""))}</p>{citation}{limitations}{link}</article>')
     search.append({'title': s['title'], 'url': CENTER + '-evidence.html#' + sid, 'category': 'Source Document', 'description': s.get('summary', ''), 'text': f'{sid} {s["verificationStatus"]} WRCOG restitution', 'aliases': []})
 evidence = '<section class="section compact"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Shared Source Register</div><h2>Verified records and review limits</h2></div><p>Permanent SRC identifiers connect this Center to the existing financial evidence system.</p></div><div class="story-grid">' + (''.join(cards) or '<article class="story-card"><span>Pending</span><h3>No sources registered</h3><p>Documents will appear after registration and review.</p></article>') + '</div><p><a class="text-link" href="budget-evidence.html">Browse existing financial evidence →</a></p></div></section>'

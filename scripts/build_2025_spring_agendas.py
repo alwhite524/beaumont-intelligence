@@ -147,6 +147,25 @@ def build_page(date, source_namespace='BI_SPRING'):
         if any(item.get('timestampSeconds') is not None for item in items):
             nav='Select a timestamp to open the recording at the item or shared discussion.'
     nav=(review or {}).get('timestampBasis') or nav
+    # Preserve the timing audit in the review data while simplifying the displayed note.
+    navigation_notes = {
+        'Recording offsets were matched to the timed transcript and checked against the official minutes. Consent items share one timestamp unless pulled for discussion.':
+            'Consent items share one video link unless pulled for discussion.',
+        'Video offsets are matched to the City recording’s timed captions. The eight consent items share the consent vote timestamp. Items J.2 through J.6 share the separate combined action vote.':
+            'The eight consent items share the consent vote link. Items J.2 through J.6 share the combined action vote.',
+        'Video offsets are matched to the City recording’s timed captions. The nine routine consent items share one timestamp. Items G.3 and G.10 have separate timestamps for their discussions.':
+            'The nine routine consent items share one video link. Items G.3 and G.10 have separate discussion links.',
+        'Timestamps were matched to the City recording’s timed captions. The consent calendar has one shared vote link.':
+            'The consent calendar has one shared vote link.',
+        'Timestamps use the reviewed recording offsets. Consent items G.1–G.4 share a link, and item G.5 has its own link.':
+            'Consent items G.1–G.4 share a video link; item G.5 has its own link.',
+    }
+    navigation_notes['Timestamps use the recording transcript. The consent calendar has one shared link, with separate links for 8.b and 8.d. The recording ends as Council moves into closed session.'] = 'The consent calendar has one shared link, with separate links for 8.b and 8.d. The recording ends as Council moves into closed session.'
+    navigation_notes['Offsets use the supplied transcript. The consent calendar shares one timestamp. Item 9.d has its own timestamp because Council pulled it for separate discussion.'] = 'The consent calendar shares one video link. Item 9.d has its own link because Council pulled it for separate discussion.'
+    navigation_notes['Timestamps are matched to the City recording’s timed captions. G.1 through G.4 were approved together and use the shared consent vote link.'] = 'G.1 through G.4 were approved together and use the shared consent vote link.'
+    navigation_notes['Offsets use the collected YouTube transcript. Consent items share one timestamp, with a separate timestamp for G.9.'] = 'Consent items share one video link, with a separate link for G.9.'
+    for original, display in navigation_notes.items():
+        nav = nav.replace(original, display)
     recording=''
     if video and not timestamp_links_only:
         vid=video.split('v=')[1]
@@ -214,7 +233,7 @@ def build_page(date, source_namespace='BI_SPRING'):
         page = page.replace('title="Official minutes PDF viewer"', 'title="Agenda document viewer"')
         page = page.replace('</body>', '<script src="../site-back.js" defer></script></body>') + '\n'
     page_path=ROOT/f'docs/briefings/{date}-sources.html'
-    page_path.write_text(page,encoding='utf-8')
+    page_path.write_text(page.replace('<strong>Source coverage:</strong> ', '').replace('<strong>Video navigation:</strong> ', ''),encoding='utf-8')
     if item_document_links:
         from standardize_interactive_agendas import standardize
         page_path.write_text(standardize(page_path),encoding='utf-8')
