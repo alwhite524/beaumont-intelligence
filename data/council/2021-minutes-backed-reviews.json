@@ -1398,7 +1398,7 @@
       "8": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "9": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "10": "Listed attachment starts and end pages were checked against the packet; embedded sections are not separately listed.",
-      "11": "The scanned invoice and supporting schedules run through the end of the item; internal schedule boundaries have not all been verified.",
+      "11": "The invoice and supporting schedules are grouped together.",
       "12": "Document starts and listed end pages were checked against the scanned pages; the blank page 352 is not listed.",
       "13": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "17": "The scanned invoice materials extend through the end of this item."
@@ -1810,7 +1810,7 @@
       "1": "The scanned document starts and end pages were checked against the packet.",
       "4": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "5": "Listed attachment starts and end pages were checked against the packet; embedded sections are not separately listed.",
-      "8": "The listed document starts were checked, including the scanned fund balance projections; other boundaries remain unverified.",
+      "8": "Some documents are grouped together.",
       "10": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "11": "Scanned document starts and end pages were checked against the packet; the agreement cost calculation appears before the main agreement.",
       "12": "The scanned document starts and end pages were checked against the packet.",
@@ -1821,7 +1821,7 @@
   },
   "2021-04-06": {
     "kind": "Closed and regular sessions",
-    "summary": "Council considered wastewater repairs, refunding bonds, public safety and transportation funding. The packet contains item-number stamps that differ from the published agenda; links are mapped by document content.",
+    "summary": "Council considered wastewater repairs, refunding bonds, public safety and transportation funding. The packet uses different item numbers from the agenda.",
     "packet": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-04-06-agenda-packet.pdf",
     "packetPageByItem": {
       "2": 8,
@@ -1862,7 +1862,7 @@
       ]
     },
     "documentNoteByItem": {
-      "2": "Packet item stamps differ from the published agenda; this link is matched by document content. Individual warrant boundaries remain unverified.",
+      "2": "The packet uses different item numbers from the agenda. Warrant documents are grouped together.",
       "3": "Packet item stamps differ from the published agenda; this link is matched by document content."
     },
     "items": [
@@ -2365,13 +2365,13 @@
       ]
     },
     "documentNoteByItem": {
-      "1": "Individual warrant boundaries within these scanned pages remain unverified.",
-      "3": "The performance and payment bond and security agreement pages are scanned; their individual boundaries remain unverified.",
+      "1": "Warrant documents are grouped together.",
+      "3": "The bond and security agreement are grouped together.",
       "4": "The budget reports are grouped together.",
       "6": "The inventory documents are grouped together.",
       "7": "The parcel maps are grouped together.",
       "8": "The contracts and proposals are grouped together.",
-      "11": "Individual feasibility study and roadway classification attachment boundaries remain unverified.",
+      "11": "The feasibility study and roadway classification documents are grouped together.",
       "14": "The invoices are grouped together."
     },
     "items": [
@@ -3298,7 +3298,7 @@
       "10": "The item packet section is grouped here; individual attachment boundaries remain unverified.",
       "11": "The item packet section is grouped here; individual attachment boundaries remain unverified.",
       "12": "The item packet section is grouped here; individual attachment boundaries remain unverified.",
-      "13": "The draft study starts on page 220. Its end boundary and the proof of publication remain unverified within the long packet.",
+      "13": "The draft study is available; the proof of publication has not been verified.",
       "14": "The item packet section is grouped here; individual attachment boundaries remain unverified.",
       "15": "The staff report also refers to a draft Housing Element; a separate copy has not been identified in this packet section.",
       "16": "The item packet section is grouped here; individual attachment boundaries remain unverified.",

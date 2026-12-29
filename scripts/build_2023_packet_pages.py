@@ -113,7 +113,7 @@ def build(day):
         actions+=f'<a class="btn" href="../transcripts/reader.html?date={day}">Read transcript →</a>'
     actions+='</div>'
     header=re.sub(r'<div class="status-actions">.*?</div>',lambda _:actions,header,count=1)
-    header=re.sub(r'<p class="source-note"><strong>Source coverage:</strong>.*?</p>',f'<p class="source-note"><strong>Source coverage:</strong> {len(data["documents"])} bookmarked packet documents. {e(coverage_note)} {e(video_note)}</p>',header,count=1)
+    header=re.sub(r'<p class="source-note"><strong>Source coverage:</strong>.*?</p>',f'<p class="source-note"><strong>Source coverage:</strong> {e(coverage_note)} {e(video_note)}</p>',header,count=1)
     header=re.sub(r'<details class="meeting-recording">.*?</details>','',header,count=1)
     header=header.replace('<option>Meeting</option><option>Recognitions</option><option>Action</option>',''.join(f'<option>{e(x)}</option>' for x in ORDER))
     header=re.sub(r'<script type="application/json" id="agenda-config">.*?</script>',f'<script type="application/json" id="agenda-config">{json.dumps({"date":day,"label":lab,"minutesUrl":minutes})}</script>',header,count=1)
