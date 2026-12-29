@@ -11,3 +11,11 @@ The minutes record these leads for further review against the packet and existin
 - Item 15: the Council unanimously adopted a joint resolution concerning regional transportation cooperation with Banning, Calimesa, and the Morongo Band of Mission Indians, and authorized the mayor to coordinate the other entities' approvals.
 
 Before publishing, verify packet item and attachment starts, applicable later actions, and the recording's item timestamps. Review the housing, land policy, transportation, and Pennsylvania Avenue centers for existing coverage and appropriate context. The minutes identify the Council's action at this meeting; they do not establish the eventual outcome of subsequent readings, other parties' approvals, or project delivery.
+
+## Viewer check
+
+On December 29, 2026, the published interactive agenda opened item 5 in the in-page viewer at PDF page 194 of 1,534. The rendered page was the August 17 staff report for the Lisa Wise Consulting Housing Element amendment. The viewer's back control returned to the interactive agenda with item 5 expanded. This confirms one production item start and return path; it does not establish other item starts, attachment boundaries, attachment switching, or why the earlier local test failed.
+
+Packet text review identified separate document starts for items 3, 5, 7, 9, 10, 15 and 16. Those rows now distinguish the staff reports from the agreements, consultant memo, draft ordinances, transportation resolution and conference packet. The remainder of the packet still needs an attachment audit, including scanned documents without extractable text. The updated multi-document viewer has not yet been verified in the app; a local preview connection timed out.
+
+The published viewer also rendered the scanned school resource officer agreement beginning at page 1310. Item 12 now separates that agreement, the amendment starting at page 1321, and the budget form. The scanned agreement's ending has not been verified. An attempt to open page 1327 remained loading during the check.

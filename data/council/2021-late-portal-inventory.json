@@ -44,7 +44,7 @@
       "localPacketPages": 1534,
       "localTitlePageVerified": true,
       "archivePacket": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-08-17-agenda-packet.pdf?v=20261229",
-      "archiveEvidence": "Uploaded with the project sync; remote size and SHA-256 metadata verified. Local browser viewer could not display the remote PDF, so rendered page access remains unverified."
+      "archiveEvidence": "Uploaded with the project sync; remote size and SHA-256 metadata verified. On December 29, 2026, the published interactive agenda rendered the item 5 staff report at page 194 and returned to the expanded item. Other pages and attachment switching remain unverified; the earlier local viewer failure remains unexplained."
     },
     {
       "date": "2021-09-07",
@@ -54,7 +54,9 @@
       "localPacketPages": 771,
       "localTitlePageVerified": true,
       "knownVideo": "https://www.youtube.com/watch?v=b9qvsUo_PAs",
-      "videoEvidence": "Embedded on the City portal meeting page; playback and coverage unverified."
+      "videoEvidence": "City portal embed and YouTube title identify September 7, 2021; player duration 4:53:44. Full recording coverage remains unverified.",
+      "captionSource": "docs/transcripts/2021-09-07-city-council-auto-captions.txt",
+      "captionStatus": "Uncorrected automatic captions; significant gaps include 37:25–1:03:53 and 1:03:53–1:10:52. Meeting coverage and accuracy require review."
     },
     {
       "date": "2021-09-21",
@@ -64,7 +66,9 @@
       "localPacketPages": 433,
       "localTitlePageVerified": true,
       "knownVideo": "https://www.youtube.com/watch?v=hWXJxZzdk0k",
-      "videoEvidence": "Embedded on the City portal meeting page; playback and coverage unverified."
+      "videoEvidence": "City portal embed and YouTube title identify September 21, 2021; player duration 2:52:02. Full recording coverage remains unverified.",
+      "captionSource": "docs/transcripts/2021-09-21-city-council-auto-captions.txt",
+      "captionStatus": "Uncorrected automatic captions with a gap from 2:39 to 1:01:12. Meeting coverage and accuracy require review."
     },
     {
       "date": "2021-10-05",
@@ -74,7 +78,9 @@
       "localPacketPages": 508,
       "localTitlePageVerified": true,
       "knownVideo": "https://www.youtube.com/watch?v=WeymU2NcxJo",
-      "videoEvidence": "Embedded on the City portal meeting page; playback and coverage unverified."
+      "videoEvidence": "City portal embed and YouTube title identify October 5, 2021; player duration 3:34:52. Full recording coverage remains unverified.",
+      "captionSource": "docs/transcripts/2021-10-05-city-council-auto-captions.txt",
+      "captionStatus": "Uncorrected automatic captions with a gap from 3:02 to 1:16:04. Meeting coverage and accuracy require review."
     },
     {
       "date": "2021-10-19",
