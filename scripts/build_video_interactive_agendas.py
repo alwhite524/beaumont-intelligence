@@ -27,12 +27,12 @@ def build(dates=None):
                 timed = item.get('timestampSeconds') is not None
                 watch = 'Watch item ↗' if timed else 'Open meeting video ↗'
                 shared_consent = data.get('transcriptStatus') == 'supplied' and section == 'Consent' and not timed
-                source_note = 'Video offset from the supplied transcript.' if timed else 'Item video timestamp not verified.'
+                source_note = 'Video time is approximate.' if timed else 'Item video timestamp not verified.'
                 video_link = f'<a class="btn small" href="{escape(video,quote=True)}" target="_blank" rel="noopener">{watch}</a>'
                 if shared_consent:
                     source_note = 'See the shared consent calendar timestamp.'
                     video_link = '<a class="btn small secondary" href="#item-g">Go to consent calendar</a>'
-                rows.append(f'<details class="agenda-record" id="{anchor}" data-section="{escape(section,quote=True)}"><summary><span class="agenda-number">{escape(item["item"])}</span><strong>{escape(item["title"])}</strong></summary><div class="agenda-body"><p><strong>Minutes record:</strong> {escape(item["outcome"])}</p><p class="source-note">Official minutes · PDF page {item["page"]}. {source_note}</p><div class="status-actions">{video_link}<button class="btn small secondary" data-minutes-page="{item["page"]}" data-title="{escape(data["label"],quote=True)} minutes · {escape(item["item"],quote=True)}">View minutes page {item["page"]}</button></div></div></details>')
+                rows.append(f'<details class="agenda-record" id="{anchor}" data-section="{escape(section,quote=True)}"><summary><span class="agenda-number">{escape(item["item"])}</span><strong>{escape(item["title"])}</strong></summary><div class="agenda-body"><p><strong>Minutes record:</strong> {escape(item["outcome"])}</p><p class="source-note">Source: official minutes. {source_note}</p><div class="status-actions">{video_link}<button class="btn small secondary" data-minutes-page="{item["page"]}" data-title="{escape(data["label"],quote=True)} minutes · {escape(item["item"],quote=True)}">View minutes page {item["page"]}</button></div></div></details>')
             if rows: groups.append(f'<section class="agenda-section"><h2>{escape(section)}</h2>{"".join(rows)}</section>')
         minutes_query=urlencode(dict(url=data['minutesUrl'],title=data['label']+' Council minutes'))
         official=f'<a class="btn secondary" href="../documents/viewer.html?{escape(urlencode(dict(url=data["officialAgendaUrl"],title=data["label"]+" official agenda")),quote=True)}">Published City agenda</a>' if data.get('officialAgendaUrl') else ''
