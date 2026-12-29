@@ -31,7 +31,7 @@ def main():
             for item in (x for x in data['items'] if x['section'] == section):
                 number = item['item']
                 record = review['items'].get(number, {})
-                links = ''.join(button(d['archiveUrl'], d['title']) + f'<small>Packet pp. {d["packet_page_start"]}-{d["packet_page_end"]}</small>' for d in data['documents'] if d['item'] == number)
+                links = ''.join(button(d['archiveUrl'], d['title']) for d in data['documents'] if d['item'] == number)
                 rec = f'<p><strong>Published recommendation:</strong> {esc(item["recommendation"])}</p>' if item['recommendation'] else ''
                 outcome = f'<p><strong>Minutes record:</strong> {esc(record.get("minutesRecord", "Presentation; no action recorded."))}</p>'
                 if record.get('transcriptRecord'):
