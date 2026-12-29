@@ -160,6 +160,55 @@ class CenterUsabilityOrderTests(unittest.TestCase):
                 with self.subTest(page=name):
                     self.assertEqual(links, [before, after])
 
+    def test_utilities_historical_records_follow_current_and_run_newest_first(self):
+        pages = {
+            'wastewater-treatment-plant-improvements.html': [
+                'id="record-heading"', 'More historical Council records',
+                'id="council-2022-12-06-f-3"', 'id="2022-laboratory-contract-extension"',
+                'id="2022-council-change-orders"', 'id="july-2021-wastewater-workshop"',
+                'id="april-2021-change-order"', 'id="council-2018-04-17"'],
+            'mesa-lift-station.html': [
+                'id="record-heading"', 'More Council records',
+                'id="2025-water-service-agreement"', 'id="2022-mesa-design-amendment"'],
+        }
+        for page, labels in pages.items():
+            html = (DOCS / page).read_text(encoding='utf-8')
+            with self.subTest(page=page):
+                positions = [html.index(label) for label in labels]
+                self.assertEqual(positions, sorted(positions))
+
+    def test_police_question_topics_before_station_detail(self):
+        html = (DOCS / 'police-questions.html').read_text(encoding='utf-8')
+        self.assertLess(html.index('Questions about Beaumont PD technology?'), html.index('id="station-status"'))
+        self.assertLess(html.index('Research still being developed'), html.index('id="station-status"'))
+
+    def test_directory_jump_links_target_topic_areas(self):
+        html = (DOCS / 'intelligence-centers.html').read_text(encoding='utf-8')
+        nav = re.search(r'<nav class="topic-jumps".*?</nav>', html, re.S)[0]
+        expected = ['public-works-mobility', 'public-safety', 'growth-community-development',
+                    'economic-development', 'parks-community-services', 'finance-government',
+                    'utilities-environment']
+        self.assertEqual(re.findall(r'href="#([^"]+)"', nav), expected)
+        for target in expected:
+            self.assertIn(f'id="{target}"', html)
+
+    def test_center_breadcrumbs_link_to_the_relevant_topic_area(self):
+        pages = {
+            'animal-control-history.html': 'public-safety',
+            'police-staffing.html': 'public-safety',
+            'potrero-interchange-design.html': 'public-works-mobility',
+            'pennsylvania-grade-separation.html': 'public-works-mobility',
+            'stewart-park-features.html': 'parks-community-services',
+            'downtown-revitalization-history.html': 'economic-development',
+            'budget-records.html': 'finance-government',
+        }
+        for page, area in pages.items():
+            html = (DOCS / page).read_text(encoding='utf-8')
+            breadcrumb = re.search(r'<nav\b[^>]*class="breadcrumbs"[^>]*>.*?</nav>', html, re.S)[0]
+            with self.subTest(page=page):
+                self.assertEqual(breadcrumb.count('intelligence-centers.html#' + area), 1)
+                self.assertLess(breadcrumb.index('index.html'), breadcrumb.index('intelligence-centers.html#' + area))
+
     def test_finance_recent_actions_newest_first(self):
         for page in ['records', 'funding', 'council-actions', 'evidence', 'questions']:
             html = (DOCS / f'budget-{page}.html').read_text(encoding='utf-8')

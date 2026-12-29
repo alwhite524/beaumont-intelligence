@@ -6,6 +6,7 @@
   const modeInputs = [...document.querySelectorAll('input[name="search-mode"]')];
   const topics = document.querySelector('#topics');
   const count = document.querySelector('#count');
+  const reset = document.querySelector('#reset-search');
   const empty = document.querySelector('#empty');
   if (!search || !topic || !meeting || !topics || !count) return;
 
@@ -59,7 +60,8 @@
   const compact = value => norm(value).replace(/\s+/g, '');
   const matchesQuery = (value, query) => {
     const searchable = norm(value);
-    return searchable.includes(query) || compact(searchable).includes(compact(query));
+    return searchable.includes(query) || compact(searchable).includes(compact(query)) ||
+      query.split(' ').filter(Boolean).every(term => searchable.includes(term));
   };
   const destinationFor = record => record.type === transcriptType
     ? { href: record.url, label: 'Read transcript' }
@@ -115,6 +117,19 @@
         covered += separator.length + parts[++end].length;
       }
       return { ...segments[first], text: segments.slice(first, end + 1).map(segment => segment.text).join(' ') };
+    }
+    // For words in a different order, require them within a short caption window
+    // so the video link still leads to the relevant discussion.
+    const terms = norm(query).split(' ').filter(Boolean);
+    for (let first = 0; first < segments.length && terms.length; first++) {
+      let text = '';
+      for (let end = first; end < segments.length && segments[end].seconds - segments[first].seconds <= 30; end++) {
+        text += (text ? ' ' : '') + segments[end].text;
+        const searchable = norm(text);
+        if (terms.every(term => searchable.includes(term))) {
+          return { ...segments[first], text };
+        }
+      }
     }
     return null;
   };
@@ -229,6 +244,21 @@
   search.addEventListener('keydown', event => {
     if (event.key === 'Enter' && !event.isComposing) render();
   });
+  if (reset) {
+    reset.hidden = false;
+    reset.addEventListener('click', () => {
+      search.value = '';
+      topic.value = 'all';
+      topic.disabled = false;
+      const allMode = modeInputs.find(input => input.value === 'all');
+      if (allMode) modeInputs.forEach(input => { input.checked = input === allMode; });
+      meetingOptions(records);
+      meeting.value = 'all';
+      search.placeholder = 'Try “budget,” “Pennsylvania,” or “J.2”…';
+      render();
+      search.focus();
+    });
+  }
   topic.addEventListener('change', render);
   meeting.addEventListener('change', render);
   modeInputs.forEach(input => input.addEventListener('change', () => {
