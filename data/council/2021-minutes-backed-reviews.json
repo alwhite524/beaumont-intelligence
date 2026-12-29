@@ -61,9 +61,9 @@
       ]
     },
     "documentNoteByItem": {
-      "2": "Individual warrant document boundaries have not been verified.",
-      "4": "Other individual agreement boundaries have not been independently verified.",
-      "6": "Individual project update boundaries have not been verified."
+      "2": "Warrant documents are grouped together.",
+      "4": "Some agreements are grouped together.",
+      "6": "Project updates are grouped together."
     },
     "items": [
       [
@@ -2367,12 +2367,12 @@
     "documentNoteByItem": {
       "1": "Individual warrant boundaries within these scanned pages remain unverified.",
       "3": "The performance and payment bond and security agreement pages are scanned; their individual boundaries remain unverified.",
-      "4": "The budget report attachments are scanned; their individual boundaries remain unverified.",
-      "6": "The scanned inventory attachment boundaries remain unverified.",
-      "7": "The scanned parcel map boundaries remain unverified.",
-      "8": "Individual contract and proposal attachment boundaries remain unverified.",
+      "4": "The budget reports are grouped together.",
+      "6": "The inventory documents are grouped together.",
+      "7": "The parcel maps are grouped together.",
+      "8": "The contracts and proposals are grouped together.",
       "11": "Individual feasibility study and roadway classification attachment boundaries remain unverified.",
-      "14": "Individual invoice boundaries within these scanned pages remain unverified."
+      "14": "The invoices are grouped together."
     },
     "items": [
       [
@@ -2511,7 +2511,7 @@
         "item introduction"
       ]
     ],
-    "coverage": "The packet contains one workshop presentation, on pages 3–51. The official minutes record discussion. The transcript contains automatic YouTube captions; the item introduction timestamp is caption-based."
+    "coverage": "The workshop presentation is available. The official minutes record discussion. The transcript contains automatic YouTube captions; the item introduction timestamp is caption-based."
   },
   "2021-06-15": {
     "kind": "Closed and regular sessions",
@@ -2814,7 +2814,7 @@
       "24": "This link covers the item packet section; individual document boundaries within it remain unverified.",
       "25": "This link covers the item packet section; individual document boundaries within it remain unverified."
     },
-    "coverage": "The packet is linked at identified item starts. Most sections contain multiple documents whose individual boundaries remain unverified; identified attachments are listed separately where supported. The official minutes support the recorded actions. No transcript or item-specific video timestamps are available.",
+    "coverage": "Some documents are grouped together. The official minutes support the recorded actions. No transcript or item-specific video timestamps are available.",
     "items": [
       [
         "CS.1",
@@ -3311,7 +3311,7 @@
       "25": "The item packet section is grouped here; individual attachment boundaries remain unverified.",
       "27": "The item packet section is grouped here; individual attachment boundaries remain unverified."
     },
-    "coverage": "The packet is linked at identified item starts. Some attachments are listed separately; many individual boundaries, including long and scanned sections, remain unverified. The official minutes support the actions. The available video is a July 20 upload, but its complete meeting coverage has not been verified; the two other supplied uploads were unavailable when checked. No transcript or item-specific timestamps are available.",
+    "coverage": "Some documents are grouped together. The official minutes support the actions. The available video is a July 20 upload, but its complete meeting coverage has not been verified; the two other supplied uploads were unavailable when checked. No transcript or item-specific timestamps are available.",
     "items": [
       [
         "CS.1",
@@ -3874,7 +3874,7 @@
     "documentNoteByItem": {
       "8": "The packet’s publication proof refers to a July 20 hearing. Appendices A–J follow the environmental study’s cover sheets; their internal exhibits remain grouped with each appendix."
     },
-    "coverage": "The packet is linked at identified item and document starts. Item 8’s environmental appendices A–J are linked at their cover sheets; internal exhibits remain grouped with each appendix. Official minutes support the actions. The linked transcript contains uncorrected automatic captions and has a gap from 9:35 to 1:11:46. Video links for items 1–17 were cross-checked against independent speech recognition of short recording excerpts; this is not a human-verified transcript.",
+    "coverage": "Item 8 includes the environmental study and its appendices. Official minutes support the actions. The linked transcript contains uncorrected automatic captions and has a gap from 9:35 to 1:11:46. Video timestamps are approximate.",
     "items": [
       [
         "CS.1",
