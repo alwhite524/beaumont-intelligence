@@ -72,8 +72,9 @@
       });
       // Page-preserving segments keep large packets responsive while callers
       // and attachment links retain the original packet page numbers.
-      const packetMatch = url.match(/^https:\/\/documents\.beaumontintelligence\.com\/records\/agenda-packets\/(2022-10-(?:04|18))\/\1-city-council-agenda-packet\.pdf$/i);
-      const pageCounts = { '2022-10-04': 853, '2022-10-18': 3795 };
+      const packetMatch = url.match(/^https:\/\/documents\.beaumontintelligence\.com\/records\/agenda-packets\/(2022-10-(?:04|18))\/\1-city-council-agenda-packet\.pdf$/i)
+        || (/^https:\/\/documents\.beaumontintelligence\.com\/records\/agenda-packets\/2021-intake\/2021-08-17-agenda-packet\.pdf(?:\?[^#]*)?$/i.test(url) ? [url, '2021-08-17'] : null);
+      const pageCounts = { '2021-08-17': 1534, '2022-10-04': 853, '2022-10-18': 3795 };
       let pdf;
       if (packetMatch) {
         const date = packetMatch[1];

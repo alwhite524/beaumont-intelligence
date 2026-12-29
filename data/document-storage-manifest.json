@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 3989,
-  "total_bytes": 76855264304,
+  "document_count": 4005,
+  "total_bytes": 78039811684,
   "documents": [
     {
       "path": "minutes/1945-1950-council-minutes.pdf",
@@ -22815,6 +22815,102 @@
       "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2018-04-17/2018-04-17-city-council-agenda-package.pdf",
       "bytes": 135897125,
       "sha256": "f53cba0c443defe946323c1c009a6a420b3020236663ad9252a87fce2f53df21"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-0001-0100.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-0001-0100.pdf",
+      "bytes": 68613164,
+      "sha256": "0bffe11ca5b8691c05002a41f73273062e1078e6accb3104b09a8971e45e70a8"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-0101-0200.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-0101-0200.pdf",
+      "bytes": 78052204,
+      "sha256": "587c5d35ad00b11315e263e0ba01096069ae16bc16ac7f921faa4254a423aa06"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-0201-0300.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-0201-0300.pdf",
+      "bytes": 69105131,
+      "sha256": "11032eca5387ebd2e945b3a60f0cf2f9886942ed1758dd7df9d9a7efbfb90190"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-0301-0400.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-0301-0400.pdf",
+      "bytes": 73611932,
+      "sha256": "378395ee46b7060df380bb1309911904201d7210bee14e351016fe834c78b1ed"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-0401-0500.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-0401-0500.pdf",
+      "bytes": 53544520,
+      "sha256": "dd86aa41fc37c95bc6e248c855b6cffc9bb9db6520fcf30d2099326f3138a375"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-0501-0600.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-0501-0600.pdf",
+      "bytes": 79631915,
+      "sha256": "eda99ef0d600e9be834d75330241ce1c30de41fc84b4410859ce9a396e3829b1"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-0601-0700.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-0601-0700.pdf",
+      "bytes": 66609508,
+      "sha256": "9721df7ef9d2aef29c39e6c582c5e5943e9fac1efd625e8aa86bd84e797a0107"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-0701-0800.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-0701-0800.pdf",
+      "bytes": 46796296,
+      "sha256": "ae10b849a0502e4d57487d681968e4e6932ec12775d1918823617ca8fe5f6c11"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-0801-0900.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-0801-0900.pdf",
+      "bytes": 63872923,
+      "sha256": "4ec4719ab2cd72ec40897b5d6d467b144b5f291a5c05d2af76cd4fc79f018ac0"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-0901-1000.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-0901-1000.pdf",
+      "bytes": 60976048,
+      "sha256": "9b2f3e4e97f8ef6ab7383b2db8afbfd07fd5ad295373ddaa32382b18565e7c1d"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-1001-1100.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-1001-1100.pdf",
+      "bytes": 72902326,
+      "sha256": "c8dae3051abae2abb492000ba1556703b95831bbba61ffc763b6f04923bb2aa0"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-1101-1200.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-1101-1200.pdf",
+      "bytes": 94826356,
+      "sha256": "1290a44538e946d001b0c683db781c919e0f1c42e17eb21bea05bc7fab8f5650"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-1201-1300.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-1201-1300.pdf",
+      "bytes": 86806158,
+      "sha256": "9295a7b7d6fc7a64d43b5f427b44c7021faeba5d0335800de6b26497024d1667"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-1301-1400.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-1301-1400.pdf",
+      "bytes": 183726418,
+      "sha256": "17f9606b425a049ceacce6d60f1d6643bf493239c815109ce8b8a3e236985d00"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-1401-1500.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-1401-1500.pdf",
+      "bytes": 66674674,
+      "sha256": "4363e7256673982d1715db4cd2f4ce4fac2cd672f571e915f20f6699be936ce0"
+    },
+    {
+      "path": "records/agenda-packets/2021-08-17/viewer-segments/pages-1501-1534.pdf",
+      "url": "https://documents.beaumontintelligence.com/records/agenda-packets/2021-08-17/viewer-segments/pages-1501-1534.pdf",
+      "bytes": 18797807,
+      "sha256": "add72534138df26298bf098bef748ff9c9abd5490d99887dc933fa3a5f6ac9a1"
     },
     {
       "path": "records/agenda-packets/2021-intake/2021-01-05-agenda-packet.pdf",

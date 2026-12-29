@@ -59,6 +59,16 @@ test('annual minutes render the requested page with on-demand byte ranges', asyn
   assert.equal(sources[0].wasmUrl, 'https://cdn.jsdelivr.net/npm/pdfjs-dist@6.2.108/wasm/');
   assert.deepEqual(requested, [187]);
 });
+test('August 17 packet maps original appendix pages to archived viewer segments', async () => {
+  const { reader, container, requested, sources } = setup();
+  await reader.open(container, 'https://documents.beaumontintelligence.com/records/agenda-packets/2021-intake/2021-08-17-agenda-packet.pdf?v=20261229', 'Appendix A', { startPage: 342, endPage: 349 });
+  assert.match(sources[0].url, /2021-08-17\/viewer-segments\/pages-0301-0400\.pdf$/);
+  assert.deepEqual(requested, [42]);
+  const slots = container.querySelectorAll('div').filter(element => element.className === 'pdf-reader-page');
+  assert.equal(slots.length, 8);
+  assert.equal(slots[0].dataset.page, 342);
+  assert.equal(slots[7].dataset.page, 349);
+});
 test('creates continuous page slots within the requested policy range', async () => {
   const { reader, container, requested } = setup();
   await reader.open(container, '/policy.pdf', 'Policy', { startPage: 400, endPage: 410 });

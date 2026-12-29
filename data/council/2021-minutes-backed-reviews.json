@@ -3532,14 +3532,16 @@
     "documentsByItem": {
       "1": [
         [
-          "Ratification of warrants packet materials",
-          8
+          "Warrant registers and summaries",
+          8,
+          53
         ]
       ],
       "2": [
         [
           "August 3 meeting minutes",
-          54
+          54,
+          61
         ]
       ],
       "3": [
@@ -3556,8 +3558,29 @@
       ],
       "4": [
         [
-          "Survey monument bond exonerations packet materials",
-          66
+          "Staff report",
+          66,
+          68
+        ],
+        [
+          "Bond exoneration application A",
+          69,
+          83
+        ],
+        [
+          "Bond exoneration application B",
+          84,
+          124
+        ],
+        [
+          "Bond exoneration application C",
+          125,
+          153
+        ],
+        [
+          "Bond exoneration application D",
+          154,
+          193
         ]
       ],
       "5": [
@@ -3579,8 +3602,24 @@
       ],
       "6": [
         [
-          "Budget and pooled cash reports packet materials",
+          "Staff report",
+          201,
           201
+        ],
+        [
+          "General Fund budget to actual report",
+          202,
+          204
+        ],
+        [
+          "Wastewater Fund budget to actual report",
+          205,
+          206
+        ],
+        [
+          "Pooled cash investment report",
+          207,
+          207
         ]
       ],
       "7": [
@@ -3597,8 +3636,74 @@
       ],
       "8": [
         [
-          "Pennsylvania Avenue widening environmental review packet materials",
-          218
+          "Staff report",
+          218,
+          222
+        ],
+        [
+          "Initial study and mitigated negative declaration",
+          223,
+          341
+        ],
+        [
+          "Appendix A — Mitigation monitoring and reporting program",
+          342,
+          349
+        ],
+        [
+          "Appendix B — Air quality and greenhouse gas study",
+          350,
+          485
+        ],
+        [
+          "Appendix C — Biological resources assessment",
+          486,
+          559
+        ],
+        [
+          "Appendix D — Historical and archaeological resources",
+          560,
+          605
+        ],
+        [
+          "Appendix E — Paleontological resources assessment",
+          606,
+          631
+        ],
+        [
+          "Appendix F — Initial site assessment",
+          632,
+          1001
+        ],
+        [
+          "Appendix G — Low impact development guidance and standards",
+          1002,
+          1170
+        ],
+        [
+          "Appendix H — Draft hydrology and hydraulics report",
+          1171,
+          1214
+        ],
+        [
+          "Appendix I — Noise study report",
+          1215,
+          1252
+        ],
+        [
+          "Appendix J — Transportation VMT screening",
+          1253,
+          1278
+        ],
+        [
+          "Proof of publication (July 20 hearing notice)",
+          1279,
+          1279
+        ],
+        [
+          "RailPAC comment letter",
+          1280,
+          1280
         ]
       ],
       "9": [
@@ -3627,8 +3732,14 @@
       ],
       "11": [
         [
-          "Tire sales and repair zoning standards packet materials",
-          1296
+          "Staff report",
+          1296,
+          1298
+        ],
+        [
+          "Tire storage photographs",
+          1299,
+          1307
         ]
       ],
       "12": [
@@ -3638,8 +3749,9 @@
           1309
         ],
         [
-          "School resource officer agreement",
-          1310
+          "School resource officer agreement and addendum",
+          1310,
+          1320
         ],
         [
           "First amendment to school resource officer agreement",
@@ -3654,14 +3766,41 @@
       ],
       "13": [
         [
-          "Emergency services coordinator agreements packet materials",
-          1325
+          "Staff report",
+          1325,
+          1326
+        ],
+        [
+          "County emergency services coordinator agreement",
+          1327,
+          1336
+        ],
+        [
+          "School district shared coordinator agreement",
+          1337,
+          1341
         ]
       ],
       "14": [
         [
-          "Police radio grant and purchase packet materials",
-          1342
+          "Staff report",
+          1342,
+          1343
+        ],
+        [
+          "Draft grant resolution",
+          1344,
+          1345
+        ],
+        [
+          "Motorola APX NEXT brochure",
+          1346,
+          1353
+        ],
+        [
+          "Motorola purchase quote and accompanying materials",
+          1354,
+          1430
         ]
       ],
       "15": [
@@ -3695,14 +3834,16 @@
       ],
       "17": [
         [
-          "July city attorney invoices packet materials",
-          1480
+          "July city attorney invoices",
+          1480,
+          1499
         ]
       ],
       "18": [
         [
-          "Department project schedule updates packet materials",
-          1500
+          "July department project schedule updates",
+          1500,
+          1534
         ]
       ],
       "CS.1": [
@@ -3731,26 +3872,9 @@
       ]
     },
     "documentNoteByItem": {
-      "1": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "2": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "3": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "4": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "5": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "6": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "7": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "8": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "9": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "10": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "11": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "12": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "13": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "14": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "15": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "16": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "17": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified.",
-      "18": "Item materials are grouped at the identified packet start; individual attachment boundaries have not been verified."
+      "8": "The packet’s publication proof refers to a July 20 hearing. Appendices A–J follow the environmental study’s cover sheets; their internal exhibits remain grouped with each appendix."
     },
-    "coverage": "The packet is linked at identified item starts; individual attachment boundaries remain unverified. Official minutes support the actions. The linked transcript contains uncorrected automatic captions. Item-specific video timestamps have not yet been verified.",
+    "coverage": "The packet is linked at identified item and document starts. Item 8’s environmental appendices A–J are linked at their cover sheets; internal exhibits remain grouped with each appendix. Official minutes support the actions. The linked transcript contains uncorrected automatic captions and has a gap from 9:35 to 1:11:46. Video links for items 1–17 were cross-checked against independent speech recognition of short recording excerpts; this is not a human-verified transcript.",
     "items": [
       [
         "CS.1",
@@ -3780,103 +3904,134 @@
         "1",
         "Consent",
         "Ratification of warrants",
-        "Council unanimously approved this item with consent items 2–5."
+        "Council unanimously approved this item with consent items 2–5.",
+        4899,
+        null
       ],
       [
         "2",
         "Consent",
         "August 3 meeting minutes",
-        "Council unanimously approved this item with consent items 1 and 3–5."
+        "Council unanimously approved this item with consent items 1 and 3–5.",
+        4899,
+        null
       ],
       [
         "3",
         "Consent",
         "Traffic and emergency signal maintenance",
-        "Council unanimously approved the fifth Saint Francis Electric amendment, not to exceed $11,010, with consent items 1–2 and 4–5."
+        "Council unanimously approved the fifth Saint Francis Electric amendment, not to exceed $11,010, with consent items 1–2 and 4–5.",
+        4899,
+        null
       ],
       [
         "4",
         "Consent",
         "Survey monument bond exonerations",
-        "Council unanimously authorized the four bond exoneration letters with consent items 1–3 and 5."
+        "Council unanimously authorized the four bond exoneration letters with consent items 1–3 and 5.",
+        4899,
+        null
       ],
       [
         "5",
         "Consent",
         "Housing Element consulting amendment",
-        "Council unanimously approved an $11,880 increase for the fair housing component, for a revised $287,345 contract, with consent items 1–4."
+        "Council unanimously approved an $11,880 increase for the fair housing component, for a revised $287,345 contract, with consent items 1–4.",
+        4899,
+        null
       ],
       [
         "6",
         "Consent",
         "Budget and pooled cash reports",
-        "Council unanimously received and filed the reports in a separate vote."
+        "Council unanimously received and filed the reports in a separate vote.",
+        4930,
+        "discussion"
       ],
       [
         "7",
         "Public Hearings",
         "Legacy Highlands Specific Plan",
-        "Council unanimously approved first reading of an ordinance rescinding prior approvals and decertifying the final environmental impact report."
+        "Council unanimously approved first reading of an ordinance rescinding prior approvals and decertifying the final environmental impact report.",
+        5322
       ],
       [
         "8",
         "Public Hearings",
         "Pennsylvania Avenue widening environmental review",
-        "Council unanimously adopted the mitigated negative declaration and mitigation monitoring and reporting program and directed preparation of a notice of determination."
+        "Council unanimously adopted the mitigated negative declaration and mitigation monitoring and reporting program and directed preparation of a notice of determination.",
+        8975
       ],
       [
         "9",
         "Public Hearings",
         "No net loss residential capacity program",
-        "Council unanimously approved first reading of an ordinance adding a no net loss program to the municipal code."
+        "Council unanimously approved first reading of an ordinance adding a no net loss program to the municipal code.",
+        9213
       ],
       [
         "10",
         "Public Hearings",
         "Termination of storage facilities moratorium",
-        "Council unanimously approved first reading of an ordinance terminating the moratorium."
+        "Council unanimously approved first reading of an ordinance terminating the moratorium.",
+        10012,
+        null
       ],
       [
         "11",
         "Action Items",
         "Tire sales and repair zoning standards",
-        "The minutes record discussion and direction to staff."
+        "The minutes record discussion and direction to staff.",
+        10184,
+        null
       ],
       [
         "12",
         "Action Items",
         "School resource officer services",
-        "Council unanimously approved the agreement amendment, not to exceed $322,400, and a budget adjustment for one additional officer."
+        "Council unanimously approved the agreement amendment, not to exceed $322,400, and a budget adjustment for one additional officer.",
+        11306,
+        null
       ],
       [
         "13",
         "Action Items",
         "Emergency services coordinator agreements",
-        "Council unanimously authorized the agreements with Riverside County and the school district."
+        "Council unanimously authorized the agreements with Riverside County and the school district.",
+        11703,
+        null
       ],
       [
         "14",
         "Action Items",
         "Police radio grant and purchase",
-        "Council unanimously accepted grant funds and approved purchase of 28 radios and accessories for $252,984.98."
+        "Council unanimously accepted grant funds and approved purchase of 28 radios and accessories for $252,984.98.",
+        12349,
+        null
       ],
       [
         "15",
         "Action Items",
         "I-10 corridor strategic plan",
-        "Council unanimously adopted a joint regional transportation resolution and authorized coordination of the other entities’ approvals."
+        "Council unanimously adopted a joint regional transportation resolution and authorized coordination of the other entities’ approvals.",
+        12800,
+        null
       ],
       [
         "16",
         "Action Items",
         "Cal Cities conference resolutions",
-        "The minutes record Council consensus on the resolutions."
+        "The minutes record Council consensus on the resolutions.",
+        13317,
+        null
       ],
       [
         "17",
         "Action Items",
         "July city attorney invoices",
-        "Council unanimously approved $87,949.12 in invoices."
+        "Council unanimously approved $87,949.12 in invoices.",
+        14110,
+        null
       ],
       [
         "18",

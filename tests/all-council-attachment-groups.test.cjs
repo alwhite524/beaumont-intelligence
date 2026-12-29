@@ -16,6 +16,31 @@ class Element {
   click() { this.clicked=true; this.events.click?.({preventDefault(){}}); }
 }
 const tick=()=>new Promise(resolve=>setImmediate(resolve));
+test('August 17 item 8 switches its actual packet documents and returns to the same item',async()=>{
+  const html=fs.readFileSync('docs/briefings/2021-08-17-sources.html','utf8');
+  const rowHtml=html.split('id="item-8"')[1].split('</details>')[0];
+  const buttons=[...rowHtml.matchAll(/<button\b([^>]*data-document="[^"]+"[^>]*)>/g)].map(m=>{
+    const attr=name=>new RegExp('\\b'+name+'="([^"]*)"').exec(m[1])?.[1];
+    return {dataset:{document:attr('data-document').replaceAll('&amp;','&'),title:attr('data-title'),endPage:attr('data-end-page')},hasAttribute:()=>false,closest:()=>null};
+  });
+  assert.equal(buttons.length,14);
+  const row={id:'item-8',querySelectorAll:()=>buttons};
+  const parent={location:{pathname:'/briefings/2021-08-17-sources.html'},document:{querySelectorAll:()=>[row]}};
+  const location=new URL('https://beaumontintelligence.com/documents/viewer.html');
+  const back='https://beaumontintelligence.com/briefings/2021-08-17-sources.html#item-8';
+  location.searchParams.set('url',buttons[0].dataset.document);location.searchParams.set('title',buttons[0].dataset.title);location.searchParams.set('returnUrl',back);
+  const elements=new Map(),opened=[];
+  const document={querySelector(key){if(!elements.has(key))elements.set(key,new Element('div'));return elements.get(key)},createElement:tag=>new Element(tag),addEventListener(){},head:{append(){throw Error('Unexpected catalog load')}}};
+  const window={location,parent,addEventListener(){},history:{pushState(_s,_t,url){this.lastUrl=url}},BIPdfReader:{clear(){},open(_el,url,title,options){opened.push({url,title,options})}}};
+  vm.runInNewContext(viewer,{document,window,URL,URLSearchParams,MutationObserver:class{observe(){}}});await tick();
+  const footer=document.querySelector('#viewer-attachments');
+  assert.deepEqual(footer.querySelectorAll('a').map(x=>x.textContent),buttons.slice(1).map(x=>x.dataset.title));
+  assert.equal(opened.at(-1).options.startPage,218);assert.equal(opened.at(-1).options.endPage,222);
+  const next=buttons.find(button=>button.dataset.title.startsWith('Proof of publication'));footer.events.click({target:{closest:selector=>selector==='[data-switch-url]'?{dataset:{switchUrl:next.dataset.document,documentTitle:next.dataset.title}}:null},preventDefault(){}});await tick();
+  assert.equal(opened.at(-1).title,next.dataset.title);assert.equal(opened.at(-1).options.startPage,1279);assert.equal(opened.at(-1).options.endPage,1279);
+  assert.equal(window.history.lastUrl.searchParams.get('returnUrl'),back);
+  assert.equal(document.querySelector('#viewer-back-link').href,back);
+});
 const files=fs.readdirSync('docs/briefings').filter(name=>/^\d{4}-\d{2}-\d{2}-sources\.js$/.test(name)).sort();
 for(const file of files) test(`${file}: every catalog document stays in its item`,async()=>{
   const date=file.slice(0,10),source=fs.readFileSync('docs/briefings/'+file,'utf8');
