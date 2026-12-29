@@ -1390,7 +1390,7 @@
       ]
     ],
     "documentNoteByItem": {
-      "1": "The scanned warrant summary and check report page ranges were checked.",
+      "1": "",
       "3": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "4": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "6": "The listed document starts were checked; other attachment boundaries remain unverified.",
@@ -1815,7 +1815,7 @@
       "11": "Scanned document starts and end pages were checked against the packet; the agreement cost calculation appears before the main agreement.",
       "12": "The scanned document starts and end pages were checked against the packet.",
       "13": "The scanned document starts and end pages were checked against the packet.",
-      "14": "Scanned agreement, exhibit, and site image page ranges were checked against the packet.",
+      "14": "",
       "15": "The listed document starts were checked; other attachment boundaries remain unverified."
     }
   },

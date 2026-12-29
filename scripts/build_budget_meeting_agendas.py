@@ -136,7 +136,7 @@ def write_agenda(day, video, minutes, packet=None, archived_packet=None):
         links.append(pdf_link(packet_url, 1, f"Open full packet ({len(reader.pages):,} pages)"))
         for key, (title, page, attachments) in packet_items(reader).items():
             section = SECTIONS.get(key[0], "Other agenda items")
-            body = f'<p>{pdf_link(packet_url, page, f"See packet page {page}")}</p>'
+            body = f'<p>{pdf_link(packet_url, page, "View packet")}</p>'
             if minutes:
                 doc, pages = minutes
                 minutes_page = next((p for p in pages if re.search(
