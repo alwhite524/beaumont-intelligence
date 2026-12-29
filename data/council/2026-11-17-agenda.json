@@ -1096,7 +1096,7 @@
       "checks": [
         {
           "title": "Attachment letters differ from the report list",
-          "text": "The report lists B as Proprietary and C as Fiduciary. The packet bookmarks instead label B as Fiduciary and C as Proprietary. Use the document contents and retained page references to identify the correct fund report.",
+          "text": "The report lists B as Proprietary and C as Fiduciary, but the document labels reverse them. Use the contents to identify each fund report.",
           "packetPages": [
             615,
             617,

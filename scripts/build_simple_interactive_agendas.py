@@ -47,7 +47,7 @@ for date, (label, variable) in MEETINGS.items():
         packet_link = f'<a class="btn secondary" href="{agenda["packetArchiveUrl"]}" target="_blank" rel="noopener">Full agenda packet ↗</a>'
         page = page.replace(packet_link, f'<button class="btn secondary" id="view-packet" type="button">View full agenda packet</button>')
         page = page.replace('render()})();', 'document.querySelector("#view-packet").addEventListener("click",()=>openViewer(' + json.dumps(agenda['packetArchiveUrl']) + ',"October 6 agenda packet"));render()})();')
-        page = page.replace('<div class="agenda-toolbar">', '<p class="source-note">October 6: closed session 5:00 PM; regular meeting 6:00 PM. Proposals are pending Council action. Source audit: 70 of 70 City-listed documents linked across 20 voting items. Consent is displayed last for browsing; the official meeting order places it before the public hearing and action items.</p><div class="agenda-toolbar">')
+        page = page.replace('<div class="agenda-toolbar">', '<p class="source-note">October 6: closed session 5:00 PM; regular meeting 6:00 PM. Proposals are pending Council action. Consent is displayed last for browsing; the official meeting order places it before the public hearing and action items.</p><div class="agenda-toolbar">')
         if agenda.get('meetingStatus') == 'held':
             page = page.replace('Proposals are pending Council action.', 'This page preserves the published agenda. See the meeting record for video and outcome-review status.')
     (ROOT / "docs" / "briefings" / f"{date}-sources.html").write_text(page, encoding="utf-8")
