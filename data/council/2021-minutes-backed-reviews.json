@@ -1807,14 +1807,14 @@
       ]
     ],
     "documentNoteByItem": {
-      "1": "The scanned document starts and end pages were checked against the packet.",
+      "1": "",
       "4": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "5": "Listed attachment starts and end pages were checked against the packet; embedded sections are not separately listed.",
       "8": "Some documents are grouped together.",
       "10": "The listed document starts were checked; other attachment boundaries remain unverified.",
       "11": "Scanned document starts and end pages were checked against the packet; the agreement cost calculation appears before the main agreement.",
-      "12": "The scanned document starts and end pages were checked against the packet.",
-      "13": "The scanned document starts and end pages were checked against the packet.",
+      "12": "",
+      "13": "",
       "14": "",
       "15": "The listed document starts were checked; other attachment boundaries remain unverified."
     }
