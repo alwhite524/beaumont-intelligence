@@ -1,0 +1,11 @@
+# September 7, 2021 City Council review notes
+
+Status: intake in progress. The City portal inventory identifies the packet and the City Council recording, and the local packet title page identifies this meeting. The packet has 771 pages. Official minutes are available in the project. The automatic captions in `docs/transcripts/2021-09-07-city-council-auto-captions.txt` have substantial gaps and have not been verified as a complete meeting transcript.
+
+An initial scan of packet item labels found these candidate starts: 1: 8; 2: 9; 3: 10; 4: 11; 5: 57; 6: 65; 7: 69; 8: 80; 9: 128; 10: 159; 11: 183; 12: 210; 13: 221; 14: 230; 15: 249; 16: 339; 17: 353; 18: 449; 19: 675; 20: 718; 21: 744; 22: 762; 23: 767; 24: 771. These are scan leads, not a verified attachment inventory. Check the printed agenda, minutes, each start and individual document boundaries before publishing links. Item 5 contains prior-meeting minutes.
+
+The public packet's accessibility and rendering, recording coverage, item timestamps, and Intelligence Center updates remain to be reviewed. Do not infer outcomes from the staff recommendations.
+
+Minutes screening: page 4 records unanimous approval of consent items 4–11, including the second readings in items 6 and 7. Pages 5–6 record unanimous approval for items 12, 15, 18 and 20. For items 13, 16, 17 and 19, the minutes record a combined motion but the extracted text does not state a vote result; do not infer unanimity. Item 14 records staff direction, item 21 records a motion to receive and file without an extracted vote result, and item 22 records no action. Item 15 is a lead for the police operations center and item 20 for the wastewater center; check their existing records before adding findings.
+
+The City portal packet responded HTTP 200 and was downloaded for comparison. Both the portal file and local packet have 771 pages and identify September 7 on the title page, but their sizes differ (164,389,227 versus 839,251,809 bytes). Extracted text differs on 458 pages, which may reflect differing text layers or content; equivalence and corresponding attachment boundaries have not been established. Do not assume page-by-page interchangeability without further review.

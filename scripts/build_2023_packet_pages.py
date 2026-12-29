@@ -38,7 +38,7 @@ def build(day):
     template=(ROOT/'docs/briefings/2025-04-29.html').read_text(encoding='utf-8')
     template=template.replace('April 29, 2025',lab).replace('2025-04-29',day).replace('Council special meeting','Council meeting')
     a=template.index('<section class="card briefing-summary"'); b=template.index('</div></section></main>',a)
-    coverage_note = ('Packet document links open at the bookmarked starting page; document end boundaries have not been independently verified. The City’s online attachment list has not been independently audited.' if data.get('boundaryStatus') == 'unverified' else 'Packet ranges follow the supplied PDF bookmarks; source limitations are identified with the affected documents. The City’s online attachment list has not been independently audited.')
+    coverage_note = ('Some documents are grouped together.' if data.get('boundaryStatus') == 'unverified' else 'Packet ranges follow the supplied PDF bookmarks; source limitations are identified with the affected documents. The City’s online attachment list has not been independently audited.')
     transcript_available = data.get('transcriptAvailable', bool(data['video']))
     video_note = ('A meeting recording and transcript are available. Automated transcripts may contain errors; verify names, numbers, and votes against the recording.' if transcript_available else 'A meeting recording is available; a transcript has not been collected.' if data['video'] else 'No video or transcript has been collected for this meeting.')
     if data.get('transcriptNote'):
