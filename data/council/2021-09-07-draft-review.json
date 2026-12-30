@@ -24,168 +24,442 @@
       "section": "Presentation",
       "title": "September 11 Day of Service and Remembrance",
       "minutesSummary": "A proclamation is listed; no separate vote is recorded.",
-      "portalPacketPage": 8
+      "portalPacketPage": 8,
+      "documentStartLeads": [
+        {
+          "title": "Proclamation - 911 Day of Service and Remembrance",
+          "page": 8
+        }
+      ]
     },
     {
       "item": "2",
       "section": "Presentation",
       "title": "National Preparedness Month",
       "minutesSummary": "A proclamation is listed; no separate vote is recorded.",
-      "portalPacketPage": 9
+      "portalPacketPage": 9,
+      "documentStartLeads": [
+        {
+          "title": "Proclamation - National Prepardeness Month",
+          "page": 9
+        }
+      ]
     },
     {
       "item": "3",
       "section": "Presentation",
       "title": "Railroad Safety Month",
       "minutesSummary": "A proclamation is listed; no separate vote is recorded.",
-      "portalPacketPage": 10
+      "portalPacketPage": 10,
+      "documentStartLeads": [
+        {
+          "title": "Proclamation - Railroad Safety Month",
+          "page": 10
+        }
+      ]
     },
     {
       "item": "4",
       "section": "Consent",
       "title": "Ratification of warrants",
       "minutesSummary": "Council unanimously approved the consent calendar, including warrants dated August 12, 19 and 26, 2021.",
-      "portalPacketPage": 11
+      "portalPacketPage": 11,
+      "documentStartLeads": [
+        {
+          "title": "20210812 warrants",
+          "page": 11
+        },
+        {
+          "title": "20210819 Warrants",
+          "page": 26
+        },
+        {
+          "title": "20210826 Warrants",
+          "page": 43
+        }
+      ]
     },
     {
       "item": "5",
       "section": "Consent",
       "title": "Approval of August 17 minutes",
       "minutesSummary": "Council unanimously approved the consent calendar, including the August 17 minutes.",
-      "portalPacketPage": 57
+      "portalPacketPage": 57,
+      "documentStartLeads": [
+        {
+          "title": "City Council Minutes 08.17.2021",
+          "page": 57
+        }
+      ]
     },
     {
       "item": "6",
       "section": "Consent",
       "title": "Terminate storage-facility moratorium",
       "minutesSummary": "Council unanimously approved the consent calendar, including the ordinance’s second reading.",
-      "portalPacketPage": 65
+      "portalPacketPage": 65,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report - 2nd Reading Lifting Moratorium",
+          "page": 65
+        },
+        {
+          "title": "Attachment A - Ordinance Lifting Moratorium",
+          "page": 67
+        }
+      ]
     },
     {
       "item": "7",
       "section": "Consent",
       "title": "No-net-loss residential capacity program",
       "minutesSummary": "Council unanimously approved the consent calendar, including the ordinance’s second reading.",
-      "portalPacketPage": 69
+      "portalPacketPage": 69,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report - SB330 2nd Reading",
+          "page": 69
+        },
+        {
+          "title": "Attachment A - Ord 17.20 No Net Loss",
+          "page": 71
+        },
+        {
+          "title": "Attachment B  -  Muni Code Language 8.10.21",
+          "page": 74
+        }
+      ]
     },
     {
       "item": "8",
       "section": "Consent",
       "title": "Justice Assistance Grant agreement",
       "minutesSummary": "Council unanimously approved the consent calendar, including the grant application and interlocal agreement.",
-      "portalPacketPage": 80
+      "portalPacketPage": 80,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report - Edward Byrne Memorial Justice Assistance (JAG) Grant FY2021",
+          "page": 80
+        },
+        {
+          "title": "Attachment A - Solicitation JAG 21",
+          "page": 82
+        },
+        {
+          "title": "Attachment B - 2021Interlocal Agreement numbered pages",
+          "page": 107
+        },
+        {
+          "title": "Attachment C - Beaumont PD 2021 JAG Line Item Budget  Narrative",
+          "page": 126
+        }
+      ]
     },
     {
       "item": "9",
       "section": "Consent",
       "title": "Tract 31470-6 street and storm-drain bonds",
       "minutesSummary": "Council unanimously approved the consent calendar, including the security agreement and bond.",
-      "portalPacketPage": 128
+      "portalPacketPage": 128,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report - 17-4086 Bond",
+          "page": 128
+        },
+        {
+          "title": "Attachment A - 17-4086 bond",
+          "page": 130
+        },
+        {
+          "title": "Attachment B - 17-4086 149255-ST-Delta 1_Signed",
+          "page": 151
+        }
+      ]
     },
     {
       "item": "10",
       "section": "Consent",
       "title": "Street improvement bond for CUP 2020-046 and 047",
       "minutesSummary": "Council unanimously approved the consent calendar, including the security agreement and bond.",
-      "portalPacketPage": 159
+      "portalPacketPage": 159,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report - PW2020-0609 Bond",
+          "page": 159
+        },
+        {
+          "title": "Attachment A - Agreement to Provide Securities",
+          "page": 162
+        }
+      ]
     },
     {
       "item": "11",
       "section": "Consent",
       "title": "Tract 36307-1 sewer improvement bond",
       "minutesSummary": "Council unanimously approved the consent calendar, including the security agreement and bond.",
-      "portalPacketPage": 183
+      "portalPacketPage": 183,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report - PW2021-0635 Bond",
+          "page": 183
+        },
+        {
+          "title": "Attachment A - PW2021-0635 SEWER TRACT 36307-1 BOND NO. PB03010407923",
+          "page": 185
+        },
+        {
+          "title": "Attachment B - PW2021-0635 TR36307-1 Sewer Plans MYLARS JH",
+          "page": 203
+        }
+      ],
+      "documentReviewNote": "The page 203 title sheet identifies Sewer Improvement Plans, Tract 36307-1, sheet 1 of 7. The staff report instead describes attachment B as street and storm-drain plans."
     },
     {
       "item": "12",
       "section": "Action",
       "title": "Fairway Canyon Park agreement",
       "minutesSummary": "Council unanimously approved the park agreement.",
-      "portalPacketPage": 210
+      "portalPacketPage": 210,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report - SunCal and Mertitage Park Agreement",
+          "page": 210
+        },
+        {
+          "title": "Attachment A - Fairway Canyon Park Agreement",
+          "page": 212
+        }
+      ]
     },
     {
       "item": "13",
       "section": "Action",
       "title": "Workstation purchase",
       "minutesSummary": "The minutes record a combined motion to approve items 13, 16, 17 and 19; they do not state its result or vote tally.",
-      "portalPacketPage": 221
+      "portalPacketPage": 221,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report - Bluespace 1",
+          "page": 221
+        },
+        {
+          "title": "Attachment A - Bluespace Final Quote",
+          "page": 223
+        }
+      ]
     },
     {
       "item": "14",
       "section": "Action",
       "title": "City branding initiative",
       "minutesSummary": "Council directed staff to re-evaluate the design and type of media.",
-      "portalPacketPage": 230
+      "portalPacketPage": 230,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report - Ph 2 Branding Tile Design Options",
+          "page": 230
+        },
+        {
+          "title": "Attachment A - Final Tile Designs Option 1 and 2",
+          "page": 232
+        }
+      ]
     },
     {
       "item": "15",
       "section": "Action",
       "title": "Police radios and installation",
       "minutesSummary": "Council unanimously approved radio purchases, lease option three and installation authority as specified in the minutes.",
-      "portalPacketPage": 249
+      "portalPacketPage": 249,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report - Motorola Radio Lease for Police Department",
+          "page": 249
+        },
+        {
+          "title": "Attachment A - Motorola Radio Quote 1507339-5",
+          "page": 251
+        },
+        {
+          "title": "Attachment B - Beaumont Lease options",
+          "page": 329
+        },
+        {
+          "title": "Attachment C - APX NEXT Radio Brochure",
+          "page": 330
+        },
+        {
+          "title": "Attachment D - BPD Radio Install Quote",
+          "page": 338
+        }
+      ]
     },
     {
       "item": "16",
       "section": "Action",
       "title": "Ramona Humane Society contract",
       "minutesSummary": "The minutes record a combined motion to approve items 13, 16, 17 and 19; they do not state its result or vote tally.",
-      "portalPacketPage": 339
+      "portalPacketPage": 339,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report - Ramona Humane Society Contract Renewal",
+          "page": 339
+        },
+        {
+          "title": "Attachment A - Ramona Humane Society Contract",
+          "page": 340
+        },
+        {
+          "title": "Attachment B -  Scope of Work & Fees",
+          "page": 351
+        }
+      ]
     },
     {
       "item": "17",
       "section": "Action",
       "title": "City Hall repainting and stucco",
       "minutesSummary": "The minutes record a combined motion to approve items 13, 16, 17 and 19; they do not state its result or vote tally.",
-      "portalPacketPage": 353
+      "portalPacketPage": 353,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report- Mariscal Painting, Inc. CH Repaint and Stucco Project",
+          "page": 353
+        },
+        {
+          "title": "Attachment A",
+          "page": 355
+        }
+      ]
     },
     {
       "item": "18",
       "section": "Action",
       "title": "Street rehabilitation and enhancements",
       "minutesSummary": "Council unanimously awarded the construction agreement and authorized change orders up to the stated limit.",
-      "portalPacketPage": 449
+      "portalPacketPage": 449,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report - All American Award R1",
+          "page": 449
+        },
+        {
+          "title": "Attachment A - PWA",
+          "page": 452
+        },
+        {
+          "title": "Attachment B - Plans and Specs",
+          "page": 520
+        }
+      ]
     },
     {
       "item": "19",
       "section": "Action",
       "title": "Revised traffic analysis and reimbursement",
       "minutesSummary": "The minutes record a combined motion to approve items 13, 16, 17 and 19; they do not state its result or vote tally.",
-      "portalPacketPage": 675
+      "portalPacketPage": 675,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report - Portero PSA and Reimb Agmt",
+          "page": 675
+        },
+        {
+          "title": "Attachment A - PSA Mark Thomas Potrero Phase II R1",
+          "page": 678
+        },
+        {
+          "title": "Attachment B - 2021-05-11 PotreroPhasingProposal",
+          "page": 688
+        },
+        {
+          "title": "Attachment C - Potrero Phase 2 Agreement to Reimburse TUMF Funds",
+          "page": 694
+        },
+        {
+          "title": "Attachment D - 2021 Pass Zone 5-Year TIP-June 2021",
+          "page": 714
+        }
+      ]
     },
     {
       "item": "20",
       "section": "Action",
       "title": "Wastewater plant change order 20",
       "minutesSummary": "Council unanimously approved change order 20, not to exceed $113,100.05, for the truck scale and associated site work.",
-      "portalPacketPage": 718
+      "portalPacketPage": 718,
+      "documentStartLeads": [
+        {
+          "title": "Change Order 20 Updated",
+          "page": 718
+        },
+        {
+          "title": "Attachment A - Change Order No.20 - WWTP.v01",
+          "page": 725
+        }
+      ]
     },
     {
       "item": "21",
       "section": "Action",
       "title": "Charter city presentation",
       "minutesSummary": "The minutes record a motion to receive and file the presentation, without stating a result or vote tally.",
-      "portalPacketPage": 744
+      "portalPacketPage": 744,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report - Charter City Presentation and Discussion",
+          "page": 744
+        },
+        {
+          "title": "Attachment A - Charter v General Cities",
+          "page": 746
+        }
+      ]
     },
     {
       "item": "22",
       "section": "Action",
       "title": "District-based elections",
       "minutesSummary": "The minutes record no action.",
-      "portalPacketPage": 762
+      "portalPacketPage": 762,
+      "documentStartLeads": [
+        {
+          "title": "Staff Report - Discussion of Districting",
+          "page": 762
+        },
+        {
+          "title": "Attachment A - Reso 2020-18",
+          "page": 764
+        }
+      ]
     },
     {
       "item": "23",
       "section": "Reports",
       "title": "Legislative update",
       "minutesSummary": "The minutes record direction to staff on legislative positions.",
-      "portalPacketPage": 767
+      "portalPacketPage": 767,
+      "documentStartLeads": [
+        {
+          "title": "Legislative Update 9.7.21",
+          "page": 767
+        }
+      ]
     },
     {
       "item": "24",
       "section": "Reports",
       "title": "Pending litigation list",
       "minutesSummary": "The minutes list the pending litigation report without a separate vote.",
-      "portalPacketPage": 771
+      "portalPacketPage": 771,
+      "documentStartLeads": [
+        {
+          "title": "2021.08.18 City of Beaumont Lit List",
+          "page": 771
+        }
+      ]
     }
-  ]
+  ],
+  "documentLeadNote": "Portal PDF bookmark starts are review leads; consult review notes for checked boundaries and the item 11 title discrepancy. Do not assume the local packet is interchangeable."
 }
