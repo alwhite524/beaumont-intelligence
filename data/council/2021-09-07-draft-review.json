@@ -1,0 +1,191 @@
+{
+  "date": "2021-09-07",
+  "status": "Draft for review; not published. Portal item starts were screened from extracted text; document boundaries, video timestamps, presentation in the app, and center updates require verification.",
+  "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-87cb923983ac47a58b642d29926c6367.pdf",
+  "minutes": "https://documents.beaumontintelligence.com/official-documents/2021-09-07/council-minutes.pdf",
+  "video": "https://www.youtube.com/watch?v=b9qvsUo_PAs",
+  "transcript": "docs/transcripts/2021-09-07-city-council-transcript.txt",
+  "coverage": "Supplied YouTube transcript is uncorrected; the opening is incomplete and playback has not been independently checked.",
+  "items": [
+    {
+      "item": "CS1",
+      "section": "Closed Session",
+      "title": "Potential initiation of litigation",
+      "minutesSummary": "Minutes report no reportable action."
+    },
+    {
+      "item": "CS2",
+      "section": "Closed Session",
+      "title": "Labor negotiations",
+      "minutesSummary": "Minutes report no reportable action."
+    },
+    {
+      "item": "1",
+      "section": "Presentation",
+      "title": "September 11 Day of Service and Remembrance",
+      "minutesSummary": "A proclamation is listed; no separate vote is recorded.",
+      "portalPacketPage": 8
+    },
+    {
+      "item": "2",
+      "section": "Presentation",
+      "title": "National Preparedness Month",
+      "minutesSummary": "A proclamation is listed; no separate vote is recorded.",
+      "portalPacketPage": 9
+    },
+    {
+      "item": "3",
+      "section": "Presentation",
+      "title": "Railroad Safety Month",
+      "minutesSummary": "A proclamation is listed; no separate vote is recorded.",
+      "portalPacketPage": 10
+    },
+    {
+      "item": "4",
+      "section": "Consent",
+      "title": "Ratification of warrants",
+      "minutesSummary": "Council unanimously approved the consent calendar, including warrants dated August 12, 19 and 26, 2021.",
+      "portalPacketPage": 11
+    },
+    {
+      "item": "5",
+      "section": "Consent",
+      "title": "Approval of August 17 minutes",
+      "minutesSummary": "Council unanimously approved the consent calendar, including the August 17 minutes.",
+      "portalPacketPage": 57
+    },
+    {
+      "item": "6",
+      "section": "Consent",
+      "title": "Terminate storage-facility moratorium",
+      "minutesSummary": "Council unanimously approved the consent calendar, including the ordinance’s second reading.",
+      "portalPacketPage": 65
+    },
+    {
+      "item": "7",
+      "section": "Consent",
+      "title": "No-net-loss residential capacity program",
+      "minutesSummary": "Council unanimously approved the consent calendar, including the ordinance’s second reading.",
+      "portalPacketPage": 69
+    },
+    {
+      "item": "8",
+      "section": "Consent",
+      "title": "Justice Assistance Grant agreement",
+      "minutesSummary": "Council unanimously approved the consent calendar, including the grant application and interlocal agreement.",
+      "portalPacketPage": 80
+    },
+    {
+      "item": "9",
+      "section": "Consent",
+      "title": "Tract 31470-6 street and storm-drain bonds",
+      "minutesSummary": "Council unanimously approved the consent calendar, including the security agreement and bond.",
+      "portalPacketPage": 128
+    },
+    {
+      "item": "10",
+      "section": "Consent",
+      "title": "Street improvement bond for CUP 2020-046 and 047",
+      "minutesSummary": "Council unanimously approved the consent calendar, including the security agreement and bond.",
+      "portalPacketPage": 159
+    },
+    {
+      "item": "11",
+      "section": "Consent",
+      "title": "Tract 36307-1 sewer improvement bond",
+      "minutesSummary": "Council unanimously approved the consent calendar, including the security agreement and bond.",
+      "portalPacketPage": 183
+    },
+    {
+      "item": "12",
+      "section": "Action",
+      "title": "Fairway Canyon Park agreement",
+      "minutesSummary": "Council unanimously approved the park agreement.",
+      "portalPacketPage": 210
+    },
+    {
+      "item": "13",
+      "section": "Action",
+      "title": "Workstation purchase",
+      "minutesSummary": "The minutes record a combined motion to approve items 13, 16, 17 and 19; they do not state its result or vote tally.",
+      "portalPacketPage": 221
+    },
+    {
+      "item": "14",
+      "section": "Action",
+      "title": "City branding initiative",
+      "minutesSummary": "Council directed staff to re-evaluate the design and type of media.",
+      "portalPacketPage": 230
+    },
+    {
+      "item": "15",
+      "section": "Action",
+      "title": "Police radios and installation",
+      "minutesSummary": "Council unanimously approved radio purchases, lease option three and installation authority as specified in the minutes.",
+      "portalPacketPage": 249
+    },
+    {
+      "item": "16",
+      "section": "Action",
+      "title": "Ramona Humane Society contract",
+      "minutesSummary": "The minutes record a combined motion to approve items 13, 16, 17 and 19; they do not state its result or vote tally.",
+      "portalPacketPage": 339
+    },
+    {
+      "item": "17",
+      "section": "Action",
+      "title": "City Hall repainting and stucco",
+      "minutesSummary": "The minutes record a combined motion to approve items 13, 16, 17 and 19; they do not state its result or vote tally.",
+      "portalPacketPage": 353
+    },
+    {
+      "item": "18",
+      "section": "Action",
+      "title": "Street rehabilitation and enhancements",
+      "minutesSummary": "Council unanimously awarded the construction agreement and authorized change orders up to the stated limit.",
+      "portalPacketPage": 449
+    },
+    {
+      "item": "19",
+      "section": "Action",
+      "title": "Revised traffic analysis and reimbursement",
+      "minutesSummary": "The minutes record a combined motion to approve items 13, 16, 17 and 19; they do not state its result or vote tally.",
+      "portalPacketPage": 675
+    },
+    {
+      "item": "20",
+      "section": "Action",
+      "title": "Wastewater plant change order 20",
+      "minutesSummary": "Council unanimously approved change order 20, not to exceed $113,100.05, for the truck scale and associated site work.",
+      "portalPacketPage": 718
+    },
+    {
+      "item": "21",
+      "section": "Action",
+      "title": "Charter city presentation",
+      "minutesSummary": "The minutes record a motion to receive and file the presentation, without stating a result or vote tally.",
+      "portalPacketPage": 744
+    },
+    {
+      "item": "22",
+      "section": "Action",
+      "title": "District-based elections",
+      "minutesSummary": "The minutes record no action.",
+      "portalPacketPage": 762
+    },
+    {
+      "item": "23",
+      "section": "Reports",
+      "title": "Legislative update",
+      "minutesSummary": "The minutes record direction to staff on legislative positions.",
+      "portalPacketPage": 767
+    },
+    {
+      "item": "24",
+      "section": "Reports",
+      "title": "Pending litigation list",
+      "minutesSummary": "The minutes list the pending litigation report without a separate vote.",
+      "portalPacketPage": 771
+    }
+  ]
+}

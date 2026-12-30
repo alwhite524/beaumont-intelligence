@@ -14,9 +14,23 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 
 
+def transcript_ready(transcript: Path) -> bool:
+    date = transcript.name[:10]
+    header = transcript.read_text(encoding="utf-8", errors="replace")[:1500]
+    # A supplied September 21 recording was originally filed under September 20.
+    if date == "2021-09-20" and "hWXJxZzdk0k" in header:
+        return False
+    # Keep new intake unlisted until its meeting pages have been reviewed.
+    if date in {"2021-09-07", "2021-09-21", "2021-10-05"}:
+        return all((DOCS / "briefings" / f"{date}{suffix}.html").exists() for suffix in ("", "-sources"))
+    return True
+
+
 def meeting_records() -> list[dict[str, str | None]]:
     meetings: dict[str, dict[str, str | None]] = {}
     for transcript in sorted((DOCS / "transcripts").glob("*-city-council*transcript.txt")):
+        if not transcript_ready(transcript):
+            continue
         date = transcript.name[:10]
         try:
             datetime.strptime(date, "%Y-%m-%d")
@@ -144,6 +158,8 @@ def meeting_records() -> list[dict[str, str | None]]:
         record = meetings.setdefault(date, {'date': date, 'video': None, 'packet': None})
         record['briefing'] = 'briefings/' + briefing.name
     for transcript in sorted((DOCS / 'transcripts').glob('*-city-council*transcript.txt')):
+        if not transcript_ready(transcript):
+            continue
         date = transcript.name[:10]
         if date == "2022-04-18" and "-37JAXNZwK8" in transcript.read_text(encoding="utf-8")[:1500]:
             continue
