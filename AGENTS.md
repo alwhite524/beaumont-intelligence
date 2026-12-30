@@ -23,3 +23,13 @@ Before writing the fields, review the full Git working tree against HEAD. Summar
 # Council action chronology
 
 On Intelligence Center Council Actions pages, present all dated Council actions and meeting findings together in reverse chronological order: most recent first, then earlier records. Include separately added or generated findings in the same chronology, and keep explanatory material and page navigation outside the dated sequence.
+
+# CIP and project-center reviews
+
+When reviewing CIP-linked Intelligence Centers, work on one center at a time in the agreed priority order and tell the user which center is under review. Compare project rankings by estimated cost and programmed funding; prioritize projects in both top tens before projects in just one. Match projects to centers by verified project identity, distinguishing similarly named projects and reused CIP identifiers.
+
+Review available Council items, minutes, packets, transcripts, project records and existing center pages for substantive updates. Link to the supporting item and viewer documents, retain useful historical context, identify evidence gaps, and do not portray an agenda recommendation as an adopted action. If minutes omit a result, treat automated transcript text as a lead and verify the recording and motion scope before asserting a vote or outcome. Preserve accurate item-specific video links where verified.
+
+Date CIP snapshots and identify their source and project phase. Distinguish estimates, programmed funds, grant awards and obligations, contract authorizations, payments, receipts and final costs. Do not label an estimate as current unless its currency is verified. Explain material differences between dated sources without conflating separate projects or funding categories. Link matching CIP entries and center pages in both directions where practical, preserving the CIP source-document link.
+
+When findings are integrated into a chronological page, make rebuilds preserve the order and existing links; test repeatability. New findings must be placed in their proper position rather than appended out of order. Before publishing, check the affected links and appropriate validation, and verify the live deployment where access permits. Report unverified deployment or evidence explicitly.

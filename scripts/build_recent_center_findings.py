@@ -50,7 +50,16 @@ def main(date=None):
         path = DOCS / page
         html = path.read_text(encoding='utf-8')
         if page == 'potrero-interchange-council-actions.html' and START not in html:
-            raise RuntimeError('Potrero findings are integrated chronologically; update that page manually to preserve ordering.')
+            # Update integrated findings in place; never append an out-of-order block.
+            cards = re.findall(r'<article class="story-card" id="([^"]+)">.*?</article>', render_findings(page), re.S)
+            for card_id in cards:
+                pattern = r'<article class="story-card" id="' + re.escape(card_id) + r'">.*?</article>'
+                if len(re.findall(pattern, html, re.S)) != 1:
+                    raise RuntimeError(f'Place new Potrero finding {card_id} in chronological order before rebuilding.')
+                replacement = re.search(pattern, render_findings(page), re.S).group(0)
+                html = re.sub(pattern, lambda _: replacement, html, count=1, flags=re.S)
+            path.write_text(html, encoding='utf-8')
+            continue
         html = re.sub(re.escape(START) + r'.*?' + re.escape(END) + r'\n?', '', html, flags=re.S)
         assert html.count('</main>') == 1, page
         block = render_findings(page) + '\n'
