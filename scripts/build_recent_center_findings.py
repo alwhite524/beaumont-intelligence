@@ -49,6 +49,8 @@ def main(date=None):
     for page in sorted({r['page'] for r in RECORDS if date is None or r['date'] == date}):
         path = DOCS / page
         html = path.read_text(encoding='utf-8')
+        if page == 'potrero-interchange-council-actions.html' and START not in html:
+            raise RuntimeError('Potrero findings are integrated chronologically; update that page manually to preserve ordering.')
         html = re.sub(re.escape(START) + r'.*?' + re.escape(END) + r'\n?', '', html, flags=re.S)
         assert html.count('</main>') == 1, page
         block = render_findings(page) + '\n'
