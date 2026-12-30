@@ -197,6 +197,18 @@
   const filters = [department, type, status, sort, search];
   const filterKey = 'beaumont:cip-filters';
   const amountColumns = [['cost', 'Estimated cost'], ['funding', 'Programmed'], ['gap', 'Unfunded']];
+  // Names are used alongside IDs because some CIP IDs are shared by unrelated projects.
+  const projectCenters = {
+    'Pennsylvania Ave/UPR Grade Separation': ['pennsylvania-grade-separation.html', 'Pennsylvania Avenue Center'],
+    'Oak Valley/I-10 Interchange Design': ['oak-valley-interchange.html', 'Oak Valley Interchange Center'],
+    'Potrero Interchange- Phase II': ['potrero-interchange.html', 'Potrero Interchange Center'],
+    'New Police Station': ['new-police-station.html', 'New Police Station Center'],
+    'Highland Springs IC': ['highland-springs-avenue.html', 'Highland Springs Avenue Center'],
+    'Beaumont City & Transit Yard': ['beaumont-transit-yard.html', 'Beaumont Transit Yard Center'],
+    'Stewart Park Redevelopment and Skate Park (Phase I)': ['stewart-park.html', 'Stewart Park Center'],
+    'Stewart Park Redevelopment and Skate Park (Phase II)': ['stewart-park.html', 'Stewart Park Center'],
+    'Mesa Lift Station - Construction': ['mesa-lift-station.html', 'Mesa Lift Station Center']
+  };
   const pageSize = 12;
   let visible = pageSize;
   const departments = {
@@ -293,6 +305,12 @@
       });
       heading.append(sourceLink,
         element('small', `${project.id} · ${project.type} · ${departments[project.department] || project.department}`));
+      const center = projectCenters[project.name];
+      if (center) {
+        const centerLink = link(`Explore ${center[1]} →`, center[0]);
+        centerLink.className = 'capital-center-link';
+        heading.append(centerLink);
+      }
       row.append(heading);
       [project.cost, project.funding, project.gap].forEach((value, index) => {
         const cell = row.insertCell();
@@ -314,7 +332,7 @@
   more.addEventListener('click', () => {
     visible += pageSize;
     renderCapital();
-    const firstNewLink = results.querySelectorAll('tbody a')[visible - pageSize];
+    const firstNewLink = results.querySelectorAll('tbody tr th > a:first-child')[visible - pageSize];
     firstNewLink?.focus();
   });
   window.addEventListener('pageshow', event => { if (event.persisted) restoreProject(); });

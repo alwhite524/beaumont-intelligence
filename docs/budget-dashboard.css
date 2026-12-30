@@ -114,6 +114,7 @@
 .finance-note, #capital-count { font-size: .83rem; color: var(--budget-muted); }
 .finance-note { margin: 14px 0 0; }
 .capital-mobile-label { display: none; }
+.capital-center-link { display: block; margin-top: .35rem; font-size: .85rem; font-weight: 600; }
 .finance-more {
   width: 100%;
   min-height: 44px;
