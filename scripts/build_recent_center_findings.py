@@ -49,13 +49,13 @@ def main(date=None):
     for page in sorted({r['page'] for r in RECORDS if date is None or r['date'] == date}):
         path = DOCS / page
         html = path.read_text(encoding='utf-8')
-        if page == 'potrero-interchange-council-actions.html' and START not in html:
+        if page in {'potrero-interchange-council-actions.html', 'pennsylvania-grade-separation-council-actions.html'} and START not in html:
             # Update integrated findings in place; never append an out-of-order block.
             cards = re.findall(r'<article class="story-card" id="([^"]+)">.*?</article>', render_findings(page), re.S)
             for card_id in cards:
                 pattern = r'<article class="story-card" id="' + re.escape(card_id) + r'">.*?</article>'
                 if len(re.findall(pattern, html, re.S)) != 1:
-                    raise RuntimeError(f'Place new Potrero finding {card_id} in chronological order before rebuilding.')
+                    raise RuntimeError(f'Place new finding {card_id} on {page} in chronological order before rebuilding.')
                 replacement = re.search(pattern, render_findings(page), re.S).group(0)
                 html = re.sub(pattern, lambda _: replacement, html, count=1, flags=re.S)
             path.write_text(html, encoding='utf-8')
