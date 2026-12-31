@@ -906,6 +906,29 @@
       "minutesPages": [
         7
       ]
+    },
+    {
+      "id": "autumn-2024-zoning-transfer",
+      "date": "2024-10-15",
+      "items": [
+        "F.1"
+      ],
+      "title": "Zoning guidelines funding transferred within the CIP",
+      "status": "CIP amendment and budget adjustments approved unanimously",
+      "summary": "The approved CIP amendment transfers $20,000 of General Fund budget from CD-05 Climate Action Plan to CD-04 Zoning Code Update and Citywide Design Guidelines. The staff report shows the resulting budgets as $330,000 and $370,000, respectively.",
+      "limit": "The transfer is a dated budget change, not proof of spending, a completed climate action plan, or adopted zoning changes. The automatic transcript has not been independently checked against the recording.",
+      "pages": [
+        "budget-evidence.html",
+        "land-policy-evidence.html"
+      ],
+      "areas": [
+        "finance-government",
+        "growth-community-development"
+      ],
+      "minutesPages": [
+        2,
+        3
+      ]
     }
   ],
   "coverage": [
@@ -1129,7 +1152,8 @@
       "findings": [
         "autumn-2024-pennsylvania-sb125",
         "autumn-2024-police-cip",
-        "autumn-2024-citywide-cip"
+        "autumn-2024-citywide-cip",
+        "autumn-2024-zoning-transfer"
       ],
       "review": "Selected finding"
     },
