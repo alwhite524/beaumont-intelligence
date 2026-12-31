@@ -1019,6 +1019,131 @@
       "minutesPages": [
         2
       ]
+    },
+    {
+      "id": "autumn-2024-uniform-compensation",
+      "date": "2024-10-15",
+      "items": [
+        "G.6"
+      ],
+      "title": "Uniform compensation plan amended",
+      "status": "Approved unanimously",
+      "summary": "Council approved the uniform compensation plan. The staff report identified seven classifications, including public safety dispatchers and the wastewater collections supervisor, and estimated remaining FY 2024–25 costs of $69,600 to the General Fund and $6,000 to the Wastewater Fund.",
+      "limit": "These are staff estimates for the remainder of the fiscal year, not verified payroll expenditures. The automatic transcript and recording have not been independently checked.",
+      "pages": [
+        "budget-evidence.html",
+        "police-staffing.html",
+        "wastewater-treatment-plant-improvements.html"
+      ],
+      "areas": [
+        "finance-government",
+        "public-safety",
+        "utilities-environment"
+      ],
+      "minutesPages": [
+        5
+      ]
+    },
+    {
+      "id": "autumn-2024-september-legal-invoices",
+      "date": "2024-10-15",
+      "items": [
+        "G.8"
+      ],
+      "title": "September 2024 City Attorney invoices",
+      "status": "Approved unanimously",
+      "summary": "Council unanimously approved $124,914.57 in September City Attorney invoices; the City Attorney recused himself.",
+      "limit": "Approval is not proof of payment. Recording playback remains unchecked.",
+      "pages": [
+        "budget-evidence.html"
+      ],
+      "areas": [
+        "finance-government"
+      ],
+      "minutesPages": [
+        5
+      ]
+    },
+    {
+      "id": "autumn-2024-winter-event-waiver",
+      "date": "2024-11-19",
+      "items": [
+        "J.1"
+      ],
+      "title": "Winter event permit fees waived",
+      "status": "Approved 4–0; Lara absent",
+      "summary": "Council adopted a resolution waiving the major event permit application deposit and associated City fees for the recreation and park district event identified in the minutes.",
+      "limit": "The minutes do not establish the dollar value waived or actual City costs. Playback remains unchecked.",
+      "pages": [
+        "budget-evidence.html"
+      ],
+      "areas": [
+        "finance-government",
+        "parks-community-services"
+      ],
+      "minutesPages": [
+        5
+      ]
+    },
+    {
+      "id": "autumn-2024-october-legal-invoices",
+      "date": "2024-11-19",
+      "items": [
+        "J.6"
+      ],
+      "title": "October 2024 City Attorney invoices",
+      "status": "Approved 4–0; Lara absent",
+      "summary": "Council approved $144,268.26 in October City Attorney invoices; the City Attorney recused himself.",
+      "limit": "Approval is not proof of payment. Playback remains unchecked.",
+      "pages": [
+        "budget-evidence.html"
+      ],
+      "areas": [
+        "finance-government"
+      ],
+      "minutesPages": [
+        7
+      ]
+    },
+    {
+      "id": "autumn-2024-tri-pointe-continuance",
+      "date": "2024-12-17",
+      "items": [
+        "I.3"
+      ],
+      "title": "Development-agreement appeal continued",
+      "status": "Approved unanimously",
+      "summary": "Council unanimously continued Tri Pointe Homes’ appeal of a notice of finding under a development agreement to January 21, 2025.",
+      "limit": "Continuance does not decide the merits or establish the later outcome. Playback remains unchecked.",
+      "pages": [
+        "land-policy-evidence.html"
+      ],
+      "areas": [
+        "growth-community-development"
+      ],
+      "minutesPages": [
+        4
+      ]
+    },
+    {
+      "id": "autumn-2024-november-legal-invoices",
+      "date": "2024-12-17",
+      "items": [
+        "J.9"
+      ],
+      "title": "November 2024 City Attorney invoices",
+      "status": "Approved unanimously",
+      "summary": "Council unanimously approved $93,722.90 in November City Attorney invoices; the City Attorney recused himself.",
+      "limit": "Approval is not proof of payment. Playback remains unchecked.",
+      "pages": [
+        "budget-evidence.html"
+      ],
+      "areas": [
+        "finance-government"
+      ],
+      "minutesPages": [
+        14
+      ]
     }
   ],
   "coverage": [
@@ -1304,7 +1429,9 @@
       "item": "G.6",
       "title": "Authorize Changes to the Uniform Compensation Plan",
       "section": "Action",
-      "findings": [],
+      "findings": [
+        "autumn-2024-uniform-compensation"
+      ],
       "review": "Screened; retained in interactive agenda without a new center-specific claim"
     },
     {
@@ -1322,7 +1449,9 @@
       "item": "G.8",
       "title": "Approval of City Attorney Invoices for the Month of September 2024",
       "section": "Action",
-      "findings": [],
+      "findings": [
+        "autumn-2024-september-legal-invoices"
+      ],
       "review": "Screened; retained in interactive agenda without a new center-specific claim"
     },
     {
@@ -1464,7 +1593,9 @@
       "item": "J.1",
       "title": "Special Event Fee Waiver",
       "section": "Action",
-      "findings": [],
+      "findings": [
+        "autumn-2024-winter-event-waiver"
+      ],
       "review": "Screened; retained in interactive agenda without a new center-specific claim"
     },
     {
@@ -1510,7 +1641,9 @@
       "item": "J.6",
       "title": "Approval of City Attorney Invoices for the Month of October 2024",
       "section": "Action",
-      "findings": [],
+      "findings": [
+        "autumn-2024-october-legal-invoices"
+      ],
       "review": "Screened; retained in interactive agenda without a new center-specific claim"
     },
     {
@@ -1798,7 +1931,9 @@
       "item": "I.3",
       "title": "Continuation of a Public Hearing of Request to Appeal Notice of Finding Under Development Agreement",
       "section": "Public Hearing",
-      "findings": [],
+      "findings": [
+        "autumn-2024-tri-pointe-continuance"
+      ],
       "review": "Screened; retained in interactive agenda without a new center-specific claim"
     },
     {
@@ -1878,7 +2013,9 @@
       "item": "J.9",
       "title": "Approval of City Attorney Invoices for the Month of November 2024",
       "section": "Action",
-      "findings": [],
+      "findings": [
+        "autumn-2024-november-legal-invoices"
+      ],
       "review": "Screened; retained in interactive agenda without a new center-specific claim"
     },
     {
