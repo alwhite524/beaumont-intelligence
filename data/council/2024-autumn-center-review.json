@@ -525,12 +525,17 @@
       "status": "Approved 4-0; Lara absent",
       "summary": "Council authorized a donation agreement with Lassen Development Partners for 6.26 acres identified as APN 424-010-007.",
       "limit": "The motion authorizes an agreement; it does not prove recorded conveyance, accepted title or a future development approval. No PLUS policy amendment is inferred.",
-      "pages": [],
+      "pages": [
+        "land-policy-evidence.html"
+      ],
       "areas": [
         "growth-community-development"
       ],
       "minutesPages": [
         6
+      ],
+      "manualPages": [
+        "land-policy-evidence.html"
       ]
     },
     {
@@ -929,6 +934,91 @@
         2,
         3
       ]
+    },
+    {
+      "id": "autumn-2024-fire-inspections",
+      "date": "2024-10-15",
+      "items": [
+        "D.3"
+      ],
+      "title": "Annual fire inspection report",
+      "status": "Consent calendar approved unanimously",
+      "summary": "Council approved the consent calendar including receipt of the FY 2023–24 state-mandated fire inspection report.",
+      "limit": "Receipt of the report does not establish that all inspections were completed or deficiencies corrected. Recording playback remains unchecked.",
+      "pages": [
+        "fire-services.html"
+      ],
+      "areas": [
+        "public-safety"
+      ],
+      "minutesPages": [
+        2
+      ]
+    },
+    {
+      "id": "autumn-2024-vmt-presentation",
+      "date": "2024-11-19",
+      "items": [
+        "E.3"
+      ],
+      "title": "Vehicle miles traveled presentation",
+      "status": "Presentation listed in minutes",
+      "summary": "The minutes list a WRCOG presentation on vehicle miles traveled. The supplied transcript describes traffic analysis and transportation mitigation fees.",
+      "limit": "The minutes do not record a separate action; the automatic transcript and playback have not been independently checked.",
+      "pages": [
+        "land-policy-evidence.html"
+      ],
+      "manualPages": [
+        "land-policy-evidence.html"
+      ],
+      "areas": [
+        "growth-community-development",
+        "public-works-mobility"
+      ],
+      "minutesPages": [
+        2
+      ]
+    },
+    {
+      "id": "autumn-2024-billboard-report",
+      "date": "2024-11-19",
+      "items": [
+        "L.1"
+      ],
+      "title": "Billboard advertising update",
+      "status": "Update listed in minutes",
+      "summary": "The minutes list a billboard contract update. The supplied transcript describes a staff presentation on billboard advertising and business-incentive marketing.",
+      "limit": "The cited record does not establish a new award, payment or measured return. The transcript and playback have not been independently checked.",
+      "pages": [
+        "dossiers/billboards.html",
+        "economic-development-strategic-plan.html"
+      ],
+      "areas": [
+        "economic-development"
+      ],
+      "minutesPages": [
+        7
+      ]
+    },
+    {
+      "id": "autumn-2024-stewart-grant-report",
+      "date": "2024-12-17",
+      "items": [
+        "E.1"
+      ],
+      "title": "Grant report during legislative update",
+      "status": "Legislative update listed in minutes",
+      "summary": "The supplied transcript attributes a report of more than $3 million in Outdoor Recreation Legacy Partnership funding for Stewart Park Phase II to a presenter during the legislative update.",
+      "limit": "This is an unverified transcript-based statement, not the award, agreement, payment or reimbursement record. Playback has not been independently checked.",
+      "pages": [
+        "stewart-park-funding.html"
+      ],
+      "areas": [
+        "parks-community-services"
+      ],
+      "minutesPages": [
+        2
+      ]
     }
   ],
   "coverage": [
@@ -1141,7 +1231,9 @@
       "item": "D.3",
       "title": "SB 1205 State Mandated Fire Inspection Reporting",
       "section": "Consent",
-      "findings": [],
+      "findings": [
+        "autumn-2024-fire-inspections"
+      ],
       "review": "Screened; retained in interactive agenda without a new center-specific claim"
     },
     {
@@ -1278,7 +1370,9 @@
       "item": "E.3",
       "title": "Western Riverside Council of Governments Vehicle Miles Traveled Presentation",
       "section": "Presentation",
-      "findings": [],
+      "findings": [
+        "autumn-2024-vmt-presentation"
+      ],
       "review": "Screened; retained in interactive agenda without a new center-specific claim"
     },
     {
@@ -1424,7 +1518,9 @@
       "item": "L.1",
       "title": "Billboard Contract Update",
       "section": "Reports",
-      "findings": [],
+      "findings": [
+        "autumn-2024-billboard-report"
+      ],
       "review": "Screened; retained in interactive agenda without a new center-specific claim"
     },
     {
@@ -1620,7 +1716,9 @@
       "item": "E.1",
       "title": "California Public Policy Group - Update on Past Legislative Session",
       "section": "Presentation",
-      "findings": [],
+      "findings": [
+        "autumn-2024-stewart-grant-report"
+      ],
       "review": "Screened; retained in interactive agenda without a new center-specific claim"
     },
     {

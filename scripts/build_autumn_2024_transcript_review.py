@@ -20,7 +20,7 @@ for page in pages:
         text = before + after.removeprefix('\n')
     groups = []
     for date in DATES:
-        items = [f for f in findings if f['date'] == date and page in f['pages']]
+        items = [f for f in findings if f['date'] == date and page in f['pages'] and page not in f.get('manualPages', [])]
         if not items:
             continue
         cards = []
