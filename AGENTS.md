@@ -37,3 +37,7 @@ When findings are integrated into a chronological page, make rebuilds preserve t
 When adding a document from a newly used agency or procurement source, verify that its link opens in the Beaumont Intelligence viewer; update narrowly scoped trusted PDF hosts when appropriate and test the viewer. Clearly distinguish preliminary industry-review plans and funding-dependent advertising forecasts from final designs, construction awards, and start or completion dates.
 
 When an official project PDF cannot render inline because its source blocks the reader, preserve an accessible source copy in the site archive when feasible, link the viewer to that copy, and retain the original agency or procurement listing for provenance. Confirm the PDF itself renders, not merely that the viewer page opens.
+
+# Center page readability
+
+Present each Intelligence Center page in layers: lead with a concise, dated account of its subject and unresolved questions; place supporting history, financial detail, and sources in clearly labeled expandable sections. Give each subject a primary home and use short context and links when topics overlap. Preserve evidence, working deep links, and accessible keyboard controls. Adapt depth to the project: for projects such as Potrero, prioritize verified construction updates and meaningful history over lengthy funding-risk explanations when dated records support that emphasis. Distinguish programmed funding from final costs, and verify funding and construction status against dated records.
