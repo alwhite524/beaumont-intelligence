@@ -1144,6 +1144,95 @@
       "minutesPages": [
         14
       ]
+    },
+    {
+      "id": "autumn-2024-ambulance-permit",
+      "date": "2024-12-17",
+      "items": [
+        "I.2"
+      ],
+      "title": "Private ambulance operation permit",
+      "status": "Motion recorded; vote result absent from minutes",
+      "summary": "The minutes record a motion to approve an automobile-for-hire operation permit for Advantage Ambulance at 875 West Fourth Street.",
+      "limit": "The agenda and motion use different application numbers. The supplied automatic transcript indicates five yes votes, but playback remains unchecked; the permit does not establish a City ambulance service contract.",
+      "pages": [
+        "fire-services.html"
+      ],
+      "areas": [
+        "public-safety"
+      ],
+      "minutesPages": [
+        4
+      ]
+    },
+    {
+      "id": "autumn-2024-october-warrants",
+      "date": "2024-10-15",
+      "items": [
+        "D.1"
+      ],
+      "title": "Autumn 2024 warrant approvals",
+      "status": "Unanimous consent approval",
+      "summary": "The minutes list the warrant item within the consent calendar.",
+      "limit": "Consent approval does not establish individual payments; playback remains unchecked.",
+      "pages": [
+        "budget-evidence.html"
+      ],
+      "manualPages": [
+        "budget-evidence.html"
+      ],
+      "areas": [
+        "finance-government"
+      ],
+      "minutesPages": [
+        2
+      ]
+    },
+    {
+      "id": "autumn-2024-november-warrants",
+      "date": "2024-11-19",
+      "items": [
+        "G.1"
+      ],
+      "title": "Autumn 2024 warrant approvals",
+      "status": "Consent approved 4–0; Lara absent",
+      "summary": "The minutes list the warrant item within the consent calendar.",
+      "limit": "Consent approval does not establish individual payments; playback remains unchecked.",
+      "pages": [
+        "budget-evidence.html"
+      ],
+      "manualPages": [
+        "budget-evidence.html"
+      ],
+      "areas": [
+        "finance-government"
+      ],
+      "minutesPages": [
+        3
+      ]
+    },
+    {
+      "id": "autumn-2024-december-warrants",
+      "date": "2024-12-17",
+      "items": [
+        "G.1"
+      ],
+      "title": "Autumn 2024 warrant approvals",
+      "status": "Consent motion recorded; minutes omit explicit vote result",
+      "summary": "The minutes list the warrant item within the consent calendar.",
+      "limit": "The automatic transcript indicates five yes votes; playback is unverified. Approval does not establish individual payments.",
+      "pages": [
+        "budget-evidence.html"
+      ],
+      "manualPages": [
+        "budget-evidence.html"
+      ],
+      "areas": [
+        "finance-government"
+      ],
+      "minutesPages": [
+        2
+      ]
     }
   ],
   "coverage": [
@@ -1340,7 +1429,9 @@
       "item": "D.1",
       "title": "Ratification of Warrants",
       "section": "Consent",
-      "findings": [],
+      "findings": [
+        "autumn-2024-october-warrants"
+      ],
       "review": "Screened; retained in interactive agenda without a new center-specific claim"
     },
     {
@@ -1509,7 +1600,9 @@
       "item": "G.1",
       "title": "Ratification of Warrants",
       "section": "Consent",
-      "findings": [],
+      "findings": [
+        "autumn-2024-november-warrants"
+      ],
       "review": "Screened; retained in interactive agenda without a new center-specific claim"
     },
     {
@@ -1859,7 +1952,9 @@
       "item": "G.1",
       "title": "Ratification of Warrants",
       "section": "Consent",
-      "findings": [],
+      "findings": [
+        "autumn-2024-december-warrants"
+      ],
       "review": "Screened; retained in interactive agenda without a new center-specific claim"
     },
     {
@@ -1923,7 +2018,9 @@
       "item": "I.2",
       "title": "Consideration of PLAN2024-0130 for an Automobile for Hire Operation Permit for an ambulance service at 875 West Fourth Street located within the City of Beaumont",
       "section": "Public Hearing",
-      "findings": [],
+      "findings": [
+        "autumn-2024-ambulance-permit"
+      ],
       "review": "Screened; retained in interactive agenda without a new center-specific claim"
     },
     {

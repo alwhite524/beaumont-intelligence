@@ -8,7 +8,7 @@ const byId = id => data.findings.find(r => r.id === 'autumn-2024-' + id);
 
 test('review accounts for all 98 agenda entries and references real source items', () => {
   assert.equal(data.coverage.length, 98);
-  assert.equal(data.findings.length, 46);
+  assert.equal(data.findings.length, 50);
   assert.equal(new Set(data.findings.map(r => r.id)).size, data.findings.length);
   for (const day of data.dates) {
     const packet = JSON.parse(read(`data/council/${day}-agenda.json`));
