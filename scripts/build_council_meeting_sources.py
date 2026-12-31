@@ -130,6 +130,8 @@ def meeting_records() -> list[dict[str, str | None]]:
             record['video'] = video['url']
             if video.get('scope'):
                 record['videoScope'] = video['scope']
+            elif 'coverage-unverified' in video.get('verificationStatus', ''):
+                record['videoScope'] = 'coverage-unverified'
     for source in (ROOT / 'data/council').glob('*-interactive-agenda.json'):
         agenda_data = json.loads(source.read_text(encoding='utf-8'))
         if agenda_data.get('showMinutesLinks') is False:
@@ -167,12 +169,12 @@ def meeting_records() -> list[dict[str, str | None]]:
         if date == "2021-06-21" and "June 1, 2021" in transcript.read_text(encoding="utf-8")[:1500]:
             date = "2021-06-01"
             destination = 'transcripts/' + transcript.name
-        elif transcript.name != f'{date}-city-council-transcript.txt':
+        elif transcript.name != f'{date}-city-council-transcript.txt' and date not in {'2021-01-19', '2023-05-30'}:
             destination = 'transcripts/' + transcript.name
         record = meetings.setdefault(date, {'date': date, 'video': None, 'packet': None})
         record['transcript'] = destination
         transcript_text = transcript.read_text(encoding='utf-8', errors='replace')
-        if '[Transcript truncated]' in transcript_text or re.search(r'^Incomplete transcript:', transcript_text, re.M):
+        if 'partial' in transcript.name or '[Transcript truncated]' in transcript_text or re.search(r'^Incomplete transcript:', transcript_text, re.M):
             record['transcriptIncomplete'] = True
     # Original City-hosted packets identified during the 2022 workshop review.
     historical_reviews = ROOT / 'data/council/2022-minutes-backed-reviews.json'

@@ -86,8 +86,9 @@ for transcript in sorted((DOCS / "transcripts").glob("*-city-council*transcript.
     if date == "2021-06-21" and "June 1, 2021" in body[:1500]:
         date = "2021-06-01"
     video_match = re.search(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]+", body[:1000])
-    transcript_url = f'../transcripts/reader.html?date={date}' if transcript.name == f'{date}-city-council-transcript.txt' else f'../transcripts/{transcript.name}'
-    records.append({"title": f"{date} City Council transcript", "url": transcript_url,
+    transcript_url = f'../transcripts/reader.html?date={date}' if transcript.name == f'{date}-city-council-transcript.txt' or date in {'2021-01-19', '2023-05-30'} else f'../transcripts/{transcript.name}'
+    label = 'partial City Council transcript' if date == '2021-01-19' else 'Council workshop transcript' if date == '2023-05-30' else 'City Council transcript'
+    records.append({"title": f"{date} {label}", "url": transcript_url,
                     "videoUrl": video_match.group(0) if video_match else "", "date": date, "item": "",
                     "topic": "council", "type": "Meeting transcript", "body": body})
 
@@ -167,7 +168,7 @@ findings = json.loads((ROOT / 'data/council/recent-center-findings.json').read_t
 for finding in findings:
     records.append({'title': finding['title'], 'url': '../' + finding['page'] + '#' + finding['id'],
                     'date': finding['date'], 'item': finding['item'], 'topic': topic_for(finding['title']),
-                    'type': 'Council evidence summary', 'videoUrl': finding['videoUrl'],
+                    'type': 'Council evidence summary', 'videoUrl': finding.get('videoUrl', ''),
                     'body': finding['center'] + ' ' + finding['summary'] + ' ' + finding['limits']})
 
 center_actions = ROOT / 'data/center-recent-actions.json'
