@@ -285,7 +285,11 @@
       ]);
       const localDocument = parsedUrl.origin === window.location.origin && /\.(pdf|docx)$/i.test(parsedUrl.pathname);
       const archivedCityPacket = parsedUrl.hostname === "mccmeetings.blob.core.usgovcloudapi.net" && parsedUrl.pathname.startsWith("/beaumntca-pubu/");
-      if (!localDocument && (parsedUrl.protocol !== "https:" || (!trustedHosts.has(parsedUrl.hostname) && !archivedCityPacket))) {
+      const researchPdf = /\.pdf$/i.test(parsedUrl.pathname) && (
+        (parsedUrl.hostname === "bcvwd.gov" && parsedUrl.pathname.startsWith("/wp-content/uploads/")) ||
+        (parsedUrl.hostname === "files-prod01.planetbids.com" && parsedUrl.pathname.startsWith("/RCTC/BMfiles/"))
+      );
+      if (!localDocument && (parsedUrl.protocol !== "https:" || (!trustedHosts.has(parsedUrl.hostname) && !archivedCityPacket && !researchPdf))) {
         throw new Error("Unsupported document host");
       }
       const pathName = decodeURIComponent(parsedUrl.pathname.split("/").pop() || "");
