@@ -1,0 +1,31 @@
+.pa-topic, .pa-lead {
+  width: min(92%, 70rem);
+  margin: 1rem auto;
+  border: 1px solid #cad9e6;
+  border-radius: .75rem;
+  background: white;
+  overflow-wrap: anywhere;
+}
+.pa-lead {
+  padding: 1.25rem;
+  color: #17385a;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  border-left: .3rem solid #246897;
+}
+.pa-topic > summary, .status-main summary {
+  padding: 1rem 1.25rem;
+  cursor: pointer;
+  color: #0b3567;
+  font-size: 1.1rem;
+  line-height: 1.45;
+  font-weight: 700;
+  border-radius: inherit;
+  background: #f2f7fc;
+}
+.pa-topic > summary:hover, .pa-topic[open] > summary { background: #deedf9; }
+main summary:focus-visible { outline: 3px solid #2068a0; outline-offset: -3px; }
+.pa-topic > .section { padding-block: 1.25rem; }
+.pa-topic .wrap { width: 94%; }
+.pa-topic p, .funding-detail p { max-width: 74ch; line-height: 1.65; }
+main [id] { scroll-margin-top: 6rem; }
