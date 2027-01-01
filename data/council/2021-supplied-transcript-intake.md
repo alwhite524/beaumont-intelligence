@@ -21,3 +21,7 @@ These are transcript segment starts, not verified item timestamps. Each segment 
 - October 5: segments at 1:46:21 mention item 11; 1:54:11 mention item 12; 1:57:53 mention item 13; and 2:48:15 mention item 14. The minutes identify the transit-vehicle purchase and radio-lease resolution as center-review leads.
 
 The lengthy gaps between the opening and regular session appear in the supplied text around closed-session recesses; a timestamp gap by itself does not establish missing public speech. The September 7 text also includes a recess between agenda discussions.
+
+## October 19 and November 2
+
+The user supplied YouTube transcripts for October 19 (`vx_ux_vbRXY`) and November 2 (`fQiIufaEEaY`). The transcript titles identify those meetings; their stated 7:43 p.m. and 11:54 p.m. adjournments agree with the official minutes. The October source was supplied with “transaction” in its filename and is preserved; the correctly named reader copy retains its entire contents. Both are labeled incomplete because caption entries leave long intervals, which may include closed sessions or recesses. Names, numbers, decisions, individual item timestamps, meeting pages, packet boundaries and center updates require review. No item timestamp has been verified from the transcript alone.
