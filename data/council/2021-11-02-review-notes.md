@@ -11,3 +11,7 @@ Outstanding: confirm item and document page boundaries; check transcript coverag
 The 466-page portal PDF was downloaded and contains a document outline: 19 item bookmark leads for items 3–21 and 65 nested document leads are recorded in `2021-11-02-portal-bookmark-leads.json`. These are unverified starts, not confirmed boundaries. The local intake copy has no outline, so the two files must not be assumed interchangeable for navigation merely because they have the same page count.
 
 The portal packet places the parks staff report at pages 398–406 under item 17. The November 2 report identifies Stewart Park CIP P-01 and P-10 and describes the pool and pavilion demolition as complete by July 4, 2021. It reports $3,395,000 in total project funding and $2,964,740.06 available as of the report; these are dated figures, not verified current funds or final cost. It also describes an initial $1,312,564 bandshell design estimate and a request for lower-cost options. The official minutes record direction to provide a more detailed Stewart Park conceptual plan. Review the existing center and its sources before integrating the finding; no center update has yet been published for this meeting.
+
+## Item 15 attachment check
+
+Rendered portal packet pages 364–371. The staff report is pages 364–365, proposed resolution 366–367, facility use application 368–369, and fee waiver request page 370. The next item begins at page 371. These four verified documents are now separately linked in the interactive agenda. Other individual attachment ranges remain unverified.
