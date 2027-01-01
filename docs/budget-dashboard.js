@@ -207,6 +207,8 @@
     'Beaumont City & Transit Yard': ['beaumont-transit-yard.html', 'Beaumont Transit Yard Center'],
     'Stewart Park Redevelopment and Skate Park (Phase I)': ['stewart-park.html', 'Stewart Park Center'],
     'Stewart Park Redevelopment and Skate Park (Phase II)': ['stewart-park.html', 'Stewart Park Center'],
+    'Wastewater Master Plan Facilites': ['wastewater-master-plan.html', 'Wastewater Master Plan Center'],
+    'Wastewater Master Plan Update': ['wastewater-master-plan.html', 'Wastewater Master Plan Center'],
     'Mesa Lift Station - Construction': ['mesa-lift-station.html', 'Mesa Lift Station Center']
   };
   const pageSize = 12;

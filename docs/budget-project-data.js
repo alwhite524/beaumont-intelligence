@@ -1,4 +1,4 @@
-// Project totals from the active and future project lists, PDF pages 8–13.
+// Project totals from the active and future project lists, PDF pages 8–14.
 window.beaumontCapitalPlans = [
   {
     "label": "June 2026 adoption",
@@ -176,6 +176,7 @@ window.beaumontCapitalPlans = [
       ["WW30-02","Lift Station Repair and Replace","WW","Infrastructure",516203,516203,0,13],
       ["WW31-01","Ongoing Pipeline Replacement","WW","Infrastructure",774305,774305,0,13],
       ["WW31-02","Lift Station Repair and Replace","WW","Infrastructure",531689,531689,0,13],
+      ["WW-FUTURE","Wastewater Master Plan Facilites","WW","Infrastructure",104889600,0,104889600,14],
       ["P-10","Stewart Park Redevelopment and Skate Park (Phase II)","PW","Parks",6200000,3100000,3100000,9],
       ["WW25-12","Permanent Repair to Embankment adjacent to Oak Valley Pkwy","WW","Infrastructure",10000,10000,0,12]
     ]
