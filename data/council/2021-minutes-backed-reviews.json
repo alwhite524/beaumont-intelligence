@@ -4435,5 +4435,295 @@
     "documentNoteByItem": {
       "13": "The change-order materials refer to schedule-analysis files that have not been located."
     }
+  },
+  "2021-11-02": {
+    "kind": "Closed and regular sessions",
+    "summary": "Council considered rail service, land use, park improvements and other City business. The minutes identify a missing attachment for the tabled minutes item.",
+    "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-5ca74230e6d4407bb878f47c062c6a47.pdf",
+    "packetPageByItem": {
+      "3": 8,
+      "4": 37,
+      "5": 67,
+      "6": 107,
+      "7": 114,
+      "8": 118,
+      "9": 214,
+      "10": 224,
+      "11": 269,
+      "12": 274,
+      "13": 278,
+      "14": 291,
+      "15": 364,
+      "16": 371,
+      "17": 398,
+      "18": 407,
+      "19": 414,
+      "20": 444,
+      "21": 466
+    },
+    "documentsByItem": {
+      "3": [
+        [
+          "Item 3 packet materials",
+          8,
+          36
+        ]
+      ],
+      "4": [
+        [
+          "Item 4 packet materials",
+          37,
+          66
+        ]
+      ],
+      "5": [
+        [
+          "Item 5 packet materials",
+          67,
+          106
+        ]
+      ],
+      "6": [
+        [
+          "Item 6 packet materials",
+          107,
+          113
+        ]
+      ],
+      "7": [
+        [
+          "Item 7 packet materials",
+          114,
+          117
+        ]
+      ],
+      "8": [
+        [
+          "Item 8 packet materials",
+          118,
+          213
+        ]
+      ],
+      "9": [
+        [
+          "Item 9 packet materials",
+          214,
+          223
+        ]
+      ],
+      "10": [
+        [
+          "Item 10 packet materials",
+          224,
+          268
+        ]
+      ],
+      "11": [
+        [
+          "Item 11 packet materials",
+          269,
+          273
+        ]
+      ],
+      "12": [
+        [
+          "Item 12 packet materials",
+          274,
+          277
+        ]
+      ],
+      "13": [
+        [
+          "Item 13 packet materials",
+          278,
+          290
+        ]
+      ],
+      "14": [
+        [
+          "Item 14 packet materials",
+          291,
+          363
+        ]
+      ],
+      "15": [
+        [
+          "Item 15 packet materials",
+          364,
+          370
+        ]
+      ],
+      "16": [
+        [
+          "Item 16 packet materials",
+          371,
+          397
+        ]
+      ],
+      "17": [
+        [
+          "Item 17 packet materials",
+          398,
+          406
+        ]
+      ],
+      "18": [
+        [
+          "Item 18 packet materials",
+          407,
+          413
+        ]
+      ],
+      "19": [
+        [
+          "Item 19 packet materials",
+          414,
+          443
+        ]
+      ],
+      "20": [
+        [
+          "Item 20 packet materials",
+          444,
+          465
+        ]
+      ],
+      "21": [
+        [
+          "Item 21 packet materials",
+          466,
+          466
+        ]
+      ]
+    },
+    "coverage": "The supplied automatic-caption transcript is incomplete and may contain errors. Item materials are grouped while individual attachments are reviewed; discussion timestamps are not yet verified.",
+    "items": [
+      [
+        "1",
+        "Recognition",
+        "Beaumont Library anniversary",
+        "The meeting included a proclamation recognizing the Beaumont Library’s 110th anniversary."
+      ],
+      [
+        "2",
+        "Consent",
+        "Approval of minutes",
+        "The minutes record that this item was tabled because its attachment was missing from the packet."
+      ],
+      [
+        "3",
+        "Consent",
+        "Ratification of warrants",
+        "Council unanimously approved the warrants with consent items 4–7."
+      ],
+      [
+        "4",
+        "Consent",
+        "Tract 37045 street improvements",
+        "Council unanimously accepted street improvements and authorized the certificate and bond exoneration with the consent calendar."
+      ],
+      [
+        "5",
+        "Consent",
+        "Parcel map 36426 improvements",
+        "Council unanimously authorized bond exoneration and accepted a maintenance bond with the consent calendar."
+      ],
+      [
+        "6",
+        "Consent",
+        "Teleconference meeting authorization",
+        "Council unanimously adopted the local emergency and remote meeting resolution with the consent calendar."
+      ],
+      [
+        "7",
+        "Consent",
+        "Commission and committee vacancies",
+        "Council unanimously received and filed the vacancies notice with the consent calendar."
+      ],
+      [
+        "8",
+        "Consent",
+        "Coachella Valley–San Gorgonio Pass rail corridor",
+        "The minutes record a motion to authorize the mayor to execute a support letter; they do not state a vote tally for the item."
+      ],
+      [
+        "9",
+        "Public Hearings",
+        "Legacy Highlands environmental report",
+        "After a continued public hearing, Council unanimously adopted a resolution denying certification of the final partially recirculated environmental impact report."
+      ],
+      [
+        "10",
+        "Public Hearings",
+        "Solid waste ordinance",
+        "Council unanimously approved the first reading of an ordinance amending the solid waste chapter. The City Attorney recused himself."
+      ],
+      [
+        "11",
+        "Public Hearings",
+        "Electric vehicle charging fees",
+        "Council unanimously adopted a resolution updating the City-owned charging station fee schedule."
+      ],
+      [
+        "12",
+        "Public Hearings",
+        "Tire sales and repair moratorium",
+        "Council unanimously approved the first reading of an ordinance terminating the moratorium."
+      ],
+      [
+        "13",
+        "Public Hearings",
+        "Tenth Street vacation",
+        "Council unanimously adopted a resolution vacating Tenth Street between Orange and Maple avenues."
+      ],
+      [
+        "14",
+        "Action Items",
+        "Measure H support",
+        "Council approved a resolution supporting Measure H by a 4–1 vote, with Mayor Lara opposed."
+      ],
+      [
+        "15",
+        "Action Items",
+        "Carol’s Kitchen facility fees",
+        "Council unanimously approved a resolution waiving monthly facility use and staff fees through December 31, 2022."
+      ],
+      [
+        "16",
+        "Action Items",
+        "Nonprofit facility use and fees",
+        "Council reached consensus to consider individual waivers and bring back options for a waiver policy."
+      ],
+      [
+        "17",
+        "Action Items",
+        "Park capital improvement projects",
+        "The minutes record direction for a more detailed Stewart Park concept, consideration of a basketball court at Rangel Park, and approval of fabric playground shade structures."
+      ],
+      [
+        "18",
+        "Action Items",
+        "Police mobile data computers",
+        "Council unanimously approved the listed equipment purchase for $68,919.10 and annual connectivity and software costs."
+      ],
+      [
+        "19",
+        "Action Items",
+        "ACA 7 and initiative discussion",
+        "The minutes record consensus to support local control."
+      ],
+      [
+        "20",
+        "Action Items",
+        "County supervisory redistricting",
+        "Council unanimously opposed scenarios splitting the named Pass communities and authorized the mayor to submit a position letter with the changes stated in the minutes."
+      ],
+      [
+        "21",
+        "City Attorney Report",
+        "Pending litigation status list",
+        "The agenda included a pending litigation status list; the minutes do not record a separate vote."
+      ]
+    ]
   }
 }
