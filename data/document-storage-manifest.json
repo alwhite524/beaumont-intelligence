@@ -1,8 +1,8 @@
 {
   "bucket": "beaumont-intelligence-documents",
   "public_base_url": "https://documents.beaumontintelligence.com",
-  "document_count": 4005,
-  "total_bytes": 78039811684,
+  "document_count": 4006,
+  "total_bytes": 78041542288,
   "documents": [
     {
       "path": "minutes/1945-1950-council-minutes.pdf",
@@ -4137,6 +4137,12 @@
       "url": "https://documents.beaumontintelligence.com/official-documents/2024-06-18/council-minutes.pdf",
       "bytes": 542292,
       "sha256": "2a6ffac11ca1183dcd8e75384bb3e17cd7c79d714f5a10768bce425557a06099"
+    },
+    {
+      "path": "official-documents/2024-06-18/fy2025-2029-capital-plan.pdf",
+      "url": "https://documents.beaumontintelligence.com/official-documents/2024-06-18/fy2025-2029-capital-plan.pdf",
+      "bytes": 1730604,
+      "sha256": "b1ee6829a8f0faa66af7f79892c5ad1e40add99110ea3d2648de6f8485dbc83c"
     },
     {
       "path": "official-documents/2024-07-16/council-minutes.pdf",
