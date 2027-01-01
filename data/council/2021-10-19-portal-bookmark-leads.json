@@ -1,0 +1,381 @@
+{
+  "date": "2021-10-19",
+  "source": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-8d1f1988ac9d40778762a7522b4b95fd.pdf",
+  "pageCount": 489,
+  "sha256": "8997c28e746deeeecda7933097a62e9bd6ef581580f835df8c1e4d274110d5ab",
+  "status": "Document-group starts and end pages visually checked against the downloaded packet; embedded exhibits and packet completeness require further review. In-app rendering and attachment switching remain unverified.",
+  "items": [
+    {
+      "item": "1",
+      "title": "Item 1.\tProclamation - National Code Compliance Month",
+      "page": 7,
+      "documents": [
+        {
+          "title": "Proclamation - Code Enforcement Month",
+          "page": 7,
+          "extractedTextCharacters": 2340,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 7
+        }
+      ]
+    },
+    {
+      "item": "2",
+      "title": "Item 2.\tRatification of Warrants",
+      "page": 8,
+      "documents": [
+        {
+          "title": "20211001 warrants",
+          "page": 8,
+          "extractedTextCharacters": 9,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 22
+        },
+        {
+          "title": "20211007 warrants",
+          "page": 23,
+          "extractedTextCharacters": 10,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 38
+        }
+      ]
+    },
+    {
+      "item": "3",
+      "title": "Item 3.\tMinutes",
+      "page": 39,
+      "documents": [
+        {
+          "title": "City Council Minutes 10.05.2021",
+          "page": 39,
+          "extractedTextCharacters": 1392,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 44
+        }
+      ]
+    },
+    {
+      "item": "4",
+      "title": "Item 4.\tBond No. CMS0345709 for Street Improvements Associated with Tract Map No. 27971-10",
+      "page": 45,
+      "documents": [
+        {
+          "title": "Staff Report - PW17-4296 Bond",
+          "page": 45,
+          "extractedTextCharacters": 1001,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 47
+        },
+        {
+          "title": "Att A - 17-4296 TR27971-10 Street Imp Bond, CE, Approved Plans",
+          "page": 48,
+          "extractedTextCharacters": 23,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 78
+        }
+      ]
+    },
+    {
+      "item": "5",
+      "title": "Item 5.\tBond No. PB3010407972, PB3010407973 for Storm Drain Improvements Associated with Tract Map No. 36307, -1",
+      "page": 79,
+      "documents": [
+        {
+          "title": "Staff Report - PW2021-0638 Bond",
+          "page": 79,
+          "extractedTextCharacters": 1342,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 81
+        },
+        {
+          "title": "Att A- PW2021-0639 SD Bond #PB03010407972 and Approved Plans",
+          "page": 82,
+          "extractedTextCharacters": 10,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 102
+        },
+        {
+          "title": "Att B - PW2021-0638 SD Bond #PB3010407973 and Approved Plans",
+          "page": 103,
+          "extractedTextCharacters": 11,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 124
+        }
+      ]
+    },
+    {
+      "item": "6",
+      "title": "Item 6.\tSecond Reading of an Amendment to Beaumont Municipal Code Chapter 17.14.030 “Definitions”, Amendment to Table 17.03-3 “Permitted Uses in Base Zone Districts” and Addition of 17.11.160 “Energy Storage Facilities”",
+      "page": 125,
+      "documents": [
+        {
+          "title": "Staff Report - 2nd Reading Zoning Amendments for Energy Storage Facilities",
+          "page": 125,
+          "extractedTextCharacters": 1700,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 126
+        },
+        {
+          "title": "Attachment A - Ord Energy Storage Facilities",
+          "page": 127,
+          "extractedTextCharacters": 3045,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 128
+        },
+        {
+          "title": "Attachment B - 17.14.030 Definitions Amended",
+          "page": 129,
+          "extractedTextCharacters": 3245,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 149
+        },
+        {
+          "title": "Attachment C - Table 17.03-3 Permitted Use Table",
+          "page": 150,
+          "extractedTextCharacters": 1556,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 157
+        },
+        {
+          "title": "Attachment D - Chapter 17.11.160 Energy Storage",
+          "page": 158,
+          "extractedTextCharacters": 2791,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 161
+        }
+      ]
+    },
+    {
+      "item": "7",
+      "title": "Item 7.\tConflict of Interest Code Update",
+      "page": 162,
+      "documents": [
+        {
+          "title": "Staff Report - Conflict of Interest Code Update",
+          "page": 162,
+          "extractedTextCharacters": 1253,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 162
+        },
+        {
+          "title": "Reso 2021 - Conflict of Interest Code",
+          "page": 163,
+          "extractedTextCharacters": 1966,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 168
+        }
+      ]
+    },
+    {
+      "item": "8",
+      "title": "Item 8.\tBUSD Workplace Agreement",
+      "page": 169,
+      "documents": [
+        {
+          "title": "Staff Report - BUSD Student Workplace Agreement",
+          "page": 169,
+          "extractedTextCharacters": 1638,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 170
+        },
+        {
+          "title": "Affiliate Contract (Blank)",
+          "page": 171,
+          "extractedTextCharacters": 11,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 176
+        }
+      ]
+    },
+    {
+      "item": "9",
+      "title": "Item 9.\tResolution Updating the Transportation Uniform Mitigation Fee Schedule",
+      "page": 177,
+      "documents": [
+        {
+          "title": "Staff Report TUMF Fee Update",
+          "page": 177,
+          "extractedTextCharacters": 2032,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 179
+        },
+        {
+          "title": "Reso- TUMF fees",
+          "page": 180,
+          "extractedTextCharacters": 2871,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 182
+        }
+      ]
+    },
+    {
+      "item": "10",
+      "title": "Item 10.\tProposed Eagle Scout Project at Community Recreation Center (CRC).",
+      "page": 183,
+      "documents": [
+        {
+          "title": "Staff Report - Eagle Scout",
+          "page": 183,
+          "extractedTextCharacters": 1650,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 184
+        },
+        {
+          "title": "Eagle Scout Project Proposal submitted by Justin Vasquez.",
+          "page": 185,
+          "extractedTextCharacters": 12,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 190
+        }
+      ]
+    },
+    {
+      "item": "11",
+      "title": "Item 11.\tRescinding Resolution 2021-48",
+      "page": 191,
+      "documents": [
+        {
+          "title": "Staff Report - Rescinding Resolution 2021-48",
+          "page": 191,
+          "extractedTextCharacters": 1961,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 192
+        },
+        {
+          "title": "Attachment A - Calimesa Letter to Mayor Lara - City of Beaumont - 9-9-2021",
+          "page": 193,
+          "extractedTextCharacters": 12,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 194
+        },
+        {
+          "title": "Attachment B - Lara Correspondence 9.27.21",
+          "page": 195,
+          "extractedTextCharacters": 12,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 196
+        },
+        {
+          "title": "Attachment C - Reso 2021-48 - A Joint Resolution to Expand and Diversify the San Gorgonio Pass Regional Transportation System",
+          "page": 197,
+          "extractedTextCharacters": 12,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 205
+        },
+        {
+          "title": "Attachment D - Resolution Rescind 2021-48",
+          "page": 206,
+          "extractedTextCharacters": 988,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 206
+        }
+      ]
+    },
+    {
+      "item": "12",
+      "title": "Item 12.\t2021-2022 Development Impact Mitigation Fee Program Adjustments",
+      "page": 207,
+      "documents": [
+        {
+          "title": "2021 DIF Fee Program Adjustment Staff_Report",
+          "page": 207,
+          "extractedTextCharacters": 2036,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 209
+        },
+        {
+          "title": "Attachment A - 2021 DIF Fee Update - Transportation Fee Summary Table",
+          "page": 210,
+          "extractedTextCharacters": 1384,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 210
+        },
+        {
+          "title": "Attachment B - 2021 DIF Fee Update - All Other Fees Summary Table",
+          "page": 211,
+          "extractedTextCharacters": 2429,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 211
+        },
+        {
+          "title": "Attachment C - Historic Transportation Fee Summary Table",
+          "page": 212,
+          "extractedTextCharacters": 1423,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 212
+        },
+        {
+          "title": "Attachment D Historic All Other Fees Summary Table",
+          "page": 213,
+          "extractedTextCharacters": 2243,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 213
+        },
+        {
+          "title": "Attachment E - 2021 DIF Fee Update - ENR",
+          "page": 214,
+          "extractedTextCharacters": 5402,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 224
+        },
+        {
+          "title": "Attachment F - 2021 DIF Fee Update - CPI",
+          "page": 225,
+          "extractedTextCharacters": 2496,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 229
+        }
+      ]
+    },
+    {
+      "item": "13",
+      "title": "Item 13.\tCity Council Approval of Change Order No. 21 for the Wastewater Treatment Plant Upgrade/Expansion in the Amount Not to Exceed $213,164.76 for Plant Improvements.",
+      "page": 230,
+      "documents": [
+        {
+          "title": "Staff Report - Change Order 21",
+          "page": 230,
+          "extractedTextCharacters": 1908,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 236
+        },
+        {
+          "title": "Change Order No.21.v01",
+          "page": 237,
+          "extractedTextCharacters": 3825,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 432
+        }
+      ]
+    },
+    {
+      "item": "14",
+      "title": "Item 14.\tCity Attorney Invoices - Sept",
+      "page": 433,
+      "documents": [
+        {
+          "title": "BEAUMONT INVOICES_001",
+          "page": 433,
+          "extractedTextCharacters": 12,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 451
+        }
+      ]
+    },
+    {
+      "item": "15",
+      "title": "Item 15.\tSept. Department Project Updates",
+      "page": 452,
+      "documents": [
+        {
+          "title": "Department Projects Schedule Updates Sept 2021",
+          "page": 452,
+          "extractedTextCharacters": 12,
+          "visuallyCheckedStart": true,
+          "visuallyCheckedEndPage": 489
+        }
+      ]
+    }
+  ],
+  "textScreening": "Text length is a screening aid only. Bookmark starts, document endings and scanned pages require visual review."
+}

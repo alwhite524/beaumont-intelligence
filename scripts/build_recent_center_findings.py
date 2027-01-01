@@ -42,6 +42,15 @@ def render_findings(page):
             transcript_url = ('transcripts/reader.html?date=' + r['date']) if r.get('agendaUrl') else 'transcripts/' + r['transcript']
             links.append(f'<a href="{escape(transcript_url, quote=True)}">{transcript_label}</a>')
         cards.append(f'<article class="story-card" id="{r["id"]}"><div class="eyebrow">{r["date"]} · Item {escape(r["item"])}</div><h3>{escape(r["title"])}</h3><p>{escape(r["summary"])}</p><p><strong>Evidence limit:</strong> {escape(r["limits"])}</p><p>{" · ".join(links)}</p></article>')
+    if page == 'wastewater-treatment-plant-improvements.html':
+        # This earlier reviewed finding has a hand-maintained meeting link and is
+        # not in the generated findings dataset. Keep it in the dated sequence.
+        existing = (DOCS / page).read_text(encoding='utf-8')
+        pattern = r'<article class="story-card" id="finding-2022-04-19-18-19-wastewater">.*?</article>'
+        preserved = re.search(pattern, existing, re.S)
+        if preserved and not any('id="finding-2022-04-19-18-19-wastewater"' in card for card in cards):
+            cards.append(preserved.group(0))
+            cards.sort(key=lambda card: re.search(r'class="eyebrow">(\d{4}-\d{2}-\d{2})', card).group(1), reverse=True)
     return START + '\n<section class="section compact alt" id="recent-council-findings"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Additional Council evidence</div><h2>Decisions and planning discussions</h2><p>Meeting dates shown newest first.</p></div></div><p class="source-note">Findings cite linked records; transcript-only findings are identified and do not replace approved minutes. Automated transcripts may misidentify names and numbers; video playback has not been independently checked. Proposals and forecasts are not proof of adopted budgets, payments or completed work.</p><div class="story-grid">' + '\n'.join(cards) + '</div></div></section>\n' + END
 
 
@@ -58,6 +67,11 @@ def main(date=None):
                     raise RuntimeError(f'Place new finding {card_id} on {page} in chronological order before rebuilding.')
                 replacement = re.search(pattern, render_findings(page), re.S).group(0)
                 html = re.sub(pattern, lambda _: replacement, html, count=1, flags=re.S)
+            path.write_text(html, encoding='utf-8')
+            continue
+        if page == 'wastewater-treatment-plant-improvements.html' and START in html:
+            # Preserve the surrounding historical sections and their existing order.
+            html = re.sub(re.escape(START) + r'.*?' + re.escape(END), lambda _: render_findings(page), html, count=1, flags=re.S)
             path.write_text(html, encoding='utf-8')
             continue
         html = re.sub(re.escape(START) + r'.*?' + re.escape(END) + r'\n?', '', html, flags=re.S)
