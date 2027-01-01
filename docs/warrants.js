@@ -1,5 +1,6 @@
 (() => {
   const topics = {
+    'mesa-lift-station': ['Mesa Lift Station WW-11', /\bww\s*11\b|\bmesa lift station\b/i],
     'cherry-festival': ['Cherry Festival', /cherr(?:y|ies)\s+(?:festival|of the pass)/i],
     'public-safety': ['Public safety', /\b(?:public safety|police|cal\s*fire|fire (?:dept|department|protection|station|truck|engine|services)|school resource officer|emergency management)\b/i, ['2050', '2090', '2100']],
     'police': ['Police', /\b(?:police|school resource officer)\b/i, ['2050', '2090']],
@@ -48,7 +49,7 @@
     const fragment = document.createDocumentFragment();
     for (const row of rows) {
       const tr = document.createElement('tr');
-      for (const value of [row.item, row.vendor || '—', row.department || '—', currency.format(row.cents / 100), formatDate(row.source.meeting)]) {
+      for (const value of [row.item, row.vendor || '—', row.department || '—', row.account || '—', currency.format(row.cents / 100), formatDate(row.source.meeting)]) {
         tr.insertCell().textContent = value;
       }
       if (row.check) {
@@ -83,7 +84,7 @@
       const items = rows.map(([source, item, vendor, account, cents, date, check, page, detail]) => {
         const code = account.split('-')[1] || '';
         const department = departments[code] || code;
-        return {source: sources[source], item, vendor, code, department, cents, date, check, page,
+        return {source: sources[source], item, vendor, account, code, department, cents, date, check, page,
           search: normalized([item, vendor, detail, account, department, check].join(' '))};
       });
       const departmentOptions = new Map(items.filter(row => row.code).map(row => [row.code, row.department]));
@@ -150,7 +151,9 @@
         } else {
           const total = filtered.reduce((sum, row) => sum + row.cents, 0);
           status.textContent = filtered.length
-            ? `${filtered.length.toLocaleString()} matching line items · ${currency.format(total / 100)} indexed total`
+            ? topic.value === 'mesa-lift-station'
+              ? `${filtered.length.toLocaleString()} matching line items · amounts are research leads, not a payment total`
+              : `${filtered.length.toLocaleString()} matching line items · ${currency.format(total / 100)} indexed total`
             : 'No indexed line items match these filters.';
         }
         table.hidden = !filtered.length;

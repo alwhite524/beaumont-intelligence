@@ -237,6 +237,34 @@ def extend_packets(data, documents, cache, pool):
     return data
 
 
+def correct_mesa_packet_rows(data):
+    # Verified against the check-report vendor headers and payment numbers.
+    corrections = {
+        ('2025-04-01', 32, 96592500): ('BORDEN EXCAVATING INC', 'APA010806'),
+        ('2025-04-01', 32, -4829625): ('BORDEN EXCAVATING INC', 'APA010806'),
+        ('2025-08-19', 69, 78529000): ('BORDEN EXCAVATING INC', 'APA011895'),
+        ('2025-08-19', 69, -3926450): ('BORDEN EXCAVATING INC', 'APA011895'),
+    }
+    for row in data['rows']:
+        source = data['sources'][row[0]]
+        if (source['meeting'], row[7], row[4], row[6]) in {
+            ('2026-03-03', 22, 48939739, 'APA013729'),
+            ('2026-06-02', 20, 92529660, 'APA014497'),
+        }:
+            row[1] = 'WW-11 MESA LIFT STATION UPGRADE'
+        if (source['meeting'], row[7], row[4], row[6]) == (
+            '2026-03-03', 22, 35718800, 'APA013729'
+        ):
+            row[2], row[6] = 'CALIFORNIA SCHOOLS VOLUNTARY EMPLOYEES', 'APA013730'
+        if (source['meeting'], source['name'], row[7], row[4], row[6]) == (
+            '2026-01-20', 'g-1-12-05-2025-warrants', 3, 35150720, 'APA013171'
+        ):
+            row[1] = 'WW-11 MESA LIFT STATION UPGRADE'
+        key = (source['meeting'], row[7], row[4])
+        if key in corrections and (row[1].upper().startswith('WW-11 MESA LIFT STATION') or row[3] in (-4829625, -3926450)):
+            row[2], row[6] = corrections[key]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("cache", type=Path)
@@ -255,6 +283,7 @@ def main():
         data = json.loads(output.read_text(encoding="utf-8"))
         with ThreadPoolExecutor(8) as pool:
             extend_packets(data, documents, cache, pool)
+        correct_mesa_packet_rows(data)
         output.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n",
                           encoding="utf-8")
         return
@@ -283,6 +312,7 @@ def main():
     departments = {row["department"].split(" - ", 1)[0]: row["department"] for row in table["rows"]}
     # Supplied December 1 packet lists D.1–D.5 for consent, without a warrants item.
     data = {"sources": sources, "departments": departments, "withoutWarrants": ["2026-12-01"], "rows": all_rows}
+    correct_mesa_packet_rows(data)
     output.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n",
                       encoding="utf-8")
 

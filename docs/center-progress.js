@@ -42,7 +42,7 @@
     budget: {
       points: { history: 20, status: 20, sources: 20, finance: 10, followThrough: 10 },
       tasks: [
-        'Connect adopted budgets and amendments to actual spending and audited results by fund.',
+        'Reconcile adopted budgets and amendments with actual spending by fund, and identify what the published audits cover. Project costs require separate project-level accounting.',
         'Reconcile the published FY 2026–27 budget book and archived agenda schedules with workshop changes; obtain executed adoption records.',
         'Expand prior-year budget, debt, and project-accounting comparisons.'
       ]
