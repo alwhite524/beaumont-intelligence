@@ -4464,85 +4464,240 @@
     "documentsByItem": {
       "3": [
         [
-          "Item 3 packet materials",
+          "October 18 warrants",
           8,
+          23
+        ],
+        [
+          "October 22 warrants",
+          24,
           36
         ]
       ],
       "4": [
         [
-          "Item 4 packet materials",
+          "Staff report",
           37,
+          39
+        ],
+        [
+          "Certificate of acceptance",
+          40,
+          40
+        ],
+        [
+          "Bond exoneration application and supporting materials",
+          41,
           66
         ]
       ],
       "5": [
         [
-          "Item 5 packet materials",
+          "Staff report",
           67,
+          69
+        ],
+        [
+          "Bond exoneration application and supporting materials",
+          70,
           106
         ]
       ],
       "6": [
         [
-          "Item 6 packet materials",
+          "Staff report",
           107,
+          110
+        ],
+        [
+          "Proposed teleconference resolution",
+          111,
           113
         ]
       ],
       "7": [
         [
-          "Item 7 packet materials",
+          "Staff report",
           114,
+          114
+        ],
+        [
+          "Current members and upcoming vacancies",
+          115,
+          116
+        ],
+        [
+          "Notice of vacancies",
+          117,
           117
         ]
       ],
       "8": [
         [
-          "Item 8 packet materials",
+          "Staff report",
           118,
+          119
+        ],
+        [
+          "Rail corridor fact sheet",
+          120,
+          123
+        ],
+        [
+          "Support letter template",
+          124,
+          124
+        ],
+        [
+          "2013 rail corridor planning study",
+          125,
+          159
+        ],
+        [
+          "2021 draft environmental report executive summary",
+          160,
+          207
+        ],
+        [
+          "RCTC committee report",
+          208,
           213
         ]
       ],
       "9": [
         [
-          "Item 9 packet materials",
+          "Staff report",
           214,
+          218
+        ],
+        [
+          "Proposed Legacy Highlands environmental report resolution",
+          219,
           223
         ]
       ],
       "10": [
         [
-          "Item 10 packet materials",
+          "Staff report",
           224,
+          226
+        ],
+        [
+          "Proposed solid waste ordinance",
+          227,
+          230
+        ],
+        [
+          "Ordinance exhibit A: solid waste chapter",
+          231,
+          255
+        ],
+        [
+          "Solid waste ordinance presentation",
+          256,
           268
         ]
       ],
       "11": [
         [
-          "Item 11 packet materials",
+          "Staff report",
           269,
+          270
+        ],
+        [
+          "Proposed charging station rate schedule",
+          271,
+          271
+        ],
+        [
+          "Proposed charging station fee resolution",
+          272,
           273
         ]
       ],
       "12": [
         [
-          "Item 12 packet materials",
+          "Staff report",
           274,
+          275
+        ],
+        [
+          "Proposed ordinance",
+          276,
           277
         ]
       ],
       "13": [
         [
-          "Item 13 packet materials",
+          "Staff report",
           278,
+          279
+        ],
+        [
+          "Stewart Park conceptual plan",
+          280,
+          280
+        ],
+        [
+          "Proposed Tenth Street vacation resolution",
+          281,
+          282
+        ],
+        [
+          "Legal description and plat",
+          283,
+          284
+        ],
+        [
+          "Hearing publication notice",
+          285,
+          285
+        ],
+        [
+          "Street vacation notice and posting",
+          286,
+          287
+        ],
+        [
+          "Streets and Highways Code excerpts",
+          288,
           290
         ]
       ],
       "14": [
         [
-          "Item 14 packet materials",
+          "Staff report",
           291,
+          292
+        ],
+        [
+          "Proposed Measure H support resolution",
+          293,
+          295
+        ],
+        [
+          "Hospital district fact sheet",
+          296,
+          296
+        ],
+        [
+          "Hospital district frequently asked questions",
+          297,
+          299
+        ],
+        [
+          "Hospital district resolution and ordinance",
+          300,
+          311
+        ],
+        [
+          "Hospital district financial statements, year ended June 2020",
+          312,
+          343
+        ],
+        [
+          "Hospital unaudited financial statements, August 2021",
+          344,
           363
         ]
       ],
@@ -4570,175 +4725,261 @@
       ],
       "16": [
         [
-          "Item 16 packet materials",
+          "Staff report",
           371,
+          374
+        ],
+        [
+          "Resolution 2017-48 and fee schedule",
+          375,
+          396
+        ],
+        [
+          "List of nonprofit facility users",
+          397,
           397
         ]
       ],
       "17": [
         [
-          "Item 17 packet materials",
+          "Park capital improvement projects staff report",
           398,
           406
         ]
       ],
       "18": [
         [
-          "Item 18 packet materials",
+          "Staff report",
           407,
+          408
+        ],
+        [
+          "CDCE mobile computer quote",
+          409,
+          411
+        ],
+        [
+          "NetMotion quote",
+          412,
           413
         ]
       ],
       "19": [
         [
-          "Item 19 packet materials",
+          "Staff report",
           414,
+          415
+        ],
+        [
+          "League of California Cities working group materials",
+          416,
+          434
+        ],
+        [
+          "Initiative 21-0016 materials",
+          435,
           443
         ]
       ],
       "20": [
         [
-          "Item 20 packet materials",
+          "Staff report",
           444,
+          445
+        ],
+        [
+          "Riverside County draft map E",
+          446,
+          449
+        ],
+        [
+          "Riverside County draft map F",
+          450,
+          453
+        ],
+        [
+          "Riverside County draft map G",
+          454,
+          457
+        ],
+        [
+          "Community map 1",
+          458,
+          462
+        ],
+        [
+          "2011 district boundaries (packet bookmark: Community Map 4)",
+          463,
+          463
+        ],
+        [
+          "Draft position letter",
+          464,
           465
         ]
       ],
       "21": [
         [
-          "Item 21 packet materials",
+          "Pending litigation status list",
           466,
           466
         ]
       ]
     },
-    "coverage": "The supplied automatic-caption transcript is incomplete and may contain errors. Item materials are grouped while individual attachments are reviewed; discussion timestamps are not yet verified.",
+    "coverage": "The supplied automatic-caption transcript is incomplete and may contain errors. Some packet documents remain grouped. Video timestamps are approximate and were checked against a separate machine transcription of the recording.",
     "items": [
       [
         "1",
         "Recognition",
         "Beaumont Library anniversary",
-        "The meeting included a proclamation recognizing the Beaumont Library’s 110th anniversary."
+        "The meeting included a proclamation recognizing the Beaumont Library’s 110th anniversary.",
+        7768
       ],
       [
         "2",
         "Consent",
         "Approval of minutes",
-        "The minutes record that this item was tabled because its attachment was missing from the packet."
+        "The minutes record that this item was tabled because its attachment was missing from the packet.",
+        8179,
+        "discussion"
       ],
       [
         "3",
         "Consent",
         "Ratification of warrants",
-        "Council unanimously approved the warrants with consent items 4–7."
+        "Council unanimously approved the warrants with consent items 4–7.",
+        8150
       ],
       [
         "4",
         "Consent",
         "Tract 37045 street improvements",
-        "Council unanimously accepted street improvements and authorized the certificate and bond exoneration with the consent calendar."
+        "Council unanimously accepted street improvements and authorized the certificate and bond exoneration with the consent calendar.",
+        8150
       ],
       [
         "5",
         "Consent",
         "Parcel map 36426 improvements",
-        "Council unanimously authorized bond exoneration and accepted a maintenance bond with the consent calendar."
+        "Council unanimously authorized bond exoneration and accepted a maintenance bond with the consent calendar.",
+        8150
       ],
       [
         "6",
         "Consent",
         "Teleconference meeting authorization",
-        "Council unanimously adopted the local emergency and remote meeting resolution with the consent calendar."
+        "Council unanimously adopted the local emergency and remote meeting resolution with the consent calendar.",
+        8150
       ],
       [
         "7",
         "Consent",
         "Commission and committee vacancies",
-        "Council unanimously received and filed the vacancies notice with the consent calendar."
+        "Council unanimously received and filed the vacancies notice with the consent calendar.",
+        8150
       ],
       [
         "8",
         "Consent",
         "Coachella Valley–San Gorgonio Pass rail corridor",
-        "The minutes record a motion to authorize the mayor to execute a support letter; they do not state a vote tally for the item."
+        "The minutes record a motion to authorize the mayor to execute a support letter; they do not state a vote tally for the item.",
+        8215,
+        "discussion"
       ],
       [
         "9",
         "Public Hearings",
         "Legacy Highlands environmental report",
-        "After a continued public hearing, Council unanimously adopted a resolution denying certification of the final partially recirculated environmental impact report."
+        "After a continued public hearing, Council unanimously adopted a resolution denying certification of the final partially recirculated environmental impact report.",
+        8515
       ],
       [
         "10",
         "Public Hearings",
         "Solid waste ordinance",
-        "Council unanimously approved the first reading of an ordinance amending the solid waste chapter. The City Attorney recused himself."
+        "Council unanimously approved the first reading of an ordinance amending the solid waste chapter. The City Attorney recused himself.",
+        9190
       ],
       [
         "11",
         "Public Hearings",
         "Electric vehicle charging fees",
-        "Council unanimously adopted a resolution updating the City-owned charging station fee schedule."
+        "Council unanimously adopted a resolution updating the City-owned charging station fee schedule.",
+        10525
       ],
       [
         "12",
         "Public Hearings",
         "Tire sales and repair moratorium",
-        "Council unanimously approved the first reading of an ordinance terminating the moratorium."
+        "Council unanimously approved the first reading of an ordinance terminating the moratorium.",
+        10800
       ],
       [
         "13",
         "Public Hearings",
         "Tenth Street vacation",
-        "Council unanimously adopted a resolution vacating Tenth Street between Orange and Maple avenues."
+        "Council unanimously adopted a resolution vacating Tenth Street between Orange and Maple avenues.",
+        10987
       ],
       [
         "14",
         "Action Items",
         "Measure H support",
-        "Council approved a resolution supporting Measure H by a 4–1 vote, with Mayor Lara opposed."
+        "Council approved a resolution supporting Measure H by a 4–1 vote, with Mayor Lara opposed.",
+        11108
       ],
       [
         "15",
         "Action Items",
         "Carol’s Kitchen facility fees",
-        "Council unanimously approved a resolution waiving monthly facility use and staff fees through December 31, 2022."
+        "Council unanimously approved a resolution waiving monthly facility use and staff fees through December 31, 2022.",
+        12194
       ],
       [
         "16",
         "Action Items",
         "Nonprofit facility use and fees",
-        "Council reached consensus to consider individual waivers and bring back options for a waiver policy."
+        "Council reached consensus to consider individual waivers and bring back options for a waiver policy.",
+        12444
       ],
       [
         "17",
         "Action Items",
         "Park capital improvement projects",
-        "The minutes record direction for a more detailed Stewart Park concept, consideration of a basketball court at Rangel Park, and approval of fabric playground shade structures."
+        "The minutes record direction for a more detailed Stewart Park concept, consideration of a basketball court at Rangel Park, and approval of fabric playground shade structures.",
+        13699
       ],
       [
         "18",
         "Action Items",
         "Police mobile data computers",
-        "Council unanimously approved the listed equipment purchase for $68,919.10 and annual connectivity and software costs."
+        "Council unanimously approved the listed equipment purchase for $68,919.10 and annual connectivity and software costs.",
+        17206
       ],
       [
         "19",
         "Action Items",
         "ACA 7 and initiative discussion",
-        "The minutes record consensus to support local control."
+        "The minutes record consensus to support local control.",
+        17529
       ],
       [
         "20",
         "Action Items",
         "County supervisory redistricting",
-        "Council unanimously opposed scenarios splitting the named Pass communities and authorized the mayor to submit a position letter with the changes stated in the minutes."
+        "Council unanimously opposed scenarios splitting the named Pass communities and authorized the mayor to submit a position letter with the changes stated in the minutes.",
+        18184
       ],
       [
         "21",
         "City Attorney Report",
         "Pending litigation status list",
-        "The agenda included a pending litigation status list; the minutes do not record a separate vote."
+        "The agenda included a pending litigation status list; the minutes do not record a separate vote.",
+        19933
       ]
-    ]
+    ],
+    "documentNoteByItem": {
+      "20": "The staff report lists community map 3, which was not separately identified in the packet bookmarks. The page bookmarked as community map 4 is labeled 2011 district boundaries."
+    }
   }
 }

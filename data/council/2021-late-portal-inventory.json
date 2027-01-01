@@ -103,7 +103,7 @@
       "localPacketPages": 466,
       "localTitlePageVerified": true,
       "knownVideo": "https://www.youtube.com/watch?v=fQiIufaEEaY",
-      "videoEvidence": "User supplied; YouTube title identifies meeting date. Full coverage unverified.",
+      "videoEvidence": "User-supplied YouTube recording: date and public meeting sequence corroborated by official minutes, supplied captions and independently transcribed recording excerpts, including the return from closed session and final adjournment. The transcript itself remains incomplete and uncorrected.",
       "portalViewerCheck": "On January 1, 2027, the public portal PDF rendered its dated title page in the Beaumont Intelligence production viewer.",
       "portalPacketPages": 466
     },
@@ -118,7 +118,9 @@
       "videoEvidence": "User supplied; YouTube title identifies meeting date. Full coverage unverified.",
       "portalViewerCheck": "On January 1, 2027, the public portal PDF rendered its dated title page in the Beaumont Intelligence production viewer.",
       "portalPacketPages": 438,
-      "portalReviewNote": "Portal PDF has 438 pages; the local intake PDF is recorded as 492 pages. Compare the versions before asserting packet completeness or using page boundaries."
+      "portalReviewNote": "The portal PDF has 438 pages; the local intake copy has 492. Both contain the dated agenda. The difference appears within item 8: the local copy has a New Beginnings application and supporting materials on pages 170–223, then the Boys & Girls Clubs application at page 224; the portal copy proceeds from the item 8 staff report to the Boys & Girls Clubs application on page 170. Item 9 begins at portal page 223 and local page 277. This comparison identifies a version difference; it does not establish why the material differs or that either packet is complete. Do not interchange page numbers or publish the additional local material without further review.",
+      "captionSource": "docs/transcripts/2021-11-16-city-council-auto-captions.txt",
+      "captionStatus": "Uncorrected YouTube automatic captions collected for the user-supplied recording. They begin mid-sentence and include a long gap around closed session. The caption text says the meeting adjourned at 7:46 p.m., matching the official minutes. Coverage and item times are not yet independently verified."
     },
     {
       "date": "2021-12-07",

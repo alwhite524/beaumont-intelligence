@@ -20,6 +20,9 @@ def transcript_ready(transcript: Path) -> bool:
     # A supplied September 21 recording was originally filed under September 20.
     if date == "2021-09-20" and "hWXJxZzdk0k" in header:
         return False
+    # This mislabeled file contains the December 17 recording.
+    if date == "2024-12-09" and "QB2uSLjhfy8" in header:
+        return False
     # Keep new intake unlisted until its meeting pages have been reviewed.
     if date in {"2021-09-07", "2021-09-21", "2021-10-05"}:
         return all((DOCS / "briefings" / f"{date}{suffix}.html").exists() for suffix in ("", "-sources"))
@@ -189,6 +192,14 @@ def meeting_records() -> list[dict[str, str | None]]:
                 documents = record.setdefault('documents', [])
                 if not any(d.get('url') == review['specialAgenda'] for d in documents):
                     documents.append({'title': review.get('specialAgendaTitle', 'Special closed session agenda PDF'), 'url': review['specialAgenda']})
+    # Restore portal packets whose public viewer access was checked during the
+    # 2021 intake. Do not substitute them for archived copies for other dates.
+    portal_inventory = ROOT / 'data/council/2021-late-portal-inventory.json'
+    if portal_inventory.exists():
+        for source in json.loads(portal_inventory.read_text(encoding='utf-8'))['meetings']:
+            if source.get('portalViewerCheck') or source['date'] == '2021-10-19':
+                record = meetings.setdefault(source['date'], {'date': source['date'], 'video': None, 'packet': None})
+                record['packet'] = source['packet']
     # Preserve separately identified workshops on dates with regular sessions.
     separate_workshops = ROOT / 'data/council/separate-workshops.json'
     if separate_workshops.exists():

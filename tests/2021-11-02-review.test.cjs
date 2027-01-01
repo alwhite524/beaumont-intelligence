@@ -1,0 +1,5 @@
+const test=require('node:test');const assert=require('node:assert/strict');const fs=require('node:fs');
+const agenda=fs.readFileSync('docs/briefings/2021-11-02-sources.html','utf8');
+function item(n){const m=agenda.match(new RegExp(`<details class="agenda-record" id="item-${n}">([\\s\\S]*?)</details>`));assert.ok(m,`item ${n}`);return m[1]}
+test('pulled consent items link to their own discussions and approved items to the shared vote',()=>{assert.match(item(2),/Watch discussion<\/a>/);assert.doesNotMatch(item(2),/Watch discussion \(consent vote\)/);assert.match(item(3),/t=8150s/);assert.match(item(3),/Watch discussion \(consent vote\)/);assert.match(item(8),/t=8215s/);assert.doesNotMatch(item(8),/Watch discussion \(consent vote\)/)});
+test('item 18 groups the checked staff report and quotes without mixing items',()=>{const row=item(18);for(const s of ['#page=407','#page=409','#page=412','data-end-page="408"','data-end-page="411"','data-end-page="413"'])assert.ok(row.includes(s),s);assert.doesNotMatch(row,/Park capital improvement projects staff report/)});

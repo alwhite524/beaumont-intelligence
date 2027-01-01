@@ -657,9 +657,9 @@
       "date": "2021-11-02",
       "url": "https://www.youtube.com/watch?v=fQiIufaEEaY",
       "title": "City Council Meeting (November 2, 2021)",
-      "scope": "coverage-unverified",
-      "verificationStatus": "user-supplied; date supported by YouTube title",
-      "transcriptStatus": "Not yet reviewed"
+      "verificationStatus": "verified-recording-and-official-minutes-public-session-coverage",
+      "transcriptStatus": "Supplied uncorrected captions reviewed for meeting sequence; closed-session gaps and other caption omissions remain possible.",
+      "coverageNote": "The supplied captions and independent short audio transcriptions match the November 2 minutes across the regular agenda and final adjournment. Long caption gaps coincide with closed sessions; the caption transcript remains uncorrected and incomplete."
     },
     {
       "date": "2021-11-16",
