@@ -37,7 +37,7 @@
     }
     note.textContent = text.split(/\n(?=\(\d+:)/)[0];
     if (specialFiles[date]) note.prepend(date === '2021-01-19' ? 'Partial supplied transcript; coverage has not been verified as complete. Verify names, numbers and decisions against the recording and official records.\n\n' : 'Supplied workshop transcript; verify names, numbers and decisions against the recording and official records.\n\n');
-    if (['2024-10-15', '2024-11-19', '2024-12-17'].includes(date)) note.prepend('Supplied automatic-caption transcript; verify names, numbers and decisions against the recording and official records.\n\n');
+    if (['2020-12-07', '2020-12-15', '2024-10-15', '2024-11-19', '2024-12-17'].includes(date)) note.prepend('Supplied automatic-caption transcript; verify names, numbers and decisions against the recording and official records.\n\n');
     if (date === '2022-01-04') note.prepend('Automatic-caption transcript; verify names, numbers and decisions against the recording and official records.\n\n');
     if (/\[Transcript truncated\]/i.test(text)) {
       note.append('\n\nThis transcript is incomplete: captions end before the recording finishes. Use the full video for the remaining meeting.');

@@ -620,6 +620,30 @@
       ],
       "additionalVideosStatus": "Both unavailable when checked",
       "transcriptStatus": "No YouTube transcript available"
+    },
+    {
+      "date": "2021-09-07",
+      "url": "https://www.youtube.com/watch?v=b9qvsUo_PAs",
+      "title": "City of Beaumont - City Council (September 7, 2021)",
+      "scope": "coverage-unverified",
+      "verificationStatus": "verified-city-portal-and-youtube-title",
+      "transcriptStatus": "Supplied transcript under meeting review"
+    },
+    {
+      "date": "2021-09-21",
+      "url": "https://www.youtube.com/watch?v=hWXJxZzdk0k",
+      "title": "City Council (September 21, 2021)",
+      "scope": "coverage-unverified",
+      "verificationStatus": "verified-city-portal-and-youtube-title",
+      "transcriptStatus": "Supplied transcript under meeting review"
+    },
+    {
+      "date": "2021-10-05",
+      "url": "https://www.youtube.com/watch?v=WeymU2NcxJo",
+      "title": "City Council Meeting (October 5, 2021)",
+      "scope": "coverage-unverified",
+      "verificationStatus": "verified-city-portal-and-youtube-title",
+      "transcriptStatus": "Supplied transcript under meeting review"
     }
   ]
 }
