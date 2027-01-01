@@ -644,6 +644,46 @@
       "scope": "coverage-unverified",
       "verificationStatus": "verified-city-portal-and-youtube-title",
       "transcriptStatus": "Supplied transcript under meeting review"
+    },
+    {
+      "date": "2021-10-19",
+      "url": "https://www.youtube.com/watch?v=vx_ux_vbRXY",
+      "title": "City Council Meeting (October 19, 2021)",
+      "scope": "coverage-unverified",
+      "verificationStatus": "user-supplied; date supported by YouTube title",
+      "transcriptStatus": "Not yet reviewed"
+    },
+    {
+      "date": "2021-11-02",
+      "url": "https://www.youtube.com/watch?v=fQiIufaEEaY",
+      "title": "City Council Meeting (November 2, 2021)",
+      "scope": "coverage-unverified",
+      "verificationStatus": "user-supplied; date supported by YouTube title",
+      "transcriptStatus": "Not yet reviewed"
+    },
+    {
+      "date": "2021-11-16",
+      "url": "https://www.youtube.com/watch?v=6hFMA_aoxPY",
+      "title": "City of Beaumont City Council Meeting - November 16, 2021",
+      "scope": "coverage-unverified",
+      "verificationStatus": "user-supplied; date supported by YouTube title",
+      "transcriptStatus": "Not yet reviewed"
+    },
+    {
+      "date": "2021-12-07",
+      "url": "https://www.youtube.com/watch?v=m7D4YMJtTKg",
+      "title": "City of Beaumont - City Council Meeting",
+      "scope": "coverage-unverified",
+      "verificationStatus": "user-supplied; date supported by captions and upload date",
+      "transcriptStatus": "Not yet reviewed"
+    },
+    {
+      "date": "2021-12-21",
+      "url": "https://www.youtube.com/watch?v=jggfcoCFQCY",
+      "title": "City Council Meeting December 21, 2021",
+      "scope": "coverage-unverified",
+      "verificationStatus": "user-supplied; date supported by YouTube title",
+      "transcriptStatus": "Not yet reviewed"
     }
   ]
 }

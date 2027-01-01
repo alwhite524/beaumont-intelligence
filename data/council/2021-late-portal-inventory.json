@@ -85,7 +85,9 @@
     {
       "date": "2021-10-19",
       "packet": "https://mccmeetings.blob.core.usgovcloudapi.net/beaumntca-pubu/MEET-Packet-8d1f1988ac9d40778762a7522b4b95fd.pdf",
-      "portalVideoListed": false
+      "portalVideoListed": false,
+      "knownVideo": "https://www.youtube.com/watch?v=vx_ux_vbRXY",
+      "videoEvidence": "User supplied; YouTube title identifies meeting date. Full coverage unverified."
     },
     {
       "date": "2021-11-02",
@@ -93,7 +95,9 @@
       "portalVideoListed": false,
       "localPacket": "docs/records/agenda-packets/2021-intake/2021-11-02-agenda-packet.pdf",
       "localPacketPages": 466,
-      "localTitlePageVerified": true
+      "localTitlePageVerified": true,
+      "knownVideo": "https://www.youtube.com/watch?v=fQiIufaEEaY",
+      "videoEvidence": "User supplied; YouTube title identifies meeting date. Full coverage unverified."
     },
     {
       "date": "2021-11-16",
@@ -101,7 +105,9 @@
       "portalVideoListed": false,
       "localPacket": "docs/records/agenda-packets/2021-intake/2021-11-16-agenda-packet.pdf",
       "localPacketPages": 492,
-      "localTitlePageVerified": true
+      "localTitlePageVerified": true,
+      "knownVideo": "https://www.youtube.com/watch?v=6hFMA_aoxPY",
+      "videoEvidence": "User supplied; YouTube title identifies meeting date. Full coverage unverified."
     },
     {
       "date": "2021-12-07",
@@ -109,7 +115,9 @@
       "portalVideoListed": false,
       "localPacket": "docs/records/agenda-packets/2021/2021-12-07_City-Council_Agenda-Packet.pdf",
       "localPacketPages": 602,
-      "localTitlePageVerified": true
+      "localTitlePageVerified": true,
+      "knownVideo": "https://www.youtube.com/watch?v=m7D4YMJtTKg",
+      "videoEvidence": "User supplied; captions identify Tuesday December 7 and upload date is December 8, 2021. Full coverage unverified."
     },
     {
       "date": "2021-12-21",
@@ -117,7 +125,9 @@
       "portalVideoListed": false,
       "localPacket": "docs/records/agenda-packets/2021-intake/2021-12-21-agenda-packet.pdf",
       "localPacketPages": 434,
-      "localTitlePageVerified": true
+      "localTitlePageVerified": true,
+      "knownVideo": "https://www.youtube.com/watch?v=jggfcoCFQCY",
+      "videoEvidence": "User supplied; YouTube title identifies meeting date. Full coverage unverified."
     }
   ],
   "exclusions": [

@@ -11,6 +11,11 @@ test('identified late-2021 recordings stay on their meeting cards with coverage 
     ['2021-09-07', 'b9qvsUo_PAs'],
     ['2021-09-21', 'hWXJxZzdk0k'],
     ['2021-10-05', 'WeymU2NcxJo'],
+    ['2021-10-19', 'vx_ux_vbRXY'],
+    ['2021-11-02', 'fQiIufaEEaY'],
+    ['2021-11-16', '6hFMA_aoxPY'],
+    ['2021-12-07', 'm7D4YMJtTKg'],
+    ['2021-12-21', 'jggfcoCFQCY'],
   ]) {
     const card = context.window.BI_COUNCIL_MEETING_SOURCES.find(row => row.date === date);
     const source = registry.find(row => row.date === date);
