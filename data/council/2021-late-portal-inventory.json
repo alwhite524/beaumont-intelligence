@@ -56,7 +56,9 @@
       "knownVideo": "https://www.youtube.com/watch?v=b9qvsUo_PAs",
       "videoEvidence": "City portal embed and YouTube title identify September 7, 2021; player duration 4:53:44. Full recording coverage remains unverified.",
       "captionSource": "docs/transcripts/2021-09-07-city-council-auto-captions.txt",
-      "captionStatus": "Uncorrected automatic captions; significant gaps include 37:25–1:03:53 and 1:03:53–1:10:52. Meeting coverage and accuracy require review."
+      "captionStatus": "Uncorrected automatic captions; significant gaps include 37:25–1:03:53 and 1:03:53–1:10:52. Meeting coverage and accuracy require review.",
+      "portalViewerCheck": "On January 1, 2027, the public portal PDF rendered its dated title page in the Beaumont Intelligence production viewer.",
+      "portalPacketPages": 771
     },
     {
       "date": "2021-09-21",
@@ -68,7 +70,9 @@
       "knownVideo": "https://www.youtube.com/watch?v=hWXJxZzdk0k",
       "videoEvidence": "City portal embed and YouTube title identify September 21, 2021; player duration 2:52:02. Full recording coverage remains unverified.",
       "captionSource": "docs/transcripts/2021-09-21-city-council-auto-captions.txt",
-      "captionStatus": "Uncorrected automatic captions with a gap from 2:39 to 1:01:12. Meeting coverage and accuracy require review."
+      "captionStatus": "Uncorrected automatic captions with a gap from 2:39 to 1:01:12. Meeting coverage and accuracy require review.",
+      "portalViewerCheck": "On January 1, 2027, the public portal PDF rendered its dated title page in the Beaumont Intelligence production viewer.",
+      "portalPacketPages": 433
     },
     {
       "date": "2021-10-05",
@@ -80,7 +84,9 @@
       "knownVideo": "https://www.youtube.com/watch?v=WeymU2NcxJo",
       "videoEvidence": "City portal embed and YouTube title identify October 5, 2021; player duration 3:34:52. Full recording coverage remains unverified.",
       "captionSource": "docs/transcripts/2021-10-05-city-council-auto-captions.txt",
-      "captionStatus": "Uncorrected automatic captions with a gap from 3:02 to 1:16:04. Meeting coverage and accuracy require review."
+      "captionStatus": "Uncorrected automatic captions with a gap from 3:02 to 1:16:04. Meeting coverage and accuracy require review.",
+      "portalViewerCheck": "On January 1, 2027, the public portal PDF rendered its dated title page in the Beaumont Intelligence production viewer.",
+      "portalPacketPages": 508
     },
     {
       "date": "2021-10-19",
@@ -97,7 +103,9 @@
       "localPacketPages": 466,
       "localTitlePageVerified": true,
       "knownVideo": "https://www.youtube.com/watch?v=fQiIufaEEaY",
-      "videoEvidence": "User supplied; YouTube title identifies meeting date. Full coverage unverified."
+      "videoEvidence": "User supplied; YouTube title identifies meeting date. Full coverage unverified.",
+      "portalViewerCheck": "On January 1, 2027, the public portal PDF rendered its dated title page in the Beaumont Intelligence production viewer.",
+      "portalPacketPages": 466
     },
     {
       "date": "2021-11-16",
@@ -107,7 +115,10 @@
       "localPacketPages": 492,
       "localTitlePageVerified": true,
       "knownVideo": "https://www.youtube.com/watch?v=6hFMA_aoxPY",
-      "videoEvidence": "User supplied; YouTube title identifies meeting date. Full coverage unverified."
+      "videoEvidence": "User supplied; YouTube title identifies meeting date. Full coverage unverified.",
+      "portalViewerCheck": "On January 1, 2027, the public portal PDF rendered its dated title page in the Beaumont Intelligence production viewer.",
+      "portalPacketPages": 438,
+      "portalReviewNote": "Portal PDF has 438 pages; the local intake PDF is recorded as 492 pages. Compare the versions before asserting packet completeness or using page boundaries."
     },
     {
       "date": "2021-12-07",
@@ -127,7 +138,9 @@
       "localPacketPages": 434,
       "localTitlePageVerified": true,
       "knownVideo": "https://www.youtube.com/watch?v=jggfcoCFQCY",
-      "videoEvidence": "User supplied; YouTube title identifies meeting date. Full coverage unverified."
+      "videoEvidence": "User supplied; YouTube title identifies meeting date. Full coverage unverified.",
+      "portalViewerCheck": "On January 1, 2027, the public portal PDF rendered its dated title page in the Beaumont Intelligence production viewer.",
+      "portalPacketPages": 434
     }
   ],
   "exclusions": [
