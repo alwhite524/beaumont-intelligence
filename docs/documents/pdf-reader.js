@@ -37,6 +37,49 @@
       /^https:\/\/documents\.beaumontintelligence\.com\//i.test(url) ||
       url.startsWith(`${window.location?.origin}/`);
     controls.append(readerTitle, pageCounter);
+    let zoom = 1;
+    let zoomRevision = 0;
+    let zoomControls = null;
+    let zoomHint = null;
+    let applyZoom = () => {};
+    if (options.zoom) {
+      const zoomOut = document.createElement('button');
+      zoomOut.type = 'button';
+      zoomOut.textContent = '−';
+      zoomOut.setAttribute('aria-label', 'Zoom out');
+      const zoomLabel = document.createElement('span');
+      zoomLabel.className = 'pdf-reader-zoom-label';
+      zoomLabel.setAttribute('aria-live', 'polite');
+      const zoomIn = document.createElement('button');
+      zoomIn.type = 'button';
+      zoomIn.textContent = '+';
+      zoomIn.setAttribute('aria-label', 'Zoom in');
+      const fit = document.createElement('button');
+      fit.type = 'button';
+      fit.textContent = 'Fit';
+      fit.setAttribute('aria-label', 'Fit page to screen');
+      const changeZoom = value => {
+        zoom = Math.max(1, Math.min(3, value));
+        zoomLabel.textContent = `${Math.round(zoom * 100)}%`;
+        zoomOut.disabled = zoom === 1;
+        zoomIn.disabled = zoom === 3;
+        fit.disabled = zoom === 1;
+        if (zoomHint) zoomHint.hidden = zoom === 1;
+        applyZoom();
+      };
+      zoomOut.addEventListener('click', () => changeZoom(zoom - 0.5));
+      zoomIn.addEventListener('click', () => changeZoom(zoom + 0.5));
+      fit.addEventListener('click', () => changeZoom(1));
+      zoomControls = document.createElement('span');
+      zoomControls.className = 'pdf-reader-zoom';
+      zoomControls.hidden = true;
+      zoomControls.append(zoomOut, zoomLabel, zoomIn, fit);
+      controls.append(zoomControls);
+      zoomHint = document.createElement('p');
+      zoomHint.className = 'pdf-reader-zoom-hint';
+      zoomHint.textContent = 'Scroll or swipe sideways to move across the enlarged page.';
+      changeZoom(1);
+    }
     if (!archived) controls.append(original);
     const status = document.createElement('p');
     status.className = 'pdf-reader-status';
@@ -44,7 +87,14 @@
     status.textContent = 'Loading document…';
     const pages = document.createElement('div');
     pages.className = 'pdf-reader-pages';
-    container.append(controls, status, pages);
+    if (options.zoom) {
+      pages.setAttribute('role', 'region');
+      pages.setAttribute('aria-label', 'Document pages; scroll sideways when enlarged');
+      pages.tabIndex = 0;
+    }
+    container.append(controls);
+    if (zoomHint) container.append(zoomHint);
+    container.append(status, pages);
     container.setAttribute('aria-busy', 'true');
     const fail = error => {
       if (session.closed) return;
@@ -140,11 +190,12 @@
         (slot === slots[0] || Boolean(slot.dataset.visible));
       const render = async slot => {
         if (!shouldRender(slot) || slot.firstChild) return;
+        const revision = zoomRevision;
         const page = slot === slots[0] ? firstPage : await pdf.getPage(Number(slot.dataset.page));
         if (!shouldRender(slot)) { page.cleanup(); return; }
         const baseViewport = page.getViewport({ scale: 1 });
-        const width = Math.max(1, Math.min(container.clientWidth - 24, 1200));
-        const scale = Math.min(width / baseViewport.width * Math.min(window.devicePixelRatio || 1, 2), Math.sqrt(2000000 / (baseViewport.width * baseViewport.height)));
+        const width = Math.max(1, Math.min(container.clientWidth - 24, 1200) * zoom);
+        const scale = Math.min(width / baseViewport.width * Math.min(window.devicePixelRatio || 1, 2), Math.sqrt(6000000 / (baseViewport.width * baseViewport.height)));
         const viewport = page.getViewport({ scale });
         const canvas = document.createElement('canvas');
         canvas.className = 'pdf-page-canvas';
@@ -154,19 +205,32 @@
         canvas.setAttribute('aria-label', title + ', page ' + slot.dataset.page + ' of ' + pdf.numPages);
         try {
           await page.render({ canvas, viewport }).promise;
-          if (shouldRender(slot)) slot.append(canvas);
+          if (revision === zoomRevision && shouldRender(slot)) slot.append(canvas);
         } finally {
           page.cleanup();
           if (!canvas.isConnected) canvas.width = canvas.height = 0;
         }
       };
+      let queue = Promise.resolve();
+      applyZoom = () => {
+        zoomRevision++;
+        pages.classList.toggle('is-zoomed', zoom > 1);
+        const width = Math.max(1, Math.min(container.clientWidth - 24, 1200) * zoom);
+        for (const slot of slots) {
+          slot.style.width = zoom > 1 ? `${width}px` : '';
+          const canvas = slot.querySelector('canvas');
+          if (canvas) { canvas.width = canvas.height = 0; canvas.remove(); }
+        }
+        if (zoom === 1) pages.scrollLeft = 0;
+        for (const slot of slots) if (shouldRender(slot)) queue = queue.then(() => render(slot)).catch(fail);
+      };
       // Paint the requested page even if visibility callbacks are delayed in an iframe.
       await render(slots[0]);
       if (session.closed) return;
       status.hidden = true;
+      if (zoomControls) zoomControls.hidden = false;
       container.removeAttribute('aria-busy');
 
-      let queue = Promise.resolve();
       session.observer = new IntersectionObserver(entries => {
         for (const entry of entries) {
           const slot = entry.target;

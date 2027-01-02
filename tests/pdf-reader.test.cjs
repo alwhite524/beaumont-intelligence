@@ -4,8 +4,8 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 
 class Element {
-  constructor(tag) { this.tag = tag; this.children = []; this.style = {}; this.dataset = {}; this.attrs = {}; this.events = {}; this.clientWidth = 360; this.isConnected = true; }
-  append(...children) { this.children.push(...children); }
+  constructor(tag) { this.tag = tag; this.children = []; this.style = {}; this.dataset = {}; this.attrs = {}; this.events = {}; this.clientWidth = 360; this.isConnected = true; this.classList = { toggle() {} }; }
+  append(...children) { for (const child of children) { child.parent = this; this.children.push(child); } }
   appendChild(child) { this.append(child); return child; }
   replaceChildren(...children) { this.children = children; }
   setAttribute(k, v) { this.attrs[k] = v; }
@@ -14,11 +14,12 @@ class Element {
   addEventListener(k, v) { this.events[k] = v; }
   before(marker) { this.marker = marker; }
   replaceWith(element) { this.replacement = element; }
-  remove() { this.removed = true; }
+  remove() { this.removed = true; if (this.parent) this.parent.children = this.parent.children.filter(child => child !== this); }
   showModal() { this.open = true; }
   close() { this.open = false; this.events.close?.(); }
   focus() {}
   getContext() { return {}; }
+  querySelector(tag) { return this.querySelectorAll(tag)[0] || null; }
   querySelectorAll(tag) { return this.children.flatMap(c => [...(c.tag === tag ? [c] : []), ...c.querySelectorAll(tag)]); }
 }
 function setup(fail = false) {
@@ -79,6 +80,24 @@ test('creates continuous page slots within the requested policy range', async ()
   assert.equal(slots[10].dataset.page, 410);
   assert.equal(container.querySelectorAll('button').length, 0);
   assert.equal(container.querySelectorAll('a').length, 0);
+});
+
+test('viewer zoom enlarges pages and fit restores the original width', async () => {
+  const { reader, container } = setup();
+  await reader.open(container, '/plan.pdf', 'Plan', { startPage: 47, endPage: 47, zoom: true });
+  const buttons = container.querySelectorAll('button');
+  const slot = container.querySelectorAll('div').find(element => element.className === 'pdf-reader-page');
+  assert.equal(buttons[0].attrs['aria-label'], 'Zoom out');
+  assert.equal(buttons[0].disabled, true);
+  buttons[1].events.click();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(slot.style.width, '504px');
+  assert.equal(buttons[0].disabled, false);
+  assert.equal(slot.querySelector('canvas').attrs['aria-label'], 'Plan, page 47 of 1000');
+  buttons[2].events.click();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(slot.style.width, '');
+  assert.equal(buttons[0].disabled, true);
 });
 
 test('blocked PDF retains an actionable original link and clears busy state', async () => {

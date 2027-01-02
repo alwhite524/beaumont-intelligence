@@ -10,6 +10,16 @@
 
 <link rel="stylesheet" href="../styles.css?v=20261206-council-navigation">
 <style>
+  .pdf-reader-pages.is-zoomed { overflow-x: auto; align-items: flex-start; }
+  .pdf-reader-pages.is-zoomed .pdf-reader-page { max-width: none; flex: none; }
+  .pdf-reader-zoom { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+  .pdf-reader-zoom[hidden] { display: none; }
+  .pdf-reader-zoom button { min-width: 40px; min-height: 40px; }
+  .pdf-reader-zoom-hint { margin: 0; padding: 3px 8px; background: #fff; color: #17385a; text-align: center; font-size: .75rem; }
+  .pdf-reader-zoom-hint[hidden] { display: none; }
+  .pdf-reader-pages:focus-visible { outline: 3px solid #2068a0; outline-offset: -3px; }
+  .pdf-reader-zoom-label { min-width: 3em; text-align: center; font-size: .8rem; font-weight: 700; }
+  .pdf-reader-controls button:disabled { opacity: .55; cursor: default; }
   .word-minutes { max-width: 850px; margin: 0 auto; padding: clamp(16px, 4vw, 48px); background: white; color: var(--ink); }
   .word-minutes-text { white-space: pre-wrap; overflow-wrap: anywhere; }
 </style>
@@ -64,8 +74,8 @@ No documents available.
 </main>
 
 <script src="document-data.js?v=20260829a"></script>
-<script src="pdf-reader.js?v=20261229-august-2021-segments"></script>
-<script src="viewer.js?v=20261230-research-pdfs"></script>
+<script src="pdf-reader.js?v=20270102-zoom"></script>
+<script src="viewer.js?v=20270102-zoom"></script>
 
 <script src="../site-back.js?v=20261206-council-navigation" defer></script></body>
 

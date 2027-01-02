@@ -44,7 +44,7 @@
   const renderPdf = (url, documentTitle, endPage) => {
     const source = new URL(url, window.location.href);
     source.hash = '';
-    return window.BIPdfReader.open(pdfViewer, source.href, documentTitle, { startPage: requestedPage(url), endPage });
+    return window.BIPdfReader.open(pdfViewer, source.href, documentTitle, { startPage: requestedPage(url), endPage, zoom: true });
   };
   const renderStandaloneDocument = async (url, documentTitle, endPage) => {
     const parsed = new URL(url);
