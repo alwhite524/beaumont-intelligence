@@ -2,3 +2,4 @@
 .transit-yard-nav a:hover, .transit-yard-nav a.active { color: #0b3567; background: #e8f1f9; }
 .transit-yard-nav a:focus-visible { outline: 3px solid #2068a0; outline-offset: -3px; }
 #records .story-grid, #recent-council-findings .story-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+.transit-funding-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
