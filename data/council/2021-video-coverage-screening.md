@@ -1,0 +1,15 @@
+# 2021 video coverage screening
+
+Screened July 20, September 7, September 21, October 5, November 16, December 7 and December 21 against the locally collected minutes and existing transcripts. This is a source inventory and preliminary screening, not a determination that each video contains all public proceedings. The video-coverage warnings remain in place pending recording checks.
+
+| Meeting | Minutes adjournment | Existing transcript screening |
+| --- | --- | --- |
+| July 20 | 12:30 a.m. | Supplied transcript exists; starts amid speech and continues to approximately 7:31:20. Two separately listed videos were previously unavailable. |
+| September 7 | 9:51 p.m. | Supplied transcript exists; starts amid speech and runs to 4:53:32. A previously extracted short recording segment covers part of item 14 only. |
+| September 21 | 7:50 p.m. | Supplied transcript opens with the dated closed session and runs to approximately 2:52:02. |
+| October 5 | 8:33 p.m. | Supplied transcript opens with the dated closed session and continues through the closing remarks. |
+| November 16 | 7:46 p.m. | Automatic captions begin mid-sentence, include a long closed-session gap, and continue through adjournment; see the portal inventory for source qualifications. |
+| December 7 | 10:07 p.m. | No dated project transcript located. |
+| December 21 | 8:32 p.m. | No dated project transcript located. |
+
+The public September 7 YouTube page displayed the expected meeting title and duration of 4:53:44, but browser playback was not independently checked for speech or coverage. An attempted programmatic download of the recordings encountered YouTube bot verification; a browser media download attempt also failed. Do not infer that the videos are missing or incomplete from these access failures. For each meeting, check the actual recording against the public-session opening, agenda sequence, any gaps and minutes-backed adjournment before changing its coverage status. Keep same-day sessions distinct.
