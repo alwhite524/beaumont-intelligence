@@ -17,3 +17,21 @@ The public September 7 YouTube page displayed the expected meeting title and dur
 ## December caption exports
 
 YouTube's transcript export supplied uncorrected automatic captions for December 7 and December 21, preserved in `docs/transcripts/2021-12-07-city-council-auto-captions.txt` and `docs/transcripts/2021-12-21-city-council-auto-captions.txt`. The December 7 captions identify the 5:05 p.m. closed session, 6:32 p.m. regular session and 10:07 p.m. adjournment, matching the minutes. The December 21 captions identify the dated closed session, 6:28 p.m. regular session and 8:32 p.m. adjournment, matching the minutes. Both contain long caption gaps around closed session; December 7 has another 3 minute 21 second caption gap near 4:43:11–4:46:32 that needs recording review. The December 21 player showed 4:04:50 and December 7 showed 5:04:50. These observations do not independently establish continuous public-session recording coverage; retain the coverage flags until the recordings and gaps can be checked.
+
+## Deployment and visual checks
+
+The production site served both December caption files with HTTP 200. Their text matched the committed local files after normalizing line endings. The December 7 YouTube player displayed the Council chamber at 4:43:10 and 4:45:00, within the caption gap; still frames do not establish audio continuity or what was said. The December 21 player displayed a Council meeting frame labeled December 21, 2021 at 4:04:10, shortly before the captioned adjournment. These visual spot checks do not establish full recording coverage; warnings remain pending audio or equivalent evidence.
+
+## Caption-gap audit and source access
+
+A timestamp scan of the existing caption files found the following gaps longer than two minutes. These are intervals without caption entries, not proof of missing video or missing speech. Context around each gap still needs recording review.
+
+- July 20: 0:06:13–1:03:51, 3:19:55–3:29:08, 3:30:56–3:33:03, and 3:33:03–3:35:16.
+- September 7: 0:00:58–0:04:40, 0:04:40–0:12:57, 0:12:57–0:25:26, 0:27:26–0:37:25, 0:37:25–1:10:52, 1:10:52–1:15:35, and 2:52:13–2:58:12.
+- September 21: 0:02:02–1:01:15.
+- October 5: 0:02:38–1:16:07.
+- November 16: 0:06:09–1:19:34 and 1:19:34–1:24:29.
+- December 7: 0:11:17–1:21:44 and 4:43:11–4:46:32.
+- December 21: 0:05:58–1:58:24.
+
+A connected Google Drive search for video files matching Council, 2021 and Beaumont found no matching media. The project transcripts and caption exports remain useful leads; none of these checks independently verifies audio, the contents of the gaps, or uninterrupted public-session coverage.
