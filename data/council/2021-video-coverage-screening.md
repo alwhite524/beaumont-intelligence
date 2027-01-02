@@ -9,7 +9,11 @@ Screened July 20, September 7, September 21, October 5, November 16, December 7 
 | September 21 | 7:50 p.m. | Supplied transcript opens with the dated closed session and runs to approximately 2:52:02. |
 | October 5 | 8:33 p.m. | Supplied transcript opens with the dated closed session and continues through the closing remarks. |
 | November 16 | 7:46 p.m. | Automatic captions begin mid-sentence, include a long closed-session gap, and continue through adjournment; see the portal inventory for source qualifications. |
-| December 7 | 10:07 p.m. | No dated project transcript located. |
-| December 21 | 8:32 p.m. | No dated project transcript located. |
+| December 7 | 10:07 p.m. | YouTube automatic captions collected; coverage remains unverified. |
+| December 21 | 8:32 p.m. | YouTube automatic captions collected; coverage remains unverified. |
 
 The public September 7 YouTube page displayed the expected meeting title and duration of 4:53:44, but browser playback was not independently checked for speech or coverage. An attempted programmatic download of the recordings encountered YouTube bot verification; a browser media download attempt also failed. Do not infer that the videos are missing or incomplete from these access failures. For each meeting, check the actual recording against the public-session opening, agenda sequence, any gaps and minutes-backed adjournment before changing its coverage status. Keep same-day sessions distinct.
+
+## December caption exports
+
+YouTube's transcript export supplied uncorrected automatic captions for December 7 and December 21, preserved in `docs/transcripts/2021-12-07-city-council-auto-captions.txt` and `docs/transcripts/2021-12-21-city-council-auto-captions.txt`. The December 7 captions identify the 5:05 p.m. closed session, 6:32 p.m. regular session and 10:07 p.m. adjournment, matching the minutes. The December 21 captions identify the dated closed session, 6:28 p.m. regular session and 8:32 p.m. adjournment, matching the minutes. Both contain long caption gaps around closed session; December 7 has another 3 minute 21 second caption gap near 4:43:11–4:46:32 that needs recording review. The December 21 player showed 4:04:50 and December 7 showed 5:04:50. These observations do not independently establish continuous public-session recording coverage; retain the coverage flags until the recordings and gaps can be checked.
