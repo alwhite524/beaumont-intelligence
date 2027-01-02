@@ -3,3 +3,6 @@
 .police-station-nav a:focus-visible { outline: 3px solid #2068a0; outline-offset: -3px; }
 #funding .table-wrap { overflow-x: auto; }
 #funding .info-table { min-width: 650px; }
+#delivery .info-table, #sources .info-table { min-width: 650px; }
+#delivery .table-wrap, #sources .table-wrap { overflow-x: auto; }
+#delivery .table-wrap:focus-visible, #sources .table-wrap:focus-visible { outline: 3px solid #2068a0; outline-offset: 2px; }
