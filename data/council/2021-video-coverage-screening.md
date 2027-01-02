@@ -39,3 +39,13 @@ A connected Google Drive search for video files matching Council, 2021 and Beaum
 ## Alternative audio-source checks
 
 The City’s September 7 and December 7 published agendas direct viewers to the City’s YouTube page for recorded meetings. A browser check of the December 21 YouTube player showed that playback could be started; its page-asset inventory exposed no downloadable video asset, so this did not provide audio for independent review. A connected Google Drive search found no matching video files. These access results do not establish missing video or missing speech. The existing caption gaps and all seven coverage flags still require recording-level verification.
+
+## December 21 caption-to-minutes screening
+
+The automatic captions identify the regular-session opening at approximately 2:00:18, the separate minutes vote followed by the shared consent motion for items 2–4 at about 2:03, the item 5 public hearing near 2:04, and the Successor Agency item 6 near 2:08. They show item 8 introduced out of order and held while item 7 was addressed near 2:19–2:25, then identify item 9 around 2:30 and items 13 and 14 around 3:02 and 3:15. These are caption-based review leads, not verified item timestamps or a substitute for the official minutes. The recording ends after the captioned 8:32 p.m. adjournment, matching the minutes.
+
+A further browser attempt started the December 21 video near the regular-session opening, but the browser media-download function failed again. The player was stopped afterward. Audio, uninterrupted public-session coverage, and the caption gap still require independent verification; the coverage warning remains.
+
+## November 16 caption-to-minutes screening
+
+The automatic captions identify consent discussion around 1:28 and agenda items 8–15 in the subsequent public session. For item 11, the captions introduce wastewater change order 21 around 1:49:53, then describe a motion for change order 22 and a correction from 21 to 22 around 1:53:54–1:54:12. The official minutes likewise label the item 21 but record the approved motion as 22 for up to $28,006.52. The captioned correction is a lead, not independently verified recording audio; consult the minutes and packet and check the actual recording before resolving the discrepancy or publishing a timestamp. Captioned adjournment at 7:46 p.m. matches the minutes. The coverage warning remains.
