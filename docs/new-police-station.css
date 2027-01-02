@@ -1,0 +1,5 @@
+.police-station-nav a { color: #0b3567; }
+.police-station-nav a:hover, .police-station-nav a.active { color: #0b3567; background: #e8f1f9; }
+.police-station-nav a:focus-visible { outline: 3px solid #2068a0; outline-offset: -3px; }
+#funding .table-wrap { overflow-x: auto; }
+#funding .info-table { min-width: 650px; }
