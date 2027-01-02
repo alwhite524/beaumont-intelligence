@@ -35,3 +35,7 @@ A timestamp scan of the existing caption files found the following gaps longer t
 - December 21: 0:05:58–1:58:24.
 
 A connected Google Drive search for video files matching Council, 2021 and Beaumont found no matching media. The project transcripts and caption exports remain useful leads; none of these checks independently verifies audio, the contents of the gaps, or uninterrupted public-session coverage.
+
+## Alternative audio-source checks
+
+The City’s September 7 and December 7 published agendas direct viewers to the City’s YouTube page for recorded meetings. A browser check of the December 21 YouTube player showed that playback could be started; its page-asset inventory exposed no downloadable video asset, so this did not provide audio for independent review. A connected Google Drive search found no matching video files. These access results do not establish missing video or missing speech. The existing caption gaps and all seven coverage flags still require recording-level verification.
